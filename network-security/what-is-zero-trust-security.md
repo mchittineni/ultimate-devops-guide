@@ -68,9 +68,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- [[How do you achieve Zero Trust Architecture in modern distributed cloud environments?]] (`#567`): [How do you achieve Zero Trust Architecture in modern distributed cloud environments?](../security-and-compliance/how-do-you-achieve-zero-trust-architecture-in-modern-distributed-cloud-environments.md)
+- [[How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?]] (`#750`): [How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?](../gcp-engineering/how-do-you-implement-vpc-service-controls-to-prevent-data-exfiltration-in-google-cloud.md)
+- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
