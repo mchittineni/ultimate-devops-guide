@@ -61,9 +61,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[What is GitLab CI?]] (`#19`): [What is GitLab CI?](../cicd/what-is-gitlab-ci.md)
+- [[What are Sidecar, Ambassador, and Adapter container design patterns?]] (`#605`): [What are Sidecar, Ambassador, and Adapter container design patterns?](../cloud-native-architecture/what-are-sidecar-ambassador-and-adapter-container-design-patterns.md)
+- [[What are init containers and sidecar containers in Kubernetes?]] (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
+- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

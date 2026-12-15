@@ -57,9 +57,9 @@ terraform plan -detailed-exitcode -lock=false
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- [[What is Cloud Drift and how do you continuously detect and reconcile it in production?]] (`#555`): [What is Cloud Drift and how do you continuously detect and reconcile it in production?](../infrastructure-as-code/what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production.md)
+- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- [[How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?]] (`#738`): [How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?](../aws-engineering/how-do-you-implement-automated-drift-detection-and-remediation-in-aws-cloudformation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -52,9 +52,9 @@ trace_id=b7e1  ├─ gateway            240ms
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?]] (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
+- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- [[What is the difference between head-based and tail-based trace sampling?]] (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

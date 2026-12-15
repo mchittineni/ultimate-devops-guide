@@ -64,9 +64,9 @@ Internal targets that sit behind it
 
 ## Related Concepts
 
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
+- [[What is the difference between an SLA, an SLO, an SLI, and an OLA?]] (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
+- [[What belongs in a well-written SLA?]] (`#187`): [What belongs in a well-written SLA?](../sla-management/what-belongs-in-a-well-written-sla.md)
+- [[What is the Difference Between an SLA, an SLO, and an OLA?]] (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
