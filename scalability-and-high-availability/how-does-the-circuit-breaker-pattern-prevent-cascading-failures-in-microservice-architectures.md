@@ -109,9 +109,9 @@ Quote quote = Try.ofSupplier(guarded).recover(ex -> Quote.cachedOrDefault()).get
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[What are the Three Ways of DevOps?]] (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
+- [[What is Fault Injection testing and how is it executed via a Service Mesh?]] (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
+- [[What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?]] (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
+- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

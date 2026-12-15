@@ -109,9 +109,9 @@ upstream cache_tier {
 
 ## Related Concepts
 
-- [[How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?]] (`#541`): [How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?](../cicd/how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[What is progressive delivery and how does it differ from traditional deployment strategies?]] (`#509`): [What is progressive delivery and how does it differ from traditional deployment strategies?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)
+- [[What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?]] (`#665`): [What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?](../database-management-in-devops/what-is-database-sharding-and-what-are-the-trade-offs-of-range-hash-and-directory-based-sharding.md)
+- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- [[How do you choose between Google Cloud load balancers?]] (`#757`): [How do you choose between Google Cloud load balancers?](../gcp-engineering/how-do-you-choose-between-google-cloud-load-balancers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

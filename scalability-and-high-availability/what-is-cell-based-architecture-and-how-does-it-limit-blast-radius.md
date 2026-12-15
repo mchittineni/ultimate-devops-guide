@@ -83,9 +83,9 @@ Hashing alone would move tenants whenever a cell is added, which is why real rou
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How do you load test safely against production?]] (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
+- [[What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?]] (`#665`): [What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?](../database-management-in-devops/what-is-database-sharding-and-what-are-the-trade-offs-of-range-hash-and-directory-based-sharding.md)
+- [[What are Cloud Availability Zones and how are they engineered for fault independence?]] (`#544`): [What are Cloud Availability Zones and how are they engineered for fault independence?](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

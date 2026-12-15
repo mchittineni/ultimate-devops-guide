@@ -83,9 +83,9 @@ etcdctl --endpoints=https://10.0.0.3:2379 get /config/flag --consistency=s
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?]] (`#663`): [What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?](../database-management-in-devops/what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures.md)
+- [[What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?]] (`#601`): [What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?](../backup-and-disaster-recovery/what-are-split-brain-scenarios-in-clustered-storage-and-how-do-quorum-systems-prevent-data-corruption.md)
+- [[How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?]] (`#731`): [How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?](../aws-engineering/how-do-you-architect-multi-region-active-active-deployments-on-aws-with-dynamodb-global-tables.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

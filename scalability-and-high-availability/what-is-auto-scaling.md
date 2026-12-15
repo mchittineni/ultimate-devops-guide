@@ -76,9 +76,9 @@ resource "aws_autoscaling_schedule" "weekday_morning" {
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[How do you configure Auto Scaling group policies, health checks, and instance refresh?]] (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
+- [[How do Auto Scaling groups and load balancers work together on AWS?]] (`#194`): [How do Auto Scaling groups and load balancers work together on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)
+- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
