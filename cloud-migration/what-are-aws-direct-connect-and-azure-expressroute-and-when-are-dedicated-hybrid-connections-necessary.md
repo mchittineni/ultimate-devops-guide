@@ -89,9 +89,9 @@ resource "aws_dx_gateway_association" "prod_vpc" {
 
 ## Related Concepts
 
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[How do you containerise a three-tier application with Docker and Docker Compose?]] (`#794`): [How do you containerise a three-tier application with Docker and Docker Compose?](../docker/how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- [[How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?]] (`#729`): [How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?](../aws-engineering/how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity.md)
+- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

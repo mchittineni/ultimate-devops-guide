@@ -55,9 +55,9 @@ risks: month-end batch not seen in first 2 weeks of data; MQ dependency undocume
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
+- [[What is Business Continuity Planning?]] (`#64`): [What is Business Continuity Planning?](../backup-and-disaster-recovery/what-is-business-continuity-planning.md)
+- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
