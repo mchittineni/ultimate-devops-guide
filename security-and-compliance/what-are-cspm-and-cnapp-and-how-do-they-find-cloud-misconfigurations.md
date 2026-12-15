@@ -100,9 +100,9 @@ Fix order: patch or isolate i-0abc -> scope the role -> then the long tail of fi
 
 ## Related Concepts
 
-- [[How do you manage TLS certificates in production?]] (`#491`): [How do you manage TLS certificates in production?](../network-security/how-do-you-manage-tls-certificates-in-production.md)
-- [[How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?]] (`#713`): [How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?](../secops/how-do-you-design-and-execute-threat-modeling-for-cloud-native-infrastructure.md)
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
+- [[How do you scan Infrastructure as Code before it is applied?]] (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
+- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
+- [[How do you prioritise vulnerabilities without blocking delivery?]] (`#168`): [How do you prioritise vulnerabilities without blocking delivery?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
