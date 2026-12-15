@@ -81,9 +81,9 @@ WHERE o.created_at > now() - interval '7 days';
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
+- [[When do you use BigQuery, Cloud SQL, or Spanner?]] (`#214`): [When do you use BigQuery, Cloud SQL, or Spanner?](../gcp-engineering/when-do-you-use-bigquery-cloud-sql-or-spanner.md)
+- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

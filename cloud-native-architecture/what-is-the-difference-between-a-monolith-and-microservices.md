@@ -81,9 +81,9 @@ publish("order.created", {"order_id": order.id, "total": order.total})
 
 ## Related Concepts
 
+- [[What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?]] (`#684`): [What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?](../devops-culture-and-practices/what-is-conway-s-law-and-how-does-the-reverse-conway-maneuver-architect-microservices.md)
 - [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

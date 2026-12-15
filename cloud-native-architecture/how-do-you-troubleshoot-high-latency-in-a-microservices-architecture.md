@@ -106,9 +106,9 @@ histogram_quantile(0.99, sum by (le) (rate(db_pool_wait_seconds_bucket[5m])))
 
 ## Related Concepts
 
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?]] (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
+- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- [[How to analyze Performance Test Results?]] (`#75`): [How to analyze Performance Test Results?](../performance-testing/how-to-analyze-performance-test-results.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

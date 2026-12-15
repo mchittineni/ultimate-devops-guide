@@ -92,9 +92,9 @@ class BookTrip:
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[How do you take a monthly release process to daily deployments?]] (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
+- [[What are Step Functions and how do serverless state machines manage distributed microservice workflows?]] (`#658`): [What are Step Functions and how do serverless state machines manage distributed microservice workflows?](../serverless-architecture/what-are-step-functions-and-how-do-serverless-state-machines-manage-distributed-microservice-workflows.md)
+- [[What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?]] (`#663`): [What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?](../database-management-in-devops/what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures.md)
+- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -80,9 +80,9 @@ server {
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
+- [[What is Application Modernization?]] (`#139`): [What is Application Modernization?](../cloud-migration/what-is-application-modernization.md)
+- [[How do you migrate a Kubernetes cluster to another cloud provider?]] (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
+- [[How do you consolidate a sprawling DevOps toolchain?]] (`#289`): [How do you consolidate a sprawling DevOps toolchain?](../devops-tools-and-automation/how-do-you-consolidate-a-sprawling-devops-toolchain.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
