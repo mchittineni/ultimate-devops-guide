@@ -116,9 +116,9 @@ resource "google_container_cluster" "primary" {
 
 ## Related Concepts
 
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- [[How do you architect an end-to-end production DevOps project on AWS?]] (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
+- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[How do you architect an end-to-end production DevOps project on Azure?]] (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -106,9 +106,9 @@ gcloud container binauthz attestations sign-and-create \
 
 ## Related Concepts
 
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[How do you sign and verify container images?]] (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
+- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- [[What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?]] (`#706`): [What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?](../devsecops/what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

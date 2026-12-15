@@ -59,9 +59,9 @@ Org policies at the organization node:
 
 ## Related Concepts
 
-- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?]] (`#542`): [What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?](../cloud-platforms/what-are-the-core-trade-offs-between-multi-cloud-hybrid-cloud-and-single-cloud-architectures.md)
+- [[How is the Azure resource hierarchy organised?]] (`#199`): [How is the Azure resource hierarchy organised?](../azure-engineering/how-is-the-azure-resource-hierarchy-organised.md)
+- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?]] (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

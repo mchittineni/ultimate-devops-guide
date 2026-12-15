@@ -83,9 +83,9 @@ spec:
 
 ## Related Concepts
 
+- [[What is Azure Kubernetes Service (AKS)?]] (`#202`): [What is Azure Kubernetes Service (AKS)?](../azure-engineering/what-is-azure-kubernetes-service-aks.md)
 - [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
-- [[What are the different types of cloud services?]] (`#25`): [What are the different types of cloud services?](../cloud-platforms/what-are-the-different-types-of-cloud-services.md)
-- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
+- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
