@@ -94,7 +94,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata: { name: api }
 spec:
+  selector: { matchLabels: { app: api } }
   template:
+    metadata: { labels: { app: api } }
     spec:
       automountServiceAccountToken: false
       securityContext:
