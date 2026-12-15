@@ -72,9 +72,9 @@ git switch develop && git merge --no-ff release/2.4.0            # merge back, r
 
 ## Related Concepts
 
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
+- [[What is Trunk Based Development?]] (`#49`): [What is Trunk Based Development?](../version-control/what-is-trunk-based-development.md)
+- [[What is Git Branching Strategy?]] (`#47`): [What is Git Branching Strategy?](../version-control/what-is-git-branching-strategy.md)
+- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -109,9 +109,9 @@ kubectl get ns -l preview=true -o json \
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What is Kustomize and how does it achieve overlay configuration without templating?]] (`#630`): [What is Kustomize and how does it achieve overlay configuration without templating?](../devops-tools-and-automation/what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating.md)
-- [[What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?]] (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
+- [[How do you provide self-service environments to developers?]] (`#227`): [How do you provide self-service environments to developers?](../platform-engineering/how-do-you-provide-self-service-environments-to-developers.md)
+- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
+- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
