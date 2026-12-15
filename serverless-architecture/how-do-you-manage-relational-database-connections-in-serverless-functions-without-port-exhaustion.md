@@ -89,9 +89,9 @@ OrdersReader:
 
 ## Related Concepts
 
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[What is the difference between Docker Image and Docker Container?]] (`#7`): [What is the difference between Docker Image and Docker Container?](../docker/what-is-the-difference-between-docker-image-and-docker-container.md)
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
+- [[What is Database Connection Pooling and how does improper pool sizing degrade application performance?]] (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
+- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- [[How do you run a highly available database on AWS?]] (`#196`): [How do you run a highly available database on AWS?](../aws-engineering/how-do-you-run-a-highly-available-database-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

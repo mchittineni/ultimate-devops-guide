@@ -91,9 +91,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[Why does a build pass locally but fail in CI?]] (`#397`): [Why does a build pass locally but fail in CI?](../cicd/why-does-a-build-pass-locally-but-fail-in-ci.md)
-- [[What is the difference between Artifact Promotion and rebuilding binaries across environments?]] (`#534`): [What is the difference between Artifact Promotion and rebuilding binaries across environments?](../cicd/what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments.md)
+- [[How do you test and lint shell and Python automation scripts?]] (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
+- [[How do you test and validate Infrastructure as Code before applying changes to production?]] (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
+- [[What is Docker Compose?]] (`#9`): [What is Docker Compose?](../docker/what-is-docker-compose.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
