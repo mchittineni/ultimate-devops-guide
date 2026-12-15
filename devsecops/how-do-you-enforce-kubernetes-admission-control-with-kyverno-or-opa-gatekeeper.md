@@ -105,9 +105,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do you harden a container image and a Dockerfile?]] (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
+- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
+- [[What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?]] (`#524`): [What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?](../kubernetes/what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes.md)
+- [[What are Pod Security Standards and how does Pod Security Admission enforce them?]] (`#753`): [What are Pod Security Standards and how does Pod Security Admission enforce them?](../kubernetes/what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

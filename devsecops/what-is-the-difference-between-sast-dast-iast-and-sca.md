@@ -52,9 +52,9 @@ semgrep --config p/owasp-top-ten --config ./.semgrep/rules \
 
 ## Related Concepts
 
+- [[What is the difference between SAST, DAST, IAST, and SCA security testing tools?]] (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
+- [[What is DevSecOps?]] (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
 - [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
-- [[How do you integrate SonarQube and quality gates into a pipeline?]] (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

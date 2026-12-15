@@ -97,9 +97,9 @@ The ECR repository policy above denies image pushes from every principal except 
 
 ## Related Concepts
 
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
+- [[What is DevSecOps?]] (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
+- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
+- [[How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?]] (`#749`): [How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?](../gcp-engineering/how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
