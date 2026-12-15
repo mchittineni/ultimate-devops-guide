@@ -88,9 +88,9 @@ export default function () {
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
+- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- [[What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?]] (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

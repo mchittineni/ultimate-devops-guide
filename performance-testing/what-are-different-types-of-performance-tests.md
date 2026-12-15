@@ -64,9 +64,9 @@ export default function () {
 
 ## Related Concepts
 
-- [[How do you use Jenkins shared libraries?]] (`#268`): [How do you use Jenkins shared libraries?](../cicd/how-do-you-use-jenkins-shared-libraries.md)
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- [[What is Chaos Engineering?]] (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
+- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -117,9 +117,9 @@ aws elbv2 deregister-targets --target-group-arn $TG --targets Id=i-0abc  # one A
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is cell-based architecture and how does it limit blast radius?]] (`#774`): [What is cell-based architecture and how does it limit blast radius?](../scalability-and-high-availability/what-is-cell-based-architecture-and-how-does-it-limit-blast-radius.md)
+- [[What is Traffic Shadowing (Mirroring) and how is it used for zero-risk production testing?]] (`#619`): [What is Traffic Shadowing (Mirroring) and how is it used for zero-risk production testing?](../api-gateway-and-service-mesh/what-is-traffic-shadowing-mirroring-and-how-is-it-used-for-zero-risk-production-testing.md)
+- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
