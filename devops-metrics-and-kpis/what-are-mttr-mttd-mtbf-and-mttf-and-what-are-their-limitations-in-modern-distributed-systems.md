@@ -81,9 +81,9 @@ SELECT severity,
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
+- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- [[What do you need before you can set your first SLO?]] (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
+- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

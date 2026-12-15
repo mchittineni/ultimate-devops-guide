@@ -85,9 +85,9 @@ proxies:
 
 ## Related Concepts
 
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
+- [[What is Platform Engineering?]] (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
+- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- [[What is an Internal Developer Platform (IDP)?]] (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
