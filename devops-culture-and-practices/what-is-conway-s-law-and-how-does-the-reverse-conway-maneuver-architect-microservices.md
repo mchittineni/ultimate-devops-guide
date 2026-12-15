@@ -75,9 +75,9 @@ Functional teams (Conway: layers)          Domain teams (Reverse Conway: service
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[What is the difference between a monolith and microservices?]] (`#280`): [What is the difference between a monolith and microservices?](../cloud-native-architecture/what-is-the-difference-between-a-monolith-and-microservices.md)
+- [[What are Microservices?]] (`#67`): [What are Microservices?](../cloud-native-architecture/what-are-microservices.md)
+- [[What is Cloud Native Architecture?]] (`#66`): [What is Cloud Native Architecture?](../cloud-native-architecture/what-is-cloud-native-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

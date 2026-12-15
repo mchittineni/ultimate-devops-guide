@@ -66,8 +66,8 @@ reporting: team averages and trend only; minimum 5 respondents per team
 ## Related Concepts
 
 - [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you deal with flaky tests in a CI pipeline?]] (`#398`): [How do you deal with flaky tests in a CI pipeline?](../cicd/how-do-you-deal-with-flaky-tests-in-a-ci-pipeline.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[What are the SPACE and DevEx frameworks and how do they complement DORA metrics?]] (`#786`): [What are the SPACE and DevEx frameworks and how do they complement DORA metrics?](../devops-metrics-and-kpis/what-are-the-space-and-devex-frameworks-and-how-do-they-complement-dora-metrics.md)
+- [[What are the Three Ways of DevOps?]] (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
