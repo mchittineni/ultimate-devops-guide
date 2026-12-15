@@ -22,7 +22,7 @@ sys.path.insert(0, str(SCRIPTS))
 from build_knowledge_graph import embed_json, render_html
 from generate_indexes import render_badges, render_headline
 from lib_content import Question, Topic
-from validate_content import slugify
+from validate_content import manifest_problems, slugify
 
 
 def make_topics() -> list[Topic]:
@@ -46,6 +46,22 @@ class SlugifyTests(unittest.TestCase):
         self.assertEqual(slugify("What is Kubernetes?"), "what-is-kubernetes")
         self.assertEqual(slugify("CI & CD"), "ci-and-cd")
         self.assertEqual(slugify("  Docker -- vs  Podman!  "), "docker-vs-podman")
+
+
+class ManifestTests(unittest.TestCase):
+    INCOMPLETE = "```yaml\nkind: Deployment\nspec:\n  template:\n    spec: {}\n```\n"
+
+    def test_missing_selector_is_reported(self):
+        self.assertEqual(len(manifest_problems(self.INCOMPLETE)), 1)
+        self.assertIn("spec.selector", manifest_problems(self.INCOMPLETE)[0])
+
+    def test_complete_manifest_passes(self):
+        complete = self.INCOMPLETE.replace("  template:", "  selector: {}\n  template:")
+        self.assertEqual(manifest_problems(complete), [])
+
+    def test_marked_excerpt_is_skipped(self):
+        excerpt = self.INCOMPLETE.replace("kind:", "# excerpt: selector omitted\nkind:")
+        self.assertEqual(manifest_problems(excerpt), [])
 
 
 class IndexRenderingTests(unittest.TestCase):
