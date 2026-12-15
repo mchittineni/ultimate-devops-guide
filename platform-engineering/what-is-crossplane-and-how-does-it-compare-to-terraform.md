@@ -88,9 +88,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?]] (`#634`): [What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?](../devops-tools-and-automation/what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs.md)
-- [[How do you structure Terraform code for multiple environments and providers?]] (`#422`): [How do you structure Terraform code for multiple environments and providers?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)
-- [[How do you write and structure a reusable Terraform module?]] (`#463`): [How do you write and structure a reusable Terraform module?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)
+- [[What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?]] (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
+- [[How do you manage Google Cloud infrastructure as code?]] (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
+- [[What is the difference between Terraform and OpenTofu?]] (`#758`): [What is the difference between Terraform and OpenTofu?](../infrastructure-as-code/what-is-the-difference-between-terraform-and-opentofu.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

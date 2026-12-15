@@ -119,9 +119,9 @@ for point in response.points:
 
 ## Related Concepts
 
-- [[How do you structure Terraform code for multiple environments and providers?]] (`#422`): [How do you structure Terraform code for multiple environments and providers?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)
-- [[What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?]] (`#634`): [What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?](../devops-tools-and-automation/what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs.md)
-- [[How do you import existing cloud infrastructure into Terraform?]] (`#235`): [How do you import existing cloud infrastructure into Terraform?](../infrastructure-as-code/how-do-you-import-existing-cloud-infrastructure-into-terraform.md)
+- [[How does Grafana Loki store logs, and how do you query them with LogQL?]] (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
+- [[How do the ELK and EFK stacks fit together?]] (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
+- [[What is Database Performance Tuning?]] (`#115`): [What is Database Performance Tuning?](../database-management-in-devops/what-is-database-performance-tuning.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
