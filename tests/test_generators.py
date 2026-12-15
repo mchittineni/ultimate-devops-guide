@@ -111,6 +111,9 @@ class CommittedOutputIsFreshTests(unittest.TestCase):
     def test_indexes(self):
         self.assert_check_passes("generate_indexes.py", "--check")
 
+    def test_related_concepts(self):
+        self.assert_check_passes("inject_wikilinks.py", "--check")
+
     def test_knowledge_graph(self):
         self.assert_check_passes("build_knowledge_graph.py", "--check")
 
