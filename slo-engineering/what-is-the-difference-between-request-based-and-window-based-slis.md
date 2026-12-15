@@ -95,9 +95,9 @@ The `or vector(0)` matters: if no 5xx series exists yet, the numerator is empty 
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What are Service Level Indicators (SLIs)?]] (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
+- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- [[What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?]] (`#642`): [What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?](../site-reliability-engineering/what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

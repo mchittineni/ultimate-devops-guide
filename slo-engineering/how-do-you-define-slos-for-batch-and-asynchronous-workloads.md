@@ -61,9 +61,9 @@ max(kafka_consumergroup_group_max_lag_seconds{group="fulfilment"})
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- [[What are Service Level Indicators (SLIs)?]] (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
+- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- [[What is the transactional outbox pattern and how do idempotent consumers complete it?]] (`#775`): [What is the transactional outbox pattern and how do idempotent consumers complete it?](../cloud-native-architecture/what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

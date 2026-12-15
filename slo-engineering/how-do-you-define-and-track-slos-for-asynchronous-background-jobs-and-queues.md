@@ -89,9 +89,9 @@ Note `le="180.0"`: Prometheus 3 normalises classic-histogram bucket labels to fl
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
+- [[How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?]] (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
+- [[What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?]] (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
+- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
