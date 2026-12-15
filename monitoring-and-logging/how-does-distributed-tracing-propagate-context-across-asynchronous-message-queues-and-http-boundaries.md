@@ -85,9 +85,9 @@ Auto-instrumentation libraries for Kafka clients do exactly this for you; the ma
 
 ## Related Concepts
 
-- [[How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?]] (`#723`): [How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?](../slo-engineering/how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures.md)
-- [[How do you add monitoring to an application that has none?]] (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
+- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
 - [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- [[How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?]] (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
