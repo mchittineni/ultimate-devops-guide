@@ -74,9 +74,9 @@ aws s3api delete-object --bucket acme-backups-locked --key db/2026-10-29.dump --
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?]] (`#736`): [How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?](../aws-engineering/how-do-you-protect-s3-buckets-from-accidental-deletion-and-ransomware-attacks.md)
+- [[What is Disaster Recovery?]] (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
+- [[What is Database Backup Strategy?]] (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
