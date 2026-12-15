@@ -84,9 +84,9 @@ aws artifact list-reports --max-results 5
 
 ## Related Concepts
 
-- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
-- [[How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?]] (`#746`): [How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?](../gcp-engineering/how-do-you-configure-google-cloud-workload-identity-for-secure-gke-service-authentication.md)
-- [[How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?]] (`#750`): [How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?](../gcp-engineering/how-do-you-implement-vpc-service-controls-to-prevent-data-exfiltration-in-google-cloud.md)
+- [[How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?]] (`#726`): [How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?](../sla-management/how-do-you-account-for-force-majeure-and-third-party-provider-outages-in-slas.md)
+- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- [[What are backup best practices?]] (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

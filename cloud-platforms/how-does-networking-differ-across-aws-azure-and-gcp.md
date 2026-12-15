@@ -113,9 +113,9 @@ nslookup mydb.database.windows.net   # must return a 10.x address, not a public 
 
 ## Related Concepts
 
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[How does AWS IAM evaluate a request?]] (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- [[How do you design an Azure virtual network?]] (`#201`): [How do you design an Azure virtual network?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)
+- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
+- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

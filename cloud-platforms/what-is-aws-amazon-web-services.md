@@ -52,9 +52,9 @@ aws ec2 describe-instances \
 
 ## Related Concepts
 
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
-- [[How do Auto Scaling groups and load balancers work together on AWS?]] (`#194`): [How do Auto Scaling groups and load balancers work together on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)
+- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- [[How do you architect an end-to-end production DevOps project on AWS?]] (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
+- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

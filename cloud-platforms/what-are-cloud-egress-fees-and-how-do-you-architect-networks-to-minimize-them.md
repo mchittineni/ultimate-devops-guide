@@ -89,9 +89,9 @@ spec:
 
 ## Related Concepts
 
-- [[How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?]] (`#729`): [How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?](../aws-engineering/how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity.md)
-- [[How Do Azure Virtual Network NAT Gateways Prevent SNAT Port Exhaustion?]] (`#740`): [How Do Azure Virtual Network NAT Gateways Prevent SNAT Port Exhaustion?](../azure-engineering/how-do-azure-virtual-network-nat-gateways-prevent-snat-port-exhaustion.md)
-- [[How Does Google Cloud Shared VPC Enable Network Centralization Across Projects?]] (`#745`): [How Does Google Cloud Shared VPC Enable Network Centralization Across Projects?](../gcp-engineering/how-does-google-cloud-shared-vpc-enable-network-centralization-across-projects.md)
+- [[How does a private subnet reach the internet?]] (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
+- [[What are VPC endpoints, and when do you use a gateway versus an interface endpoint?]] (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
+- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
