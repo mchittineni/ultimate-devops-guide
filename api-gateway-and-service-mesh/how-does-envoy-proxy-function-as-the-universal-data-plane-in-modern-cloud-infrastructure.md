@@ -101,9 +101,9 @@ admin:
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What is GitLab CI?]] (`#19`): [What is GitLab CI?](../cicd/what-is-gitlab-ci.md)
+- [[What is a Service Mesh Control Plane?]] (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
+- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

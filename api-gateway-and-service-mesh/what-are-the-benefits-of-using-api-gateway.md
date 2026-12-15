@@ -78,9 +78,9 @@ Resources:
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What is the difference between a reverse proxy and a forward proxy?]] (`#493`): [What is the difference between a reverse proxy and a forward proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)
+- [[When do you use Amazon API Gateway versus an Application Load Balancer?]] (`#798`): [When do you use Amazon API Gateway versus an Application Load Balancer?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)
+- [[What are the benefits of Serverless?]] (`#108`): [What are the benefits of Serverless?](../serverless-architecture/what-are-the-benefits-of-serverless.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

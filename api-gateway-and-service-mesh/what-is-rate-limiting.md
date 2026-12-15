@@ -74,9 +74,9 @@ return allowed                                             -- 1 = allow, 0 = rej
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[What is progressive delivery and how does it differ from traditional deployment strategies?]] (`#509`): [What is progressive delivery and how does it differ from traditional deployment strategies?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)
+- [[What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?]] (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
+- [[How do you design a system to degrade gracefully under overload?]] (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
+- [[What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?]] (`#590`): [What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?](../scalability-and-high-availability/what-is-the-thundering-herd-problem-and-how-do-jitter-and-exponential-backoff-prevent-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
