@@ -117,9 +117,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
+- [[How do you configure Auto Scaling group policies, health checks, and instance refresh?]] (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
+- [[What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?]] (`#521`): [What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?](../kubernetes/what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

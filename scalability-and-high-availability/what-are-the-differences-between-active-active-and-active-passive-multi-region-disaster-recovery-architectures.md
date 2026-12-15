@@ -106,9 +106,9 @@ resource "aws_route53_record" "secondary" {
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
+- [[What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?]] (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
+- [[How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?]] (`#731`): [How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?](../aws-engineering/how-do-you-architect-multi-region-active-active-deployments-on-aws-with-dynamodb-global-tables.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -81,9 +81,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- [[How do you calculate composite availability across dependencies?]] (`#186`): [How do you calculate composite availability across dependencies?](../sla-management/how-do-you-calculate-composite-availability-across-dependencies.md)
+- [[How do you calculate allowed downtime for an availability target?]] (`#185`): [How do you calculate allowed downtime for an availability target?](../sla-management/how-do-you-calculate-allowed-downtime-for-an-availability-target.md)
+- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

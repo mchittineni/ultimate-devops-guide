@@ -163,9 +163,9 @@ histogram_quantile(0.99, sum by (le) (rate(request_duration_seconds_bucket[5m]))
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- [[How do you handle SLOs for dependencies you do not own?]] (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
+- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
+- [[How do you load test safely against production?]] (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
