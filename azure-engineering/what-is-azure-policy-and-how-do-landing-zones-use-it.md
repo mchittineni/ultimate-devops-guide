@@ -85,9 +85,9 @@ az policy assignment create \
 
 ## Related Concepts
 
-- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[What are Cloud Availability Zones and how are they engineered for fault independence?]] (`#544`): [What are Cloud Availability Zones and how are they engineered for fault independence?](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)
+- [[What is a cloud landing zone?]] (`#215`): [What is a cloud landing zone?](../cloud-engineering/what-is-a-cloud-landing-zone.md)
+- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
+- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -89,9 +89,9 @@ az keyvault role assignment create --hsm-name hsm-telemetry-prod \
 
 ## Related Concepts
 
-- [[How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?]] (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What are the different types of cloud services?]] (`#25`): [What are the different types of cloud services?](../cloud-platforms/what-are-the-different-types-of-cloud-services.md)
+- [[How do you plan a migration to post-quantum cryptography?]] (`#764`): [How do you plan a migration to post-quantum cryptography?](../network-security/how-do-you-plan-a-migration-to-post-quantum-cryptography.md)
+- [[What are envelope encryption and Key Management Service (KMS) best practices?]] (`#566`): [What are envelope encryption and Key Management Service (KMS) best practices?](../security-and-compliance/what-are-envelope-encryption-and-key-management-service-kms-best-practices.md)
+- [[How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?]] (`#585`): [How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?](../configuration-management/how-does-ansible-handle-secret-encryption-with-ansible-vault-and-what-are-its-production-trade-offs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

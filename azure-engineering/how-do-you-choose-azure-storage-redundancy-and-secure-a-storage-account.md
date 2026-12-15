@@ -108,9 +108,9 @@ az lock create -g rg-data -n no-delete-storage --lock-type CanNotDelete \
 
 ## Related Concepts
 
-- [[What are the core differences between Cloud Object Storage, Block Storage, and File Storage?]] (`#545`): [What are the core differences between Cloud Object Storage, Block Storage, and File Storage?](../cloud-platforms/what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- [[What is Backup and Disaster Recovery?]] (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
+- [[What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?]] (`#597`): [What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)
+- [[What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?]] (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

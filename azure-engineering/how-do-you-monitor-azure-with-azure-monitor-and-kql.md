@@ -61,9 +61,9 @@ AzureActivity
 
 ## Related Concepts
 
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[How do you design a logging pipeline that stays affordable at scale?]] (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
+- [[How do you monitor Google Cloud with the Cloud Operations Suite?]] (`#212`): [How do you monitor Google Cloud with the Cloud Operations Suite?](../gcp-engineering/how-do-you-monitor-google-cloud-with-the-cloud-operations-suite.md)
+- [[What is the difference between CloudWatch, CloudTrail, and AWS Config?]] (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
