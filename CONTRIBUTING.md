@@ -127,6 +127,8 @@ pipx run ruff==0.17.3 check scripts tests   # lint (config: ruff.toml)
 pipx run ruff==0.17.3 format scripts tests  # format
 ```
 
+Topic labels are added automatically from the frontmatter tags of the files you changed. This does not work for pull requests from forks, so a maintainer labels those by hand.
+
 ## Adding a new topic
 
 1. Create `topic-slug/` (no number).
