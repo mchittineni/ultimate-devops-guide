@@ -121,6 +121,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata: { name: payments, namespace: payments }
 spec:
+  selector: { matchLabels: { app: payments } }
   template:
     metadata:
       labels:
