@@ -49,7 +49,9 @@ metadata:
   name: inference
 spec:
   replicas: 6
+  selector: { matchLabels: { app: inference } }
   template:
+    metadata: { labels: { app: inference } }
     spec:
       # 1. Node-side gate: this pool is tainted, so we must tolerate it.
       tolerations:
