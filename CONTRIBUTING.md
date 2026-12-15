@@ -77,6 +77,8 @@ The substance - mechanisms, trade-offs, vocabulary.
 
 The `# <title>` heading must match the frontmatter exactly.
 
+**Kubernetes examples must be complete enough to apply.** The validator rejects a Deployment, StatefulSet, or DaemonSet without `selector` and `template`, and an Argo CD `Application` without `project` and `destination`. If you only want to show part of a manifest, add a comment starting with `# excerpt` inside it.
+
 **Do not indent prose by four spaces.** Markdown renders it as a code block; the validator rejects it.
 
 ### 4. Regenerate indexes and validate
