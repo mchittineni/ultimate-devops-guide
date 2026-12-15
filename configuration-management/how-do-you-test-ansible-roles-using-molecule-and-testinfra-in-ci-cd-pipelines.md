@@ -117,9 +117,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- [[How do you test and lint shell and Python automation scripts?]] (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
+- [[What is the difference between Ansible and Terraform?]] (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

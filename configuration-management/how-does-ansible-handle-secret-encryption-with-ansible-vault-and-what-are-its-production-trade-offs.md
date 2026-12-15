@@ -71,9 +71,9 @@ ansible-vault rekey --vault-id prod@prompt --new-vault-id prod@prompt group_vars
 
 ## Related Concepts
 
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?]] (`#532`): [What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?](../cicd/what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs.md)
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
+- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- [[How do you keep secrets out of Terraform state?]] (`#759`): [How do you keep secrets out of Terraform state?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)
+- [[What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?]] (`#631`): [What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?](../devops-tools-and-automation/what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
