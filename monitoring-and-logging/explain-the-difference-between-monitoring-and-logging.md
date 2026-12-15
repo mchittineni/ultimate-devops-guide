@@ -58,8 +58,8 @@ trace   4bf92f35...  checkout /pay 5.1s -> payments-client 5.0s (timeout)
 
 ## Related Concepts
 
-- [[How do you add monitoring to an application that has none?]] (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
-- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- [[What is Observability?]] (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
+- [[What is Log Management?]] (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
 - [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
 
 <!-- END GENERATED RELATED TOPICS -->
