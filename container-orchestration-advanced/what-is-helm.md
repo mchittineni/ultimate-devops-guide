@@ -67,9 +67,9 @@ helm history api && helm rollback api 3
 
 ## Related Concepts
 
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?]] (`#629`): [What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?](../devops-tools-and-automation/what-is-helm-and-how-do-helm-charts-manage-templating-dependencies-and-rollbacks-in-kubernetes.md)
+- [[What is Kustomize and how does it achieve overlay configuration without templating?]] (`#630`): [What is Kustomize and how does it achieve overlay configuration without templating?](../devops-tools-and-automation/what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating.md)
+- [[What is GitOps?]] (`#87`): [What is GitOps?](../devops-tools-and-automation/what-is-gitops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -63,9 +63,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
+- [[What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?]] (`#618`): [What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?](../api-gateway-and-service-mesh/what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

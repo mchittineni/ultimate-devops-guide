@@ -113,9 +113,9 @@ kubectl explain postgrescluster.spec                      # schema-driven docs
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?]] (`#529`): [What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?](../kubernetes/what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state.md)
+- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
+- [[What are namespaces in Kubernetes, and what do they isolate?]] (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
