@@ -187,9 +187,9 @@ molecule test            # the whole cycle, including destroy - what CI runs
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[Why does a build pass locally but fail in CI?]] (`#397`): [Why does a build pass locally but fail in CI?](../cicd/why-does-a-build-pass-locally-but-fail-in-ci.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- [[What do terraform init, plan, apply, and refresh actually do?]] (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
+- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
