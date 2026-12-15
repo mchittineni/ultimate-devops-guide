@@ -56,9 +56,9 @@ HTTP servers and clients, JDBC, Kafka, and Redis calls become spans and metrics 
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
+- [[What is the difference between head-based and tail-based trace sampling?]] (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
+- [[What are the Three Pillars of Observability and where do their operational boundaries blur?]] (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
