@@ -182,9 +182,9 @@ TF_LOG=DEBUG terraform apply 2>&1 | grep -A5 remote-exec   # see what the script
 
 ## Related Concepts
 
-- [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
-- [[What is Salt (SaltStack)?]] (`#54`): [What is Salt (SaltStack)?](../configuration-management/what-is-salt-saltstack.md)
-- [[How do you handle secrets in Ansible with Vault?]] (`#470`): [How do you handle secrets in Ansible with Vault?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)
+- [[What is Packer and how does it automate immutable golden machine image generation across clouds?]] (`#632`): [What is Packer and how does it automate immutable golden machine image generation across clouds?](../devops-tools-and-automation/what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds.md)
+- [[What is the difference between mutable and immutable infrastructure in modern deployment patterns?]] (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
+- [[How does Ansible architecture work without agents and how does it execute tasks over SSH?]] (`#584`): [How does Ansible architecture work without agents and how does it execute tasks over SSH?](../configuration-management/how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

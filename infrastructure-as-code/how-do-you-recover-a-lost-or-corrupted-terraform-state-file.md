@@ -103,9 +103,9 @@ terraform force-unlock 1a2b3c4d-5e6f-7890-abcd-ef1234567890
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
-- [[What is Configuration Management?]] (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
+- [[How do you recover from a bad Git history rewrite?]] (`#305`): [How do you recover from a bad Git history rewrite?](../version-control/how-do-you-recover-from-a-bad-git-history-rewrite.md)
+- [[What is Backup and Disaster Recovery?]] (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
+- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

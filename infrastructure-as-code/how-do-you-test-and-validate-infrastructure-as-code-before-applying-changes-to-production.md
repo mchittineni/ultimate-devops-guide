@@ -102,9 +102,9 @@ conftest test tfplan.json --policy policy/ # organisational guardrails on the re
 
 ## Related Concepts
 
-- [[What is the difference between mutable and immutable infrastructure in modern deployment patterns?]] (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
-- [[How do you test Ansible roles using Molecule and testinfra in CI/CD pipelines?]] (`#588`): [How do you test Ansible roles using Molecule and testinfra in CI/CD pipelines?](../configuration-management/how-do-you-test-ansible-roles-using-molecule-and-testinfra-in-ci-cd-pipelines.md)
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
+- [[How do you scan Infrastructure as Code before it is applied?]] (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
+- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
+- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
