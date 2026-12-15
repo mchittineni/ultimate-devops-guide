@@ -154,7 +154,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata: { name: payments, namespace: prod }
 spec:
+  selector: { matchLabels: { app: payments } }
   template:
+    metadata: { labels: { app: payments } }
     spec:
       serviceAccountName: payments # SDK finds credentials automatically; no Secret
       containers:
