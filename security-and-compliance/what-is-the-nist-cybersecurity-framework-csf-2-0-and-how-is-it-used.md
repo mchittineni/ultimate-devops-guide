@@ -101,9 +101,9 @@ RC.RP-03     Backup integrity verified before restore           Never verified  
 
 ## Related Concepts
 
-- [[What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?]] (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
-- [[How do you manage TLS certificates in production?]] (`#491`): [How do you manage TLS certificates in production?](../network-security/how-do-you-manage-tls-certificates-in-production.md)
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
+- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- [[What is a Software Bill of Materials (SBOM)?]] (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
+- [[What does a Security Operations Center (SOC) do?]] (`#169`): [What does a Security Operations Center (SOC) do?](../secops/what-does-a-security-operations-center-soc-do.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

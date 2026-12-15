@@ -84,9 +84,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?]] (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
-- [[What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?]] (`#710`): [What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?](../devsecops/what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design.md)
-- [[What is Runtime Application Self-Protection (RASP) and how does it differ from a perimeter WAF?]] (`#711`): [What is Runtime Application Self-Protection (RASP) and how does it differ from a perimeter WAF?](../devsecops/what-is-runtime-application-self-protection-rasp-and-how-does-it-differ-from-a-perimeter-waf.md)
+- [[What is Zero Trust Security?]] (`#117`): [What is Zero Trust Security?](../network-security/what-is-zero-trust-security.md)
+- [[What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?]] (`#617`): [What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)
+- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

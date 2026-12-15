@@ -61,9 +61,9 @@ resource "aws_security_group" "app" {
 
 ## Related Concepts
 
-- [[How do you manage TLS certificates in production?]] (`#491`): [How do you manage TLS certificates in production?](../network-security/how-do-you-manage-tls-certificates-in-production.md)
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
-- [[What does a DevSecOps pipeline look like end to end?]] (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
+- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
+- [[What is Network Security in DevOps?]] (`#116`): [What is Network Security in DevOps?](../network-security/what-is-network-security-in-devops.md)
+- [[How do you access an instance in a private subnet without SSH keys or a bastion host?]] (`#476`): [How do you access an instance in a private subnet without SSH keys or a bastion host?](../aws-engineering/how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

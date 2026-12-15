@@ -76,9 +76,9 @@ aws iam generate-service-last-accessed-details --arn arn:aws:iam::123456789012:r
 
 ## Related Concepts
 
-- [[What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?]] (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
-- [[What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?]] (`#710`): [What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?](../devsecops/what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design.md)
-- [[What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?]] (`#669`): [What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)
+- [[How do you design least-privilege identity in the cloud?]] (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
+- [[How does AWS IAM evaluate a request?]] (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
+- [[How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?]] (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

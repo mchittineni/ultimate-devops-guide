@@ -91,9 +91,9 @@ plaintext = AESGCM(dek).decrypt(stored["nonce"], stored["data"], None)
 
 ## Related Concepts
 
-- [[What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?]] (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
-- [[What is Runtime Application Self-Protection (RASP) and how does it differ from a perimeter WAF?]] (`#711`): [What is Runtime Application Self-Protection (RASP) and how does it differ from a perimeter WAF?](../devsecops/what-is-runtime-application-self-protection-rasp-and-how-does-it-differ-from-a-perimeter-waf.md)
-- [[What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?]] (`#710`): [What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?](../devsecops/what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design.md)
+- [[How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?]] (`#732`): [How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?](../aws-engineering/how-does-aws-kms-envelope-encryption-work-and-how-is-it-audited-with-cloudtrail.md)
+- [[How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?]] (`#742`): [How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?](../azure-engineering/how-does-azure-key-vault-managed-hsm-differ-from-standard-key-vault-and-how-do-you-enforce-access.md)
+- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
