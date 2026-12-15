@@ -171,9 +171,9 @@ helm rollback payments 7 -n prod --wait
 
 ## Related Concepts
 
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[How do you use Jenkins shared libraries?]] (`#268`): [How do you use Jenkins shared libraries?](../cicd/how-do-you-use-jenkins-shared-libraries.md)
+- [[What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?]] (`#629`): [What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?](../devops-tools-and-automation/what-is-helm-and-how-do-helm-charts-manage-templating-dependencies-and-rollbacks-in-kubernetes.md)
+- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
+- [[What is Kustomize and how does it achieve overlay configuration without templating?]] (`#630`): [What is Kustomize and how does it achieve overlay configuration without templating?](../devops-tools-and-automation/what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

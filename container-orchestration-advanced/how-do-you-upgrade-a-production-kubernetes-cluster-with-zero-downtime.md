@@ -123,9 +123,9 @@ spec:
 
 ## Related Concepts
 
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- [[What is a PodDisruptionBudget and when do you need one?]] (`#446`): [What is a PodDisruptionBudget and when do you need one?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
