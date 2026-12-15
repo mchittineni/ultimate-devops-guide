@@ -65,9 +65,9 @@ Derivation
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?]] (`#563`): [What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?](../security-and-compliance/what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam.md)
+- [[How does IAM work in Google Cloud?]] (`#208`): [How does IAM work in Google Cloud?](../gcp-engineering/how-does-iam-work-in-google-cloud.md)
+- [[How does AWS IAM evaluate a request?]] (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
