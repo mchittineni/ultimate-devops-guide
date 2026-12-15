@@ -137,9 +137,9 @@ kubectl get csr | grep -i pending                       # kubelet serving certs 
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[How do you monitor a Kubernetes cluster end to end?]] (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
+- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?]] (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

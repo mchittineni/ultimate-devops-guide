@@ -110,9 +110,9 @@ kubectl run -it --rm dnsdebug --image=nicolaka/netshoot -- \
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[How do you troubleshoot a DNS problem in production?]] (`#435`): [How do you troubleshoot a DNS problem in production?](../cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md)
+- [[What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?]] (`#704`): [What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)
+- [[What happens when a user opens your application in a browser?]] (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

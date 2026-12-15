@@ -82,9 +82,9 @@ kubectl exec -it netshoot -- ping -M do -s 1422 10.244.3.17   # fits once the ~5
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[How do you plan CIDR ranges and subnets?]] (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
+- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
+- [[How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?]] (`#739`): [How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?](../azure-engineering/how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

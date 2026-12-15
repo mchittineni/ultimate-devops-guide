@@ -65,9 +65,9 @@ spec:
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- [[What is a Self-Healing System?]] (`#158`): [What is a Self-Healing System?](../advanced-devops-cloud/what-is-a-self-healing-system.md)
+- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

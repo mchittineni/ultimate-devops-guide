@@ -63,9 +63,9 @@ spec:
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[What are Sidecar, Ambassador, and Adapter container design patterns?]] (`#605`): [What are Sidecar, Ambassador, and Adapter container design patterns?](../cloud-native-architecture/what-are-sidecar-ambassador-and-adapter-container-design-patterns.md)
+- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
+- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

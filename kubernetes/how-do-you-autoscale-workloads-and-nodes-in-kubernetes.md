@@ -103,9 +103,9 @@ kubectl top pods -l app=api          # is the metrics-server even reporting?
 
 ## Related Concepts
 
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- [[Why did your autoscaling not kick in during a traffic spike?]] (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
+- [[How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?]] (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
+- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

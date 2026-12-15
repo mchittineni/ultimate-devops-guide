@@ -126,9 +126,9 @@ kubectl get pods -A --field-selector=status.phase=Pending   # should normally be
 
 ## Related Concepts
 
-- [[How does Docker multi-stage building optimize container security and image size?]] (`#513`): [How does Docker multi-stage building optimize container security and image size?](../docker/how-does-docker-multi-stage-building-optimize-container-security-and-image-size.md)
+- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
 - [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- [[How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?]] (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

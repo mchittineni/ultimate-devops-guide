@@ -61,9 +61,9 @@ kubectl autoscale deployment web --min=3 --max=10 --cpu-percent=70
 
 ## Related Concepts
 
-- [[How do you run an application across multiple Kubernetes clusters?]] (`#414`): [How do you run an application across multiple Kubernetes clusters?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
-- [[What is the difference between client-go Informers, Listers, and Reflector components?]] (`#625`): [What is the difference between client-go Informers, Listers, and Reflector components?](../container-orchestration-advanced/what-is-the-difference-between-client-go-informers-listers-and-reflector-components.md)
+- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- [[What are Docker network types (Bridge, Host, Overlay, Macvlan)?]] (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
