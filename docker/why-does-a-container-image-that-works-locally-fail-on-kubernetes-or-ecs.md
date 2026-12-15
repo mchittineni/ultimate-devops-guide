@@ -95,9 +95,9 @@ docker buildx build --platform linux/amd64,linux/arm64 \
 
 ## Related Concepts
 
-- [[What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?]] (`#529`): [What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?](../kubernetes/what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state.md)
-- [[How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?]] (`#788`): [How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?](../kubernetes/how-do-you-troubleshoot-a-pod-that-fails-because-a-secret-or-configmap-cannot-be-mounted-or-referenced.md)
+- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
 - [[How do you troubleshoot a Pod stuck in ImagePullBackOff?]] (`#751`): [How do you troubleshoot a Pod stuck in ImagePullBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)
+- [[How do you run a service on Amazon ECS?]] (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
