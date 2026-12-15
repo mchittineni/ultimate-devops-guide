@@ -115,9 +115,9 @@ kubectl get events -n payments --field-selector reason=FailedCreate
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
+- [[Why should you avoid running containers as the root user and how do you enforce non-root execution?]] (`#518`): [Why should you avoid running containers as the root user and how do you enforce non-root execution?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)
+- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
+- [[How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?]] (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

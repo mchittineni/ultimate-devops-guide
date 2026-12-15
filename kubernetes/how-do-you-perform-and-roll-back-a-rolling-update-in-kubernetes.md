@@ -132,9 +132,9 @@ kubectl rollout undo deployment/checkout --to-revision=7
 
 ## Related Concepts
 
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
+- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

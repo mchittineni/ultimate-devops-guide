@@ -157,9 +157,9 @@ spec:
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do you harden a container image and a Dockerfile?]] (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- [[How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?]] (`#486`): [How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)
+- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

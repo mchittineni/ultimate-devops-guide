@@ -103,8 +103,8 @@ volumes:
 
 ## Related Concepts
 
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?]] (`#628`): [What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?](../container-orchestration-advanced/what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops.md)
+- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- [[How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?]] (`#486`): [How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)
 - [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
 
 <!-- END GENERATED RELATED TOPICS -->

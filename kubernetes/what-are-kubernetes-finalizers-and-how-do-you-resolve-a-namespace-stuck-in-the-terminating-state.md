@@ -86,9 +86,9 @@ kubectl get ns stuck-namespace -o json | jq '.spec.finalizers = []' \
 
 ## Related Concepts
 
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[What are CustomResourceDefinitions and operators in Kubernetes?]] (`#452`): [What are CustomResourceDefinitions and operators in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)
+- [[What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?]] (`#623`): [What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?](../container-orchestration-advanced/what-are-custom-resource-definitions-crds-and-how-do-custom-operators-extend-the-kubernetes-api.md)
 - [[How does the Kubernetes Controller Pattern implement declarative reconciliation loops?]] (`#622`): [How does the Kubernetes Controller Pattern implement declarative reconciliation loops?](../container-orchestration-advanced/how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops.md)
-- [[What is the difference between client-go Informers, Listers, and Reflector components?]] (`#625`): [What is the difference between client-go Informers, Listers, and Reflector components?](../container-orchestration-advanced/what-is-the-difference-between-client-go-informers-listers-and-reflector-components.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

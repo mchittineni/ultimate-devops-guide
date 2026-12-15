@@ -97,9 +97,9 @@ kubectl run -it --rm dns --image=nicolaka/netshoot -- dig +short orders-db.defau
 
 ## Related Concepts
 
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- [[What happens when a user opens your application in a browser?]] (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
+- [[What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?]] (`#704`): [What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

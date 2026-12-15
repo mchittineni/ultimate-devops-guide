@@ -94,9 +94,9 @@ kubectl get lease my-operator-leader -n operators -o jsonpath='{.spec.holderIden
 
 ## Related Concepts
 
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- [[How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?]] (`#624`): [How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?](../container-orchestration-advanced/how-does-the-kubernetes-api-server-handle-optimistic-concurrency-control-using-resourceversion.md)
+- [[What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?]] (`#601`): [What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?](../backup-and-disaster-recovery/what-are-split-brain-scenarios-in-clustered-storage-and-how-do-quorum-systems-prevent-data-corruption.md)
+- [[How do you monitor a Kubernetes cluster end to end?]] (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

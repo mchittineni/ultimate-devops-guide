@@ -87,9 +87,9 @@ kubectl get endpointslices -l kubernetes.io/service-name=api   # who is receivin
 
 ## Related Concepts
 
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
 - [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- [[How do you containerise a legacy application and move it to Kubernetes?]] (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
+- [[How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?]] (`#419`): [How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

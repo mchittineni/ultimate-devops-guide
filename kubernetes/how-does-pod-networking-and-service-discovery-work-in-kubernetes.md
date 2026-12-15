@@ -157,9 +157,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?]] (`#739`): [How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?](../azure-engineering/how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni.md)
+- [[What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?]] (`#668`): [What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?](../network-security/what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic.md)
+- [[What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?]] (`#704`): [What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

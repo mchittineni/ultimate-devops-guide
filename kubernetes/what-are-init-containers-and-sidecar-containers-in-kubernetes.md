@@ -126,9 +126,9 @@ kubectl debug -it api-7f4c2b --image=nicolaka/netshoot --target=api
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
+- [[What are Sidecar, Ambassador, and Adapter container design patterns?]] (`#605`): [What are Sidecar, Ambassador, and Adapter container design patterns?](../cloud-native-architecture/what-are-sidecar-ambassador-and-adapter-container-design-patterns.md)
+- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

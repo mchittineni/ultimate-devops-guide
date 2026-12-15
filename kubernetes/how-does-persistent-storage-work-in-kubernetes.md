@@ -169,9 +169,9 @@ kubectl patch pv pvc-9f2c8b1d -p '{"spec":{"claimRef":null}}'
 
 ## Related Concepts
 
+- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
 - [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
-- [[What is inside a Helm chart, and how do you customise one?]] (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
+- [[How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?]] (`#627`): [How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?](../container-orchestration-advanced/how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
