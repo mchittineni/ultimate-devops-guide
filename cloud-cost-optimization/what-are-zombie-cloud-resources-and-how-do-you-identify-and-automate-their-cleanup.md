@@ -99,9 +99,9 @@ aws ec2 describe-volumes --filters Name=status,Values=available \
 
 ## Related Concepts
 
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
+- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
+- [[How do you manage cloud service quotas and capacity limits?]] (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
