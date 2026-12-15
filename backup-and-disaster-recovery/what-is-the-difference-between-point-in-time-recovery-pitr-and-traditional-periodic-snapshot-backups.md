@@ -84,9 +84,9 @@ aws rds restore-db-instance-to-point-in-time \
 
 ## Related Concepts
 
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[What is Database Backup Strategy?]] (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
+- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -86,9 +86,9 @@ etcdctl --endpoints=https://10.0.1.10:2379,https://10.0.1.11:2379,https://10.0.1
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?]] (`#589`): [What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?](../scalability-and-high-availability/what-is-the-cap-theorem-and-how-do-distributed-databases-navigate-the-trade-offs-in-practice.md)
+- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
