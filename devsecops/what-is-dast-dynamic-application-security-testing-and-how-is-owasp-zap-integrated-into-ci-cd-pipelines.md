@@ -76,9 +76,9 @@ docker run --rm -v "$PWD:/zap/wrk:rw" -t ghcr.io/zaproxy/zaproxy:stable \
 
 ## Related Concepts
 
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
+- [[What is the difference between SAST, DAST, IAST, and SCA security testing tools?]] (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
+- [[What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?]] (`#669`): [What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)
+- [[What is a Web Application Firewall (WAF)?]] (`#119`): [What is a Web Application Firewall (WAF)?](../network-security/what-is-a-web-application-firewall-waf.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

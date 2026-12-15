@@ -71,9 +71,9 @@ All                         R: "I never uploaded that"       CloudTrail data eve
 
 ## Related Concepts
 
+- [[How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?]] (`#713`): [How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?](../secops/how-do-you-design-and-execute-threat-modeling-for-cloud-native-infrastructure.md)
+- [[What are Security Best Practices in DevOps?]] (`#40`): [What are Security Best Practices in DevOps?](../security-and-compliance/what-are-security-best-practices-in-devops.md)
 - [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

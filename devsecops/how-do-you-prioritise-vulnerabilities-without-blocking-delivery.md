@@ -57,9 +57,9 @@ python3 rank.py findings.json --kev kev.json --epss epss.csv --top 20
 
 ## Related Concepts
 
+- [[How do you harden a container image and a Dockerfile?]] (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
+- [[What are CSPM and CNAPP, and how do they find cloud misconfigurations?]] (`#766`): [What are CSPM and CNAPP, and how do they find cloud misconfigurations?](../security-and-compliance/what-are-cspm-and-cnapp-and-how-do-they-find-cloud-misconfigurations.md)
 - [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
