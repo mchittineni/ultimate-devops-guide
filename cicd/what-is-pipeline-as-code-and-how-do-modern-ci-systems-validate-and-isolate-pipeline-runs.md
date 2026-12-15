@@ -90,9 +90,9 @@ curl -s --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
 
 ## Related Concepts
 
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
-- [[What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?]] (`#631`): [What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?](../devops-tools-and-automation/what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials.md)
+- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- [[How do you manage secrets in CI/CD pipelines?]] (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
+- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

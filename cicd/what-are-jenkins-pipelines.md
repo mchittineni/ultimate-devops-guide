@@ -99,9 +99,9 @@ pipeline {
 
 ## Related Concepts
 
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
+- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- [[How does Docker multi-stage building optimize container security and image size?]] (`#513`): [How does Docker multi-stage building optimize container security and image size?](../docker/how-does-docker-multi-stage-building-optimize-container-security-and-image-size.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

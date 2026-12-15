@@ -97,9 +97,9 @@ repos:
 
 ## Related Concepts
 
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[What do you need to know about Maven as a DevOps engineer?]] (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
+- [[How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?]] (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
+- [[How Do You Implement Automated Credential and API Key Exposure Detection?]] (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
+- [[How do you manage secrets in CI/CD pipelines?]] (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

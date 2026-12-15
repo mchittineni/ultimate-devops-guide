@@ -105,9 +105,9 @@ gh attestation verify oci://ghcr.io/acme/api:v1.4.0 --repo acme/api
 
 ## Related Concepts
 
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
+- [[What is SLSA and how do you secure the software supply chain?]] (`#164`): [What is SLSA and how do you secure the software supply chain?](../devsecops/what-is-slsa-and-how-do-you-secure-the-software-supply-chain.md)
+- [[How do you sign and verify container images?]] (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
+- [[How do you sign Git commits and enforce signed commits?]] (`#760`): [How do you sign Git commits and enforce signed commits?](../version-control/how-do-you-sign-git-commits-and-enforce-signed-commits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

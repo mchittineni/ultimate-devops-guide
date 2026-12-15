@@ -99,8 +99,8 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
-- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
+- [[How does Docker layer caching work?]] (`#439`): [How does Docker layer caching work?](../docker/how-does-docker-layer-caching-work.md)
+- [[How do you reduce Docker image size and build time?]] (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
 - [[What do you need to know about Maven as a DevOps engineer?]] (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
