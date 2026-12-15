@@ -107,9 +107,9 @@ quiz:
 
 ## Related Concepts
 
-- [[What is the difference between a declarative and a scripted Jenkins pipeline?]] (`#454`): [What is the difference between a declarative and a scripted Jenkins pipeline?](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)
-- [[What is the difference between Docker Image and Docker Container?]] (`#7`): [What is the difference between Docker Image and Docker Container?](../docker/what-is-the-difference-between-docker-image-and-docker-container.md)
-- [[What is the difference between a bind mount and a volume in Docker?]] (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
+- [[What are Step Functions and how do serverless state machines manage distributed microservice workflows?]] (`#658`): [What are Step Functions and how do serverless state machines manage distributed microservice workflows?](../serverless-architecture/what-are-step-functions-and-how-do-serverless-state-machines-manage-distributed-microservice-workflows.md)
+- [[What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?]] (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
+- [[How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?]] (`#723`): [How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?](../slo-engineering/how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

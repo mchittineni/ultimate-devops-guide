@@ -57,8 +57,8 @@ One business capability, owned end to end - what "a microservice" means in pract
 ## Related Concepts
 
 - [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?]] (`#684`): [What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?](../devops-culture-and-practices/what-is-conway-s-law-and-how-does-the-reverse-conway-maneuver-architect-microservices.md)
+- [[What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?]] (`#663`): [What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?](../database-management-in-devops/what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
