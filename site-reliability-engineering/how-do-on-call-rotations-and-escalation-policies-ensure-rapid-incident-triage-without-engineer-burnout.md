@@ -90,9 +90,9 @@ resource "pagerduty_escalation_policy" "checkout" {
 
 ## Related Concepts
 
-- [[What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?]] (`#675`): [What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?](../incident-management/what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms.md)
-- [[What is Incident Management?]] (`#121`): [What is Incident Management?](../incident-management/what-is-incident-management.md)
-- [[What is an Incident Response Plan?]] (`#122`): [What is an Incident Response Plan?](../incident-management/what-is-an-incident-response-plan.md)
+- [[What is On-Call Management?]] (`#125`): [What is On-Call Management?](../incident-management/what-is-on-call-management.md)
+- [[What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?]] (`#721`): [What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?](../slo-engineering/what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds.md)
+- [[What are Incident Severity Levels?]] (`#124`): [What are Incident Severity Levels?](../incident-management/what-are-incident-severity-levels.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

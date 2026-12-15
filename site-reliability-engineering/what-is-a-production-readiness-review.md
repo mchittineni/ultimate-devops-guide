@@ -69,9 +69,9 @@ degradation for provider timeouts. Re-review in 2 weeks; capacity item tracked f
 
 ## Related Concepts
 
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
-- [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
-- [[How do you define SLOs for batch and asynchronous workloads?]] (`#181`): [How do you define SLOs for batch and asynchronous workloads?](../slo-engineering/how-do-you-define-slos-for-batch-and-asynchronous-workloads.md)
+- [[How do you handle SLOs for dependencies you do not own?]] (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
+- [[What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?]] (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
+- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

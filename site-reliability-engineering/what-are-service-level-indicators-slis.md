@@ -50,9 +50,9 @@ The threshold must be an actual bucket boundary (`le="0.3"`); with classic histo
 
 ## Related Concepts
 
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
-- [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
+- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
 - [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- [[What is the Difference Between Request-Based and Window-Based SLIs?]] (`#718`): [What is the Difference Between Request-Based and Window-Based SLIs?](../slo-engineering/what-is-the-difference-between-request-based-and-window-based-slis.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
