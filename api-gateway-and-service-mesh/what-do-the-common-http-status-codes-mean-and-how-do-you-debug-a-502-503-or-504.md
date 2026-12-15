@@ -221,9 +221,9 @@ The timeout ladder - get this wrong and you generate your own 504s
 
 ## Related Concepts
 
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
+- [[How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?]] (`#419`): [How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)
+- [[How do you debug a Kubernetes Ingress that is not routing traffic?]] (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
+- [[How do you choose between Azure Load Balancer, Application Gateway, and Front Door?]] (`#487`): [How do you choose between Azure Load Balancer, Application Gateway, and Front Door?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

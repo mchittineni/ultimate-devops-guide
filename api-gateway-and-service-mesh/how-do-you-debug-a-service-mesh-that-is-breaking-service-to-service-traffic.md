@@ -146,9 +146,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- [[How do you debug a Kubernetes Ingress that is not routing traffic?]] (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
+- [[What is a Service Mesh Control Plane?]] (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

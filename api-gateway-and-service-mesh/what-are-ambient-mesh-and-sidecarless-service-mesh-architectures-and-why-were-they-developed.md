@@ -89,9 +89,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
