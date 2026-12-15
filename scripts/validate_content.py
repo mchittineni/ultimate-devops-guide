@@ -170,6 +170,41 @@ def check_links(errors: list[str]) -> None:
                 errors.append(f"{md.relative_to(REPO_ROOT)}: broken link -> {target}")
 
 
+YAML_FENCE_RE = re.compile(r"^```ya?ml\n(.*?)^```", re.M | re.S)
+# Required `spec` fields per kind. Missing ones make `kubectl apply` reject the example.
+REQUIRED_SPEC_FIELDS = {
+    "Deployment": ("selector", "template"),
+    "StatefulSet": ("selector", "template"),
+    "DaemonSet": ("selector", "template"),
+    "Application": ("project", "destination"),
+}
+
+
+def manifest_problems(text: str) -> list[str]:
+    """Required fields missing from block-style Kubernetes manifests in ``text``.
+
+    A document with a comment starting ``# excerpt`` is deliberately partial and skipped.
+    """
+    problems = []
+    for fence in YAML_FENCE_RE.findall(text):
+        for document in re.split(r"^---[ \t]*$", fence, flags=re.M):
+            kind = re.search(r"^kind: (\w+)", document, re.M)
+            if not kind or not re.search(r"^spec:[ \t]*(?:#.*)?$", document, re.M):
+                continue
+            if re.search(r"^\s*# excerpt\b", document, re.M):
+                continue
+            for name in REQUIRED_SPEC_FIELDS.get(kind[1], ()):
+                if not re.search(rf"^  {name}:", document, re.M):
+                    problems.append(f"{kind[1]} example has no spec.{name} (add it, or mark it `# excerpt`)")
+    return problems
+
+
+def check_manifests(topics, errors: list[str]) -> None:
+    for q in all_questions(topics):
+        rel = q.path.relative_to(REPO_ROOT)
+        errors.extend(f"{rel}: {problem}" for problem in manifest_problems(q.body))
+
+
 def check_indexes(topics, errors: list[str]) -> None:
     """Fail if generated indexes are stale relative to the question files."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -245,6 +280,7 @@ def main() -> int:
     check_questions(topics, errors)
     check_quiz_blocks(topics, errors)
     check_links(errors)
+    check_manifests(topics, errors)
     check_indexes(topics, errors)
 
     if not args.quiet:
