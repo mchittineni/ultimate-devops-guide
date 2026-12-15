@@ -84,9 +84,9 @@ module "vpc" {
 
 ## Related Concepts
 
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- [[What is Crossplane and how does it compare to Terraform?]] (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
+- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
+- [[What is a cloud landing zone?]] (`#215`): [What is a cloud landing zone?](../cloud-engineering/what-is-a-cloud-landing-zone.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

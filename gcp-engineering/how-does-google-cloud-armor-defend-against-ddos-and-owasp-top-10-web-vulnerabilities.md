@@ -98,9 +98,9 @@ gcloud compute backend-services update checkout-backend --global --security-poli
 
 ## Related Concepts
 
-- [[How does Cloud IAM Role Federation differ from static Service Account keys?]] (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
-- [[How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?]] (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
-- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
+- [[What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?]] (`#669`): [What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)
+- [[What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?]] (`#671`): [What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?](../network-security/what-are-ddos-attack-vectors-and-how-do-anycast-routing-scrubbing-centers-and-rate-limiting-mitigate-them.md)
+- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
