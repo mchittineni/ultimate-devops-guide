@@ -78,9 +78,9 @@ kubectl get pod api-7d9f -o jsonpath='{.status.containerStatuses[0].lastState.te
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck in ImagePullBackOff?]] (`#751`): [How do you troubleshoot a Pod stuck in ImagePullBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)
-- [[What is Kubernetes?]] (`#11`): [What is Kubernetes?](../kubernetes/what-is-kubernetes.md)
-- [[What are the main components of Kubernetes architecture?]] (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
+- [[How does Linux memory management handle buffers, cached memory, and swap space?]] (`#572`): [How does Linux memory management handle buffers, cached memory, and swap space?](../linux-administration/how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space.md)
+- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

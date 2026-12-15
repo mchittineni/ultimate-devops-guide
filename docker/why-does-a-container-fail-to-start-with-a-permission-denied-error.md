@@ -131,9 +131,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is the difference between a ConfigMap and a Secret in Kubernetes?]] (`#442`): [What is the difference between a ConfigMap and a Secret in Kubernetes?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)
-- [[How do you troubleshoot a Pod stuck in ImagePullBackOff?]] (`#751`): [How do you troubleshoot a Pod stuck in ImagePullBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)
-- [[What are Pod Security Standards and how does Pod Security Admission enforce them?]] (`#753`): [What are Pod Security Standards and how does Pod Security Admission enforce them?](../kubernetes/what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them.md)
+- [[How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?]] (`#778`): [How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?](../linux-administration/how-do-linux-file-permissions-umask-and-the-setuid-setgid-and-sticky-bits-work.md)
+- [[How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?]] (`#788`): [How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?](../kubernetes/how-do-you-troubleshoot-a-pod-that-fails-because-a-secret-or-configmap-cannot-be-mounted-or-referenced.md)
+- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
