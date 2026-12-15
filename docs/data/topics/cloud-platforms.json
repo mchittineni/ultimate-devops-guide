@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 106,
+          "slug": "what-is-serverless-computing",
+          "title": "What is Serverless Computing?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 197,
-          "slug": "how-do-you-structure-a-multi-account-aws-organisation",
-          "title": "How do you structure a multi-account AWS organisation?",
-          "topic": "aws-engineering"
+          "id": 699,
+          "slug": "what-are-confidential-computing-and-enclaves-aws-nitro-enclaves-amd-sev-and-how-do-they-protect-data-in-use",
+          "title": "What are Confidential Computing and Enclaves (AWS Nitro Enclaves, AMD SEV) and how do they protect data in use?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 247,
-          "slug": "how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa",
-          "title": "How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?",
-          "topic": "aws-engineering"
+          "id": 219,
+          "slug": "what-are-the-real-trade-offs-of-multi-cloud",
+          "title": "What are the real trade-offs of multi-cloud?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
           "topic": "aws-engineering"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "id": 249,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-aws",
+          "title": "How do you architect an end-to-end production DevOps project on AWS?",
           "topic": "aws-engineering"
         },
         {
-          "id": 194,
-          "slug": "how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws",
-          "title": "How do Auto Scaling groups and load balancers work together on AWS?",
-          "topic": "aws-engineering"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 200,
+          "slug": "what-is-microsoft-entra-id-and-how-does-azure-rbac-work",
+          "title": "What is Microsoft Entra ID and how does Azure RBAC work?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 195,
-          "slug": "what-are-the-s3-storage-classes-and-when-do-you-use-each",
-          "title": "What are the S3 storage classes and when do you use each?",
-          "topic": "aws-engineering"
+          "id": 250,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-azure",
+          "title": "How do you architect an end-to-end production DevOps project on Azure?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 251,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-gcp",
+          "title": "How do you architect an end-to-end production DevOps project on GCP?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 212,
+          "slug": "how-do-you-monitor-google-cloud-with-the-cloud-operations-suite",
+          "title": "How do you monitor Google Cloud with the Cloud Operations Suite?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 194,
-          "slug": "how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws",
-          "title": "How do Auto Scaling groups and load balancers work together on AWS?",
-          "topic": "aws-engineering"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 106,
+          "slug": "what-is-serverless-computing",
+          "title": "What is Serverless Computing?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 110,
+          "slug": "what-is-function-as-a-service-faas",
+          "title": "What is Function as a Service (FaaS)?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 196,
-          "slug": "how-do-you-run-a-highly-available-database-on-aws",
-          "title": "How do you run a highly available database on AWS?",
-          "topic": "aws-engineering"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 219,
+          "slug": "what-are-the-real-trade-offs-of-multi-cloud",
+          "title": "What are the real trade-offs of multi-cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 194,
-          "slug": "how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws",
-          "title": "How do Auto Scaling groups and load balancers work together on AWS?",
-          "topic": "aws-engineering"
+          "id": 214,
+          "slug": "when-do-you-use-bigquery-cloud-sql-or-spanner",
+          "title": "When do you use BigQuery, Cloud SQL, or Spanner?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -291,21 +291,21 @@
       ],
       "related": [
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 192,
-          "slug": "how-does-aws-iam-evaluate-a-request",
-          "title": "How does AWS IAM evaluate a request?",
-          "topic": "aws-engineering"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
           "topic": "aws-engineering"
         }
       ],
@@ -337,22 +337,22 @@
       ],
       "related": [
         {
-          "id": 797,
-          "slug": "what-are-the-pillars-of-the-aws-well-architected-framework",
-          "title": "What are the pillars of the AWS Well-Architected Framework?",
-          "topic": "aws-engineering"
+          "id": 219,
+          "slug": "what-are-the-real-trade-offs-of-multi-cloud",
+          "title": "What are the real trade-offs of multi-cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 216,
+          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
+          "title": "How do you connect an on-premises network to the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 192,
-          "slug": "how-does-aws-iam-evaluate-a-request",
-          "title": "How does AWS IAM evaluate a request?",
-          "topic": "aws-engineering"
+          "id": 695,
+          "slug": "what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary",
+          "title": "What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": {
@@ -393,22 +393,22 @@
       ],
       "related": [
         {
-          "id": 796,
-          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
-          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
-          "topic": "aws-engineering"
+          "id": 726,
+          "slug": "how-do-you-account-for-force-majeure-and-third-party-provider-outages-in-slas",
+          "title": "How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?",
+          "topic": "sla-management"
         },
         {
-          "id": 746,
-          "slug": "how-do-you-configure-google-cloud-workload-identity-for-secure-gke-service-authentication",
-          "title": "How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?",
-          "topic": "gcp-engineering"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 750,
-          "slug": "how-do-you-implement-vpc-service-controls-to-prevent-data-exfiltration-in-google-cloud",
-          "title": "How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?",
-          "topic": "gcp-engineering"
+          "id": 65,
+          "slug": "what-are-backup-best-practices",
+          "title": "What are backup best practices?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": {
@@ -449,22 +449,22 @@
       ],
       "related": [
         {
-          "id": 797,
-          "slug": "what-are-the-pillars-of-the-aws-well-architected-framework",
-          "title": "What are the pillars of the AWS Well-Architected Framework?",
-          "topic": "aws-engineering"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 191,
-          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
-          "title": "How do you design a production-ready VPC on AWS?",
-          "topic": "aws-engineering"
+          "id": 414,
+          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
+          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {
@@ -506,22 +506,22 @@
       ],
       "related": [
         {
-          "id": 736,
-          "slug": "how-do-you-protect-s3-buckets-from-accidental-deletion-and-ransomware-attacks",
-          "title": "How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?",
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
           "topic": "aws-engineering"
         },
         {
-          "id": 756,
-          "slug": "how-do-you-choose-azure-storage-redundancy-and-secure-a-storage-account",
-          "title": "How do you choose Azure Storage redundancy and secure a storage account?",
-          "topic": "azure-engineering"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 193,
-          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
-          "title": "What is the difference between ECS, EKS, and Fargate?",
-          "topic": "aws-engineering"
+          "id": 407,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
+          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -562,22 +562,22 @@
       ],
       "related": [
         {
-          "id": 796,
-          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
-          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
+          "id": 533,
+          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
+          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
+          "topic": "cicd"
+        },
+        {
+          "id": 477,
+          "slug": "how-do-you-authenticate-to-aws-without-long-lived-access-keys",
+          "title": "How do you authenticate to AWS without long-lived access keys?",
           "topic": "aws-engineering"
         },
         {
-          "id": 746,
-          "slug": "how-do-you-configure-google-cloud-workload-identity-for-secure-gke-service-authentication",
-          "title": "How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?",
-          "topic": "gcp-engineering"
-        },
-        {
-          "id": 747,
-          "slug": "how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities",
-          "title": "How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?",
-          "topic": "gcp-engineering"
+          "id": 488,
+          "slug": "what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration",
+          "title": "What is the difference between a managed identity, a service principal, and an app registration?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -618,22 +618,22 @@
       ],
       "related": [
         {
-          "id": 729,
-          "slug": "how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity",
-          "title": "How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?",
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
           "topic": "aws-engineering"
         },
         {
-          "id": 740,
-          "slug": "how-do-azure-virtual-network-nat-gateways-prevent-snat-port-exhaustion",
-          "title": "How Do Azure Virtual Network NAT Gateways Prevent SNAT Port Exhaustion?",
-          "topic": "azure-engineering"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 745,
-          "slug": "how-does-google-cloud-shared-vpc-enable-network-centralization-across-projects",
-          "title": "How Does Google Cloud Shared VPC Enable Network Centralization Across Projects?",
-          "topic": "gcp-engineering"
+          "id": 191,
+          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
+          "title": "How do you design a production-ready VPC on AWS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {

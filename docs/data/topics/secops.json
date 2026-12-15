@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 568,
+          "slug": "what-are-soc-2-iso-27001-and-hipaa-compliance-frameworks-and-how-is-compliance-as-code-implemented",
+          "title": "What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 767,
+          "slug": "what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used",
+          "title": "What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 434,
+          "slug": "how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr",
+          "title": "How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 483,
+          "slug": "what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config",
+          "title": "What is the difference between CloudWatch, CloudTrail, and AWS Config?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 561,
+          "slug": "what-are-structured-logging-best-practices-and-how-do-you-design-log-retention-policies-for-cost-control",
+          "title": "What are structured logging best practices and how do you design log retention policies for cost control?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 296,
+          "slug": "how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale",
+          "title": "How do you design a logging pipeline that stays affordable at scale?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 552,
+          "slug": "how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production",
+          "title": "How do you test and validate Infrastructure as Code before applying changes to production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 763,
+          "slug": "how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection",
+          "title": "How do you secure LLM applications and AI agents against prompt injection?",
+          "topic": "devsecops"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 767,
+          "slug": "what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used",
+          "title": "What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 147,
+          "slug": "what-is-a-service-catalog",
+          "title": "What is a Service Catalog?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 144,
+          "slug": "what-is-chaos-engineering",
+          "title": "What is Chaos Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 767,
+          "slug": "what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used",
+          "title": "What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 122,
+          "slug": "what-is-an-incident-response-plan",
+          "title": "What is an Incident Response Plan?",
+          "topic": "incident-management"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 292,
+          "slug": "how-do-you-run-a-major-incident-as-incident-commander",
+          "title": "How do you run a major incident as incident commander?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 689,
+          "slug": "what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability",
+          "title": "What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 744,
+          "slug": "how-do-you-implement-azure-monitor-alert-processing-rules-and-action-groups-for-incident-routing",
+          "title": "How Do You Implement Azure Monitor Alert Processing Rules and Action Groups for Incident Routing?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -379,22 +379,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 679,
+          "slug": "what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt",
+          "title": "What are Automated Remediation and Self-Healing systems and when should automation halt?",
+          "topic": "incident-management"
         }
       ],
       "quiz": {
@@ -434,22 +434,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 710,
+          "slug": "what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design",
+          "title": "What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?",
+          "topic": "devsecops"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 706,
+          "slug": "what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers",
+          "title": "What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?",
+          "topic": "devsecops"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": {
@@ -489,22 +489,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
+          "topic": "cicd"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -544,22 +544,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 689,
+          "slug": "what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability",
+          "title": "What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 6,
+          "slug": "what-is-docker",
+          "title": "What is Docker?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -599,22 +599,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 668,
+          "slug": "what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic",
+          "title": "What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?",
+          "topic": "network-security"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 405,
+          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
+          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -654,22 +654,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 483,
+          "slug": "what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config",
+          "title": "What is the difference between CloudWatch, CloudTrail, and AWS Config?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 476,
+          "slug": "how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host",
+          "title": "How do you access an instance in a private subnet without SSH keys or a bastion host?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {

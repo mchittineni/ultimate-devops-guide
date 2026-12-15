@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 644,
+          "slug": "what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems",
+          "title": "What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 295,
+          "slug": "how-do-you-debug-a-linux-performance-problem-from-first-principles",
+          "title": "How do you debug a Linux performance problem from first principles?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 34,
+          "slug": "what-is-grafana",
+          "title": "What is Grafana?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 558,
+          "slug": "what-is-opentelemetry-otel-and-how-does-the-opentelemetry-collector-architecture-work",
+          "title": "What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 769,
+          "slug": "how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql",
+          "title": "How does Grafana Loki store logs, and how do you query them with LogQL?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 154,
+          "slug": "what-is-tracing-in-observability",
+          "title": "What is Tracing in Observability?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 770,
+          "slug": "what-is-the-difference-between-head-based-and-tail-based-trace-sampling",
+          "title": "What is the difference between head-based and tail-based trace sampling?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 556,
+          "slug": "what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur",
+          "title": "What are the Three Pillars of Observability and where do their operational boundaries blur?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 501,
+          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
+          "title": "How do the ELK and EFK stacks fit together?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 561,
+          "slug": "what-are-structured-logging-best-practices-and-how-do-you-design-log-retention-policies-for-cost-control",
+          "title": "What are structured logging best practices and how do you design log retention policies for cost control?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 296,
+          "slug": "how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale",
+          "title": "How do you design a logging pipeline that stays affordable at scale?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 559,
+          "slug": "what-is-high-cardinality-in-metrics-systems-and-why-does-it-crash-time-series-databases",
+          "title": "What is high cardinality in metrics systems and why does it crash time-series databases?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 296,
+          "slug": "how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale",
+          "title": "How do you design a logging pipeline that stays affordable at scale?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 644,
+          "slug": "what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems",
+          "title": "What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -341,22 +341,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 295,
+          "slug": "how-do-you-debug-a-linux-performance-problem-from-first-principles",
+          "title": "How do you debug a Linux performance problem from first principles?",
+          "topic": "linux-administration"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 515,
-          "slug": "how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock",
-          "title": "How does Docker BuildKit work and what caching and build features does it unlock?",
-          "topic": "docker"
+          "id": 644,
+          "slug": "what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems",
+          "title": "What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -398,22 +398,22 @@
       ],
       "related": [
         {
-          "id": 514,
-          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
-          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "id": 45,
+          "slug": "what-is-linux-file-system-hierarchy",
+          "title": "What is Linux File System Hierarchy?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
+        },
+        {
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
           "topic": "docker"
-        },
-        {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
         }
       ],
       "quiz": {
@@ -455,22 +455,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -513,22 +513,22 @@
       ],
       "related": [
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 794,
-          "slug": "how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose",
-          "title": "How do you containerise a three-tier application with Docker and Docker Compose?",
-          "topic": "docker"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 614,
+          "slug": "how-do-you-profile-cpu-memory-and-i-o-bottlenecks-in-production-with-ebpf-and-flame-graphs",
+          "title": "How do you profile CPU, memory, and I/O bottlenecks in production with eBPF and flame graphs?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": {
@@ -571,22 +571,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 295,
+          "slug": "how-do-you-debug-a-linux-performance-problem-from-first-principles",
+          "title": "How do you debug a Linux performance problem from first principles?",
+          "topic": "linux-administration"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 574,
+          "slug": "what-is-the-difference-between-process-states-d-uninterruptible-sleep-and-s-interruptible-sleep",
+          "title": "What is the difference between process states D (uninterruptible sleep) and S (interruptible sleep)?",
+          "topic": "linux-administration"
         },
         {
-          "id": 514,
-          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
-          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
-          "topic": "docker"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": {
@@ -628,22 +628,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 304,
+          "slug": "what-do-you-need-before-you-can-set-your-first-slo",
+          "title": "What do you need before you can set your first SLO?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 298,
+          "slug": "how-do-you-load-test-safely-against-production",
+          "title": "How do you load test safely against production?",
+          "topic": "performance-testing"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 544,
+          "slug": "what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence",
+          "title": "What are Cloud Availability Zones and how are they engineered for fault independence?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": {
@@ -684,22 +684,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 12,
+          "slug": "what-are-the-main-components-of-kubernetes-architecture",
+          "title": "What are the main components of Kubernetes architecture?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {

@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
           "topic": "devops-tools-and-automation"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
+        },
+        {
+          "id": 462,
+          "slug": "what-do-terraform-init-plan-apply-and-refresh-actually-do",
+          "title": "What do terraform init, plan, apply, and refresh actually do?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -76,21 +76,21 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
+          "id": 20,
+          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
+          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
           "topic": "cicd"
         }
       ],
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 511,
+          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
+          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 104,
+          "slug": "what-is-deployment-frequency",
+          "title": "What is Deployment Frequency?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": null
@@ -205,21 +205,21 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 624,
+          "slug": "how-does-the-kubernetes-api-server-handle-optimistic-concurrency-control-using-resourceversion",
+          "title": "How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         }
       ],
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
+        },
+        {
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 510,
+          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
+          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -291,21 +291,21 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
+          "id": 540,
+          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
+          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
           "topic": "cicd"
         }
       ],
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "id": 87,
+          "slug": "what-is-gitops",
+          "title": "What is GitOps?",
           "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 262,
+          "slug": "how-do-you-recover-a-lost-or-corrupted-terraform-state-file",
+          "title": "How do you recover a lost or corrupted Terraform state file?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -420,22 +420,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 462,
+          "slug": "what-do-terraform-init-plan-apply-and-refresh-actually-do",
+          "title": "What do terraform init, plan, apply, and refresh actually do?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -466,22 +466,22 @@
       ],
       "related": [
         {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
+          "id": 540,
+          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
+          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
           "topic": "cicd"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 585,
+          "slug": "how-does-ansible-handle-secret-encryption-with-ansible-vault-and-what-are-its-production-trade-offs",
+          "title": "How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?",
+          "topic": "configuration-management"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -523,22 +523,22 @@
       ],
       "related": [
         {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 538,
+          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
+          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
           "topic": "cicd"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 570,
+          "slug": "how-does-the-linux-virtual-file-system-vfs-and-inode-architecture-work",
+          "title": "How does the Linux Virtual File System (VFS) and inode architecture work?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": {
@@ -579,21 +579,21 @@
       ],
       "related": [
         {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
-          "topic": "cicd"
+          "id": 262,
+          "slug": "how-do-you-recover-a-lost-or-corrupted-terraform-state-file",
+          "title": "How do you recover a lost or corrupted Terraform state file?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 714,
+          "slug": "how-do-you-implement-automated-credential-and-api-key-exposure-detection",
+          "title": "How Do You Implement Automated Credential and API Key Exposure Detection?",
+          "topic": "secops"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 541,
+          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
+          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
           "topic": "cicd"
         }
       ],
@@ -635,9 +635,15 @@
       ],
       "related": [
         {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
+          "topic": "core-devops-concepts"
+        },
+        {
+          "id": 397,
+          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
+          "title": "Why does a build pass locally but fail in CI?",
           "topic": "cicd"
         },
         {
@@ -645,12 +651,6 @@
           "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
           "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
           "topic": "cicd"
-        },
-        {
-          "id": 632,
-          "slug": "what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds",
-          "title": "What is Packer and how does it automate immutable golden machine image generation across clouds?",
-          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": {
@@ -691,21 +691,21 @@
       ],
       "related": [
         {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 400,
+          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
+          "title": "How do you design CI/CD for a microservices architecture?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 540,
+          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
+          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
           "topic": "cicd"
         }
       ],
@@ -747,22 +747,22 @@
       ],
       "related": [
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
+          "topic": "devsecops"
+        },
+        {
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 632,
-          "slug": "what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds",
-          "title": "What is Packer and how does it automate immutable golden machine image generation across clouds?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 537,
-          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
-          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
-          "topic": "cicd"
+          "id": 510,
+          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
+          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": {
@@ -803,10 +803,10 @@
       ],
       "related": [
         {
-          "id": 538,
-          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
-          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
-          "topic": "cicd"
+          "id": 165,
+          "slug": "how-do-you-sign-and-verify-container-images",
+          "title": "How do you sign and verify container images?",
+          "topic": "devsecops"
         },
         {
           "id": 539,
@@ -815,10 +815,10 @@
           "topic": "cicd"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 706,
+          "slug": "what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers",
+          "title": "What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -859,21 +859,21 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 540,
+          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
+          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
           "topic": "cicd"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 161,
+          "slug": "what-does-a-devsecops-pipeline-look-like-end-to-end",
+          "title": "What does a DevSecOps pipeline look like end to end?",
+          "topic": "devsecops"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
         }
       ],

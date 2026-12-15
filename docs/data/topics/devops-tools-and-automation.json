@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 226,
+          "slug": "what-is-crossplane-and-how-does-it-compare-to-terraform",
+          "title": "What is Crossplane and how does it compare to Terraform?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 26,
+          "slug": "what-is-infrastructure-as-code",
+          "title": "What is Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
-        },
-        {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
-        },
-        {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
+        },
+        {
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
+        },
+        {
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
+        },
+        {
+          "id": 83,
+          "slug": "what-is-helm",
+          "title": "What is Helm?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 164,
+          "slug": "what-is-slsa-and-how-do-you-secure-the-software-supply-chain",
+          "title": "What is SLSA and how do you secure the software supply chain?",
+          "topic": "devsecops"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 539,
+          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
+          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
           "id": 509,
           "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
           "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
           "topic": "core-devops-concepts"
+        },
+        {
+          "id": 145,
+          "slug": "what-is-blue-green-deployment",
+          "title": "What is Blue/Green Deployment?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 287,
+          "slug": "how-do-you-scale-devops-culture-across-many-teams",
+          "title": "How do you scale DevOps culture across many teams?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 429,
+          "slug": "how-do-you-rotate-secrets-without-downtime",
+          "title": "How do you rotate secrets without downtime?",
+          "topic": "devsecops"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -339,22 +339,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
+          "id": 534,
+          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
+          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
           "topic": "cicd"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 799,
+          "slug": "how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed",
+          "title": "How do you version releases with Git tags, and how do you fix a tag that is already pushed?",
+          "topic": "version-control"
         }
       ],
       "quiz": null
@@ -383,21 +383,21 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
+          "id": 397,
+          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
+          "title": "Why does a build pass locally but fail in CI?",
           "topic": "cicd"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 458,
+          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
+          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
           "topic": "cicd"
         }
       ],
@@ -430,22 +430,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 83,
+          "slug": "what-is-helm",
+          "title": "What is Helm?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -487,22 +487,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 83,
+          "slug": "what-is-helm",
+          "title": "What is Helm?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 780,
+          "slug": "how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq",
+          "title": "How do you process JSON and YAML on the command line with jq and yq?",
+          "topic": "scripting-and-automation"
         }
       ],
       "quiz": {
@@ -544,21 +544,21 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 429,
+          "slug": "how-do-you-rotate-secrets-without-downtime",
+          "title": "How do you rotate secrets without downtime?",
+          "topic": "devsecops"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         },
         {
-          "id": 532,
-          "slug": "what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs",
-          "title": "What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?",
+          "id": 533,
+          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
+          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
           "topic": "cicd"
         }
       ],
@@ -602,22 +602,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
-          "topic": "cicd"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": {
@@ -660,22 +660,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 226,
+          "slug": "what-is-crossplane-and-how-does-it-compare-to-terraform",
+          "title": "What is Crossplane and how does it compare to Terraform?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 555,
+          "slug": "what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production",
+          "title": "What is Cloud Drift and how do you continuously detect and reconcile it in production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 160,
+          "slug": "what-is-infrastructure-drift",
+          "title": "What is Infrastructure Drift?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -717,22 +717,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 225,
+          "slug": "what-is-backstage",
+          "title": "What is Backstage?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 147,
+          "slug": "what-is-a-service-catalog",
+          "title": "What is a Service Catalog?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 222,
+          "slug": "what-is-an-internal-developer-platform-idp",
+          "title": "What is an Internal Developer Platform (IDP)?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": {
@@ -774,22 +774,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 763,
+          "slug": "how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection",
+          "title": "How do you secure LLM applications and AI agents against prompt injection?",
+          "topic": "devsecops"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 787,
+          "slug": "how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery",
+          "title": "How do you measure the impact of AI coding assistants on software delivery?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": {

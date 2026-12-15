@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 215,
+          "slug": "what-is-a-cloud-landing-zone",
+          "title": "What is a cloud landing zone?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 635,
+          "slug": "what-are-finops-frameworks-and-how-do-the-inform-optimize-and-operate-phases-function",
+          "title": "What are FinOps frameworks and how do the Inform, Optimize, and Operate phases function?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 777,
+          "slug": "how-do-you-manage-cloud-service-quotas-and-capacity-limits",
+          "title": "How do you manage cloud service quotas and capacity limits?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 289,
+          "slug": "how-do-you-consolidate-a-sprawling-devops-toolchain",
+          "title": "How do you consolidate a sprawling DevOps toolchain?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 434,
+          "slug": "how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr",
+          "title": "How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 64,
+          "slug": "what-is-business-continuity-planning",
+          "title": "What is Business Continuity Planning?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 281,
+          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
+          "title": "How do you choose a cloud provider for a new workload?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 606,
+          "slug": "what-is-the-strangler-fig-pattern-and-how-is-it-used-to-safely-decommission-monolithic-applications",
+          "title": "What is the Strangler Fig pattern and how is it used to safely decommission monolithic applications?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 108,
+          "slug": "what-are-the-benefits-of-serverless",
+          "title": "What are the benefits of Serverless?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 280,
+          "slug": "what-is-the-difference-between-a-monolith-and-microservices",
+          "title": "What is the difference between a monolith and microservices?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 237,
-          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
-          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 782,
+          "slug": "how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime",
+          "title": "How do you upgrade PostgreSQL to a new major version with minimal downtime?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 782,
+          "slug": "how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime",
+          "title": "How do you upgrade PostgreSQL to a new major version with minimal downtime?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 602,
+          "slug": "what-are-the-12-factor-app-methodology-principles-and-how-do-they-map-to-kubernetes-deployment-patterns",
+          "title": "What are the 12-Factor App methodology principles and how do they map to Kubernetes deployment patterns?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 445,
+          "slug": "what-are-init-containers-and-sidecar-containers-in-kubernetes",
+          "title": "What are init containers and sidecar containers in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -340,22 +340,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 600,
+          "slug": "how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests",
+          "title": "How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -386,22 +386,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 25,
+          "slug": "what-are-the-different-types-of-cloud-services",
+          "title": "What are the different types of cloud services?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 281,
+          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
+          "title": "How do you choose a cloud provider for a new workload?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": {
@@ -442,22 +442,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 636,
+          "slug": "what-is-the-difference-between-aws-savings-plans-reserved-instances-and-on-demand-pricing",
+          "title": "What is the difference between AWS Savings Plans, Reserved Instances, and On-Demand pricing?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 278,
+          "slug": "how-do-you-cut-a-cloud-bill-without-hurting-reliability",
+          "title": "How do you cut a cloud bill without hurting reliability?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -499,22 +499,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 782,
+          "slug": "how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime",
+          "title": "How do you upgrade PostgreSQL to a new major version with minimal downtime?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -556,22 +556,22 @@
       ],
       "related": [
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 216,
+          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
+          "title": "How do you connect an on-premises network to the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 794,
-          "slug": "how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose",
-          "title": "How do you containerise a three-tier application with Docker and Docker Compose?",
-          "topic": "docker"
+          "id": 729,
+          "slug": "how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity",
+          "title": "How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -613,22 +613,22 @@
       ],
       "related": [
         {
-          "id": 762,
-          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
-          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 220,
+          "slug": "how-do-you-manage-dns-and-global-traffic-routing",
+          "title": "How do you manage DNS and global traffic routing?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -669,22 +669,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 571,
+          "slug": "what-is-the-difference-between-hard-links-and-symbolic-soft-links-in-linux",
+          "title": "What is the difference between hard links and symbolic (soft) links in Linux?",
+          "topic": "linux-administration"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": {

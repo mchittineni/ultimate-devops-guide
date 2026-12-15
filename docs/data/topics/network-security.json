@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 733,
+          "slug": "how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall",
+          "title": "How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 567,
+          "slug": "how-do-you-achieve-zero-trust-architecture-in-modern-distributed-cloud-environments",
+          "title": "How do you achieve Zero Trust Architecture in modern distributed cloud environments?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 750,
+          "slug": "how-do-you-implement-vpc-service-controls-to-prevent-data-exfiltration-in-google-cloud",
+          "title": "How Do You Implement VPC Service Controls to Prevent Data Exfiltration in Google Cloud?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 617,
+          "slug": "what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation",
+          "title": "What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 747,
+          "slug": "how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities",
+          "title": "How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 711,
+          "slug": "what-is-runtime-application-self-protection-rasp-and-how-does-it-differ-from-a-perimeter-waf",
+          "title": "What is Runtime Application Self-Protection (RASP) and how does it differ from a perimeter WAF?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 191,
+          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
+          "title": "How do you design a production-ready VPC on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 716,
+          "slug": "how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters",
+          "title": "How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?",
+          "topic": "secops"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 796,
+          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
+          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -335,22 +335,22 @@
       ],
       "related": [
         {
+          "id": 576,
+          "slug": "what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump",
+          "title": "What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?",
+          "topic": "linux-administration"
+        },
+        {
           "id": 415,
           "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
           "title": "How do you troubleshoot Docker networking between containers?",
           "topic": "docker"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
-        },
-        {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -380,22 +380,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 191,
+          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
+          "title": "How do you design a production-ready VPC on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -425,22 +425,22 @@
       ],
       "related": [
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 617,
+          "slug": "what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation",
+          "title": "What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -470,22 +470,22 @@
       ],
       "related": [
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 747,
+          "slug": "how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities",
+          "title": "How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -514,22 +514,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 733,
+          "slug": "how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall",
+          "title": "How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -560,22 +560,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 405,
+          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
+          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 739,
+          "slug": "how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni",
+          "title": "How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -617,22 +617,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 747,
+          "slug": "how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities",
+          "title": "How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 709,
+          "slug": "what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines",
+          "title": "What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?",
+          "topic": "devsecops"
         },
         {
-          "id": 538,
-          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
-          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
-          "topic": "cicd"
+          "id": 733,
+          "slug": "how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall",
+          "title": "How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -673,22 +673,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 760,
+          "slug": "how-do-you-sign-git-commits-and-enforce-signed-commits",
+          "title": "How do you sign Git commits and enforce signed commits?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -730,22 +730,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 747,
+          "slug": "how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities",
+          "title": "How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 757,
+          "slug": "how-do-you-choose-between-google-cloud-load-balancers",
+          "title": "How do you choose between Google Cloud load balancers?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 743,
+          "slug": "how-do-you-use-azure-traffic-manager-and-azure-front-door-for-global-traffic-routing",
+          "title": "How Do You Use Azure Traffic Manager and Azure Front Door for Global Traffic Routing?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -787,22 +787,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 733,
+          "slug": "how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall",
+          "title": "How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 238,
+          "slug": "how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers",
+          "title": "How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 732,
+          "slug": "how-does-aws-kms-envelope-encryption-work-and-how-is-it-audited-with-cloudtrail",
+          "title": "How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -844,22 +844,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 216,
+          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
+          "title": "How do you connect an on-premises network to the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 528,
+          "slug": "what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ",
+          "title": "What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?",
+          "topic": "kubernetes"
         },
         {
-          "id": 794,
-          "slug": "how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose",
-          "title": "How do you containerise a three-tier application with Docker and Docker Compose?",
-          "topic": "docker"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -901,22 +901,22 @@
       ],
       "related": [
         {
-          "id": 516,
-          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
-          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
-          "topic": "docker"
+          "id": 216,
+          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
+          "title": "How do you connect an on-premises network to the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 695,
+          "slug": "what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary",
+          "title": "What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": {
@@ -957,22 +957,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 742,
+          "slug": "how-does-azure-key-vault-managed-hsm-differ-from-standard-key-vault-and-how-do-you-enforce-access",
+          "title": "How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 238,
+          "slug": "how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers",
+          "title": "How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 163,
+          "slug": "what-is-a-software-bill-of-materials-sbom",
+          "title": "What is a Software Bill of Materials (SBOM)?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {

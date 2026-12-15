@@ -33,10 +33,10 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 783,
+          "slug": "what-are-the-three-ways-of-devops",
+          "title": "What are the Three Ways of DevOps?",
+          "topic": "core-devops-concepts"
         },
         {
           "id": 1,
@@ -45,10 +45,10 @@
           "topic": "core-devops-concepts"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 141,
+          "slug": "what-is-platform-engineering",
+          "title": "What is Platform Engineering?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
+          "id": 16,
+          "slug": "what-is-ci-cd-pipeline",
+          "title": "What is CI/CD Pipeline?",
           "topic": "cicd"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 40,
+          "slug": "what-are-security-best-practices-in-devops",
+          "title": "What are Security Best Practices in DevOps?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -123,22 +123,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 123,
+          "slug": "what-is-post-mortem-analysis",
+          "title": "What is Post-Mortem Analysis?",
+          "topic": "incident-management"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 680,
+          "slug": "how-do-you-conduct-post-incident-action-item-tracking-to-prevent-repeat-outages",
+          "title": "How do you conduct post-incident action item tracking to prevent repeat outages?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -169,22 +169,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 147,
+          "slug": "what-is-a-service-catalog",
+          "title": "What is a Service Catalog?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 804,
+          "slug": "how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work",
+          "title": "How do you use AI assistants and agents safely in day-to-day DevOps work?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -212,22 +212,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 784,
+          "slug": "what-is-the-difference-between-devops-and-agile",
+          "title": "What is the difference between DevOps and Agile?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": null
@@ -255,22 +255,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 141,
+          "slug": "what-is-platform-engineering",
+          "title": "What is Platform Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": null
@@ -302,21 +302,21 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 783,
+          "slug": "what-are-the-three-ways-of-devops",
+          "title": "What are the Three Ways of DevOps?",
+          "topic": "core-devops-concepts"
+        },
+        {
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
           "id": 1,
           "slug": "what-is-devops",
           "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
           "topic": "core-devops-concepts"
         }
       ],
@@ -359,22 +359,22 @@
       ],
       "related": [
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
-        },
-        {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 512,
+          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
+          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
+        },
+        {
+          "id": 649,
+          "slug": "how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely",
+          "title": "How is Deployment Frequency calculated and what engineering practices increase it safely?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": {
@@ -416,22 +416,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 141,
+          "slug": "what-is-platform-engineering",
+          "title": "What is Platform Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 654,
+          "slug": "how-do-you-measure-and-reduce-developer-cognitive-load-to-accelerate-delivery-velocity",
+          "title": "How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?",
+          "topic": "devops-metrics-and-kpis"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -473,22 +473,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 280,
+          "slug": "what-is-the-difference-between-a-monolith-and-microservices",
+          "title": "What is the difference between a monolith and microservices?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 67,
+          "slug": "what-are-microservices",
+          "title": "What are Microservices?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 66,
+          "slug": "what-is-cloud-native-architecture",
+          "title": "What is Cloud Native Architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {
@@ -531,21 +531,21 @@
       ],
       "related": [
         {
+          "id": 87,
+          "slug": "what-is-gitops",
+          "title": "What is GitOps?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
           "id": 508,
           "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
           "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
-        },
-        {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         }
       ],
@@ -593,15 +593,15 @@
           "topic": "core-devops-concepts"
         },
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 786,
+          "slug": "what-are-the-space-and-devex-frameworks-and-how-do-they-complement-dora-metrics",
+          "title": "What are the SPACE and DevEx frameworks and how do they complement DORA metrics?",
+          "topic": "devops-metrics-and-kpis"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 783,
+          "slug": "what-are-the-three-ways-of-devops",
+          "title": "What are the Three Ways of DevOps?",
           "topic": "core-devops-concepts"
         }
       ],

@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 224,
+          "slug": "how-do-you-treat-a-platform-as-a-product",
+          "title": "How do you treat a platform as a product?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 223,
+          "slug": "what-is-a-golden-path",
+          "title": "What is a golden path?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 635,
+          "slug": "what-are-finops-frameworks-and-how-do-the-inform-optimize-and-operate-phases-function",
+          "title": "What are FinOps frameworks and how do the Inform, Optimize, and Operate phases function?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 95,
+          "slug": "what-are-cost-allocation-reports",
+          "title": "What are cost allocation reports?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 278,
+          "slug": "how-do-you-cut-a-cloud-bill-without-hurting-reliability",
+          "title": "How do you cut a cloud bill without hurting reliability?",
+          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 707,
+          "slug": "what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance",
+          "title": "What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?",
+          "topic": "devsecops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 39,
+          "slug": "what-is-compliance-as-code",
+          "title": "What is Compliance as Code?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 244,
+          "slug": "how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper",
+          "title": "How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 646,
+          "slug": "what-is-chaos-engineering-and-how-do-gamedays-uncover-latent-systemic-flaws-in-production",
+          "title": "What is Chaos Engineering and how do GameDays uncover latent systemic flaws in production?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 621,
+          "slug": "what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh",
+          "title": "What is Fault Injection testing and how is it executed via a Service Mesh?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 737,
+          "slug": "how-do-you-implement-blue-green-and-canary-deployments-on-amazon-ecs-with-codedeploy",
+          "title": "How Do You Implement Blue-Green and Canary Deployments on Amazon ECS with CodeDeploy?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -248,21 +248,21 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
+          "topic": "cicd"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 49,
+          "slug": "what-is-trunk-based-development",
+          "title": "What is Trunk Based Development?",
+          "topic": "version-control"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
+          "id": 5,
+          "slug": "what-is-continuous-deployment",
+          "title": "What is Continuous Deployment?",
           "topic": "core-devops-concepts"
         }
       ],
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 225,
+          "slug": "what-is-backstage",
+          "title": "What is Backstage?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 634,
+          "slug": "what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs",
+          "title": "What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 183,
+          "slug": "what-tooling-do-you-use-to-implement-slos",
+          "title": "What tooling do you use to implement SLOs?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 184,
+          "slug": "what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola",
+          "title": "What is the difference between an SLA, an SLO, an SLI, and an OLA?",
+          "topic": "sla-management"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 187,
+          "slug": "what-belongs-in-a-well-written-sla",
+          "title": "What belongs in a well-written SLA?",
+          "topic": "sla-management"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 724,
+          "slug": "what-is-the-difference-between-an-sla-an-slo-and-an-ola",
+          "title": "What is the Difference Between an SLA, an SLO, and an OLA?",
+          "topic": "sla-management"
         }
       ],
       "quiz": null
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 177,
+          "slug": "how-do-you-choose-an-slo-target",
+          "title": "How do you choose an SLO target?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 783,
-          "slug": "what-are-the-three-ways-of-devops",
-          "title": "What are the Three Ways of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 304,
+          "slug": "what-do-you-need-before-you-can-set-your-first-slo",
+          "title": "What do you need before you can set your first SLO?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -420,22 +420,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 179,
+          "slug": "how-do-you-measure-a-latency-sli-correctly",
+          "title": "How do you measure a latency SLI correctly?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -467,22 +467,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 122,
+          "slug": "what-is-an-incident-response-plan",
+          "title": "What is an Incident Response Plan?",
+          "topic": "incident-management"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -513,22 +513,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 122,
+          "slug": "what-is-an-incident-response-plan",
+          "title": "What is an Incident Response Plan?",
+          "topic": "incident-management"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -556,22 +556,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 556,
+          "slug": "what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur",
+          "title": "What are the Three Pillars of Observability and where do their operational boundaries blur?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 35,
+          "slug": "explain-the-difference-between-monitoring-and-logging",
+          "title": "Explain the difference between monitoring and logging",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -599,22 +599,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 562,
+          "slug": "how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries",
+          "title": "How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 770,
+          "slug": "what-is-the-difference-between-head-based-and-tail-based-trace-sampling",
+          "title": "What is the difference between head-based and tail-based trace sampling?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -642,22 +642,22 @@
       ],
       "related": [
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 605,
+          "slug": "what-are-sidecar-ambassador-and-adapter-container-design-patterns",
+          "title": "What are Sidecar, Ambassador, and Adapter container design patterns?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 445,
+          "slug": "what-are-init-containers-and-sidecar-containers-in-kubernetes",
+          "title": "What are init containers and sidecar containers in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -685,22 +685,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 617,
+          "slug": "what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation",
+          "title": "What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -728,22 +728,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 538,
+          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
+          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
           "topic": "cicd"
+        },
+        {
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -771,22 +771,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 679,
+          "slug": "what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt",
+          "title": "What are Automated Remediation and Self-Healing systems and when should automation halt?",
+          "topic": "incident-management"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 11,
+          "slug": "what-is-kubernetes",
+          "title": "What is Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -814,22 +814,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
+          "id": 509,
+          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
+          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 620,
+          "slug": "how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway",
+          "title": "How do you implement Canary Releases with weighted traffic shifting in an API Gateway?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 74,
+          "slug": "what-are-performance-testing-best-practices",
+          "title": "What are Performance Testing Best Practices?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": null
@@ -857,22 +857,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 555,
+          "slug": "what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production",
+          "title": "What is Cloud Drift and how do you continuously detect and reconcile it in production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 738,
+          "slug": "how-do-you-implement-automated-drift-detection-and-remediation-in-aws-cloudformation",
+          "title": "How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -904,22 +904,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 6,
+          "slug": "what-is-docker",
+          "title": "What is Docker?",
+          "topic": "docker"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 85,
+          "slug": "what-is-container-runtime-interface-cri",
+          "title": "What is Container Runtime Interface (CRI)?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 783,
-          "slug": "what-are-the-three-ways-of-devops",
-          "title": "What are the Three Ways of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 106,
+          "slug": "what-is-serverless-computing",
+          "title": "What is Serverless Computing?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": {
@@ -960,22 +960,22 @@
       ],
       "related": [
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 21,
+          "slug": "what-is-cloud-computing",
+          "title": "What is Cloud Computing?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 538,
-          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
-          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
-          "topic": "cicd"
+          "id": 106,
+          "slug": "what-is-serverless-computing",
+          "title": "What is Serverless Computing?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 640,
+          "slug": "what-are-graviton-and-arm-based-cloud-processors-and-what-price-performance-advantages-do-they-offer",
+          "title": "What are Graviton and ARM-based cloud processors and what price-performance advantages do they offer?",
+          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": {
@@ -1017,22 +1017,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 414,
+          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
+          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 618,
+          "slug": "what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed",
+          "title": "What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": {
@@ -1074,22 +1074,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 279,
+          "slug": "how-do-you-migrate-a-production-database-to-the-cloud-with-near-zero-downtime",
+          "title": "How do you migrate a production database to the cloud with near-zero downtime?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -1131,22 +1131,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 562,
+          "slug": "how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries",
+          "title": "How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 556,
+          "slug": "what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur",
+          "title": "What are the Three Pillars of Observability and where do their operational boundaries blur?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": {
@@ -1188,22 +1188,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 722,
+          "slug": "how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership",
+          "title": "How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 180,
+          "slug": "what-is-an-error-budget-policy",
+          "title": "What is an error budget policy?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -1245,22 +1245,22 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 794,
-          "slug": "how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose",
-          "title": "How do you containerise a three-tier application with Docker and Docker Compose?",
-          "topic": "docker"
+          "id": 14,
+          "slug": "what-is-a-service-in-kubernetes",
+          "title": "What is a Service in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 403,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints",
+          "title": "How do you troubleshoot a Kubernetes Service that has no endpoints?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {

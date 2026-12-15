@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 14,
+          "slug": "what-is-a-service-in-kubernetes",
+          "title": "What is a Service in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 256,
+          "slug": "how-do-you-control-which-node-a-pod-runs-on",
+          "title": "How do you control which node a Pod runs on?",
+          "topic": "kubernetes"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 629,
+          "slug": "what-is-helm-and-how-do-helm-charts-manage-templating-dependencies-and-rollbacks-in-kubernetes",
+          "title": "What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 630,
+          "slug": "what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating",
+          "title": "What is Kustomize and how does it achieve overlay configuration without templating?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 87,
+          "slug": "what-is-gitops",
+          "title": "What is GitOps?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 618,
+          "slug": "what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed",
+          "title": "What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 10,
+          "slug": "explain-docker-architecture",
+          "title": "Explain Docker Architecture",
+          "topic": "docker"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 6,
+          "slug": "what-is-docker",
+          "title": "What is Docker?",
+          "topic": "docker"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 11,
+          "slug": "what-is-kubernetes",
+          "title": "What is Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 9,
+          "slug": "what-is-docker-compose",
+          "title": "What is Docker Compose?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 446,
+          "slug": "what-is-a-poddisruptionbudget-and-when-do-you-need-one",
+          "title": "What is a PodDisruptionBudget and when do you need one?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -339,22 +339,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 428,
+          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
+          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 629,
+          "slug": "what-is-helm-and-how-do-helm-charts-manage-templating-dependencies-and-rollbacks-in-kubernetes",
+          "title": "What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -385,22 +385,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 407,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
+          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -431,22 +431,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 700,
+          "slug": "what-are-multi-cluster-kubernetes-management-architectures-and-how-does-cluster-federation-work",
+          "title": "What are Multi-Cluster Kubernetes management architectures and how does Cluster Federation work?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -476,22 +476,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 629,
+          "slug": "what-is-helm-and-how-do-helm-charts-manage-templating-dependencies-and-rollbacks-in-kubernetes",
+          "title": "What is Helm and how do Helm charts manage templating, dependencies, and rollbacks in Kubernetes?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 428,
+          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
+          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 630,
+          "slug": "what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating",
+          "title": "What is Kustomize and how does it achieve overlay configuration without templating?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -521,22 +521,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 600,
+          "slug": "how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests",
+          "title": "How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 432,
+          "slug": "how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider",
+          "title": "How do you migrate a Kubernetes cluster to another cloud provider?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -566,22 +566,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 529,
+          "slug": "what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state",
+          "title": "What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?",
+          "topic": "kubernetes"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 428,
+          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
+          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 789,
+          "slug": "what-are-namespaces-in-kubernetes-and-what-do-they-isolate",
+          "title": "What are namespaces in Kubernetes, and what do they isolate?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -612,22 +612,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 789,
+          "slug": "what-are-namespaces-in-kubernetes-and-what-do-they-isolate",
+          "title": "What are namespaces in Kubernetes, and what do they isolate?",
+          "topic": "kubernetes"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 753,
+          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
+          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -658,22 +658,22 @@
       ],
       "related": [
         {
+          "id": 158,
+          "slug": "what-is-a-self-healing-system",
+          "title": "What is a Self-Healing System?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 529,
+          "slug": "what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state",
+          "title": "What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?",
+          "topic": "kubernetes"
+        },
+        {
           "id": 508,
           "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
           "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
-        },
-        {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -714,22 +714,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 529,
+          "slug": "what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state",
+          "title": "What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 428,
+          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
+          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 789,
+          "slug": "what-are-namespaces-in-kubernetes-and-what-do-they-isolate",
+          "title": "What are namespaces in Kubernetes, and what do they isolate?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -770,22 +770,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 525,
+          "slug": "how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers",
+          "title": "How does Kubernetes Leader Election work for HA control planes and custom controllers?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 50,
+          "slug": "how-to-handle-merge-conflicts-in-git",
+          "title": "How to handle merge conflicts in Git?",
+          "topic": "version-control"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 428,
+          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
+          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": {
@@ -826,22 +826,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 525,
+          "slug": "how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers",
+          "title": "How does Kubernetes Leader Election work for HA control planes and custom controllers?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 12,
+          "slug": "what-are-the-main-components-of-kubernetes-architecture",
+          "title": "What are the main components of Kubernetes architecture?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -883,22 +883,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 240,
+          "slug": "how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes",
+          "title": "How do you orchestrate and autoscale GPU workloads in Kubernetes?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -940,22 +940,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 407,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
+          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "topic": "kubernetes"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
+        },
+        {
+          "id": 440,
+          "slug": "what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker",
+          "title": "What is the difference between a bind mount and a volume in Docker?",
           "topic": "docker"
-        },
-        {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -997,22 +997,22 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 524,
+          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
+          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 244,
+          "slug": "how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper",
+          "title": "How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?",
+          "topic": "devsecops"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 707,
+          "slug": "what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance",
+          "title": "What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {

@@ -34,22 +34,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -77,22 +77,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 647,
+          "slug": "how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout",
+          "title": "How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -120,22 +120,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -163,22 +163,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 263,
+          "slug": "what-is-the-difference-between-git-merge-rebase-and-cherry-pick",
+          "title": "What is the difference between git merge, rebase, and cherry-pick?",
+          "topic": "version-control"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 249,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-aws",
+          "title": "How do you architect an end-to-end production DevOps project on AWS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -206,22 +206,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 228,
+          "slug": "how-do-you-measure-the-success-of-a-platform",
+          "title": "How do you measure the success of a platform?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": null
@@ -249,22 +249,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 414,
+          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
+          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -301,22 +301,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
-        },
-        {
-          "id": 232,
-          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
-          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "id": 641,
+          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
+          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
           "topic": "site-reliability-engineering"
         },
         {
-          "id": 645,
-          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
-          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
-          "topic": "site-reliability-engineering"
+          "id": 501,
+          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
+          "title": "How do the ELK and EFK stacks fit together?",
+          "topic": "monitoring-and-logging"
+        },
+        {
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -351,22 +351,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 247,
+          "slug": "how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa",
+          "title": "How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 488,
+          "slug": "what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration",
+          "title": "What is the difference between a managed identity, a service principal, and an app registration?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -403,22 +403,22 @@
       ],
       "related": [
         {
-          "id": 641,
-          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
-          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
-          "topic": "site-reliability-engineering"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 647,
-          "slug": "how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout",
-          "title": "How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?",
-          "topic": "site-reliability-engineering"
+          "id": 495,
+          "slug": "walk-through-the-linux-boot-process",
+          "title": "Walk through the Linux boot process",
+          "topic": "linux-administration"
         },
         {
-          "id": 645,
-          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
-          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
-          "topic": "site-reliability-engineering"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -451,22 +451,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 503,
+          "slug": "what-python-exercises-come-up-in-devops-interviews",
+          "title": "What Python exercises come up in DevOps interviews?",
+          "topic": "scripting-and-automation"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 502,
+          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
+          "title": "What Bash scripting exercises come up in DevOps interviews?",
+          "topic": "scripting-and-automation"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 12,
+          "slug": "what-are-the-main-components-of-kubernetes-architecture",
+          "title": "What are the main components of Kubernetes architecture?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -501,22 +501,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 779,
+          "slug": "what-is-the-difference-between-iptables-nftables-firewalld-and-ufw",
+          "title": "What is the difference between iptables, nftables, firewalld, and ufw?",
+          "topic": "linux-administration"
         },
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 519,
+          "slug": "what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact",
+          "title": "What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?",
+          "topic": "docker"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 238,
+          "slug": "how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers",
+          "title": "How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -553,22 +553,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -605,22 +605,22 @@
       ],
       "related": [
         {
-          "id": 645,
-          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
-          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
-          "topic": "site-reliability-engineering"
+          "id": 178,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting",
+          "title": "What is multi-window multi-burn-rate alerting?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 96,
-          "slug": "what-is-site-reliability-engineering",
-          "title": "What is Site Reliability Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 721,
+          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
+          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 642,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue",
+          "title": "What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -654,22 +654,22 @@
       ],
       "related": [
         {
-          "id": 230,
-          "slug": "how-do-you-do-capacity-planning",
-          "title": "How do you do capacity planning?",
-          "topic": "site-reliability-engineering"
+          "id": 403,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints",
+          "title": "How do you troubleshoot a Kubernetes Service that has no endpoints?",
+          "topic": "kubernetes"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 97,
-          "slug": "what-are-service-level-objectives-slos",
-          "title": "What are Service Level Objectives (SLOs)?",
-          "topic": "site-reliability-engineering"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -707,22 +707,22 @@
       ],
       "related": [
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 22,
+          "slug": "what-is-aws-amazon-web-services",
+          "title": "What is AWS (Amazon Web Services)?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 476,
+          "slug": "how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host",
+          "title": "How do you access an instance in a private subnet without SSH keys or a bastion host?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -757,22 +757,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 495,
+          "slug": "walk-through-the-linux-boot-process",
+          "title": "Walk through the Linux boot process",
+          "topic": "linux-administration"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -807,22 +807,22 @@
       ],
       "related": [
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 263,
+          "slug": "what-is-the-difference-between-git-merge-rebase-and-cherry-pick",
+          "title": "What is the difference between git merge, rebase, and cherry-pick?",
+          "topic": "version-control"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -857,22 +857,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 496,
+          "slug": "how-do-you-manage-disks-filesystems-and-lvm-on-linux",
+          "title": "How do you manage disks, filesystems, and LVM on Linux?",
+          "topic": "linux-administration"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 430,
+          "slug": "how-do-you-patch-hundreds-of-servers-safely",
+          "title": "How do you patch hundreds of servers safely?",
+          "topic": "configuration-management"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 495,
+          "slug": "walk-through-the-linux-boot-process",
+          "title": "Walk through the Linux boot process",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -918,9 +918,9 @@
           "topic": "cicd"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
+          "id": 17,
+          "slug": "what-is-jenkins",
+          "title": "What is Jenkins?",
           "topic": "cicd"
         }
       ],
@@ -956,22 +956,22 @@
       ],
       "related": [
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 202,
+          "slug": "what-is-azure-kubernetes-service-aks",
+          "title": "What is Azure Kubernetes Service (AKS)?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -1005,16 +1005,16 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 441,
+          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
+          "title": "How do you harden a container image and a Dockerfile?",
+          "topic": "docker"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 513,
+          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
+          "title": "How does Docker multi-stage building optimize container security and image size?",
+          "topic": "docker"
         },
         {
           "id": 458,
@@ -1057,22 +1057,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 644,
+          "slug": "what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems",
+          "title": "What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -1109,22 +1109,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 257,
+          "slug": "how-does-rbac-work-in-kubernetes",
+          "title": "How does RBAC work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 462,
+          "slug": "what-do-terraform-init-plan-apply-and-refresh-actually-do",
+          "title": "What do terraform init, plan, apply, and refresh actually do?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -1161,22 +1161,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 468,
+          "slug": "how-do-you-structure-an-ansible-role-and-share-it-through-galaxy",
+          "title": "How do you structure an Ansible role and share it through Galaxy?",
+          "topic": "configuration-management"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 469,
+          "slug": "how-do-you-manage-ansible-inventories-and-variables-across-environments",
+          "title": "How do you manage Ansible inventories and variables across environments?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -1212,22 +1212,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 411,
+          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
+          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 262,
+          "slug": "how-do-you-recover-a-lost-or-corrupted-terraform-state-file",
+          "title": "How do you recover a lost or corrupted Terraform state file?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -1262,10 +1262,10 @@
       ],
       "related": [
         {
-          "id": 232,
-          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
-          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 153,
+          "slug": "what-is-observability",
+          "title": "What is Observability?",
+          "topic": "advanced-devops-cloud"
         },
         {
           "id": 641,
@@ -1274,10 +1274,10 @@
           "topic": "site-reliability-engineering"
         },
         {
-          "id": 96,
-          "slug": "what-is-site-reliability-engineering",
-          "title": "What is Site Reliability Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -1314,22 +1314,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -1366,22 +1366,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 482,
+          "slug": "how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh",
+          "title": "How do you configure Auto Scaling group policies, health checks, and instance refresh?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -1418,21 +1418,21 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 596,
+          "slug": "what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers",
+          "title": "What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
           "topic": "cicd"
         }
       ],
@@ -1469,22 +1469,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 461,
+          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
+          "title": "What do you need to know about Maven as a DevOps engineer?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 263,
+          "slug": "what-is-the-difference-between-git-merge-rebase-and-cherry-pick",
+          "title": "What is the difference between git merge, rebase, and cherry-pick?",
+          "topic": "version-control"
         }
       ],
       "quiz": null
@@ -1520,22 +1520,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 216,
+          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
+          "title": "How do you connect an on-premises network to the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 695,
+          "slug": "what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary",
+          "title": "What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": null
@@ -1572,22 +1572,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 455,
+          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
+          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
           "topic": "cicd"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
-        },
-        {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -1623,22 +1623,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -1673,22 +1673,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 270,
+          "slug": "what-happens-when-a-user-opens-your-application-in-a-browser",
+          "title": "What happens when a user opens your application in a browser?",
+          "topic": "network-security"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -1723,22 +1723,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 232,
-          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
-          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 548,
+          "slug": "how-does-terraform-state-management-work-and-how-do-you-protect-state-files-in-team-environments",
+          "title": "How does Terraform state management work and how do you protect state files in team environments?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -1774,22 +1774,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 258,
+          "slug": "how-do-you-autoscale-workloads-and-nodes-in-kubernetes",
+          "title": "How do you autoscale workloads and nodes in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 521,
+          "slug": "what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler",
+          "title": "What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?",
+          "topic": "kubernetes"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 422,
+          "slug": "how-do-you-structure-terraform-code-for-multiple-environments-and-providers",
+          "title": "How do you structure Terraform code for multiple environments and providers?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -1826,22 +1826,22 @@
       ],
       "related": [
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -1877,22 +1877,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
+        },
+        {
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
-        },
-        {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -1929,22 +1929,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -1978,22 +1978,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 247,
+          "slug": "how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa",
+          "title": "How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 477,
+          "slug": "how-do-you-authenticate-to-aws-without-long-lived-access-keys",
+          "title": "How do you authenticate to AWS without long-lived access keys?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -2026,22 +2026,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 600,
+          "slug": "how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests",
+          "title": "How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -2078,22 +2078,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 476,
+          "slug": "how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host",
+          "title": "How do you access an instance in a private subnet without SSH keys or a bastion host?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 501,
+          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
+          "title": "How do the ELK and EFK stacks fit together?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -2128,22 +2128,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 17,
+          "slug": "what-is-jenkins",
+          "title": "What is Jenkins?",
           "topic": "cicd"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 260,
+          "slug": "how-do-you-reduce-docker-image-size-and-build-time",
+          "title": "How do you reduce Docker image size and build time?",
+          "topic": "docker"
+        },
+        {
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -2180,22 +2180,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 403,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints",
+          "title": "How do you troubleshoot a Kubernetes Service that has no endpoints?",
+          "topic": "kubernetes"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -2232,22 +2232,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 483,
+          "slug": "what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config",
+          "title": "What is the difference between CloudWatch, CloudTrail, and AWS Config?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 796,
+          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
+          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 506,
+          "slug": "how-do-you-investigate-a-sudden-spike-in-your-cloud-bill",
+          "title": "How do you investigate a sudden spike in your cloud bill?",
+          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": null
@@ -2284,22 +2284,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 248,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-using-aws-codepipeline-codebuild-and-codedeploy",
+          "title": "How do you build a CI/CD pipeline using AWS CodePipeline, CodeBuild, and CodeDeploy?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -2334,22 +2334,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 469,
+          "slug": "how-do-you-manage-ansible-inventories-and-variables-across-environments",
+          "title": "How do you manage Ansible inventories and variables across environments?",
+          "topic": "configuration-management"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 470,
+          "slug": "how-do-you-handle-secrets-in-ansible-with-vault",
+          "title": "How do you handle secrets in Ansible with Vault?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -2383,21 +2383,21 @@
       ],
       "related": [
         {
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 260,
+          "slug": "how-do-you-reduce-docker-image-size-and-build-time",
+          "title": "How do you reduce Docker image size and build time?",
+          "topic": "docker"
+        },
+        {
           "id": 457,
           "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
           "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
-        },
-        {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
           "topic": "cicd"
         }
       ],
@@ -2434,22 +2434,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 243,
+          "slug": "how-do-you-design-a-production-mlops-pipeline-using-ray-or-kubeflow",
+          "title": "How do you design a production MLOps pipeline using Ray or Kubeflow?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -2483,22 +2483,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 494,
+          "slug": "what-is-the-difference-between-a-hard-link-and-a-soft-link",
+          "title": "What is the difference between a hard link and a soft link?",
+          "topic": "linux-administration"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 493,
+          "slug": "what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy",
+          "title": "What is the difference between a reverse proxy and a forward proxy?",
+          "topic": "network-security"
         },
         {
-          "id": 232,
-          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
-          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -2531,22 +2531,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 407,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
+          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "topic": "kubernetes"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -2582,22 +2582,22 @@
       ],
       "related": [
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 305,
+          "slug": "how-do-you-recover-from-a-bad-git-history-rewrite",
+          "title": "How do you recover from a bad Git history rewrite?",
+          "topic": "version-control"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -2630,21 +2630,21 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 461,
+          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
+          "title": "What do you need to know about Maven as a DevOps engineer?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
+          "id": 397,
+          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
+          "title": "Why does a build pass locally but fail in CI?",
           "topic": "cicd"
         }
       ],
@@ -2679,22 +2679,22 @@
       ],
       "related": [
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 257,
+          "slug": "how-does-rbac-work-in-kubernetes",
+          "title": "How does RBAC work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 789,
+          "slug": "what-are-namespaces-in-kubernetes-and-what-do-they-isolate",
+          "title": "What are namespaces in Kubernetes, and what do they isolate?",
+          "topic": "kubernetes"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -2731,22 +2731,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 449,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
+          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
+          "topic": "kubernetes"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 87,
+          "slug": "what-is-gitops",
+          "title": "What is GitOps?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -2782,22 +2782,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 8,
+          "slug": "what-is-dockerfile",
+          "title": "What is Dockerfile?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -2833,22 +2833,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -2884,22 +2884,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -2934,22 +2934,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -2985,22 +2985,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 433,
+          "slug": "how-do-you-add-monitoring-to-an-application-that-has-none",
+          "title": "How do you add monitoring to an application that has none?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 413,
+          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
+          "title": "How do you run and scale a stateful application on Kubernetes?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -3034,22 +3034,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 195,
+          "slug": "what-are-the-s3-storage-classes-and-when-do-you-use-each",
+          "title": "What are the S3 storage classes and when do you use each?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 478,
+          "slug": "how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket",
+          "title": "How do you secure and manage the lifecycle of an S3 bucket?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -3085,22 +3085,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 445,
+          "slug": "what-are-init-containers-and-sidecar-containers-in-kubernetes",
+          "title": "What are init containers and sidecar containers in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -3135,22 +3135,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -3186,22 +3186,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 258,
+          "slug": "how-do-you-autoscale-workloads-and-nodes-in-kubernetes",
+          "title": "How do you autoscale workloads and nodes in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 12,
+          "slug": "what-are-the-main-components-of-kubernetes-architecture",
+          "title": "What are the main components of Kubernetes architecture?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -3235,22 +3235,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 500,
+          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
+          "title": "How does Prometheus collect metrics, and what components sit around it?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 751,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
+          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -3284,22 +3284,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 398,
-          "slug": "how-do-you-deal-with-flaky-tests-in-a-ci-pipeline",
-          "title": "How do you deal with flaky tests in a CI pipeline?",
-          "topic": "cicd"
+          "id": 292,
+          "slug": "how-do-you-run-a-major-incident-as-incident-commander",
+          "title": "How do you run a major incident as incident commander?",
+          "topic": "incident-management"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 121,
+          "slug": "what-is-incident-management",
+          "title": "What is Incident Management?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -3336,22 +3336,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 796,
+          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
+          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -3388,22 +3388,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
           "topic": "cicd"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 496,
+          "slug": "how-do-you-manage-disks-filesystems-and-lvm-on-linux",
+          "title": "How do you manage disks, filesystems, and LVM on Linux?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -3438,22 +3438,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 145,
+          "slug": "what-is-blue-green-deployment",
+          "title": "What is Blue/Green Deployment?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -3490,22 +3490,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
-        },
-        {
           "id": 458,
           "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
           "title": "How do you integrate SonarQube and quality gates into a pipeline?",
           "topic": "cicd"
+        },
+        {
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -3540,22 +3540,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 478,
+          "slug": "how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket",
+          "title": "How do you secure and manage the lifecycle of an S3 bucket?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 194,
+          "slug": "how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws",
+          "title": "How do Auto Scaling groups and load balancers work together on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -3589,22 +3589,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 446,
+          "slug": "what-is-a-poddisruptionbudget-and-when-do-you-need-one",
+          "title": "What is a PodDisruptionBudget and when do you need one?",
+          "topic": "kubernetes"
         },
         {
-          "id": 762,
-          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
-          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 530,
+          "slug": "how-do-pod-disruption-budgets-pdb-protect-application-availability-during-cluster-maintenance",
+          "title": "How do Pod Disruption Budgets (PDB) protect application availability during cluster maintenance?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -3639,22 +3639,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 757,
+          "slug": "how-do-you-choose-between-google-cloud-load-balancers",
+          "title": "How do you choose between Google Cloud load balancers?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 232,
-          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
-          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
-          "topic": "site-reliability-engineering"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -3689,22 +3689,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 476,
+          "slug": "how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host",
+          "title": "How do you access an instance in a private subnet without SSH keys or a bastion host?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -3740,22 +3740,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 596,
+          "slug": "what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers",
+          "title": "What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -3792,22 +3792,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 455,
-          "slug": "how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs",
-          "title": "How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -3842,22 +3842,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
           "topic": "cicd"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 509,
+          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
+          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -3891,22 +3891,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -3944,22 +3944,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 465,
+          "slug": "how-do-you-stop-terraform-from-destroying-or-recreating-a-resource",
+          "title": "How do you stop Terraform from destroying or recreating a resource?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -3995,22 +3995,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 482,
+          "slug": "how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh",
+          "title": "How do you configure Auto Scaling group policies, health checks, and instance refresh?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -4047,22 +4047,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 414,
+          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
+          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -4099,22 +4099,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -4148,22 +4148,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 471,
+          "slug": "how-do-you-debug-and-safely-test-an-ansible-playbook",
+          "title": "How do you debug and safely test an Ansible playbook?",
+          "topic": "configuration-management"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 256,
+          "slug": "how-do-you-control-which-node-a-pod-runs-on",
+          "title": "How do you control which node a Pod runs on?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -4200,21 +4200,21 @@
       ],
       "related": [
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 499,
+          "slug": "what-is-the-difference-between-git-fetch-git-pull-and-git-clone",
+          "title": "What is the difference between git fetch, git pull, and git clone?",
+          "topic": "version-control"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         }
       ],
@@ -4252,22 +4252,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 468,
+          "slug": "how-do-you-structure-an-ansible-role-and-share-it-through-galaxy",
+          "title": "How do you structure an Ansible role and share it through Galaxy?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -4300,22 +4300,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 252,
+          "slug": "what-are-docker-network-types-bridge-host-overlay-macvlan",
+          "title": "What are Docker network types (Bridge, Host, Overlay, Macvlan)?",
+          "topic": "docker"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 517,
+          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
+          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
+          "topic": "docker"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 440,
+          "slug": "what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker",
+          "title": "What is the difference between a bind mount and a volume in Docker?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -4350,22 +4350,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 303,
+          "slug": "how-do-you-design-a-serverless-system-for-production",
+          "title": "How do you design a serverless system for production?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -4401,22 +4401,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 506,
+          "slug": "how-do-you-investigate-a-sudden-spike-in-your-cloud-bill",
+          "title": "How do you investigate a sudden spike in your cloud bill?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 235,
+          "slug": "how-do-you-import-existing-cloud-infrastructure-into-terraform",
+          "title": "How do you import existing cloud infrastructure into Terraform?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -4452,22 +4452,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 409,
+          "slug": "how-do-you-handle-node-pressure-and-pod-evictions-in-kubernetes",
+          "title": "How do you handle node pressure and Pod evictions in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -4502,22 +4502,22 @@
       ],
       "related": [
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 256,
+          "slug": "how-do-you-control-which-node-a-pod-runs-on",
+          "title": "How do you control which node a Pod runs on?",
+          "topic": "kubernetes"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -4552,22 +4552,22 @@
       ],
       "related": [
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
+          "id": 459,
+          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
+          "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -4600,22 +4600,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 56,
+          "slug": "what-is-scalability-in-devops",
+          "title": "What is Scalability in DevOps?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 263,
+          "slug": "what-is-the-difference-between-git-merge-rebase-and-cherry-pick",
+          "title": "What is the difference between git merge, rebase, and cherry-pick?",
+          "topic": "version-control"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 499,
+          "slug": "what-is-the-difference-between-git-fetch-git-pull-and-git-clone",
+          "title": "What is the difference between git fetch, git pull, and git clone?",
+          "topic": "version-control"
         }
       ],
       "quiz": null
@@ -4652,22 +4652,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -4703,22 +4703,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 247,
+          "slug": "how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa",
+          "title": "How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -4754,22 +4754,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 459,
-          "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
-          "title": "How do you scale CI/CD across many services and teams?",
-          "topic": "cicd"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -4806,22 +4806,22 @@
       ],
       "related": [
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 8,
+          "slug": "what-is-dockerfile",
+          "title": "What is Dockerfile?",
+          "topic": "docker"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 462,
+          "slug": "what-do-terraform-init-plan-apply-and-refresh-actually-do",
+          "title": "What do terraform init, plan, apply, and refresh actually do?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -4852,22 +4852,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 804,
+          "slug": "how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work",
+          "title": "How do you use AI assistants and agents safely in day-to-day DevOps work?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": {
@@ -4908,22 +4908,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 411,
+          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
+          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 47,
+          "slug": "what-is-git-branching-strategy",
+          "title": "What is Git Branching Strategy?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -4963,22 +4963,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 804,
+          "slug": "how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work",
+          "title": "How do you use AI assistants and agents safely in day-to-day DevOps work?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -5019,21 +5019,21 @@
       ],
       "related": [
         {
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
+        },
+        {
+          "id": 804,
+          "slug": "how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work",
+          "title": "How do you use AI assistants and agents safely in day-to-day DevOps work?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
           "id": 784,
           "slug": "what-is-the-difference-between-devops-and-agile",
           "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
         }
       ],
@@ -5078,22 +5078,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 277,
+          "slug": "what-are-the-core-aws-services-a-devops-engineer-uses-daily",
+          "title": "What are the core AWS services a DevOps engineer uses daily?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null

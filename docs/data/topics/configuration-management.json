@@ -33,21 +33,21 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 26,
+          "slug": "what-is-infrastructure-as-code",
+          "title": "What is Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
         }
       ],
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 27,
+          "slug": "what-is-terraform",
+          "title": "What is Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 86,
+          "slug": "what-is-infrastructure-automation",
+          "title": "What is Infrastructure Automation?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 113,
+          "slug": "what-are-database-migration-tools",
+          "title": "What are Database Migration Tools?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 106,
+          "slug": "what-is-serverless-computing",
+          "title": "What is Serverless Computing?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 402,
-          "slug": "how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue",
-          "title": "How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?",
-          "topic": "cicd"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 495,
+          "slug": "walk-through-the-linux-boot-process",
+          "title": "Walk through the Linux boot process",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -338,21 +338,21 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 463,
+          "slug": "how-do-you-write-and-structure-a-reusable-terraform-module",
+          "title": "How do you write and structure a reusable Terraform module?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
+          "id": 268,
+          "slug": "how-do-you-use-jenkins-shared-libraries",
+          "title": "How do you use Jenkins shared libraries?",
           "topic": "cicd"
         }
       ],
@@ -382,22 +382,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 463,
+          "slug": "how-do-you-write-and-structure-a-reusable-terraform-module",
+          "title": "How do you write and structure a reusable Terraform module?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -426,22 +426,22 @@
       ],
       "related": [
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 759,
+          "slug": "how-do-you-keep-secrets-out-of-terraform-state",
+          "title": "How do you keep secrets out of Terraform state?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 442,
+          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
+          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -470,22 +470,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 462,
+          "slug": "what-do-terraform-init-plan-apply-and-refresh-actually-do",
+          "title": "What do terraform init, plan, apply, and refresh actually do?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -516,22 +516,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": {
@@ -572,22 +572,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 467,
+          "slug": "what-are-terraform-provisioners-and-when-should-you-avoid-them",
+          "title": "What are Terraform provisioners and when should you avoid them?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 301,
+          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
+          "title": "When do you use Bash and when do you use Python?",
+          "topic": "scripting-and-automation"
         }
       ],
       "quiz": {
@@ -628,22 +628,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         },
         {
-          "id": 532,
-          "slug": "what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs",
-          "title": "What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?",
-          "topic": "cicd"
+          "id": 759,
+          "slug": "how-do-you-keep-secrets-out-of-terraform-state",
+          "title": "How do you keep secrets out of Terraform state?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 631,
+          "slug": "what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials",
+          "title": "What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": {
@@ -685,22 +685,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 632,
+          "slug": "what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds",
+          "title": "What is Packer and how does it automate immutable golden machine image generation across clouds?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": {
@@ -741,22 +741,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 632,
+          "slug": "what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds",
+          "title": "What is Packer and how does it automate immutable golden machine image generation across clouds?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": {
@@ -798,22 +798,22 @@
       ],
       "related": [
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 28,
+          "slug": "what-is-ansible",
+          "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 781,
+          "slug": "how-do-you-test-and-lint-shell-and-python-automation-scripts",
+          "title": "How do you test and lint shell and Python automation scripts?",
+          "topic": "scripting-and-automation"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": {

@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 563,
+          "slug": "what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam",
+          "title": "What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 282,
-          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
-          "title": "How does networking differ across AWS, Azure, and GCP?",
-          "topic": "cloud-platforms"
+          "id": 208,
+          "slug": "how-does-iam-work-in-google-cloud",
+          "title": "How does IAM work in Google Cloud?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 542,
-          "slug": "what-are-the-core-trade-offs-between-multi-cloud-hybrid-cloud-and-single-cloud-architectures",
-          "title": "What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?",
-          "topic": "cloud-platforms"
+          "id": 217,
+          "slug": "how-do-you-design-least-privilege-identity-in-the-cloud",
+          "title": "How do you design least-privilege identity in the cloud?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 284,
+          "slug": "what-is-container-orchestration-and-why-do-you-need-it",
+          "title": "What is container orchestration and why do you need it?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 210,
+          "slug": "what-is-the-difference-between-gke-standard-and-gke-autopilot",
+          "title": "What is the difference between GKE Standard and GKE Autopilot?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 419,
+          "slug": "how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly",
+          "title": "How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
+          "id": 547,
+          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
+          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 756,
+          "slug": "how-do-you-choose-azure-storage-redundancy-and-secure-a-storage-account",
+          "title": "How do you choose Azure Storage redundancy and secure a storage account?",
+          "topic": "azure-engineering"
+        },
+        {
+          "id": 596,
+          "slug": "what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers",
+          "title": "What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 596,
+          "slug": "what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers",
+          "title": "What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -291,21 +291,21 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 215,
+          "slug": "what-is-a-cloud-landing-zone",
+          "title": "What is a cloud landing zone?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 422,
+          "slug": "how-do-you-structure-terraform-code-for-multiple-environments-and-providers",
+          "title": "How do you structure Terraform code for multiple environments and providers?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
+          "id": 22,
+          "slug": "what-is-aws-amazon-web-services",
+          "title": "What is AWS (Amazon Web Services)?",
           "topic": "cloud-platforms"
         }
       ],
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 25,
-          "slug": "what-are-the-different-types-of-cloud-services",
-          "title": "What are the different types of cloud services?",
-          "topic": "cloud-platforms"
+          "id": 761,
+          "slug": "what-is-pulumi-and-how-does-it-compare-to-terraform",
+          "title": "What is Pulumi and how does it compare to Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 281,
-          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
-          "title": "How do you choose a cloud provider for a new workload?",
-          "topic": "cloud-platforms"
+          "id": 27,
+          "slug": "what-is-terraform",
+          "title": "What is Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 545,
-          "slug": "what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage",
-          "title": "What are the core differences between Cloud Object Storage, Block Storage, and File Storage?",
-          "topic": "cloud-platforms"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 135,
+          "slug": "what-is-log-management",
+          "title": "What is Log Management?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 563,
+          "slug": "what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam",
+          "title": "What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 501,
+          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
+          "title": "How do the ELK and EFK stacks fit together?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -420,22 +420,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
+          "id": 546,
+          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
+          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 746,
+          "slug": "how-do-you-configure-google-cloud-workload-identity-for-secure-gke-service-authentication",
+          "title": "How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 542,
-          "slug": "what-are-the-core-trade-offs-between-multi-cloud-hybrid-cloud-and-single-cloud-architectures",
-          "title": "What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?",
-          "topic": "cloud-platforms"
+          "id": 488,
+          "slug": "what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration",
+          "title": "What is the difference between a managed identity, a service principal, and an app registration?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -469,16 +469,16 @@
           "topic": "cloud-platforms"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 19,
+          "slug": "what-is-gitlab-ci",
+          "title": "What is GitLab CI?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -506,16 +506,16 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 251,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-gcp",
+          "title": "How do you architect an end-to-end production DevOps project on GCP?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 250,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-azure",
+          "title": "How do you architect an end-to-end production DevOps project on Azure?",
+          "topic": "azure-engineering"
         },
         {
           "id": 22,
@@ -549,22 +549,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
-        },
-        {
           "id": 22,
           "slug": "what-is-aws-amazon-web-services",
           "title": "What is AWS (Amazon Web Services)?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
+        },
+        {
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -593,22 +593,22 @@
       ],
       "related": [
         {
-          "id": 404,
-          "slug": "how-do-you-debug-dns-resolution-failures-inside-a-kubernetes-cluster",
-          "title": "How do you debug DNS resolution failures inside a Kubernetes cluster?",
-          "topic": "kubernetes"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 405,
-          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
-          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 406,
-          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
-          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
-          "topic": "kubernetes"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -637,22 +637,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 447,
-          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
-          "title": "How does Pod networking and service discovery work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 403,
-          "slug": "how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints",
-          "title": "How do you troubleshoot a Kubernetes Service that has no endpoints?",
-          "topic": "kubernetes"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -682,22 +682,22 @@
       ],
       "related": [
         {
-          "id": 404,
-          "slug": "how-do-you-debug-dns-resolution-failures-inside-a-kubernetes-cluster",
-          "title": "How do you debug DNS resolution failures inside a Kubernetes cluster?",
-          "topic": "kubernetes"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         },
         {
-          "id": 444,
-          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
-          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 447,
-          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
-          "title": "How does Pod networking and service discovery work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 547,
+          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
+          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -727,22 +727,22 @@
       ],
       "related": [
         {
-          "id": 216,
-          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
-          "title": "How do you connect an on-premises network to the cloud?",
-          "topic": "cloud-engineering"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         },
         {
-          "id": 220,
-          "slug": "how-do-you-manage-dns-and-global-traffic-routing",
-          "title": "How do you manage DNS and global traffic routing?",
-          "topic": "cloud-engineering"
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 435,
-          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
-          "title": "How do you troubleshoot a DNS problem in production?",
-          "topic": "cloud-engineering"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -772,22 +772,22 @@
       ],
       "related": [
         {
-          "id": 405,
-          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
-          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
-          "topic": "kubernetes"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 449,
-          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
-          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -817,22 +817,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 546,
+          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
+          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 405,
-          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
-          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
-          "topic": "kubernetes"
+          "id": 533,
+          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
+          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
+          "topic": "cicd"
         },
         {
-          "id": 442,
-          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
-          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 488,
+          "slug": "what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration",
+          "title": "What is the difference between a managed identity, a service principal, and an app registration?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -862,22 +862,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 597,
+          "slug": "what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection",
+          "title": "What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": null
@@ -906,22 +906,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "id": 545,
+          "slug": "what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage",
+          "title": "What are the core differences between Cloud Object Storage, Block Storage, and File Storage?",
+          "topic": "cloud-platforms"
+        },
+        {
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 496,
+          "slug": "how-do-you-manage-disks-filesystems-and-lvm-on-linux",
+          "title": "How do you manage disks, filesystems, and LVM on Linux?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -951,22 +951,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 782,
+          "slug": "how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime",
+          "title": "How do you upgrade PostgreSQL to a new major version with minimal downtime?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 446,
-          "slug": "what-is-a-poddisruptionbudget-and-when-do-you-need-one",
-          "title": "What is a PodDisruptionBudget and when do you need one?",
-          "topic": "kubernetes"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 448,
-          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
-          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
-          "topic": "kubernetes"
+          "id": 286,
+          "slug": "what-does-a-devops-engineer-need-to-know-about-databases",
+          "title": "What does a DevOps engineer need to know about databases?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -1002,16 +1002,16 @@
           "topic": "cloud-engineering"
         },
         {
-          "id": 215,
-          "slug": "what-is-a-cloud-landing-zone",
-          "title": "What is a cloud landing zone?",
-          "topic": "cloud-engineering"
-        },
-        {
           "id": 220,
           "slug": "how-do-you-manage-dns-and-global-traffic-routing",
           "title": "How do you manage DNS and global traffic routing?",
           "topic": "cloud-engineering"
+        },
+        {
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -1041,22 +1041,22 @@
       ],
       "related": [
         {
-          "id": 444,
-          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
-          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 448,
-          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
-          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
-          "topic": "kubernetes"
+          "id": 420,
+          "slug": "why-did-your-autoscaling-not-kick-in-during-a-traffic-spike",
+          "title": "Why did your autoscaling not kick in during a traffic spike?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 435,
-          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
-          "title": "How do you troubleshoot a DNS problem in production?",
-          "topic": "cloud-engineering"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -1086,22 +1086,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 434,
+          "slug": "how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr",
+          "title": "How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 404,
-          "slug": "how-do-you-debug-dns-resolution-failures-inside-a-kubernetes-cluster",
-          "title": "How do you debug DNS resolution failures inside a Kubernetes cluster?",
-          "topic": "kubernetes"
+          "id": 506,
+          "slug": "how-do-you-investigate-a-sudden-spike-in-your-cloud-bill",
+          "title": "How do you investigate a sudden spike in your cloud bill?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 408,
-          "slug": "how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes",
-          "title": "How do you troubleshoot a Kubernetes Job or CronJob that never completes?",
-          "topic": "kubernetes"
+          "id": 423,
+          "slug": "how-do-you-monitor-and-debug-a-serverless-application",
+          "title": "How do you monitor and debug a serverless application?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -1131,22 +1131,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 443,
-          "slug": "how-does-persistent-storage-work-in-kubernetes",
-          "title": "How does persistent storage work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 793,
+          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
+          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -1177,22 +1177,22 @@
       ],
       "related": [
         {
-          "id": 547,
-          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
-          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 527,
-          "slug": "how-does-coredns-resolve-services-in-kubernetes-and-how-do-you-troubleshoot-dns-latency-bottlenecks",
-          "title": "How does CoreDNS resolve services in Kubernetes and how do you troubleshoot DNS latency bottlenecks?",
-          "topic": "kubernetes"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 520,
-          "slug": "how-does-the-kubernetes-gateway-api-evolve-beyond-standard-ingress-resources",
-          "title": "How does the Kubernetes Gateway API evolve beyond standard Ingress resources?",
-          "topic": "kubernetes"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -1233,22 +1233,22 @@
       ],
       "related": [
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
+          "id": 563,
+          "slug": "what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam",
+          "title": "What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 217,
+          "slug": "how-do-you-design-least-privilege-identity-in-the-cloud",
+          "title": "How do you design least-privilege identity in the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 208,
+          "slug": "how-does-iam-work-in-google-cloud",
+          "title": "How does IAM work in Google Cloud?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": {
@@ -1289,22 +1289,22 @@
       ],
       "related": [
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 282,
-          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
-          "title": "How does networking differ across AWS, Azure, and GCP?",
-          "topic": "cloud-platforms"
+          "id": 239,
+          "slug": "how-do-you-execute-a-disaster-recovery-failover-with-minimal-rto-and-rpo",
+          "title": "How do you execute a Disaster Recovery failover with minimal RTO and RPO?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": {
@@ -1345,22 +1345,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 566,
+          "slug": "what-are-envelope-encryption-and-key-management-service-kms-best-practices",
+          "title": "What are envelope encryption and Key Management Service (KMS) best practices?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 470,
+          "slug": "how-do-you-handle-secrets-in-ansible-with-vault",
+          "title": "How do you handle secrets in Ansible with Vault?",
+          "topic": "configuration-management"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -1401,22 +1401,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 493,
+          "slug": "what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy",
+          "title": "What is the difference between a reverse proxy and a forward proxy?",
+          "topic": "network-security"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -1457,22 +1457,22 @@
       ],
       "related": [
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
+          "id": 209,
+          "slug": "what-makes-a-google-cloud-vpc-different",
+          "title": "What makes a Google Cloud VPC different?",
+          "topic": "gcp-engineering"
+        },
+        {
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -1513,22 +1513,22 @@
       ],
       "related": [
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 655,
+          "slug": "what-are-serverless-cold-starts-and-how-do-runtime-selection-provisioned-concurrency-and-architecture-mitigate-them",
+          "title": "What are Serverless Cold Starts and how do runtime selection, provisioned concurrency, and architecture mitigate them?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 107,
+          "slug": "what-is-aws-lambda",
+          "title": "What is AWS Lambda?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 303,
+          "slug": "how-do-you-design-a-serverless-system-for-production",
+          "title": "How do you design a serverless system for production?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": {
@@ -1569,22 +1569,22 @@
       ],
       "related": [
         {
-          "id": 545,
-          "slug": "what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage",
-          "title": "What are the core differences between Cloud Object Storage, Block Storage, and File Storage?",
-          "topic": "cloud-platforms"
+          "id": 597,
+          "slug": "what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection",
+          "title": "What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 61,
+          "slug": "what-is-backup-and-disaster-recovery",
+          "title": "What is Backup and Disaster Recovery?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 65,
+          "slug": "what-are-backup-best-practices",
+          "title": "What are backup best practices?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": {
@@ -1625,22 +1625,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 145,
+          "slug": "what-is-blue-green-deployment",
+          "title": "What is Blue/Green Deployment?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 282,
-          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
-          "title": "How does networking differ across AWS, Azure, and GCP?",
-          "topic": "cloud-platforms"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
-          "topic": "cloud-platforms"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -1681,22 +1681,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 555,
+          "slug": "what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production",
+          "title": "What is Cloud Drift and how do you continuously detect and reconcile it in production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 160,
+          "slug": "what-is-infrastructure-drift",
+          "title": "What is Infrastructure Drift?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": {
@@ -1736,22 +1736,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 411,
+          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
+          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 202,
+          "slug": "what-is-azure-kubernetes-service-aks",
+          "title": "What is Azure Kubernetes Service (AKS)?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 432,
+          "slug": "how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider",
+          "title": "How do you migrate a Kubernetes cluster to another cloud provider?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": {
@@ -1792,22 +1792,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
+          "id": 751,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
+          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
           "topic": "kubernetes"
         },
         {
-          "id": 444,
-          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
-          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 161,
+          "slug": "what-does-a-devsecops-pipeline-look-like-end-to-end",
+          "title": "What does a DevSecOps pipeline look like end to end?",
+          "topic": "devsecops"
         },
         {
-          "id": 281,
-          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
-          "title": "How do you choose a cloud provider for a new workload?",
-          "topic": "cloud-platforms"
+          "id": 799,
+          "slug": "how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed",
+          "title": "How do you version releases with Git tags, and how do you fix a tag that is already pushed?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -1848,22 +1848,22 @@
       ],
       "related": [
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
-          "topic": "cloud-platforms"
+          "id": 217,
+          "slug": "how-do-you-design-least-privilege-identity-in-the-cloud",
+          "title": "How do you design least-privilege identity in the cloud?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 790,
-          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
-          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
-          "topic": "kubernetes"
+          "id": 37,
+          "slug": "what-is-infrastructure-security",
+          "title": "What is Infrastructure Security?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": {
@@ -1903,22 +1903,22 @@
       ],
       "related": [
         {
-          "id": 542,
-          "slug": "what-are-the-core-trade-offs-between-multi-cloud-hybrid-cloud-and-single-cloud-architectures",
-          "title": "What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?",
-          "topic": "cloud-platforms"
+          "id": 506,
+          "slug": "how-do-you-investigate-a-sudden-spike-in-your-cloud-bill",
+          "title": "How do you investigate a sudden spike in your cloud bill?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 544,
-          "slug": "what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence",
-          "title": "What are Cloud Availability Zones and how are they engineered for fault independence?",
-          "topic": "cloud-platforms"
+          "id": 91,
+          "slug": "what-is-cloud-cost-optimization",
+          "title": "What is Cloud Cost Optimization?",
+          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": {
@@ -1959,22 +1959,22 @@
       ],
       "related": [
         {
-          "id": 407,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
-          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
-          "topic": "kubernetes"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 25,
-          "slug": "what-are-the-different-types-of-cloud-services",
-          "title": "What are the different types of cloud services?",
-          "topic": "cloud-platforms"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {

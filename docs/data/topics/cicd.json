@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "id": 161,
+          "slug": "what-does-a-devsecops-pipeline-look-like-end-to-end",
+          "title": "What does a DevSecOps pipeline look like end to end?",
+          "topic": "devsecops"
+        },
+        {
+          "id": 127,
+          "slug": "what-are-devops-best-practices",
+          "title": "What are DevOps Best Practices?",
+          "topic": "devops-culture-and-practices"
+        },
+        {
+          "id": 4,
+          "slug": "what-is-continuous-delivery",
+          "title": "What is Continuous Delivery?",
           "topic": "core-devops-concepts"
-        },
-        {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 305,
+          "slug": "how-do-you-recover-from-a-bad-git-history-rewrite",
+          "title": "How do you recover from a bad Git history rewrite?",
+          "topic": "version-control"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 513,
+          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
+          "title": "How does Docker multi-stage building optimize container security and image size?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -211,16 +211,16 @@
           "topic": "core-devops-concepts"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 5,
+          "slug": "what-is-continuous-deployment",
+          "title": "What is Continuous Deployment?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 4,
+          "slug": "what-is-continuous-delivery",
+          "title": "What is Continuous Delivery?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
+          "id": 705,
+          "slug": "how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks",
+          "title": "How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?",
           "topic": "devsecops"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 714,
+          "slug": "how-do-you-implement-automated-credential-and-api-key-exposure-detection",
+          "title": "How Do You Implement Automated Credential and API Key Exposure Detection?",
+          "topic": "secops"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 468,
+          "slug": "how-do-you-structure-an-ansible-role-and-share-it-through-galaxy",
+          "title": "How do you structure an Ansible role and share it through Galaxy?",
+          "topic": "configuration-management"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 463,
+          "slug": "how-do-you-write-and-structure-a-reusable-terraform-module",
+          "title": "How do you write and structure a reusable Terraform module?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -337,16 +337,16 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 439,
+          "slug": "how-does-docker-layer-caching-work",
+          "title": "How does Docker layer caching work?",
+          "topic": "docker"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 260,
+          "slug": "how-do-you-reduce-docker-image-size-and-build-time",
+          "title": "How do you reduce Docker image size and build time?",
+          "topic": "docker"
         },
         {
           "id": 461,
@@ -382,22 +382,22 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "id": 793,
+          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
+          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
+          "topic": "docker"
+        },
+        {
+          "id": 461,
+          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
+          "title": "What do you need to know about Maven as a DevOps engineer?",
           "topic": "devops-tools-and-automation"
         },
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
-          "topic": "devsecops"
-        },
-        {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 441,
+          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
+          "title": "How do you harden a container image and a Dockerfile?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -427,22 +427,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 285,
+          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
+          "title": "How do you take a monthly release process to daily deployments?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -473,22 +473,22 @@
       ],
       "related": [
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
-          "topic": "devsecops"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -519,22 +519,22 @@
       ],
       "related": [
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "id": 285,
+          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
+          "title": "How do you take a monthly release process to daily deployments?",
           "topic": "core-devops-concepts"
+        },
+        {
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
+        },
+        {
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -564,22 +564,22 @@
       ],
       "related": [
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
+          "id": 708,
+          "slug": "what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation",
+          "title": "What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?",
           "topic": "devsecops"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 162,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA?",
+          "topic": "devsecops"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 441,
+          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
+          "title": "How do you harden a container image and a Dockerfile?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -609,22 +609,22 @@
       ],
       "related": [
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 449,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
+          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
+          "topic": "kubernetes"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
-          "topic": "devsecops"
+          "id": 408,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes",
+          "title": "How do you troubleshoot a Kubernetes Job or CronJob that never completes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -652,22 +652,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 302,
+          "slug": "how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation",
+          "title": "How do you turn a pile of ad hoc scripts into maintainable automation?",
+          "topic": "scripting-and-automation"
         }
       ],
       "quiz": null
@@ -696,22 +696,22 @@
       ],
       "related": [
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -741,22 +741,22 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 161,
-          "slug": "what-does-a-devsecops-pipeline-look-like-end-to-end",
-          "title": "What does a DevSecOps pipeline look like end to end?",
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
           "topic": "devsecops"
+        },
+        {
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -786,22 +786,22 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
           "topic": "devsecops"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -831,22 +831,22 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
+          "id": 161,
+          "slug": "what-does-a-devsecops-pipeline-look-like-end-to-end",
+          "title": "What does a DevSecOps pipeline look like end to end?",
           "topic": "devsecops"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 461,
+          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
+          "title": "What do you need to know about Maven as a DevOps engineer?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 565,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA security testing tools?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -876,22 +876,22 @@
       ],
       "related": [
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
           "id": 460,
           "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
           "title": "How do you manage build artefacts with Nexus or Artifactory?",
           "topic": "devops-tools-and-automation"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
+        },
+        {
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -922,22 +922,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
-          "topic": "devops-tools-and-automation"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         },
         {
-          "id": 631,
-          "slug": "what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials",
-          "title": "What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?",
-          "topic": "devops-tools-and-automation"
+          "id": 254,
+          "slug": "how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation",
+          "title": "How do you use Git hooks for automated linting, testing, and commit validation?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -979,22 +979,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 546,
+          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
+          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 477,
+          "slug": "how-do-you-authenticate-to-aws-without-long-lived-access-keys",
+          "title": "How do you authenticate to AWS without long-lived access keys?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 631,
-          "slug": "what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials",
-          "title": "What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?",
-          "topic": "devops-tools-and-automation"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -1035,22 +1035,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
-        },
-        {
           "id": 460,
           "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
           "title": "How do you manage build artefacts with Nexus or Artifactory?",
           "topic": "devops-tools-and-automation"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 4,
+          "slug": "what-is-continuous-delivery",
+          "title": "What is Continuous Delivery?",
+          "topic": "core-devops-concepts"
+        },
+        {
+          "id": 260,
+          "slug": "how-do-you-reduce-docker-image-size-and-build-time",
+          "title": "How do you reduce Docker image size and build time?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -1091,22 +1091,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 227,
+          "slug": "how-do-you-provide-self-service-environments-to-developers",
+          "title": "How do you provide self-service environments to developers?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 630,
-          "slug": "what-is-kustomize-and-how-does-it-achieve-overlay-configuration-without-templating",
-          "title": "What is Kustomize and how does it achieve overlay configuration without templating?",
-          "topic": "devops-tools-and-automation"
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 633,
-          "slug": "what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane",
-          "title": "What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?",
-          "topic": "devops-tools-and-automation"
+          "id": 795,
+          "slug": "how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr",
+          "title": "How do you control image sprawl and storage cost in Amazon ECR?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -1147,22 +1147,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 285,
+          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
+          "title": "How do you take a monthly release process to daily deployments?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 709,
-          "slug": "what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines",
-          "title": "What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?",
-          "topic": "devsecops"
+          "id": 580,
+          "slug": "how-does-git-bisect-automate-root-cause-debugging-across-hundreds-of-commits",
+          "title": "How does Git Bisect automate root-cause debugging across hundreds of commits?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -1203,22 +1203,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "id": 49,
+          "slug": "what-is-trunk-based-development",
+          "title": "What is Trunk Based Development?",
+          "topic": "version-control"
+        },
+        {
+          "id": 47,
+          "slug": "what-is-git-branching-strategy",
+          "title": "What is Git Branching Strategy?",
+          "topic": "version-control"
+        },
+        {
+          "id": 3,
+          "slug": "what-is-continuous-integration",
+          "title": "What is Continuous Integration?",
           "topic": "core-devops-concepts"
-        },
-        {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
-          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -1259,22 +1259,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         },
         {
-          "id": 631,
-          "slug": "what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials",
-          "title": "What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?",
-          "topic": "devops-tools-and-automation"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -1316,22 +1316,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 164,
+          "slug": "what-is-slsa-and-how-do-you-secure-the-software-supply-chain",
+          "title": "What is SLSA and how do you secure the software supply chain?",
+          "topic": "devsecops"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 165,
+          "slug": "how-do-you-sign-and-verify-container-images",
+          "title": "How do you sign and verify container images?",
+          "topic": "devsecops"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 760,
+          "slug": "how-do-you-sign-git-commits-and-enforce-signed-commits",
+          "title": "How do you sign Git commits and enforce signed commits?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -1372,22 +1372,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 799,
+          "slug": "how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed",
+          "title": "How do you version releases with Git tags, and how do you fix a tag that is already pushed?",
+          "topic": "version-control"
         },
         {
-          "id": 461,
-          "slug": "what-do-you-need-to-know-about-maven-as-a-devops-engineer",
-          "title": "What do you need to know about Maven as a DevOps engineer?",
-          "topic": "devops-tools-and-automation"
+          "id": 254,
+          "slug": "how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation",
+          "title": "How do you use Git hooks for automated linting, testing, and commit validation?",
+          "topic": "version-control"
         },
         {
-          "id": 632,
-          "slug": "what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds",
-          "title": "What is Packer and how does it automate immutable golden machine image generation across clouds?",
-          "topic": "devops-tools-and-automation"
+          "id": 708,
+          "slug": "what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation",
+          "title": "What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -1428,22 +1428,22 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 439,
+          "slug": "how-does-docker-layer-caching-work",
+          "title": "How does Docker layer caching work?",
+          "topic": "docker"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 157,
+          "slug": "what-is-github-actions",
+          "title": "What is GitHub Actions?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
+          "id": 260,
+          "slug": "how-do-you-reduce-docker-image-size-and-build-time",
+          "title": "How do you reduce Docker image size and build time?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -1483,22 +1483,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 428,
-          "slug": "how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync",
-          "title": "How do you troubleshoot a GitOps pipeline that will not sync?",
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
           "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {

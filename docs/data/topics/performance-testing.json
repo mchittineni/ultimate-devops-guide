@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 179,
+          "slug": "how-do-you-measure-a-latency-sli-correctly",
+          "title": "How do you measure a latency SLI correctly?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 783,
-          "slug": "what-are-the-three-ways-of-devops",
-          "title": "What are the Three Ways of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 237,
-          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
-          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 268,
-          "slug": "how-do-you-use-jenkins-shared-libraries",
-          "title": "How do you use Jenkins shared libraries?",
-          "topic": "cicd"
+          "id": 230,
+          "slug": "how-do-you-do-capacity-planning",
+          "title": "How do you do capacity planning?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 144,
+          "slug": "what-is-chaos-engineering",
+          "title": "What is Chaos Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 132,
+          "slug": "what-are-monitoring-tools",
+          "title": "What are Monitoring Tools?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 556,
+          "slug": "what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur",
+          "title": "What are the Three Pillars of Observability and where do their operational boundaries blur?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 644,
+          "slug": "what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems",
+          "title": "What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 686,
+          "slug": "what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis",
+          "title": "What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 774,
+          "slug": "what-is-cell-based-architecture-and-how-does-it-limit-blast-radius",
+          "title": "What is cell-based architecture and how does it limit blast radius?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 619,
+          "slug": "what-is-traffic-shadowing-mirroring-and-how-is-it-used-for-zero-risk-production-testing",
+          "title": "What is Traffic Shadowing (Mirroring) and how is it used for zero-risk production testing?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -295,22 +295,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 230,
+          "slug": "how-do-you-do-capacity-planning",
+          "title": "How do you do capacity planning?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 595,
+          "slug": "what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ",
+          "title": "What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -352,22 +352,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 179,
+          "slug": "how-do-you-measure-a-latency-sli-correctly",
+          "title": "How do you measure a latency SLI correctly?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 515,
-          "slug": "how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock",
-          "title": "How does Docker BuildKit work and what caching and build features does it unlock?",
-          "topic": "docker"
+          "id": 560,
+          "slug": "what-is-the-difference-between-prometheus-counters-gauges-histograms-and-summaries",
+          "title": "What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": {
@@ -409,22 +409,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 595,
+          "slug": "what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ",
+          "title": "What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 621,
+          "slug": "what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh",
+          "title": "What is Fault Injection testing and how is it executed via a Service Mesh?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": {
@@ -467,22 +467,22 @@
       ],
       "related": [
         {
-          "id": 514,
-          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
-          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
-          "topic": "docker"
+          "id": 576,
+          "slug": "what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump",
+          "title": "What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?",
+          "topic": "linux-administration"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 295,
+          "slug": "how-do-you-debug-a-linux-performance-problem-from-first-principles",
+          "title": "How do you debug a Linux performance problem from first principles?",
+          "topic": "linux-administration"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 489,
+          "slug": "what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp",
+          "title": "What is the OSI model, and what is the difference between TCP and UDP?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -525,22 +525,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 657,
+          "slug": "how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion",
+          "title": "How do you manage relational database connections in serverless functions without port exhaustion?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 115,
+          "slug": "what-is-database-performance-tuning",
+          "title": "What is Database Performance Tuning?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -583,22 +583,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 556,
+          "slug": "what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur",
+          "title": "What are the Three Pillars of Observability and where do their operational boundaries blur?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 515,
-          "slug": "how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock",
-          "title": "How does Docker BuildKit work and what caching and build features does it unlock?",
-          "topic": "docker"
+          "id": 134,
+          "slug": "what-is-application-performance-monitoring",
+          "title": "What is Application Performance Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 689,
+          "slug": "what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability",
+          "title": "What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": {
@@ -638,22 +638,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 230,
+          "slug": "how-do-you-do-capacity-planning",
+          "title": "How do you do capacity planning?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 686,
+          "slug": "what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis",
+          "title": "What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {

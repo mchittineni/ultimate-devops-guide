@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 9,
-          "slug": "what-is-docker-compose",
-          "title": "What is Docker Compose?",
-          "topic": "docker"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 122,
+          "slug": "what-is-an-incident-response-plan",
+          "title": "What is an Incident Response Plan?",
+          "topic": "incident-management"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -342,22 +342,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 218,
+          "slug": "how-do-you-design-for-multi-region-resilience",
+          "title": "How do you design for multi-region resilience?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -399,22 +399,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 736,
+          "slug": "how-do-you-protect-s3-buckets-from-accidental-deletion-and-ransomware-attacks",
+          "title": "How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -457,22 +457,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -514,22 +514,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 114,
+          "slug": "what-is-database-backup-strategy",
+          "title": "What is Database Backup Strategy?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 60,
+          "slug": "what-is-disaster-recovery",
+          "title": "What is Disaster Recovery?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
-          "topic": "cicd"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -572,22 +572,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 451,
+          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
+          "title": "How do you back up and restore a Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 432,
+          "slug": "how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider",
+          "title": "How do you migrate a Kubernetes cluster to another cloud provider?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -630,22 +630,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 589,
+          "slug": "what-is-the-cap-theorem-and-how-do-distributed-databases-navigate-the-trade-offs-in-practice",
+          "title": "What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 448,
+          "slug": "what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails",
+          "title": "What happens when a Kubernetes control-plane node or etcd fails?",
+          "topic": "kubernetes"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 413,
+          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
+          "title": "How do you run and scale a stateful application on Kubernetes?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
