@@ -74,9 +74,9 @@ dmesg -T | grep -iE 'error|fail|oom' | tail   # errors
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?]] (`#541`): [How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?](../cicd/how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning.md)
-- [[How does Docker BuildKit work and what caching and build features does it unlock?]] (`#515`): [How does Docker BuildKit work and what caching and build features does it unlock?](../docker/how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock.md)
+- [[How do you debug a Linux performance problem from first principles?]] (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
+- [[What is monitoring in DevOps?]] (`#31`): [What is monitoring in DevOps?](../monitoring-and-logging/what-is-monitoring-in-devops.md)
+- [[What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?]] (`#644`): [What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

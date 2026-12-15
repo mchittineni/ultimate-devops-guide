@@ -60,9 +60,9 @@ opentelemetry-instrument python app.py
 
 ## Related Concepts
 
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- [[What is Grafana?]] (`#34`): [What is Grafana?](../monitoring-and-logging/what-is-grafana.md)
+- [[What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?]] (`#558`): [What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?](../monitoring-and-logging/what-is-opentelemetry-otel-and-how-does-the-opentelemetry-collector-architecture-work.md)
+- [[How does Grafana Loki store logs, and how do you query them with LogQL?]] (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
