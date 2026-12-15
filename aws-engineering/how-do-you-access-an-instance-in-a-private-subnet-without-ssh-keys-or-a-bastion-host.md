@@ -192,9 +192,9 @@ nslookup ssmmessages.eu-west-1.amazonaws.com    # 3. private IP => endpoint reac
 
 ## Related Concepts
 
-- [[How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?]] (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[How do you troubleshoot a Kubernetes node that is NotReady?]] (`#449`): [How do you troubleshoot a Kubernetes node that is NotReady?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)
+- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- [[How do you design defence in depth for a cloud network?]] (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
+- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

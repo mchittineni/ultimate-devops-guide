@@ -77,9 +77,9 @@ tags:
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- [[What is the difference between GKE Standard and GKE Autopilot?]] (`#210`): [What is the difference between GKE Standard and GKE Autopilot?](../gcp-engineering/what-is-the-difference-between-gke-standard-and-gke-autopilot.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
