@@ -43,6 +43,9 @@ jobs:
       - name: Fail if indexes are stale
         run: python3 scripts/generate_indexes.py --check
 
+      - name: Fail if Related Concepts blocks are stale
+        run: python3 scripts/inject_wikilinks.py --check
+
       - name: Fail if the knowledge graph is stale
         run: python3 scripts/build_knowledge_graph.py --check
 
