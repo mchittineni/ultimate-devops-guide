@@ -80,9 +80,9 @@ module "app_gcp" {
 
 ## Related Concepts
 
-- [[What are the pillars of the AWS Well-Architected Framework?]] (`#797`): [What are the pillars of the AWS Well-Architected Framework?](../aws-engineering/what-are-the-pillars-of-the-aws-well-architected-framework.md)
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[How does AWS IAM evaluate a request?]] (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
+- [[What are the real trade-offs of multi-cloud?]] (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
+- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- [[What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?]] (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

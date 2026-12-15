@@ -96,9 +96,9 @@ steps:
 
 ## Related Concepts
 
-- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
-- [[How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?]] (`#746`): [How Do You Configure Google Cloud Workload Identity for Secure GKE Service Authentication?](../gcp-engineering/how-do-you-configure-google-cloud-workload-identity-for-secure-gke-service-authentication.md)
-- [[How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?]] (`#747`): [How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?](../gcp-engineering/how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities.md)
+- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
+- [[How do you authenticate to AWS without long-lived access keys?]] (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
+- [[What is the difference between a managed identity, a service principal, and an app registration?]] (`#488`): [What is the difference between a managed identity, a service principal, and an app registration?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

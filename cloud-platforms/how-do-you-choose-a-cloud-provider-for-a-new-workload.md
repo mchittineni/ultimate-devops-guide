@@ -75,9 +75,9 @@ module "cloud_glue" {
 
 ## Related Concepts
 
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
-- [[How do Auto Scaling groups and load balancers work together on AWS?]] (`#194`): [How do Auto Scaling groups and load balancers work together on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)
+- [[What are the real trade-offs of multi-cloud?]] (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
+- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
+- [[When do you use BigQuery, Cloud SQL, or Spanner?]] (`#214`): [When do you use BigQuery, Cloud SQL, or Spanner?](../gcp-engineering/when-do-you-use-bigquery-cloud-sql-or-spanner.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

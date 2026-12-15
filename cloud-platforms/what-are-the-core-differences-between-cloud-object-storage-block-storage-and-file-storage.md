@@ -71,9 +71,9 @@ aws s3 cp backup.tar.zst s3://acme-backups/2026/09/backup.tar.zst --storage-clas
 
 ## Related Concepts
 
-- [[How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?]] (`#736`): [How Do You Protect S3 Buckets from Accidental Deletion and Ransomware Attacks?](../aws-engineering/how-do-you-protect-s3-buckets-from-accidental-deletion-and-ransomware-attacks.md)
-- [[How do you choose Azure Storage redundancy and secure a storage account?]] (`#756`): [How do you choose Azure Storage redundancy and secure a storage account?](../azure-engineering/how-do-you-choose-azure-storage-redundancy-and-secure-a-storage-account.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

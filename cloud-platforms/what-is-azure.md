@@ -58,9 +58,9 @@ az group delete --name rg-demo-weu --yes --no-wait   # removes everything inside
 
 ## Related Concepts
 
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
-- [[What are the S3 storage classes and when do you use each?]] (`#195`): [What are the S3 storage classes and when do you use each?](../aws-engineering/what-are-the-s3-storage-classes-and-when-do-you-use-each.md)
+- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
+- [[What is Microsoft Entra ID and how does Azure RBAC work?]] (`#200`): [What is Microsoft Entra ID and how does Azure RBAC work?](../azure-engineering/what-is-microsoft-entra-id-and-how-does-azure-rbac-work.md)
+- [[How do you architect an end-to-end production DevOps project on Azure?]] (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
