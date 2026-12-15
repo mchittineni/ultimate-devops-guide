@@ -97,9 +97,9 @@ git reflog | grep 'checkout: moving from feature/payments'
 
 ## Related Concepts
 
-- [[What is the difference between trunk-based development and GitFlow in modern continuous delivery?]] (`#537`): [What is the difference between trunk-based development and GitFlow in modern continuous delivery?](../cicd/what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
+- [[How do you recover a lost or corrupted Terraform state file?]] (`#262`): [How do you recover a lost or corrupted Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)
+- [[How Do You Implement Automated Credential and API Key Exposure Detection?]] (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
+- [[How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?]] (`#541`): [How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?](../cicd/how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
