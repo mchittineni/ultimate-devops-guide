@@ -71,9 +71,9 @@ changes we are making within 5 business days.
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?]] (`#728`): [How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?](../sla-management/how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency.md)
+- [[How do you report SLA compliance to customers?]] (`#189`): [How do you report SLA compliance to customers?](../sla-management/how-do-you-report-sla-compliance-to-customers.md)
+- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -68,9 +68,9 @@ IC opening script (first 5 minutes of a SEV-1)
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[What are the Three Ways of DevOps?]] (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
+- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- [[How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?]] (`#728`): [How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?](../sla-management/how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
