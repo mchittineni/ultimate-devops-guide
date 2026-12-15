@@ -68,9 +68,9 @@ lsof +L1
 
 ## Related Concepts
 
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
-- [[What do you use Python for as a DevOps engineer?]] (`#267`): [What do you use Python for as a DevOps engineer?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)
-- [[When do you use Bash and when do you use Python?]] (`#301`): [When do you use Bash and when do you use Python?](../scripting-and-automation/when-do-you-use-bash-and-when-do-you-use-python.md)
+- [[What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?]] (`#697`): [What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?](../cloud-migration/what-are-application-dependency-mapping-tools-and-how-do-they-prevent-broken-cross-service-links-during-migration.md)
+- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- [[How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?]] (`#578`): [How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

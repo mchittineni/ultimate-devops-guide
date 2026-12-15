@@ -139,9 +139,9 @@ iptables-translate -A INPUT -p tcp --dport 443 -j ACCEPT
 
 ## Related Concepts
 
-- [[What Bash scripting exercises come up in DevOps interviews?]] (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
-- [[How do you patch hundreds of servers safely?]] (`#430`): [How do you patch hundreds of servers safely?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)
-- [[When do you use Bash and when do you use Python?]] (`#301`): [When do you use Bash and when do you use Python?](../scripting-and-automation/when-do-you-use-bash-and-when-do-you-use-python.md)
+- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
+- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
+- [[What are Docker network types (Bridge, Host, Overlay, Macvlan)?]] (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

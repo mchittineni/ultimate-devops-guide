@@ -122,9 +122,9 @@ getcap /usr/local/bin/server
 
 ## Related Concepts
 
-- [[How do you patch hundreds of servers safely?]] (`#430`): [How do you patch hundreds of servers safely?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)
-- [[What Bash scripting exercises come up in DevOps interviews?]] (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
+- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
+- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- [[What is the difference between a bind mount and a volume in Docker?]] (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
