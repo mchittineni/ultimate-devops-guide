@@ -84,9 +84,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
+- [[How do you configure Auto Scaling group policies, health checks, and instance refresh?]] (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
+- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

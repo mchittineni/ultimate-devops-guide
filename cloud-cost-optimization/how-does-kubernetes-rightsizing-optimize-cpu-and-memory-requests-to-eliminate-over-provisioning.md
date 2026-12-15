@@ -88,9 +88,9 @@ kubectl -n shop get vpa checkout -o jsonpath='{.status.recommendation.containerR
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- [[What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?]] (`#521`): [What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?](../kubernetes/what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler.md)
+- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

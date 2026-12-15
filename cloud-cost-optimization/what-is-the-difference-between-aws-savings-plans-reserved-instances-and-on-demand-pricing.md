@@ -85,9 +85,9 @@ aws ce get-savings-plans-coverage --time-period Start=2026-08-01,End=2026-09-01 
 
 ## Related Concepts
 
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- [[How do you manage cloud service quotas and capacity limits?]] (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
+- [[What is the difference between Lift-and-Shift and Cloud-Native Refactoring and what is the technical debt risk?]] (`#693`): [What is the difference between Lift-and-Shift and Cloud-Native Refactoring and what is the technical debt risk?](../cloud-migration/what-is-the-difference-between-lift-and-shift-and-cloud-native-refactoring-and-what-is-the-technical-debt-risk.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
