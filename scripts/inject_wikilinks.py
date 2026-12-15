@@ -1,248 +1,171 @@
 #!/usr/bin/env python3
-"""Inject cross-topic [[wikilinks]] between related question files.
+"""Write the generated ``## Related Concepts`` block into every question file.
 
-Scans all question files in the vault, identifies semantically related questions across
-different topics based on shared concepts, tags, and key terms, and appends a structured
-## Related Questions section with [[wikilinks]] (and relative markdown links for standard rendering).
+Each question links to the closest questions in *other* topics, ranked by TF-IDF
+similarity of their titles and bodies. There is no topic map to maintain, so a new
+topic or question gets relevant links without further setup.
+
+The block sits between BEGIN/END GENERATED RELATED TOPICS markers and is rebuilt on
+each run, so renamed questions never leave stale links behind.
+
+Usage:
+    python3 scripts/inject_wikilinks.py            # write the blocks
+    python3 scripts/inject_wikilinks.py --check    # exit 1 if any block is stale
 """
 
 from __future__ import annotations
 
+import argparse
+import math
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
-from lib_content import REPO_ROOT, all_questions, load_topics
+from lib_content import REPO_ROOT, Question, all_questions, load_topics
 
-# Map of related topic categories to query for cross-links
-RELATED_TOPICS_MAP: dict[str, list[str]] = {
-    "core-devops-concepts": ["cicd", "infrastructure-as-code", "devops-culture-and-practices"],
-    "docker": ["kubernetes", "container-orchestration-advanced", "devsecops"],
-    "kubernetes": ["docker", "container-orchestration-advanced", "monitoring-and-logging"],
-    "cicd": ["core-devops-concepts", "devops-tools-and-automation", "devsecops"],
-    "cloud-platforms": ["aws-engineering", "azure-engineering", "gcp-engineering"],
-    "infrastructure-as-code": ["configuration-management", "cloud-engineering", "cicd"],
-    "monitoring-and-logging": ["infrastructure-monitoring", "site-reliability-engineering", "slo-engineering"],
-    "security-and-compliance": ["devsecops", "secops", "network-security"],
-    "linux-administration": ["scripting-and-automation", "version-control", "configuration-management"],
-    "version-control": ["cicd", "devops-tools-and-automation", "linux-administration"],
-    "aws-engineering": ["cloud-platforms", "cloud-engineering", "kubernetes"],
-    "azure-engineering": ["cloud-platforms", "cloud-engineering", "kubernetes"],
-    "gcp-engineering": ["cloud-platforms", "cloud-engineering", "kubernetes"],
-    "site-reliability-engineering": ["slo-engineering", "sla-management", "incident-management"],
-    "platform-engineering": ["infrastructure-as-code", "cloud-native-architecture", "devops-tools-and-automation"],
-    "scripting-and-automation": ["linux-administration", "infrastructure-as-code", "cicd"],
-    "interview-experience": ["core-devops-concepts", "cicd", "site-reliability-engineering"],
-}
+BEGIN = "<!-- BEGIN GENERATED RELATED TOPICS -->"
+END = "<!-- END GENERATED RELATED TOPICS -->"
+LINKS_PER_QUESTION = 3
+TITLE_WEIGHT = 5
+# Interview reports mention every subject, so they would match everything. They get
+# links of their own but are never offered as a related concept.
+NEVER_A_TARGET = frozenset({"interview-experience"})
+
+BLOCK_RE = re.compile(re.escape(BEGIN) + r".*?" + re.escape(END), re.DOTALL)
+UNMARKED_RE = re.compile(r"^## Related (?:Concepts|Questions)$", re.M)
+CODE_RE = re.compile(r"```.*?```", re.DOTALL)
+LINK_TARGET_RE = re.compile(r"\]\([^)]*\)")
+FENCE_RE = re.compile(r"^\s*(`{3,}|~{3,})")
+WORD_RE = re.compile(r"[a-z][a-z0-9]+")
+
+_STOPWORD_TEXT = (
+    "the and for with that this from are was were has have had not but you your its it's into than then "
+    "what how why when where which who does did can could should would will may might must one two more "
+    "most less such each every also only use used uses using between across over under per via they them "
+    "their there these those being been because while about after before both any all some other same "
+    "short answer detail example interview tips devops"
+)
+STOPWORDS = frozenset(_STOPWORD_TEXT.split())
 
 
-def build_cross_link_map(topics, questions) -> dict[int, list[int]]:
-    """Build cross-links based on semantic metadata: tags, category, and shared terms.
+def terms(question: Question) -> Counter[str]:
+    """Weighted word counts for one question, ignoring code, URLs, and generated links."""
+    body = LINK_TARGET_RE.sub(" ", CODE_RE.sub(" ", BLOCK_RE.sub(" ", question.body)))
+    text = f"{question.title} " * TITLE_WEIGHT + body
+    return Counter(w for w in WORD_RE.findall(text.lower()) if len(w) > 2 and w not in STOPWORDS)
 
-    Validates complete coverage and fails loudly on unmapped topics or missing targets.
-    """
-    # Build topic -> questions lookup
-    topic_to_questions = {t.directory: t.questions for t in topics}
 
-    # Validate all RELATED_TOPICS_MAP source topics exist
-    unmapped_sources = set()
-    for source_topic in RELATED_TOPICS_MAP:
-        if source_topic not in topic_to_questions or not topic_to_questions[source_topic]:
-            unmapped_sources.add(source_topic)
+def tfidf_vectors(questions: list[Question]) -> dict[int, dict[str, float]]:
+    """Unit-length TF-IDF vector per question ID."""
+    counts = {q.id: terms(q) for q in questions}
+    doc_freq = Counter(word for count in counts.values() for word in count)
+    vectors = {}
+    for qid, count in counts.items():
+        vector = {w: (1 + math.log(n)) * math.log(len(counts) / doc_freq[w]) for w, n in count.items()}
+        norm = math.sqrt(sum(v * v for v in vector.values())) or 1.0
+        vectors[qid] = {w: v / norm for w, v in vector.items()}
+    return vectors
 
-    # Validate all target topics in RELATED_TOPICS_MAP exist
-    unmapped_targets = set()
-    for target_list in RELATED_TOPICS_MAP.values():
-        for target_topic in target_list:
-            if target_topic not in topic_to_questions or not topic_to_questions[target_topic]:
-                unmapped_targets.add(target_topic)
 
-    # Fail loudly if unmapped topics are found
-    if unmapped_sources or unmapped_targets:
-        error_msg = "Cross-link mapping validation failed:\n"
-        if unmapped_sources:
-            error_msg += f"  Unmapped source topics: {sorted(unmapped_sources)}\n"
-        if unmapped_targets:
-            error_msg += f"  Unmapped target topics: {sorted(unmapped_targets)}\n"
-        raise SystemExit(error_msg)
-
-    cross_map: dict[int, list[int]] = {}
-
+def build_cross_link_map(questions: list[Question]) -> dict[int, list[int]]:
+    """IDs of the most similar questions in other topics, best first, for every question."""
+    vectors = tfidf_vectors(questions)
+    targets = [q for q in questions if q.topic_dir not in NEVER_A_TARGET]
+    cross_map = {}
     for q in questions:
-        t_slug = q.topic_dir
-
-        # Get related topic slugs from map, or default to common foundation topics
-        rel_slugs = RELATED_TOPICS_MAP.get(t_slug, ["core-devops-concepts", "cicd", "docker"])
-
-        # Find semantically related questions from target topics
-        candidates = []
-        for target_slug in rel_slugs:
-            if target_slug not in topic_to_questions:
-                continue
-
-            target_questions = topic_to_questions[target_slug]
-
-            # Score each target question by semantic similarity
-            for tq in target_questions:
-                if tq.id == q.id:
-                    continue
-
-                score = 0
-
-                # Shared tags (highest weight)
-                q_tags_set = set(tag.lower() for tag in q.tags)
-                tq_tags_set = set(tag.lower() for tag in tq.tags)
-                shared_tags = q_tags_set & tq_tags_set
-                score += len(shared_tags) * 3
-
-                # Same category
-                if q.category.lower() == tq.category.lower():
-                    score += 2
-
-                # Shared terms in title/body (basic keyword matching)
-                q_terms = set(q.title.lower().split()) | set(q.body.lower().split()[:100])
-                tq_terms = set(tq.title.lower().split()) | set(tq.body.lower().split()[:100])
-                # Filter out common stopwords
-                stopwords = {
-                    "the",
-                    "a",
-                    "an",
-                    "in",
-                    "on",
-                    "at",
-                    "to",
-                    "for",
-                    "of",
-                    "and",
-                    "or",
-                    "is",
-                    "are",
-                    "was",
-                    "were",
-                    "what",
-                    "how",
-                    "when",
-                    "where",
-                    "why",
-                    "which",
-                    "do",
-                    "does",
-                }
-                q_terms = {t for t in q_terms if len(t) > 3 and t not in stopwords}
-                tq_terms = {t for t in tq_terms if len(t) > 3 and t not in stopwords}
-                shared_terms = q_terms & tq_terms
-                score += min(len(shared_terms), 5)  # Cap term bonus
-
-                if score > 0:
-                    candidates.append((score, tq.id))
-
-        # Sort by score (descending) and pick top 3
-        candidates.sort(key=lambda x: x[0], reverse=True)
-        cross_map[q.id] = [cand_id for score, cand_id in candidates[:3]]
-
+        mine = vectors[q.id]
+        scored = []
+        for other in targets:
+            if other.topic_dir == q.topic_dir:
+                continue  # the topic index already links questions within a topic
+            theirs = vectors[other.id]
+            score = sum(weight * theirs.get(word, 0.0) for word, weight in mine.items())
+            # Rounding and the ID tie-break keep the order identical on every platform.
+            scored.append((-round(score, 9), other.id))
+        cross_map[q.id] = [qid for _, qid in sorted(scored)[:LINKS_PER_QUESTION]]
     return cross_map
 
 
-def main():
-    topics = load_topics(REPO_ROOT)
-    questions = all_questions(topics)
+def validate_ids(questions: list[Question]) -> None:
+    """Exit with a message if any question ID is missing or used twice."""
+    invalid = [str(q.path) for q in questions if q.id < 0]
+    duplicates = sorted(qid for qid, n in Counter(q.id for q in questions).items() if n > 1 and qid >= 0)
+    if invalid or duplicates:
+        raise SystemExit(f"Question ID validation failed. Missing ID: {invalid}. Duplicate IDs: {duplicates}")
 
-    # Validate question IDs before building any maps
-    invalid_ids = []
-    duplicate_ids = {}
-    seen_ids = set()
 
-    for q in questions:
-        # Check for missing, non-numeric, or sentinel -1 IDs
-        if q.id is None or q.id == -1:
-            invalid_ids.append(f"{q.path}: ID is {q.id} (missing or sentinel)")
-        elif not isinstance(q.id, int):
-            invalid_ids.append(f"{q.path}: ID is non-integer: {q.id}")
+def render_block(targets: list[Question]) -> str:
+    # Blank lines around the markers keep the block Prettier-clean.
+    items = "\n".join(f"- [[{t.title}]] (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets)
+    return f"{BEGIN}\n\n## Related Concepts\n\n{items}\n\n{END}"
 
-        # Check for duplicate IDs
-        if q.id in seen_ids:
-            duplicate_ids.setdefault(q.id, []).append(q.path)
-        else:
-            seen_ids.add(q.id)
 
-    # Fail loudly if validation errors found
-    if invalid_ids or duplicate_ids:
-        error_msg = "Question ID validation failed:\n"
-        if invalid_ids:
-            error_msg += "\nInvalid IDs:\n"
-            for entry in invalid_ids:
-                error_msg += f"  - {entry}\n"
-        if duplicate_ids:
-            error_msg += "\nDuplicate IDs:\n"
-            for qid, paths in duplicate_ids.items():
-                error_msg += f"  ID {qid} appears in:\n"
-                for p in paths:
-                    error_msg += f"    - {p}\n"
-        raise SystemExit(error_msg)
+def footer_offset(text: str) -> int | None:
+    """Offset of the last ``---`` line outside code fences, or None."""
+    offset = 0
+    found = None
+    fence = None
+    for line in text.splitlines(keepends=True):
+        match = FENCE_RE.match(line)
+        if fence is None and match:
+            fence = match.group(1)
+        elif fence is not None and line.strip().startswith(fence) and not line.strip().strip(fence[0]):
+            fence = None
+        elif fence is None and line.rstrip() == "---":
+            found = offset
+        offset += len(line)
+    return found
 
-    id_to_question = {q.id: q for q in questions}
-    cross_link_map = build_cross_link_map(topics, questions)
 
-    modified_count = 0
-    for q_id, target_ids in cross_link_map.items():
-        if q_id not in id_to_question:
+def apply_block(content: str, body: str, block: str) -> str:
+    """Return ``content`` with the block replaced, or inserted above the footer of ``body``."""
+    if BLOCK_RE.search(content):
+        return BLOCK_RE.sub(lambda _: block, content, count=1)
+    if UNMARKED_RE.search(body):
+        raise ValueError(f"has a hand-written related section. Wrap it in {BEGIN} / {END} or remove it.")
+    header = content[: len(content) - len(body)]
+    cut = footer_offset(body)
+    if cut is None:
+        return content.rstrip() + f"\n\n{block}\n"
+    return header + body[:cut] + block + "\n\n" + body[cut:]
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--check", action="store_true", help="report stale blocks without writing")
+    args = parser.parse_args()
+
+    questions = all_questions(load_topics(REPO_ROOT))
+    validate_ids(questions)
+    by_id = {q.id: q for q in questions}
+
+    stale = []
+    for qid, target_ids in build_cross_link_map(questions).items():
+        question = by_id[qid]
+        content = question.path.read_text(encoding="utf-8")
+        try:
+            updated = apply_block(content, question.body, render_block([by_id[i] for i in target_ids]))
+        except ValueError as exc:
+            raise SystemExit(f"Error: {question.path} {exc}") from exc
+        if updated == content:
             continue
+        stale.append(question.path.relative_to(REPO_ROOT))
+        if not args.check:
+            question.path.write_text(updated, encoding="utf-8")
 
-        q = id_to_question[q_id]
-
-        # Build wikilink list items
-        wikilink_items = []
-        for tid in target_ids:
-            if tid in id_to_question:
-                target_q = id_to_question[tid]
-                rel_path = f"../{target_q.path.parent.name}/{target_q.filename}"
-                # Wikilink format [[Title]] + standard markdown link format
-                wikilink_items.append(f"- [[{target_q.title}]] (`#{target_q.id}`): [{target_q.title}]({rel_path})")
-
-        if not wikilink_items:
-            continue
-
-        content = q.path.read_text(encoding="utf-8")
-
-        # Markers for generated content
-        begin_marker = "<!-- BEGIN GENERATED RELATED TOPICS -->"
-        end_marker = "<!-- END GENERATED RELATED TOPICS -->"
-
-        # Build the generated section with markers
-        # Blank lines around the markers keep the block Prettier-clean.
-        generated_block = f"{begin_marker}\n\n## Related Concepts\n\n" + "\n".join(wikilink_items) + f"\n\n{end_marker}"
-
-        # Check if a marked block already exists (replace it)
-        if begin_marker in content and end_marker in content:
-            # Replace existing marked block
-            pattern = re.compile(re.escape(begin_marker) + r".*?" + re.escape(end_marker), re.DOTALL)
-            new_content = pattern.sub(generated_block, content)
-
-        # Check for unmarked Related Concepts/Questions section (fail)
-        elif "## Related Concepts" in content or "## Related Questions" in content:
-            # Unmarked manual section - fail to avoid overwriting
-            raise SystemExit(
-                f"Error: {q.path} contains an unmarked '## Related Concepts' or '## Related Questions' section.\n"
-                f"Please add markers {begin_marker} / {end_marker} or remove the section."
-            )
-
-        else:
-            # No existing section - insert before footer
-            footer_marker = "---"
-            if footer_marker in content:
-                parts = content.rsplit(footer_marker, 1)
-                new_content = parts[0] + generated_block + "\n\n" + footer_marker + parts[1]
-            else:
-                new_content = content + "\n\n" + generated_block + "\n"
-
-        q.path.write_text(new_content, encoding="utf-8")
-        modified_count += 1
-
-    print(f"Successfully processed {len(cross_link_map)} question mappings (injected into {modified_count} files).")
+    if args.check and stale:
+        for path in stale:
+            print(f"stale: {path}")
+        print(f"{len(stale)} Related Concepts blocks are stale. Run: python3 scripts/inject_wikilinks.py")
+        return 1
+    verb = "checked" if args.check else f"updated {len(stale)} of"
+    print(f"Related Concepts: {verb} {len(questions)} question files.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
