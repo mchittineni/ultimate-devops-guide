@@ -63,9 +63,9 @@ def handler(event, context):
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?]] (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
+- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- [[When do you choose App Service, Container Apps, or Azure Functions?]] (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -114,9 +114,9 @@ quiz:
 
 ## Related Concepts
 
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[How do you take a monthly release process to daily deployments?]] (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
+- [[What is the difference between Orchestration and Choreography in microservice event-driven architectures?]] (`#603`): [What is the difference between Orchestration and Choreography in microservice event-driven architectures?](../cloud-native-architecture/what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures.md)
+- [[How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?]] (`#604`): [How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?](../cloud-native-architecture/how-does-the-saga-pattern-manage-distributed-transactions-across-microservices-without-two-phase-commit-2pc.md)
+- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
