@@ -123,9 +123,9 @@ kubectl diff -k overlays/prod                            # compare with the live
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
+- [[What is Helm?]] (`#83`): [What is Helm?](../container-orchestration-advanced/what-is-helm.md)
+- [[What is inside a Helm chart, and how do you customise one?]] (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
+- [[How do you process JSON and YAML on the command line with jq and yq?]] (`#780`): [How do you process JSON and YAML on the command line with jq and yq?](../scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -105,9 +105,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
+- [[What is Backstage?]] (`#225`): [What is Backstage?](../platform-engineering/what-is-backstage.md)
+- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
+- [[What is an Internal Developer Platform (IDP)?]] (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
