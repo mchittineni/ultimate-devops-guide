@@ -160,9 +160,9 @@ pytest -q
 
 ## Related Concepts
 
-- [[How do you schedule work with cron and systemd timers?]] (`#497`): [How do you schedule work with cron and systemd timers?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)
-- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
+- [[What is LocalStack and how do you test serverless cloud services locally in development and CI?]] (`#660`): [What is LocalStack and how do you test serverless cloud services locally in development and CI?](../serverless-architecture/what-is-localstack-and-how-do-you-test-serverless-cloud-services-locally-in-development-and-ci.md)
+- [[What is Shell Scripting?]] (`#42`): [What is Shell Scripting?](../linux-administration/what-is-shell-scripting.md)
+- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
