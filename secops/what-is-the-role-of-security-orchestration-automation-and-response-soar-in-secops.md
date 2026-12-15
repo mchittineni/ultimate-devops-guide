@@ -97,9 +97,9 @@ def handler(event, context):
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?]] (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
+- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- [[What are Automated Remediation and Self-Healing systems and when should automation halt?]] (`#679`): [What are Automated Remediation and Self-Healing systems and when should automation halt?](../incident-management/what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

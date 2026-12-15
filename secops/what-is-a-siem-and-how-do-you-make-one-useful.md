@@ -69,9 +69,9 @@ tags:
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What is the difference between CloudWatch, CloudTrail, and AWS Config?]] (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
+- [[What are structured logging best practices and how do you design log retention policies for cost control?]] (`#561`): [What are structured logging best practices and how do you design log retention policies for cost control?](../monitoring-and-logging/what-are-structured-logging-best-practices-and-how-do-you-design-log-retention-policies-for-cost-control.md)
+- [[How do you design a logging pipeline that stays affordable at scale?]] (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

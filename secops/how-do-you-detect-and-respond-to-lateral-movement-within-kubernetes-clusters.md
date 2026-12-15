@@ -103,9 +103,9 @@ kubectl auth can-i --list --as=system:serviceaccount:payments:frontend
 
 ## Related Concepts
 
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[How do you take a monthly release process to daily deployments?]] (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?]] (`#668`): [What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?](../network-security/what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic.md)
+- [[How do you design defence in depth for a cloud network?]] (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
+- [[How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?]] (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
