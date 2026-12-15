@@ -58,7 +58,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata: { name: api }
 spec:
+  selector: { matchLabels: { app: api } }
   template:
+    metadata: { labels: { app: api } }
     spec:
       initContainers:
         # 1. classic init: block until the database answers, then migrate

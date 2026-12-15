@@ -85,8 +85,10 @@ apiVersion: apps/v1
 kind: Deployment
 metadata: { name: api }
 spec:
+  selector: { matchLabels: { app: api } }
   template:
     metadata:
+      labels: { app: api }
       annotations:
         checksum/config: "7f4c2b9e" # changes with the config -> triggers a rollout
     spec:

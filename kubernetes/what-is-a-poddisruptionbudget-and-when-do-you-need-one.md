@@ -89,6 +89,7 @@ kind: Deployment
 metadata: { name: api, namespace: prod }
 spec:
   replicas: 6
+  selector: { matchLabels: { app: api } }
   template:
     metadata: { labels: { app: api } }
     spec:
