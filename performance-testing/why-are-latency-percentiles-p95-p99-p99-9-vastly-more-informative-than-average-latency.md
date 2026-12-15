@@ -80,9 +80,9 @@ sum(rate(http_request_duration_seconds_sum{job="checkout"}[5m]))
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?]] (`#541`): [How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?](../cicd/how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning.md)
-- [[How does Docker BuildKit work and what caching and build features does it unlock?]] (`#515`): [How does Docker BuildKit work and what caching and build features does it unlock?](../docker/how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock.md)
+- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
+- [[What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?]] (`#560`): [What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?](../monitoring-and-logging/what-is-the-difference-between-prometheus-counters-gauges-histograms-and-summaries.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
