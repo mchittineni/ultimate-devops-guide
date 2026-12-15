@@ -92,9 +92,9 @@ gh pr list --state merged --limit 200 --json mergedAt,createdAt \
 
 ## Related Concepts
 
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
 - [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#20`): [What is the difference between Continuous Delivery and Continuous Deployment?](../cicd/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
+- [[What is Deployment Frequency?]] (`#104`): [What is Deployment Frequency?](../devops-metrics-and-kpis/what-is-deployment-frequency.md)
+- [[How is Deployment Frequency calculated and what engineering practices increase it safely?]] (`#649`): [How is Deployment Frequency calculated and what engineering practices increase it safely?](../devops-metrics-and-kpis/how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

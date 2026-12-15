@@ -72,9 +72,9 @@ Local hooks can be skipped with `--no-verify`, so the same checks must also run 
 
 ## Related Concepts
 
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[How do you test and validate Infrastructure as Code before applying changes to production?]] (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
-- [[What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?]] (`#532`): [What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?](../cicd/what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs.md)
+- [[What does shift left security mean?]] (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
+- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
+- [[What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?]] (`#582`): [What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?](../version-control/what-are-git-hooks-and-how-are-they-used-with-pre-commit-frameworks-to-enforce-quality-gates.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

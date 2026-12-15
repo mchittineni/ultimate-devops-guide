@@ -82,9 +82,9 @@ SELECT service,
 
 ## Related Concepts
 
-- [[How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?]] (`#541`): [How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?](../cicd/how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning.md)
-- [[What is the Westrum organizational culture model and how does DORA use it?]] (`#785`): [What is the Westrum organizational culture model and how does DORA use it?](../devops-culture-and-practices/what-is-the-westrum-organizational-culture-model-and-how-does-dora-use-it.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
+- [[What are DevOps Metrics?]] (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
+- [[How do you measure the impact of AI coding assistants on software delivery?]] (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
+- [[What is Deployment Frequency?]] (`#104`): [What is Deployment Frequency?](../devops-metrics-and-kpis/what-is-deployment-frequency.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
