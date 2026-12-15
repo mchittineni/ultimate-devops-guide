@@ -50,9 +50,9 @@ Learning     blameless reviews, 20% improvement capacity,       actions change s
 
 ## Related Concepts
 
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#20`): [What is the difference between Continuous Delivery and Continuous Deployment?](../cicd/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- [[What is the CALMS framework and how does it assess organizational DevOps maturity?]] (`#681`): [What is the CALMS framework and how does it assess organizational DevOps maturity?](../devops-culture-and-practices/what-is-the-calms-framework-and-how-does-it-assess-organizational-devops-maturity.md)
+- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

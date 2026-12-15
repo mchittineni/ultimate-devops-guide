@@ -53,9 +53,9 @@ Agile+DevOps: story merged behind a flag -> pipeline deploys within an hour -> c
 
 ## Related Concepts
 
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[What is GitLab CI?]] (`#19`): [What is GitLab CI?](../cicd/what-is-gitlab-ci.md)
+- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
+- [[What is Site Reliability Engineering?]] (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
+- [[What is Team Collaboration in DevOps?]] (`#130`): [What is Team Collaboration in DevOps?](../devops-culture-and-practices/what-is-team-collaboration-in-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

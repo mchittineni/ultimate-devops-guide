@@ -70,9 +70,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[What are Jenkins Pipelines?]] (`#18`): [What are Jenkins Pipelines?](../cicd/what-are-jenkins-pipelines.md)
+- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#20`): [What is the difference between Continuous Delivery and Continuous Deployment?](../cicd/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[What are DevOps Best Practices?]] (`#127`): [What are DevOps Best Practices?](../devops-culture-and-practices/what-are-devops-best-practices.md)
+- [[How is Deployment Frequency calculated and what engineering practices increase it safely?]] (`#649`): [How is Deployment Frequency calculated and what engineering practices increase it safely?](../devops-metrics-and-kpis/how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

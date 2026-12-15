@@ -52,9 +52,9 @@ Human hours per release               ~40 (war room, manual QA)   ~0 (automated)
 
 ## Related Concepts
 
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[What is GitLab CI?]] (`#19`): [What is GitLab CI?](../cicd/what-is-gitlab-ci.md)
+- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- [[What is Toil in SRE and how do engineering teams identify, measure, and cap it?]] (`#643`): [What is Toil in SRE and how do engineering teams identify, measure, and cap it?](../site-reliability-engineering/what-is-toil-in-sre-and-how-do-engineering-teams-identify-measure-and-cap-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
