@@ -67,9 +67,9 @@ steps:
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?]] (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
+- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- [[How Do You Implement Azure Monitor Alert Processing Rules and Action Groups for Incident Routing?]] (`#744`): [How Do You Implement Azure Monitor Alert Processing Rules and Action Groups for Incident Routing?](../azure-engineering/how-do-you-implement-azure-monitor-alert-processing-rules-and-action-groups-for-incident-routing.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

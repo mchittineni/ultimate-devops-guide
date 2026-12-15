@@ -52,9 +52,9 @@ T1530      Data from Cloud Storage Object     ← mass GetObject on a data bucke
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?]] (`#536`): [How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?](../cicd/how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- [[How do you secure LLM applications and AI agents against prompt injection?]] (`#763`): [How do you secure LLM applications and AI agents against prompt injection?](../devsecops/how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection.md)
+- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

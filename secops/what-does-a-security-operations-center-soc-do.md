@@ -51,9 +51,9 @@ ORDER  BY severity;
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?]] (`#568`): [What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?](../security-and-compliance/what-are-soc-2-iso-27001-and-hipaa-compliance-frameworks-and-how-is-compliance-as-code-implemented.md)
+- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

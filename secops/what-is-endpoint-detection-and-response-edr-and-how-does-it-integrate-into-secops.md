@@ -104,9 +104,9 @@ loki:
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[How do you take a monthly release process to daily deployments?]] (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
+- [[What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?]] (`#689`): [What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?](../infrastructure-monitoring/what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability.md)
+- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- [[What is Docker?]] (`#6`): [What is Docker?](../docker/what-is-docker.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
