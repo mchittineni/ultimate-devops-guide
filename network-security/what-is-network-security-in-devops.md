@@ -70,9 +70,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- [[How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?]] (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
+- [[What is the difference between a security group and a network ACL?]] (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
