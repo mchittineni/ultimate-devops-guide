@@ -75,9 +75,9 @@ Total measured toil                                    55.0 h  = 23% of capacity
 
 ## Related Concepts
 
-- [[What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?]] (`#675`): [What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?](../incident-management/what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms.md)
-- [[What are Automated Remediation and Self-Healing systems and when should automation halt?]] (`#679`): [What are Automated Remediation and Self-Healing systems and when should automation halt?](../incident-management/what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt.md)
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
+- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- [[How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?]] (`#654`): [How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?](../devops-metrics-and-kpis/how-do-you-measure-and-reduce-developer-cognitive-load-to-accelerate-delivery-velocity.md)
+- [[How do you build a metrics program without teams gaming the numbers?]] (`#288`): [How do you build a metrics program without teams gaming the numbers?](../devops-metrics-and-kpis/how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

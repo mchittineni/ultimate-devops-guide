@@ -54,9 +54,9 @@ sum(rate(http_requests_total{job="api",status!~"5.."}[28d]))
 
 ## Related Concepts
 
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
+- [[What is a Service Level Objective (SLO)?]] (`#149`): [What is a Service Level Objective (SLO)?](../advanced-devops-cloud/what-is-a-service-level-objective-slo.md)
 - [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
-- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- [[What do you need before you can set your first SLO?]] (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

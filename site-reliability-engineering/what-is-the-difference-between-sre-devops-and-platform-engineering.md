@@ -56,9 +56,9 @@ Platform (product)     a golden-path template that gives any new service CI/CD,
 
 ## Related Concepts
 
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
-- [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
-- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
+- [[What is Platform Engineering?]] (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
+- [[What does a platform engineer actually do day to day?]] (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

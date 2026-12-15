@@ -70,9 +70,9 @@ SLA           99.9% contractual  -> not yet breached (credit only below 99.9%)
 
 ## Related Concepts
 
+- [[What is the difference between an SLA, an SLO, an SLI, and an OLA?]] (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
 - [[What is the Difference Between an SLA, an SLO, and an OLA?]] (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
-- [[What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?]] (`#675`): [What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?](../incident-management/what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms.md)
-- [[What is the Difference Between Request-Based and Window-Based SLIs?]] (`#718`): [What is the Difference Between Request-Based and Window-Based SLIs?](../slo-engineering/what-is-the-difference-between-request-based-and-window-based-slis.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
