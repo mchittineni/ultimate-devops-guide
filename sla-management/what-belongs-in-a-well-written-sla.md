@@ -63,9 +63,9 @@ labelled Beta. Claims must be filed within 30 days of month end.
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
-- [[What is Semantic Release and how does it automate versioning and changelogs from commits?]] (`#540`): [What is Semantic Release and how does it automate versioning and changelogs from commits?](../cicd/what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- [[What are Service Level Objectives (SLOs)?]] (`#97`): [What are Service Level Objectives (SLOs)?](../site-reliability-engineering/what-are-service-level-objectives-slos.md)
+- [[How Do You Handle Planned Maintenance Windows in Error Budget Calculations?]] (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

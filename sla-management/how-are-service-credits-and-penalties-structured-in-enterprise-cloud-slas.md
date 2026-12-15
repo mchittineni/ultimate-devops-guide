@@ -82,9 +82,9 @@ print(round(uptime, 2), credit_pct(uptime))    # 99.46 10  -> 10% of July's RDS 
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- [[How Do You Handle Planned Maintenance Windows in Error Budget Calculations?]] (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
+- [[What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?]] (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
