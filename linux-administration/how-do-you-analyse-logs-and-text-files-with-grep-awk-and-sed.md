@@ -108,9 +108,9 @@ kubectl logs deploy/api --since=15m | jq -r 'select(.level=="error") | .msg' | s
 
 ## Related Concepts
 
+- [[How do you process JSON and YAML on the command line with jq and yq?]] (`#780`): [How do you process JSON and YAML on the command line with jq and yq?](../scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md)
 - [[What Bash scripting exercises come up in DevOps interviews?]] (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
-- [[How do you patch hundreds of servers safely?]] (`#430`): [How do you patch hundreds of servers safely?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
+- [[What Python exercises come up in DevOps interviews?]] (`#503`): [What Python exercises come up in DevOps interviews?](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

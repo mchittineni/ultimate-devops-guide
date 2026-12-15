@@ -108,9 +108,9 @@ sar -q -s 09:00:00 -e 10:00:00              # run queue during last week's incid
 
 ## Related Concepts
 
-- [[How do you patch hundreds of servers safely?]] (`#430`): [How do you patch hundreds of servers safely?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)
-- [[What Bash scripting exercises come up in DevOps interviews?]] (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
+- [[How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?]] (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
+- [[What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?]] (`#686`): [What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?](../infrastructure-monitoring/what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis.md)
+- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

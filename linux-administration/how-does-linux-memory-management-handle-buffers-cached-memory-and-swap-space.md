@@ -83,9 +83,9 @@ cat /sys/fs/cgroup/memory.current /sys/fs/cgroup/memory.max /sys/fs/cgroup/memor
 
 ## Related Concepts
 
-- [[When do you use Bash and when do you use Python?]] (`#301`): [When do you use Bash and when do you use Python?](../scripting-and-automation/when-do-you-use-bash-and-when-do-you-use-python.md)
-- [[What is Git Branching Strategy?]] (`#47`): [What is Git Branching Strategy?](../version-control/what-is-git-branching-strategy.md)
-- [[How do you recover lost commits using the Git Reflog?]] (`#579`): [How do you recover lost commits using the Git Reflog?](../version-control/how-do-you-recover-lost-commits-using-the-git-reflog.md)
+- [[What happens under the hood when a container experiences an Out Of Memory (OOM) kill?]] (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
+- [[What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?]] (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
+- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

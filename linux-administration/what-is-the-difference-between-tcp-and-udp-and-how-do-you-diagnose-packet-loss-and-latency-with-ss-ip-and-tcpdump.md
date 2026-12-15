@@ -86,9 +86,9 @@ tcpdump -nn -r /tmp/db.pcap 'tcp[tcpflags] & tcp-rst != 0' | head   # who is res
 
 ## Related Concepts
 
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
-- [[What do you use Python for as a DevOps engineer?]] (`#267`): [What do you use Python for as a DevOps engineer?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)
-- [[When do you use Bash and when do you use Python?]] (`#301`): [When do you use Bash and when do you use Python?](../scripting-and-automation/when-do-you-use-bash-and-when-do-you-use-python.md)
+- [[What is the OSI model, and what is the difference between TCP and UDP?]] (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
+- [[How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?]] (`#612`): [How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?](../performance-testing/how-do-you-test-and-tune-linux-kernel-tcp-networking-parameters-for-high-throughput-low-latency-workloads.md)
+- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

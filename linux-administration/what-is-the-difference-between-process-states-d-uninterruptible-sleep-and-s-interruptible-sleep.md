@@ -73,9 +73,9 @@ dmesg -T | grep -A5 'blocked for more than'          # hung_task warnings, with 
 
 ## Related Concepts
 
-- [[What do you use Python for as a DevOps engineer?]] (`#267`): [What do you use Python for as a DevOps engineer?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)
-- [[When do you use Bash and when do you use Python?]] (`#301`): [When do you use Bash and when do you use Python?](../scripting-and-automation/when-do-you-use-bash-and-when-do-you-use-python.md)
-- [[How do you process JSON and YAML on the command line with jq and yq?]] (`#780`): [How do you process JSON and YAML on the command line with jq and yq?](../scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md)
+- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
+- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- [[How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?]] (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
