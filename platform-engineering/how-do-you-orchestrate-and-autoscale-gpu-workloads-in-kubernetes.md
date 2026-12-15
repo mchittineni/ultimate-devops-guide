@@ -111,9 +111,9 @@ data:
 
 ## Related Concepts
 
-- [[What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?]] (`#634`): [What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?](../devops-tools-and-automation/what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs.md)
-- [[How do you structure Terraform code for multiple environments and providers?]] (`#422`): [How do you structure Terraform code for multiple environments and providers?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)
-- [[How do you write and structure a reusable Terraform module?]] (`#463`): [How do you write and structure a reusable Terraform module?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)
+- [[What are Kubernetes Dynamic Resource Allocation (DRA) and Device Plugins for GPU/FPGA workloads?]] (`#626`): [What are Kubernetes Dynamic Resource Allocation (DRA) and Device Plugins for GPU/FPGA workloads?](../container-orchestration-advanced/what-are-kubernetes-dynamic-resource-allocation-dra-and-device-plugins-for-gpu-fpga-workloads.md)
+- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
+- [[Why did your autoscaling not kick in during a traffic spike?]] (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
