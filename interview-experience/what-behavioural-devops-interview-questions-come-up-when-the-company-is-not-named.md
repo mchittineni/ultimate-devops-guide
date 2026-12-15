@@ -106,9 +106,9 @@ STAR, BUT WITH THE PROPORTIONS RIGHT
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you deal with flaky tests in a CI pipeline?]] (`#398`): [How do you deal with flaky tests in a CI pipeline?](../cicd/how-do-you-deal-with-flaky-tests-in-a-ci-pipeline.md)
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
+- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- [[How do you run a major incident as incident commander?]] (`#292`): [How do you run a major incident as incident commander?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)
+- [[What is Incident Management?]] (`#121`): [What is Incident Management?](../incident-management/what-is-incident-management.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

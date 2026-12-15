@@ -106,9 +106,9 @@ THE ROUND'S PATTERN
 
 ## Related Concepts
 
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[What is Jenkins?]] (`#17`): [What is Jenkins?](../cicd/what-is-jenkins.md)
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
+- [[How do you design an Azure virtual network?]] (`#201`): [How do you design an Azure virtual network?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)
+- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- [[What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?]] (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

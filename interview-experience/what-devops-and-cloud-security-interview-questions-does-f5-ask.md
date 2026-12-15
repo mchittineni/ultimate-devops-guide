@@ -98,9 +98,9 @@ READ THE COMPANY
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[What happens when a user opens your application in a browser?]] (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
+- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- [[What is the difference between a security group and a network ACL?]] (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

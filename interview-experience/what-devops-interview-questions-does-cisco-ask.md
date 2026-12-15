@@ -144,9 +144,9 @@ resource "aws_security_group" "ssh_only" {
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
+- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
+- [[How do you recover a lost or corrupted Terraform state file?]] (`#262`): [How do you recover a lost or corrupted Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

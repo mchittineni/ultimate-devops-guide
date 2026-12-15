@@ -88,9 +88,9 @@ PICKING AN SLI — the shape of a good answer
 
 ## Related Concepts
 
-- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
+- [[What is Observability?]] (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
 - [[What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?]] (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
-- [[What is Site Reliability Engineering?]] (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
+- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

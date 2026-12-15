@@ -102,9 +102,9 @@ THE INTERVIEWER'S TECHNIQUE
 
 ## Related Concepts
 
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[How does RBAC work in Kubernetes?]] (`#257`): [How does RBAC work in Kubernetes?](../kubernetes/how-does-rbac-work-in-kubernetes.md)
+- [[What are namespaces in Kubernetes, and what do they isolate?]] (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
+- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

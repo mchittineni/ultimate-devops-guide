@@ -161,9 +161,9 @@ DELOITTE'S SIGNATURE
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?]] (`#402`): [How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?](../cicd/how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
+- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
+- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- [[What are VPC endpoints, and when do you use a gateway versus an interface endpoint?]] (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -65,9 +65,9 @@ THE SHORTEST FULL ROUND IN THIS COLLECTION
 
 ## Related Concepts
 
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#511`): [What is the difference between Continuous Delivery and Continuous Deployment?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#20`): [What is the difference between Continuous Delivery and Continuous Deployment?](../cicd/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[What is Scalability in DevOps?]] (`#56`): [What is Scalability in DevOps?](../scalability-and-high-availability/what-is-scalability-in-devops.md)
+- [[What is the difference between git merge, rebase, and cherry-pick?]] (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
+- [[What is the difference between git fetch, git pull, and git clone?]] (`#499`): [What is the difference between git fetch, git pull, and git clone?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
