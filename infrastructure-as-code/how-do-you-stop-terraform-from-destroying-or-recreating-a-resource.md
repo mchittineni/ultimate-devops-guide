@@ -207,9 +207,9 @@ terraform show -json tfplan | jq -e '
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you handle secrets in Ansible with Vault?]] (`#470`): [How do you handle secrets in Ansible with Vault?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)
-- [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
+- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- [[How do you version releases with Git tags, and how do you fix a tag that is already pushed?]] (`#799`): [How do you version releases with Git tags, and how do you fix a tag that is already pushed?](../version-control/how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed.md)
+- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -145,9 +145,9 @@ A rolling patch play using `pre_tasks` and `post_tasks` around the roles:
 
 ## Related Concepts
 
+- [[How do you run Ansible at scale across thousands of hosts?]] (`#283`): [How do you run Ansible at scale across thousands of hosts?](../configuration-management/how-do-you-run-ansible-at-scale-across-thousands-of-hosts.md)
 - [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[What is Configuration Management?]] (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
+- [[How do you debug and safely test an Ansible playbook?]] (`#471`): [How do you debug and safely test an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

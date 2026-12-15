@@ -110,9 +110,9 @@ terraform state pull | jq '.resources[] | select(.type=="aws_db_instance")
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
 - [[How do you handle secrets in Ansible with Vault?]] (`#470`): [How do you handle secrets in Ansible with Vault?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)
+- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- [[How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?]] (`#585`): [How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?](../configuration-management/how-does-ansible-handle-secret-encryption-with-ansible-vault-and-what-are-its-production-trade-offs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

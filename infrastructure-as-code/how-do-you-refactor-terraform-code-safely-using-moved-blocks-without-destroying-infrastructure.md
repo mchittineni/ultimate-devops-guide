@@ -113,9 +113,9 @@ terraform plan
 
 ## Related Concepts
 
-- [[What is the difference between mutable and immutable infrastructure in modern deployment patterns?]] (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
-- [[What is Configuration Management?]] (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
-- [[What is Puppet?]] (`#52`): [What is Puppet?](../configuration-management/what-is-puppet.md)
+- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- [[What is Infrastructure Automation?]] (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
+- [[How do you build a CI/CD pipeline for a serverless application?]] (`#424`): [How do you build a CI/CD pipeline for a serverless application?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

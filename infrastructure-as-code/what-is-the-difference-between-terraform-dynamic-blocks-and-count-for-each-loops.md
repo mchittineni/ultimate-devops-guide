@@ -100,9 +100,9 @@ resource "aws_vpc_security_group_ingress_rule" "web" {
 
 ## Related Concepts
 
-- [[What is the difference between mutable and immutable infrastructure in modern deployment patterns?]] (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
-- [[What is Configuration Management?]] (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
-- [[What is Puppet?]] (`#52`): [What is Puppet?](../configuration-management/what-is-puppet.md)
+- [[What is Bicep and how does it compare to ARM templates?]] (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
+- [[What is the difference between a declarative and a scripted Jenkins pipeline?]] (`#454`): [What is the difference between a declarative and a scripted Jenkins pipeline?](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)
+- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
