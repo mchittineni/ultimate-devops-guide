@@ -81,9 +81,9 @@ resource "aws_servicequotas_service_quota" "lambda_concurrency" {
 
 ## Related Concepts
 
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What are the Three Ways of DevOps?]] (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
+- [[How do you structure a multi-account AWS organisation?]] (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
+- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

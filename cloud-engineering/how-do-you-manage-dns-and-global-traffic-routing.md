@@ -80,9 +80,9 @@ resource "aws_route53_record" "caa" {
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
+- [[How Do You Use Azure Traffic Manager and Azure Front Door for Global Traffic Routing?]] (`#743`): [How Do You Use Azure Traffic Manager and Azure Front Door for Global Traffic Routing?](../azure-engineering/how-do-you-use-azure-traffic-manager-and-azure-front-door-for-global-traffic-routing.md)
+- [[How do you choose between Google Cloud load balancers?]] (`#757`): [How do you choose between Google Cloud load balancers?](../gcp-engineering/how-do-you-choose-between-google-cloud-load-balancers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
