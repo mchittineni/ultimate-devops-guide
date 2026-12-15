@@ -96,9 +96,9 @@ Run this from a system outside your production infrastructure (for example an Al
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[How do you manage Incident Communications and public status pages during high-visibility outages?]] (`#677`): [How do you manage Incident Communications and public status pages during high-visibility outages?](../incident-management/how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

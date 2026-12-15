@@ -52,9 +52,9 @@ Excluded: 2026-02-02 01:00-02:00 UTC announced maintenance (notified 2026-01-24)
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- [[How do you manage Incident Communications and public status pages during high-visibility outages?]] (`#677`): [How do you manage Incident Communications and public status pages during high-visibility outages?](../incident-management/how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages.md)
+- [[What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?]] (`#675`): [What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?](../incident-management/what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
