@@ -116,9 +116,9 @@ aws logs filter-log-events --log-group-name /aws/lambda/checkout-api \
 
 ## Related Concepts
 
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[What are Serverless Cold Starts and how do runtime selection, provisioned concurrency, and architecture mitigate them?]] (`#655`): [What are Serverless Cold Starts and how do runtime selection, provisioned concurrency, and architecture mitigate them?](../serverless-architecture/what-are-serverless-cold-starts-and-how-do-runtime-selection-provisioned-concurrency-and-architecture-mitigate-them.md)
+- [[What is AWS Lambda?]] (`#107`): [What is AWS Lambda?](../serverless-architecture/what-is-aws-lambda.md)
+- [[How do you design a serverless system for production?]] (`#303`): [How do you design a serverless system for production?](../serverless-architecture/how-do-you-design-a-serverless-system-for-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

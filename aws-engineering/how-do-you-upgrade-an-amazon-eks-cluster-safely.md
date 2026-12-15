@@ -123,9 +123,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[What is Kubernetes?]] (`#11`): [What is Kubernetes?](../kubernetes/what-is-kubernetes.md)
-- [[What are the main components of Kubernetes architecture?]] (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
+- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- [[What is Azure Kubernetes Service (AKS)?]] (`#202`): [What is Azure Kubernetes Service (AKS)?](../azure-engineering/what-is-azure-kubernetes-service-aks.md)
+- [[How do you migrate a Kubernetes cluster to another cloud provider?]] (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

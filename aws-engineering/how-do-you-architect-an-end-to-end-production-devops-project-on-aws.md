@@ -112,8 +112,8 @@ module "eks" {
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
+- [[How do you architect an end-to-end production DevOps project on GCP?]] (`#251`): [How do you architect an end-to-end production DevOps project on GCP?](../gcp-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-gcp.md)
+- [[How do you architect an end-to-end production DevOps project on Azure?]] (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
 - [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
 
 <!-- END GENERATED RELATED TOPICS -->

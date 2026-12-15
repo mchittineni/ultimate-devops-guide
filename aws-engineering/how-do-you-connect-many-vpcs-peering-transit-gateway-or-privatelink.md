@@ -167,9 +167,9 @@ aws ec2 create-network-insights-path --source i-0abc --destination i-0def \
 
 ## Related Concepts
 
-- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
-- [[How do you manage DNS and global traffic routing?]] (`#220`): [How do you manage DNS and global traffic routing?](../cloud-engineering/how-do-you-manage-dns-and-global-traffic-routing.md)
-- [[How do you troubleshoot a DNS problem in production?]] (`#435`): [How do you troubleshoot a DNS problem in production?](../cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md)
+- [[How do you plan CIDR ranges and subnets?]] (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
+- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- [[How do you design an Azure virtual network?]] (`#201`): [How do you design an Azure virtual network?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

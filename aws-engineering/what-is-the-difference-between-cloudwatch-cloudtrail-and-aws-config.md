@@ -167,9 +167,9 @@ aws configservice select-resource-config \
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[How do you debug DNS resolution failures inside a Kubernetes cluster?]] (`#404`): [How do you debug DNS resolution failures inside a Kubernetes cluster?](../kubernetes/how-do-you-debug-dns-resolution-failures-inside-a-kubernetes-cluster.md)
-- [[How do you troubleshoot a Kubernetes Job or CronJob that never completes?]] (`#408`): [How do you troubleshoot a Kubernetes Job or CronJob that never completes?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes.md)
+- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
+- [[How do you investigate a sudden spike in your cloud bill?]] (`#506`): [How do you investigate a sudden spike in your cloud bill?](../cloud-cost-optimization/how-do-you-investigate-a-sudden-spike-in-your-cloud-bill.md)
+- [[How do you monitor and debug a serverless application?]] (`#423`): [How do you monitor and debug a serverless application?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -188,9 +188,9 @@ aws cloudwatch get-metric-statistics --namespace AWS/RDS --metric-name FreeStora
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[What is a PodDisruptionBudget and when do you need one?]] (`#446`): [What is a PodDisruptionBudget and when do you need one?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)
-- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- [[How do you upgrade PostgreSQL to a new major version with minimal downtime?]] (`#782`): [How do you upgrade PostgreSQL to a new major version with minimal downtime?](../database-management-in-devops/how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime.md)
+- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- [[What does a DevOps engineer need to know about databases?]] (`#286`): [What does a DevOps engineer need to know about databases?](../database-management-in-devops/what-does-a-devops-engineer-need-to-know-about-databases.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
