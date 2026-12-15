@@ -108,9 +108,9 @@ done
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[What is the difference between Continuous Delivery and Continuous Deployment?]] (`#20`): [What is the difference between Continuous Delivery and Continuous Deployment?](../cicd/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)
+- [[What is Blue/Green Deployment?]] (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
+- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

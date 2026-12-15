@@ -90,9 +90,9 @@ THE UNUSUAL PAIR
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
-- [[How do you integrate SonarQube and quality gates into a pipeline?]] (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
+- [[How do you investigate a sudden spike in your cloud bill?]] (`#506`): [How do you investigate a sudden spike in your cloud bill?](../cloud-cost-optimization/how-do-you-investigate-a-sudden-spike-in-your-cloud-bill.md)
+- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- [[How do you import existing cloud infrastructure into Terraform?]] (`#235`): [How do you import existing cloud infrastructure into Terraform?](../infrastructure-as-code/how-do-you-import-existing-cloud-infrastructure-into-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

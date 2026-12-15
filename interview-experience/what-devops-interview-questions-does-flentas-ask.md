@@ -141,9 +141,9 @@ THE PACKING PUZZLE — worked through
 
 ## Related Concepts
 
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
+- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
+- [[What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?]] (`#521`): [What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?](../kubernetes/what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler.md)
+- [[How do you structure Terraform code for multiple environments and providers?]] (`#422`): [How do you structure Terraform code for multiple environments and providers?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

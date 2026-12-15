@@ -86,9 +86,9 @@ WHAT MAKES THIS AN MLOPS ROUND, NOT A DEVOPS ONE
 
 ## Related Concepts
 
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[How do you run and secure a Jenkins controller in production?]] (`#456`): [How do you run and secure a Jenkins controller in production?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
+- [[How do you design a production MLOps pipeline using Ray or Kubeflow?]] (`#243`): [How do you design a production MLOps pipeline using Ray or Kubeflow?](../platform-engineering/how-do-you-design-a-production-mlops-pipeline-using-ray-or-kubeflow.md)
+- [[How do you run a service on Amazon ECS?]] (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
+- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

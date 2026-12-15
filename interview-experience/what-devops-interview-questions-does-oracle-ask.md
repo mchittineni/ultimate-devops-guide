@@ -92,9 +92,9 @@ ORACLE ASKS "EXPLAIN ALL THE COMPONENTS"
 
 ## Related Concepts
 
-- [[What is the difference between Artifact Promotion and rebuilding binaries across environments?]] (`#534`): [What is the difference between Artifact Promotion and rebuilding binaries across environments?](../cicd/what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[What are init containers and sidecar containers in Kubernetes?]] (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
+- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

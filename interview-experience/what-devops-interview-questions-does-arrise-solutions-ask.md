@@ -105,9 +105,9 @@ THE PATTERN
 
 ## Related Concepts
 
-- [[What is the difference between Artifact Promotion and rebuilding binaries across environments?]] (`#534`): [What is the difference between Artifact Promotion and rebuilding binaries across environments?](../cicd/what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments.md)
-- [[How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?]] (`#402`): [How do you troubleshoot a Jenkins pipeline that never starts or hangs in the queue?](../cicd/how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[Walk through the Linux boot process]] (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
+- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

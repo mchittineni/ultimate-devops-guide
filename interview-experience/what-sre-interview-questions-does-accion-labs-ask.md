@@ -90,9 +90,9 @@ SENIORITY SIGNAL
 
 ## Related Concepts
 
-- [[What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?]] (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
-- [[How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?]] (`#647`): [How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?](../site-reliability-engineering/how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout.md)
-- [[What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?]] (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
+- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- [[Walk through the Linux boot process]] (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
+- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
