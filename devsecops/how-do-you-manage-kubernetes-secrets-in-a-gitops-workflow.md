@@ -113,8 +113,14 @@ spec:
 # Argo CD: stop the sync loop fighting an operator-managed Secret
 apiVersion: argoproj.io/v1alpha1
 kind: Application
-metadata: { name: payments }
+metadata: { name: payments, namespace: argocd }
 spec:
+  project: payments
+  source:
+    repoURL: https://github.com/acme/platform.git
+    targetRevision: main
+    path: clusters/prod/apps/payments
+  destination: { server: https://kubernetes.default.svc, namespace: prod }
   syncPolicy:
     automated: { prune: true, selfHeal: true }
   ignoreDifferences:
