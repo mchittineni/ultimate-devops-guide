@@ -132,9 +132,9 @@ Cutover: weighted DNS, both clusters live, old one warm
 
 ## Related Concepts
 
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
-- [[What are ephemeral preview environments and how do you manage their lifecycle and cleanup?]] (`#535`): [What are ephemeral preview environments and how do you manage their lifecycle and cleanup?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
+- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- [[How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?]] (`#600`): [How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?](../backup-and-disaster-recovery/how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests.md)
+- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
