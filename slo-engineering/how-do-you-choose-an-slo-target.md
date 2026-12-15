@@ -50,9 +50,9 @@ Result: 99.93% measured, no user complaints in the two worst weeks
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is a Service Level Objective (SLO)?]] (`#149`): [What is a Service Level Objective (SLO)?](../advanced-devops-cloud/what-is-a-service-level-objective-slo.md)
+- [[What is Error Budget?]] (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
+- [[What are Service Level Objectives (SLOs)?]] (`#97`): [What are Service Level Objectives (SLOs)?](../site-reliability-engineering/what-are-service-level-objectives-slos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

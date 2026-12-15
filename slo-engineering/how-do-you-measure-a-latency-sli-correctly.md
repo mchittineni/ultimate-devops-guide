@@ -61,9 +61,9 @@ REQUEST_LATENCY.labels(job="checkout", route="/checkout", code="200").observe(0.
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
+- [[What are Service Level Indicators (SLIs)?]] (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
+- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- [[Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?]] (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

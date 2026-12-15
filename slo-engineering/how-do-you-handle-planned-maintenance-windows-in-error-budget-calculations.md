@@ -96,9 +96,9 @@ Both numbers come from the same raw data; only the report layer differs. Alert s
 
 ## Related Concepts
 
-- [[What is progressive delivery and how does it differ from traditional deployment strategies?]] (`#509`): [What is progressive delivery and how does it differ from traditional deployment strategies?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- [[How Are Service Credits and Penalties Structured in Enterprise Cloud SLAs?]] (`#725`): [How Are Service Credits and Penalties Structured in Enterprise Cloud SLAs?](../sla-management/how-are-service-credits-and-penalties-structured-in-enterprise-cloud-slas.md)
+- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- [[What is the Difference Between an SLA, an SLO, and an OLA?]] (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

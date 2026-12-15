@@ -80,9 +80,9 @@ sum by (dependency) (
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- [[What is High Availability?]] (`#57`): [What is High Availability?](../scalability-and-high-availability/what-is-high-availability.md)
+- [[How do you design a system to degrade gracefully under overload?]] (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
+- [[What is Fault Injection testing and how is it executed via a Service Mesh?]] (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
