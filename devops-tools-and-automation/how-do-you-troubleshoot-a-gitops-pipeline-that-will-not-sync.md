@@ -106,6 +106,7 @@ metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "2" # CRDs and namespaces go in wave 0/1
 spec:
+  project: platform
   source:
     repoURL: https://github.com/acme/platform.git
     targetRevision: main # must exist - a stale pin fails silently to humans
