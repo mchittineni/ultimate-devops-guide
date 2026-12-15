@@ -114,9 +114,9 @@ packer build golden-node.pkr.hcl
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is Semantic Release and how does it automate versioning and changelogs from commits?]] (`#540`): [What is Semantic Release and how does it automate versioning and changelogs from commits?](../cicd/what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits.md)
+- [[What is immutable infrastructure and how do you adopt it?]] (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
+- [[What are Terraform provisioners and when should you avoid them?]] (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
+- [[What is the difference between Ansible and Terraform?]] (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

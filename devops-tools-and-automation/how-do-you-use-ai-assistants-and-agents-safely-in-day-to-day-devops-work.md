@@ -115,9 +115,9 @@ terraform plan -out=tfplan   # a human reviews this plan in the pull request
 
 ## Related Concepts
 
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
-- [[How do you design CI/CD for a microservices architecture?]] (`#400`): [How do you design CI/CD for a microservices architecture?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
+- [[How do you secure LLM applications and AI agents against prompt injection?]] (`#763`): [How do you secure LLM applications and AI agents against prompt injection?](../devsecops/how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection.md)
+- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- [[How do you measure the impact of AI coding assistants on software delivery?]] (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
