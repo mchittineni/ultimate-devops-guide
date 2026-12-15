@@ -106,10 +106,13 @@ metadata:
   annotations:
     reloader.stakater.com/auto: "true" # rolling restart when checkout-db changes
 spec:
+  selector: { matchLabels: { app: checkout } }
   template:
+    metadata: { labels: { app: checkout } }
     spec:
       containers:
         - name: api
+          image: registry.example.com/checkout:1.9.0
           volumeMounts: # preferred: file mount refreshes without a restart
             - { name: db, mountPath: /etc/secrets/db, readOnly: true }
       volumes:
