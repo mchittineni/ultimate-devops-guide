@@ -85,9 +85,9 @@ INSERT INTO clicks (user_id, ts, url) VALUES (42, toTimestamp(now()), '/pricing'
 
 ## Related Concepts
 
-- [[What is DevOps?]] (`#1`): [What is DevOps?](../core-devops-concepts/what-is-devops.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[What is the difference between DevOps and Agile?]] (`#784`): [What is the difference between DevOps and Agile?](../core-devops-concepts/what-is-the-difference-between-devops-and-agile.md)
+- [[What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?]] (`#589`): [What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?](../scalability-and-high-availability/what-is-the-cap-theorem-and-how-do-distributed-databases-navigate-the-trade-offs-in-practice.md)
+- [[What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?]] (`#593`): [What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)
+- [[What is Read-Replica Lag in relational databases and how do you prevent stale reads?]] (`#594`): [What is Read-Replica Lag in relational databases and how do you prevent stale reads?](../scalability-and-high-availability/what-is-read-replica-lag-in-relational-databases-and-how-do-you-prevent-stale-reads.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

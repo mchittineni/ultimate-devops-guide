@@ -112,9 +112,9 @@ The pool-exhaustion shape - why "the database is slow" was wrong
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Deployment?]] (`#5`): [What is Continuous Deployment?](../core-devops-concepts/what-is-continuous-deployment.md)
-- [[What is progressive delivery and how does it differ from traditional deployment strategies?]] (`#509`): [What is progressive delivery and how does it differ from traditional deployment strategies?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)
+- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- [[What is Database Connection Pooling and how does improper pool sizing degrade application performance?]] (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
+- [[How do you manage relational database connections in serverless functions without port exhaustion?]] (`#657`): [How do you manage relational database connections in serverless functions without port exhaustion?](../serverless-architecture/how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

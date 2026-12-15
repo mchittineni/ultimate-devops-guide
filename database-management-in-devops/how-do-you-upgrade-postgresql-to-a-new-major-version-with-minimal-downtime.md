@@ -118,9 +118,9 @@ aws rds switchover-blue-green-deployment --blue-green-deployment-identifier bgd-
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- [[How do you migrate a production database to the cloud with near-zero downtime?]] (`#279`): [How do you migrate a production database to the cloud with near-zero downtime?](../cloud-migration/how-do-you-migrate-a-production-database-to-the-cloud-with-near-zero-downtime.md)
+- [[How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?]] (`#694`): [How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?](../cloud-migration/how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication.md)
+- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -86,9 +86,9 @@ SELECT count(*) FROM orders WHERE created_at > now() - interval '1 day';
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[What is progressive delivery and how does it differ from traditional deployment strategies?]] (`#509`): [What is progressive delivery and how does it differ from traditional deployment strategies?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)
+- [[What is Consistent Hashing and how is it used in distributed caches and load balancers?]] (`#592`): [What is Consistent Hashing and how is it used in distributed caches and load balancers?](../scalability-and-high-availability/what-is-consistent-hashing-and-how-is-it-used-in-distributed-caches-and-load-balancers.md)
+- [[What is cell-based architecture and how does it limit blast radius?]] (`#774`): [What is cell-based architecture and how does it limit blast radius?](../scalability-and-high-availability/what-is-cell-based-architecture-and-how-does-it-limit-blast-radius.md)
+- [[When do you use BigQuery, Cloud SQL, or Spanner?]] (`#214`): [When do you use BigQuery, Cloud SQL, or Spanner?](../gcp-engineering/when-do-you-use-bigquery-cloud-sql-or-spanner.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
