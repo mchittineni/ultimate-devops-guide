@@ -106,9 +106,9 @@ az monitor alert-processing-rule create -g rg-monitoring -n apr-sql-maintenance 
 
 ## Related Concepts
 
-- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
-- [[How do you troubleshoot a DNS problem in production?]] (`#435`): [How do you troubleshoot a DNS problem in production?](../cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md)
-- [[How do you perform and roll back a rolling update in Kubernetes?]] (`#410`): [How do you perform and roll back a rolling update in Kubernetes?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)
+- [[How does Prometheus collect metrics, and what components sit around it?]] (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
+- [[How do you write effective PromQL queries and Alertmanager rules?]] (`#253`): [How do you write effective PromQL queries and Alertmanager rules?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)
+- [[How do you design alerts that page a human?]] (`#233`): [How do you design alerts that page a human?](../site-reliability-engineering/how-do-you-design-alerts-that-page-a-human.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -84,9 +84,9 @@ az monitor metrics list \
 
 ## Related Concepts
 
-- [[What are Cloud Egress fees and how do you architect networks to minimize them?]] (`#547`): [What are Cloud Egress fees and how do you architect networks to minimize them?](../cloud-platforms/what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them.md)
-- [[How does the Kubernetes Gateway API evolve beyond standard Ingress resources?]] (`#520`): [How does the Kubernetes Gateway API evolve beyond standard Ingress resources?](../kubernetes/how-does-the-kubernetes-gateway-api-evolve-beyond-standard-ingress-resources.md)
-- [[What is the difference between Service types ClusterIP, NodePort, LoadBalancer, and ExternalName?]] (`#531`): [What is the difference between Service types ClusterIP, NodePort, LoadBalancer, and ExternalName?](../kubernetes/what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname.md)
+- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- [[How does a private subnet reach the internet?]] (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
+- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

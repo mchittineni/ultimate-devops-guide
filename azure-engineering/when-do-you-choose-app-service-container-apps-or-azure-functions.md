@@ -64,9 +64,9 @@ az containerapp ingress traffic set --name checkout --resource-group rg-checkout
 
 ## Related Concepts
 
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- [[How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?]] (`#776`): [How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?](../serverless-architecture/how-do-aws-lambda-google-cloud-run-and-azure-functions-compare-for-serverless-workloads.md)
+- [[What is Function as a Service (FaaS)?]] (`#110`): [What is Function as a Service (FaaS)?](../serverless-architecture/what-is-function-as-a-service-faas.md)
+- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
