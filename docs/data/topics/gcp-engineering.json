@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 281,
-          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
-          "title": "How do you choose a cloud provider for a new workload?",
+          "id": 199,
+          "slug": "how-is-the-azure-resource-hierarchy-organised",
+          "title": "How is the Azure resource hierarchy organised?",
+          "topic": "azure-engineering"
+        },
+        {
+          "id": 24,
+          "slug": "what-is-google-cloud-platform-gcp",
+          "title": "What is Google Cloud Platform (GCP)?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 282,
-          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
-          "title": "How does networking differ across AWS, Azure, and GCP?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 542,
-          "slug": "what-are-the-core-trade-offs-between-multi-cloud-hybrid-cloud-and-single-cloud-architectures",
-          "title": "What are the core trade-offs between Multi-Cloud, Hybrid-Cloud, and Single-Cloud architectures?",
-          "topic": "cloud-platforms"
+          "id": 730,
+          "slug": "how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps",
+          "title": "How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 216,
-          "slug": "how-do-you-connect-an-on-premises-network-to-the-cloud",
-          "title": "How do you connect an on-premises network to the cloud?",
+          "id": 217,
+          "slug": "how-do-you-design-least-privilege-identity-in-the-cloud",
+          "title": "How do you design least-privilege identity in the cloud?",
           "topic": "cloud-engineering"
+        },
+        {
+          "id": 192,
+          "slug": "how-does-aws-iam-evaluate-a-request",
+          "title": "How does AWS IAM evaluate a request?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 563,
+          "slug": "what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam",
+          "title": "What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 201,
+          "slug": "how-do-you-design-an-azure-virtual-network",
+          "title": "How do you design an Azure virtual network?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
+          "id": 202,
+          "slug": "what-is-azure-kubernetes-service-aks",
+          "title": "What is Azure Kubernetes Service (AKS)?",
+          "topic": "azure-engineering"
+        },
+        {
           "id": 24,
           "slug": "what-is-google-cloud-platform-gcp",
           "title": "What is Google Cloud Platform (GCP)?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 25,
-          "slug": "what-are-the-different-types-of-cloud-services",
-          "title": "What are the different types of cloud services?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 281,
-          "slug": "how-do-you-choose-a-cloud-provider-for-a-new-workload",
-          "title": "How do you choose a cloud provider for a new workload?",
-          "topic": "cloud-platforms"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 776,
+          "slug": "how-do-aws-lambda-google-cloud-run-and-azure-functions-compare-for-serverless-workloads",
+          "title": "How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 110,
+          "slug": "what-is-function-as-a-service-faas",
+          "title": "What is Function as a Service (FaaS)?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
+          "id": 24,
+          "slug": "what-is-google-cloud-platform-gcp",
+          "title": "What is Google Cloud Platform (GCP)?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 433,
+          "slug": "how-do-you-add-monitoring-to-an-application-that-has-none",
+          "title": "How do you add monitoring to an application that has none?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 770,
+          "slug": "what-is-the-difference-between-head-based-and-tail-based-trace-sampling",
+          "title": "What is the difference between head-based and tail-based trace sampling?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 226,
+          "slug": "what-is-crossplane-and-how-does-it-compare-to-terraform",
+          "title": "What is Crossplane and how does it compare to Terraform?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 215,
+          "slug": "what-is-a-cloud-landing-zone",
+          "title": "What is a cloud landing zone?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 196,
+          "slug": "how-do-you-run-a-highly-available-database-on-aws",
+          "title": "How do you run a highly available database on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
+          "id": 249,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-aws",
+          "title": "How do you architect an end-to-end production DevOps project on AWS?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 24,
+          "slug": "what-is-google-cloud-platform-gcp",
+          "title": "What is Google Cloud Platform (GCP)?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 250,
+          "slug": "how-do-you-architect-an-end-to-end-production-devops-project-on-azure",
+          "title": "How do you architect an end-to-end production DevOps project on Azure?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -423,22 +423,22 @@
       ],
       "related": [
         {
-          "id": 547,
-          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
-          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
+          "id": 282,
+          "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
+          "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 528,
-          "slug": "what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ",
-          "title": "What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?",
-          "topic": "kubernetes"
+          "id": 475,
+          "slug": "how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink",
+          "title": "How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 531,
-          "slug": "what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname",
-          "title": "What is the difference between Service types ClusterIP, NodePort, LoadBalancer, and ExternalName?",
-          "topic": "kubernetes"
+          "id": 734,
+          "slug": "what-is-aws-privatelink-and-how-does-it-enable-secure-cross-vpc-service-consumption",
+          "title": "What is AWS PrivateLink and How Does It Enable Secure Cross-VPC Service Consumption?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -480,22 +480,22 @@
       ],
       "related": [
         {
+          "id": 247,
+          "slug": "how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa",
+          "title": "How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?",
+          "topic": "aws-engineering"
+        },
+        {
           "id": 546,
           "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
           "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
           "topic": "cloud-platforms"
         },
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
-          "topic": "cloud-platforms"
-        },
-        {
-          "id": 524,
-          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
-          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -537,22 +537,22 @@
       ],
       "related": [
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
+          "id": 669,
+          "slug": "what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities",
+          "title": "What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?",
+          "topic": "network-security"
         },
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
-          "topic": "cloud-platforms"
+          "id": 671,
+          "slug": "what-are-ddos-attack-vectors-and-how-do-anycast-routing-scrubbing-centers-and-rate-limiting-mitigate-them",
+          "title": "What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?",
+          "topic": "network-security"
         },
         {
-          "id": 790,
-          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
-          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
-          "topic": "kubernetes"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -593,22 +593,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 429,
+          "slug": "how-do-you-rotate-secrets-without-downtime",
+          "title": "How do you rotate secrets without downtime?",
+          "topic": "devsecops"
         },
         {
-          "id": 23,
-          "slug": "what-is-azure",
-          "title": "What is Azure?",
-          "topic": "cloud-platforms"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 166,
+          "slug": "how-do-you-manage-secrets-in-ci-cd-pipelines",
+          "title": "How do you manage secrets in CI/CD pipelines?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -649,22 +649,22 @@
       ],
       "related": [
         {
-          "id": 21,
-          "slug": "what-is-cloud-computing",
-          "title": "What is Cloud Computing?",
-          "topic": "cloud-platforms"
+          "id": 165,
+          "slug": "how-do-you-sign-and-verify-container-images",
+          "title": "How do you sign and verify container images?",
+          "topic": "devsecops"
         },
         {
-          "id": 22,
-          "slug": "what-is-aws-amazon-web-services",
-          "title": "What is AWS (Amazon Web Services)?",
-          "topic": "cloud-platforms"
+          "id": 539,
+          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
+          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
+          "topic": "cicd"
         },
         {
-          "id": 24,
-          "slug": "what-is-google-cloud-platform-gcp",
-          "title": "What is Google Cloud Platform (GCP)?",
-          "topic": "cloud-platforms"
+          "id": 706,
+          "slug": "what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers",
+          "title": "What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -705,22 +705,22 @@
       ],
       "related": [
         {
-          "id": 543,
-          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
-          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
-          "topic": "cloud-platforms"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         },
         {
-          "id": 546,
-          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
-          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
-          "topic": "cloud-platforms"
+          "id": 117,
+          "slug": "what-is-zero-trust-security",
+          "title": "What is Zero Trust Security?",
+          "topic": "network-security"
         },
         {
-          "id": 790,
-          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
-          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
-          "topic": "kubernetes"
+          "id": 24,
+          "slug": "what-is-google-cloud-platform-gcp",
+          "title": "What is Google Cloud Platform (GCP)?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": {
@@ -760,22 +760,22 @@
       ],
       "related": [
         {
-          "id": 528,
-          "slug": "what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ",
-          "title": "What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?",
-          "topic": "kubernetes"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 531,
-          "slug": "what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname",
-          "title": "What is the difference between Service types ClusterIP, NodePort, LoadBalancer, and ExternalName?",
-          "topic": "kubernetes"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 547,
-          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
-          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
-          "topic": "cloud-platforms"
+          "id": 743,
+          "slug": "how-do-you-use-azure-traffic-manager-and-azure-front-door-for-global-traffic-routing",
+          "title": "How Do You Use Azure Traffic Manager and Azure Front Door for Global Traffic Routing?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {

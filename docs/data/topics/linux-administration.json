@@ -39,10 +39,10 @@
           "topic": "scripting-and-automation"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 301,
+          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
+          "title": "When do you use Bash and when do you use Python?",
+          "topic": "scripting-and-automation"
         },
         {
           "id": 266,
@@ -76,21 +76,21 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
-        },
-        {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
-        },
-        {
           "id": 266,
           "slug": "how-do-you-write-a-production-grade-bash-script",
           "title": "How do you write a production-grade Bash script?",
+          "topic": "scripting-and-automation"
+        },
+        {
+          "id": 301,
+          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
+          "title": "When do you use Bash and when do you use Python?",
+          "topic": "scripting-and-automation"
+        },
+        {
+          "id": 502,
+          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
+          "title": "What Bash scripting exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         }
       ],
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 754,
+          "slug": "what-is-the-difference-between-docker-and-podman",
+          "title": "What is the difference between Docker and Podman?",
+          "topic": "docker"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 10,
+          "slug": "explain-docker-architecture",
+          "title": "Explain Docker Architecture",
+          "topic": "docker"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
+          "id": 754,
+          "slug": "what-is-the-difference-between-docker-and-podman",
+          "title": "What is the difference between Docker and Podman?",
+          "topic": "docker"
+        },
+        {
           "id": 502,
           "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
           "title": "What Bash scripting exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
-        },
-        {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 442,
+          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
+          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 687,
+          "slug": "how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus",
+          "title": "How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 449,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
+          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
+          "topic": "kubernetes"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 476,
+          "slug": "how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host",
+          "title": "How do you access an instance in a private subnet without SSH keys or a bastion host?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -291,21 +291,21 @@
       ],
       "related": [
         {
+          "id": 780,
+          "slug": "how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq",
+          "title": "How do you process JSON and YAML on the command line with jq and yq?",
+          "topic": "scripting-and-automation"
+        },
+        {
           "id": 502,
           "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
           "title": "What Bash scripting exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
-        },
-        {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
+          "id": 503,
+          "slug": "what-python-exercises-come-up-in-devops-interviews",
+          "title": "What Python exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         }
       ],
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 690,
+          "slug": "how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat",
+          "title": "How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 686,
+          "slug": "what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis",
+          "title": "What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 131,
+          "slug": "what-is-infrastructure-monitoring",
+          "title": "What is Infrastructure Monitoring?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
+          "id": 438,
+          "slug": "what-is-the-difference-between-the-copy-and-add-instructions-in-a-dockerfile",
+          "title": "What is the difference between the COPY and ADD instructions in a Dockerfile?",
+          "topic": "docker"
+        },
+        {
           "id": 502,
           "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
           "title": "What Bash scripting exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         },
         {
-          "id": 780,
-          "slug": "how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq",
-          "title": "How do you process JSON and YAML on the command line with jq and yq?",
-          "topic": "scripting-and-automation"
-        },
-        {
-          "id": 50,
-          "slug": "how-to-handle-merge-conflicts-in-git",
-          "title": "How to handle merge conflicts in Git?",
-          "topic": "version-control"
+          "id": 440,
+          "slug": "what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker",
+          "title": "What is the difference between a bind mount and a volume in Docker?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -427,16 +427,16 @@
           "topic": "configuration-management"
         },
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 449,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
+          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
+          "topic": "kubernetes"
         },
         {
-          "id": 302,
-          "slug": "how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation",
-          "title": "How do you turn a pile of ad hoc scripts into maintainable automation?",
-          "topic": "scripting-and-automation"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -465,22 +465,22 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 302,
-          "slug": "how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation",
-          "title": "How do you turn a pile of ad hoc scripts into maintainable automation?",
-          "topic": "scripting-and-automation"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -509,21 +509,21 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
+          "id": 408,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes",
+          "title": "How do you troubleshoot a Kubernetes Job or CronJob that never completes?",
+          "topic": "kubernetes"
+        },
+        {
+          "id": 302,
+          "slug": "how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation",
+          "title": "How do you turn a pile of ad hoc scripts into maintainable automation?",
           "topic": "scripting-and-automation"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
-        },
-        {
-          "id": 267,
-          "slug": "what-do-you-use-python-for-as-a-devops-engineer",
-          "title": "What do you use Python for as a DevOps engineer?",
+          "id": 502,
+          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
+          "title": "What Bash scripting exercises come up in DevOps interviews?",
           "topic": "scripting-and-automation"
         }
       ],
@@ -553,22 +553,22 @@
       ],
       "related": [
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 516,
+          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
+          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
+          "topic": "docker"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 437,
+          "slug": "what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile",
+          "title": "What is the difference between CMD and ENTRYPOINT in a Dockerfile?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -600,22 +600,22 @@
       ],
       "related": [
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 518,
+          "slug": "why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution",
+          "title": "Why should you avoid running containers as the root user and how do you enforce non-root execution?",
+          "topic": "docker"
         },
         {
-          "id": 46,
-          "slug": "what-is-git",
-          "title": "What is Git?",
-          "topic": "version-control"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -656,16 +656,16 @@
       ],
       "related": [
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 545,
+          "slug": "what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage",
+          "title": "What are the core differences between Cloud Object Storage, Block Storage, and File Storage?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 46,
-          "slug": "what-is-git",
-          "title": "What is Git?",
-          "topic": "version-control"
+          "id": 449,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-node-that-is-notready",
+          "title": "How do you troubleshoot a Kubernetes node that is NotReady?",
+          "topic": "kubernetes"
         },
         {
           "id": 578,
@@ -712,22 +712,22 @@
       ],
       "related": [
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 697,
+          "slug": "what-are-application-dependency-mapping-tools-and-how-do-they-prevent-broken-cross-service-links-during-migration",
+          "title": "What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 267,
-          "slug": "what-do-you-use-python-for-as-a-devops-engineer",
-          "title": "What do you use Python for as a DevOps engineer?",
-          "topic": "scripting-and-automation"
+          "id": 131,
+          "slug": "what-is-infrastructure-monitoring",
+          "title": "What is Infrastructure Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 578,
+          "slug": "how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags",
+          "title": "How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -769,22 +769,22 @@
       ],
       "related": [
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 516,
+          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
+          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
+          "topic": "docker"
         },
         {
-          "id": 47,
-          "slug": "what-is-git-branching-strategy",
-          "title": "What is Git Branching Strategy?",
-          "topic": "version-control"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         },
         {
-          "id": 579,
-          "slug": "how-do-you-recover-lost-commits-using-the-git-reflog",
-          "title": "How do you recover lost commits using the Git Reflog?",
-          "topic": "version-control"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -826,22 +826,22 @@
       ],
       "related": [
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 437,
+          "slug": "what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile",
+          "title": "What is the difference between CMD and ENTRYPOINT in a Dockerfile?",
+          "topic": "docker"
         },
         {
-          "id": 47,
-          "slug": "what-is-git-branching-strategy",
-          "title": "What is Git Branching Strategy?",
-          "topic": "version-control"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 49,
-          "slug": "what-is-trunk-based-development",
-          "title": "What is Trunk Based Development?",
-          "topic": "version-control"
+          "id": 519,
+          "slug": "what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact",
+          "title": "What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -882,22 +882,22 @@
       ],
       "related": [
         {
-          "id": 267,
-          "slug": "what-do-you-use-python-for-as-a-devops-engineer",
-          "title": "What do you use Python for as a DevOps engineer?",
-          "topic": "scripting-and-automation"
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
+          "topic": "kubernetes"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 131,
+          "slug": "what-is-infrastructure-monitoring",
+          "title": "What is Infrastructure Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 780,
-          "slug": "how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq",
-          "title": "How do you process JSON and YAML on the command line with jq and yq?",
-          "topic": "scripting-and-automation"
+          "id": 690,
+          "slug": "how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat",
+          "title": "How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": {
@@ -938,22 +938,22 @@
       ],
       "related": [
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 267,
-          "slug": "what-do-you-use-python-for-as-a-devops-engineer",
-          "title": "What do you use Python for as a DevOps engineer?",
-          "topic": "scripting-and-automation"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 754,
+          "slug": "what-is-the-difference-between-docker-and-podman",
+          "title": "What is the difference between Docker and Podman?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -995,22 +995,22 @@
       ],
       "related": [
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 489,
+          "slug": "what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp",
+          "title": "What is the OSI model, and what is the difference between TCP and UDP?",
+          "topic": "network-security"
         },
         {
-          "id": 267,
-          "slug": "what-do-you-use-python-for-as-a-devops-engineer",
-          "title": "What do you use Python for as a DevOps engineer?",
-          "topic": "scripting-and-automation"
+          "id": 612,
+          "slug": "how-do-you-test-and-tune-linux-kernel-tcp-networking-parameters-for-high-throughput-low-latency-workloads",
+          "title": "How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?",
+          "topic": "performance-testing"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -1048,22 +1048,22 @@
       ],
       "related": [
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 416,
+          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
+          "title": "Why does a container fail to start with a permission denied error?",
+          "topic": "docker"
         },
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 291,
+          "slug": "how-do-namespaces-cgroups-and-capabilities-isolate-a-container",
+          "title": "How do namespaces, cgroups, and capabilities isolate a container?",
+          "topic": "docker"
         },
         {
-          "id": 266,
-          "slug": "how-do-you-write-a-production-grade-bash-script",
-          "title": "How do you write a production-grade Bash script?",
-          "topic": "scripting-and-automation"
+          "id": 440,
+          "slug": "what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker",
+          "title": "What is the difference between a bind mount and a volume in Docker?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -1102,22 +1102,22 @@
       ],
       "related": [
         {
-          "id": 502,
-          "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
-          "title": "What Bash scripting exercises come up in DevOps interviews?",
-          "topic": "scripting-and-automation"
+          "id": 415,
+          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
+          "title": "How do you troubleshoot Docker networking between containers?",
+          "topic": "docker"
         },
         {
-          "id": 430,
-          "slug": "how-do-you-patch-hundreds-of-servers-safely",
-          "title": "How do you patch hundreds of servers safely?",
-          "topic": "configuration-management"
+          "id": 517,
+          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
+          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
+          "topic": "docker"
         },
         {
-          "id": 301,
-          "slug": "when-do-you-use-bash-and-when-do-you-use-python",
-          "title": "When do you use Bash and when do you use Python?",
-          "topic": "scripting-and-automation"
+          "id": 252,
+          "slug": "what-are-docker-network-types-bridge-host-overlay-macvlan",
+          "title": "What are Docker network types (Bridge, Host, Overlay, Macvlan)?",
+          "topic": "docker"
         }
       ],
       "quiz": {

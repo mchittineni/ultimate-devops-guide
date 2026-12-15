@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 85,
+          "slug": "what-is-container-runtime-interface-cri",
+          "title": "What is Container Runtime Interface (CRI)?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 698,
+          "slug": "what-are-webassembly-wasm-and-wasi-and-what-role-do-they-play-alongside-containers-in-cloud-computing",
+          "title": "What are WebAssembly (Wasm) and WASI and what role do they play alongside containers in cloud computing?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 534,
+          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
+          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
+          "topic": "cicd"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 16,
+          "slug": "what-is-ci-cd-pipeline",
+          "title": "What is CI/CD Pipeline?",
+          "topic": "cicd"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "topic": "cicd"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 397,
+          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
+          "title": "Why does a build pass locally but fail in CI?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 284,
+          "slug": "what-is-container-orchestration-and-why-do-you-need-it",
+          "title": "What is container orchestration and why do you need it?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 587,
+          "slug": "what-are-dynamic-inventories-in-ansible-and-how-do-they-automate-cloud-fleet-discovery",
+          "title": "What are Dynamic Inventories in Ansible and how do they automate cloud fleet discovery?",
+          "topic": "configuration-management"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 469,
+          "slug": "how-do-you-manage-ansible-inventories-and-variables-across-environments",
+          "title": "How do you manage Ansible inventories and variables across environments?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -205,21 +205,21 @@
       ],
       "related": [
         {
+          "id": 85,
+          "slug": "what-is-container-runtime-interface-cri",
+          "title": "What is Container Runtime Interface (CRI)?",
+          "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
+        },
+        {
           "id": 751,
           "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
           "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
           "topic": "kubernetes"
         }
       ],
@@ -248,21 +248,21 @@
       ],
       "related": [
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 779,
+          "slug": "what-is-the-difference-between-iptables-nftables-firewalld-and-ufw",
+          "title": "What is the difference between iptables, nftables, firewalld, and ufw?",
+          "topic": "linux-administration"
         },
         {
-          "id": 13,
-          "slug": "what-is-a-pod-in-kubernetes",
-          "title": "What is a Pod in Kubernetes?",
+          "id": 528,
+          "slug": "what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ",
+          "title": "What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?",
           "topic": "kubernetes"
         }
       ],
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 534,
+          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
+          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
+          "topic": "cicd"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         },
         {
-          "id": 14,
-          "slug": "what-is-a-service-in-kubernetes",
-          "title": "What is a Service in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 541,
+          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
+          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         },
         {
-          "id": 255,
-          "slug": "how-do-liveness-readiness-and-startup-probes-differ",
-          "title": "How do liveness, readiness, and startup probes differ?",
-          "topic": "kubernetes"
+          "id": 45,
+          "slug": "what-is-linux-file-system-hierarchy",
+          "title": "What is Linux File System Hierarchy?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": null
@@ -385,16 +385,16 @@
           "topic": "kubernetes"
         },
         {
-          "id": 405,
-          "slug": "how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic",
-          "title": "How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?",
-          "topic": "kubernetes"
-        },
-        {
           "id": 447,
           "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
           "title": "How does Pod networking and service discovery work in Kubernetes?",
           "topic": "kubernetes"
+        },
+        {
+          "id": 489,
+          "slug": "what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp",
+          "title": "What is the OSI model, and what is the difference between TCP and UDP?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -425,22 +425,22 @@
       ],
       "related": [
         {
-          "id": 442,
-          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
-          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "id": 778,
+          "slug": "how-do-linux-file-permissions-umask-and-the-setuid-setgid-and-sticky-bits-work",
+          "title": "How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 788,
+          "slug": "how-do-you-troubleshoot-a-pod-that-fails-because-a-secret-or-configmap-cannot-be-mounted-or-referenced",
+          "title": "How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?",
           "topic": "kubernetes"
         },
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 753,
-          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
-          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
-          "topic": "kubernetes"
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": null
@@ -468,22 +468,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 573,
+          "slug": "what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them",
+          "title": "What are Zombie and Orphan processes in Linux and how do you cleanly handle them?",
+          "topic": "linux-administration"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 266,
+          "slug": "how-do-you-write-a-production-grade-bash-script",
+          "title": "How do you write a production-grade Bash script?",
+          "topic": "scripting-and-automation"
         }
       ],
       "quiz": null
@@ -511,22 +511,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 494,
+          "slug": "what-is-the-difference-between-a-hard-link-and-a-soft-link",
+          "title": "What is the difference between a hard link and a soft link?",
+          "topic": "linux-administration"
         },
         {
-          "id": 14,
-          "slug": "what-is-a-service-in-kubernetes",
-          "title": "What is a Service in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 499,
+          "slug": "what-is-the-difference-between-git-fetch-git-pull-and-git-clone",
+          "title": "What is the difference between git fetch, git pull, and git clone?",
+          "topic": "version-control"
         },
         {
-          "id": 15,
-          "slug": "explain-the-difference-between-docker-swarm-and-kubernetes",
-          "title": "Explain the difference between Docker Swarm and Kubernetes",
-          "topic": "kubernetes"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -555,22 +555,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "topic": "cicd"
         },
         {
-          "id": 450,
-          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
-          "title": "What is inside a Helm chart, and how do you customise one?",
-          "topic": "container-orchestration-advanced"
+          "id": 541,
+          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
+          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
+          "topic": "cicd"
         },
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
-          "topic": "devsecops"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -598,21 +598,21 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
+          "id": 778,
+          "slug": "how-do-linux-file-permissions-umask-and-the-setuid-setgid-and-sticky-bits-work",
+          "title": "How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 443,
+          "slug": "how-does-persistent-storage-work-in-kubernetes",
+          "title": "How does persistent storage work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 257,
-          "slug": "how-does-rbac-work-in-kubernetes",
-          "title": "How does RBAC work in Kubernetes?",
+          "id": 407,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim",
+          "title": "How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?",
           "topic": "kubernetes"
         }
       ],
@@ -643,21 +643,21 @@
       ],
       "related": [
         {
-          "id": 429,
-          "slug": "how-do-you-rotate-secrets-without-downtime",
-          "title": "How do you rotate secrets without downtime?",
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
+        },
+        {
+          "id": 706,
+          "slug": "what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers",
+          "title": "What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?",
           "topic": "devsecops"
         },
         {
-          "id": 442,
-          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
-          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
+          "id": 753,
+          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
+          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
           "topic": "kubernetes"
         }
       ],
@@ -689,22 +689,22 @@
       ],
       "related": [
         {
-          "id": 524,
-          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
-          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
+        },
+        {
+          "id": 523,
+          "slug": "what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging",
+          "title": "What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?",
           "topic": "kubernetes"
         },
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 790,
-          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
-          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
-          "topic": "kubernetes"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -745,22 +745,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
+          "id": 572,
+          "slug": "how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space",
+          "title": "How does Linux memory management handle buffers, cached memory, and swap space?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": {
@@ -801,22 +801,22 @@
       ],
       "related": [
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "topic": "cicd"
         },
         {
-          "id": 14,
-          "slug": "what-is-a-service-in-kubernetes",
-          "title": "What is a Service in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 541,
+          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
+          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
+          "topic": "cicd"
         },
         {
-          "id": 257,
-          "slug": "how-does-rbac-work-in-kubernetes",
-          "title": "How does RBAC work in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -857,22 +857,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
+          "id": 572,
+          "slug": "how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space",
+          "title": "How does Linux memory management handle buffers, cached memory, and swap space?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": {
@@ -913,16 +913,16 @@
       ],
       "related": [
         {
-          "id": 520,
-          "slug": "how-does-the-kubernetes-gateway-api-evolve-beyond-standard-ingress-resources",
-          "title": "How does the Kubernetes Gateway API evolve beyond standard Ingress resources?",
+          "id": 447,
+          "slug": "how-does-pod-networking-and-service-discovery-work-in-kubernetes",
+          "title": "How does Pod networking and service discovery work in Kubernetes?",
           "topic": "kubernetes"
         },
         {
-          "id": 527,
-          "slug": "how-does-coredns-resolve-services-in-kubernetes-and-how-do-you-troubleshoot-dns-latency-bottlenecks",
-          "title": "How does CoreDNS resolve services in Kubernetes and how do you troubleshoot DNS latency bottlenecks?",
-          "topic": "kubernetes"
+          "id": 779,
+          "slug": "what-is-the-difference-between-iptables-nftables-firewalld-and-ufw",
+          "title": "What is the difference between iptables, nftables, firewalld, and ufw?",
+          "topic": "linux-administration"
         },
         {
           "id": 528,
@@ -969,21 +969,21 @@
       ],
       "related": [
         {
-          "id": 709,
-          "slug": "what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines",
-          "title": "What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?",
-          "topic": "devsecops"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 524,
-          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
-          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
-          "topic": "kubernetes"
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 13,
-          "slug": "what-is-a-pod-in-kubernetes",
-          "title": "What is a Pod in Kubernetes?",
+          "id": 753,
+          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
+          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
           "topic": "kubernetes"
         }
       ],
@@ -1025,21 +1025,21 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 498,
+          "slug": "how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits",
+          "title": "How do you inspect and manage Linux processes, signals, and resource limits?",
+          "topic": "linux-administration"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 573,
+          "slug": "what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them",
+          "title": "What are Zombie and Orphan processes in Linux and how do you cleanly handle them?",
+          "topic": "linux-administration"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
+          "id": 523,
+          "slug": "what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging",
+          "title": "What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?",
           "topic": "kubernetes"
         }
       ],
@@ -1078,22 +1078,22 @@
       ],
       "related": [
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
+          "id": 43,
+          "slug": "what-is-systemd",
+          "title": "What is systemd?",
+          "topic": "linux-administration"
         },
         {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
-          "topic": "kubernetes"
+          "id": 85,
+          "slug": "what-is-container-runtime-interface-cri",
+          "title": "What is Container Runtime Interface (CRI)?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -1133,21 +1133,21 @@
       ],
       "related": [
         {
+          "id": 795,
+          "slug": "how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr",
+          "title": "How do you control image sprawl and storage cost in Amazon ECR?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 799,
+          "slug": "how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed",
+          "title": "How do you version releases with Git tags, and how do you fix a tag that is already pushed?",
+          "topic": "version-control"
+        },
+        {
           "id": 751,
           "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
           "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 11,
-          "slug": "what-is-kubernetes",
-          "title": "What is Kubernetes?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 12,
-          "slug": "what-are-the-main-components-of-kubernetes-architecture",
-          "title": "What are the main components of Kubernetes architecture?",
           "topic": "kubernetes"
         }
       ],
@@ -1189,15 +1189,9 @@
       ],
       "related": [
         {
-          "id": 529,
-          "slug": "what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state",
-          "title": "What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?",
-          "topic": "kubernetes"
-        },
-        {
-          "id": 788,
-          "slug": "how-do-you-troubleshoot-a-pod-that-fails-because-a-secret-or-configmap-cannot-be-mounted-or-referenced",
-          "title": "How do you troubleshoot a Pod that fails because a Secret or ConfigMap cannot be mounted or referenced?",
+          "id": 234,
+          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff",
+          "title": "How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?",
           "topic": "kubernetes"
         },
         {
@@ -1205,6 +1199,12 @@
           "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
           "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
           "topic": "kubernetes"
+        },
+        {
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -1245,22 +1245,22 @@
       ],
       "related": [
         {
-          "id": 520,
-          "slug": "how-does-the-kubernetes-gateway-api-evolve-beyond-standard-ingress-resources",
-          "title": "How does the Kubernetes Gateway API evolve beyond standard Ingress resources?",
-          "topic": "kubernetes"
+          "id": 284,
+          "slug": "what-is-container-orchestration-and-why-do-you-need-it",
+          "title": "What is container orchestration and why do you need it?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 751,
-          "slug": "how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff",
-          "title": "How do you troubleshoot a Pod stuck in ImagePullBackOff?",
-          "topic": "kubernetes"
+          "id": 431,
+          "slug": "how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes",
+          "title": "How do you containerise a legacy application and move it to Kubernetes?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 531,
-          "slug": "what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname",
-          "title": "What is the difference between Service types ClusterIP, NodePort, LoadBalancer, and ExternalName?",
-          "topic": "kubernetes"
+          "id": 505,
+          "slug": "how-do-you-design-a-secure-highly-available-three-tier-architecture",
+          "title": "How do you design a secure, highly available three-tier architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {

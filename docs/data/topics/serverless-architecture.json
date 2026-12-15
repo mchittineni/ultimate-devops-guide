@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 25,
+          "slug": "what-are-the-different-types-of-cloud-services",
+          "title": "What are the different types of cloud services?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 21,
+          "slug": "what-is-cloud-computing",
+          "title": "What is Cloud Computing?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 735,
+          "slug": "how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency",
+          "title": "How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 230,
+          "slug": "how-do-you-do-capacity-planning",
+          "title": "How do you do capacity planning?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 22,
+          "slug": "what-is-aws-amazon-web-services",
+          "title": "What is AWS (Amazon Web Services)?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 735,
+          "slug": "how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency",
+          "title": "How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 74,
+          "slug": "what-are-performance-testing-best-practices",
+          "title": "What are Performance Testing Best Practices?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 25,
+          "slug": "what-are-the-different-types-of-cloud-services",
+          "title": "What are the different types of cloud services?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 735,
+          "slug": "how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency",
+          "title": "How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 719,
+          "slug": "how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues",
+          "title": "How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 154,
+          "slug": "what-is-tracing-in-observability",
+          "title": "What is Tracing in Observability?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 426,
+          "slug": "how-do-you-troubleshoot-high-latency-in-a-microservices-architecture",
+          "title": "How do you troubleshoot high latency in a microservices architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -346,16 +346,16 @@
           "topic": "cicd"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 422,
+          "slug": "how-do-you-structure-terraform-code-for-multiple-environments-and-providers",
+          "title": "How do you structure Terraform code for multiple environments and providers?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -386,22 +386,22 @@
       ],
       "related": [
         {
-          "id": 515,
-          "slug": "how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock",
-          "title": "How does Docker BuildKit work and what caching and build features does it unlock?",
-          "topic": "docker"
+          "id": 735,
+          "slug": "how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency",
+          "title": "How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 25,
+          "slug": "what-are-the-different-types-of-cloud-services",
+          "title": "What are the different types of cloud services?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": {
@@ -443,22 +443,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 484,
+          "slug": "how-do-you-run-a-service-on-amazon-ecs",
+          "title": "How do you run a service on Amazon ECS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": {
@@ -500,22 +500,22 @@
       ],
       "related": [
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 613,
+          "slug": "what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance",
+          "title": "What is Database Connection Pooling and how does improper pool sizing degrade application performance?",
+          "topic": "performance-testing"
         },
         {
-          "id": 7,
-          "slug": "what-is-the-difference-between-docker-image-and-docker-container",
-          "title": "What is the difference between Docker Image and Docker Container?",
-          "topic": "docker"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 196,
+          "slug": "how-do-you-run-a-highly-available-database-on-aws",
+          "title": "How do you run a highly available database on AWS?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -557,22 +557,22 @@
       ],
       "related": [
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 603,
+          "slug": "what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures",
+          "title": "What is the difference between Orchestration and Choreography in microservice event-driven architectures?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 604,
+          "slug": "how-does-the-saga-pattern-manage-distributed-transactions-across-microservices-without-two-phase-commit-2pc",
+          "title": "How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": {
@@ -614,22 +614,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 69,
+          "slug": "what-is-event-driven-architecture",
+          "title": "What is Event-Driven Architecture?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 719,
+          "slug": "how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues",
+          "title": "How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 603,
+          "slug": "what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures",
+          "title": "What is the difference between Orchestration and Choreography in microservice event-driven architectures?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {
@@ -671,22 +671,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 781,
+          "slug": "how-do-you-test-and-lint-shell-and-python-automation-scripts",
+          "title": "How do you test and lint shell and Python automation scripts?",
+          "topic": "scripting-and-automation"
         },
         {
-          "id": 397,
-          "slug": "why-does-a-build-pass-locally-but-fail-in-ci",
-          "title": "Why does a build pass locally but fail in CI?",
-          "topic": "cicd"
+          "id": 552,
+          "slug": "how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production",
+          "title": "How do you test and validate Infrastructure as Code before applying changes to production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 534,
-          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
-          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
-          "topic": "cicd"
+          "id": 9,
+          "slug": "what-is-docker-compose",
+          "title": "What is Docker Compose?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -727,22 +727,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 206,
+          "slug": "when-do-you-choose-app-service-container-apps-or-azure-functions",
+          "title": "When do you choose App Service, Container Apps, or Azure Functions?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 211,
+          "slug": "what-is-cloud-run-and-when-do-you-choose-it",
+          "title": "What is Cloud Run and when do you choose it?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 221,
+          "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+          "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": null

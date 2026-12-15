@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 126,
+          "slug": "what-is-devops-culture",
+          "title": "What is DevOps Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 101,
+          "slug": "what-are-devops-metrics",
+          "title": "What are DevOps Metrics?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 228,
+          "slug": "how-do-you-measure-the-success-of-a-platform",
+          "title": "How do you measure the success of a platform?",
+          "topic": "platform-engineering"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 126,
+          "slug": "what-is-devops-culture",
+          "title": "What is DevOps Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 643,
+          "slug": "what-is-toil-in-sre-and-how-do-engineering-teams-identify-measure-and-cap-it",
+          "title": "What is Toil in SRE and how do engineering teams identify, measure, and cap it?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 49,
+          "slug": "what-is-trunk-based-development",
+          "title": "What is Trunk Based Development?",
+          "topic": "version-control"
+        },
+        {
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
-        },
-        {
-          "id": 18,
-          "slug": "what-are-jenkins-pipelines",
-          "title": "What are Jenkins Pipelines?",
-          "topic": "cicd"
+          "id": 47,
+          "slug": "what-is-git-branching-strategy",
+          "title": "What is Git Branching Strategy?",
+          "topic": "version-control"
         }
       ],
       "quiz": null
@@ -162,21 +162,21 @@
       ],
       "related": [
         {
+          "id": 20,
+          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
+          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
+          "topic": "cicd"
+        },
+        {
+          "id": 534,
+          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
+          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
+          "topic": "cicd"
+        },
+        {
           "id": 16,
           "slug": "what-is-ci-cd-pipeline",
           "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
-        },
-        {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
-        },
-        {
-          "id": 18,
-          "slug": "what-are-jenkins-pipelines",
-          "title": "What are Jenkins Pipelines?",
           "topic": "cicd"
         }
       ],
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 20,
+          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
+          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 537,
+          "slug": "what-is-the-difference-between-trunk-based-development-and-gitflow-in-modern-continuous-delivery",
+          "title": "What is the difference between trunk-based development and GitFlow in modern continuous delivery?",
           "topic": "cicd"
         },
         {
-          "id": 18,
-          "slug": "what-are-jenkins-pipelines",
-          "title": "What are Jenkins Pipelines?",
-          "topic": "cicd"
+          "id": 146,
+          "slug": "what-is-feature-flagging",
+          "title": "What is Feature Flagging?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
-        },
-        {
           "id": 20,
           "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
           "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
           "topic": "cicd"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 104,
+          "slug": "what-is-deployment-frequency",
+          "title": "What is Deployment Frequency?",
+          "topic": "devops-metrics-and-kpis"
+        },
+        {
+          "id": 649,
+          "slug": "how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely",
+          "title": "How is Deployment Frequency calculated and what engineering practices increase it safely?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": null
@@ -295,16 +295,16 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 87,
+          "slug": "what-is-gitops",
+          "title": "What is GitOps?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 553,
-          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
-          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
-          "topic": "infrastructure-as-code"
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
+          "topic": "cicd"
         },
         {
           "id": 555,
@@ -352,21 +352,21 @@
       ],
       "related": [
         {
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 620,
+          "slug": "how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway",
+          "title": "How do you implement Canary Releases with weighted traffic shifting in an API Gateway?",
+          "topic": "api-gateway-and-service-mesh"
+        },
+        {
           "id": 762,
           "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
           "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
-          "topic": "cicd"
-        },
-        {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
-        },
-        {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
           "topic": "cicd"
         }
       ],
@@ -409,22 +409,22 @@
       ],
       "related": [
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 290,
+          "slug": "what-does-shift-left-security-mean",
+          "title": "What does shift left security mean?",
+          "topic": "devsecops"
         },
         {
-          "id": 552,
-          "slug": "how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production",
-          "title": "How do you test and validate Infrastructure as Code before applying changes to production?",
-          "topic": "infrastructure-as-code"
+          "id": 254,
+          "slug": "how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation",
+          "title": "How do you use Git hooks for automated linting, testing, and commit validation?",
+          "topic": "version-control"
         },
         {
-          "id": 532,
-          "slug": "what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs",
-          "title": "What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?",
-          "topic": "cicd"
+          "id": 582,
+          "slug": "what-are-git-hooks-and-how-are-they-used-with-pre-commit-frameworks-to-enforce-quality-gates",
+          "title": "What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -465,22 +465,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 20,
+          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
+          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 127,
+          "slug": "what-are-devops-best-practices",
+          "title": "What are DevOps Best Practices?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 18,
-          "slug": "what-are-jenkins-pipelines",
-          "title": "What are Jenkins Pipelines?",
-          "topic": "cicd"
+          "id": 649,
+          "slug": "how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely",
+          "title": "How is Deployment Frequency calculated and what engineering practices increase it safely?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": {
@@ -521,22 +521,22 @@
       ],
       "related": [
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 101,
+          "slug": "what-are-devops-metrics",
+          "title": "What are DevOps Metrics?",
+          "topic": "devops-metrics-and-kpis"
         },
         {
-          "id": 785,
-          "slug": "what-is-the-westrum-organizational-culture-model-and-how-does-dora-use-it",
-          "title": "What is the Westrum organizational culture model and how does DORA use it?",
-          "topic": "devops-culture-and-practices"
+          "id": 787,
+          "slug": "how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery",
+          "title": "How do you measure the impact of AI coding assistants on software delivery?",
+          "topic": "devops-metrics-and-kpis"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 104,
+          "slug": "what-is-deployment-frequency",
+          "title": "What is Deployment Frequency?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": {
@@ -576,22 +576,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 126,
+          "slug": "what-is-devops-culture",
+          "title": "What is DevOps Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 681,
+          "slug": "what-is-the-calms-framework-and-how-does-it-assess-organizational-devops-maturity",
+          "title": "What is the CALMS framework and how does it assess organizational DevOps maturity?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 287,
+          "slug": "how-do-you-scale-devops-culture-across-many-teams",
+          "title": "How do you scale DevOps culture across many teams?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null
@@ -620,22 +620,22 @@
       ],
       "related": [
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 232,
+          "slug": "what-is-the-difference-between-sre-devops-and-platform-engineering",
+          "title": "What is the difference between SRE, DevOps, and Platform Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 96,
+          "slug": "what-is-site-reliability-engineering",
+          "title": "What is Site Reliability Engineering?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 130,
+          "slug": "what-is-team-collaboration-in-devops",
+          "title": "What is Team Collaboration in DevOps?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null

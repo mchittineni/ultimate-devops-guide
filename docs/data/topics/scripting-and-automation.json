@@ -33,22 +33,22 @@
       ],
       "related": [
         {
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
+          "topic": "linux-administration"
+        },
+        {
           "id": 497,
           "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
           "title": "How do you schedule work with cron and systemd timers?",
           "topic": "linux-administration"
         },
         {
-          "id": 41,
-          "slug": "what-are-the-basic-linux-commands-every-devops-engineer-should-know",
-          "title": "What are the basic Linux commands every DevOps engineer should know?",
-          "topic": "linux-administration"
-        },
-        {
-          "id": 42,
-          "slug": "what-is-shell-scripting",
-          "title": "What is Shell Scripting?",
-          "topic": "linux-administration"
+          "id": 471,
+          "slug": "how-do-you-debug-and-safely-test-an-ansible-playbook",
+          "title": "How do you debug and safely test an Ansible playbook?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 497,
-          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
-          "title": "How do you schedule work with cron and systemd timers?",
-          "topic": "linux-administration"
+          "id": 584,
+          "slug": "how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh",
+          "title": "How does Ansible architecture work without agents and how does it execute tasks over SSH?",
+          "topic": "configuration-management"
         },
         {
-          "id": 42,
-          "slug": "what-is-shell-scripting",
-          "title": "What is Shell Scripting?",
-          "topic": "linux-administration"
+          "id": 471,
+          "slug": "how-do-you-debug-and-safely-test-an-ansible-playbook",
+          "title": "How do you debug and safely test an Ansible playbook?",
+          "topic": "configuration-management"
         },
         {
-          "id": 45,
-          "slug": "what-is-linux-file-system-hierarchy",
-          "title": "What is Linux File System Hierarchy?",
-          "topic": "linux-administration"
+          "id": 452,
+          "slug": "what-are-customresourcedefinitions-and-operators-in-kubernetes",
+          "title": "What are CustomResourceDefinitions and operators in Kubernetes?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -119,21 +119,21 @@
       ],
       "related": [
         {
-          "id": 497,
-          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
-          "title": "How do you schedule work with cron and systemd timers?",
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
           "topic": "linux-administration"
+        },
+        {
+          "id": 584,
+          "slug": "how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh",
+          "title": "How does Ansible architecture work without agents and how does it execute tasks over SSH?",
+          "topic": "configuration-management"
         },
         {
           "id": 41,
           "slug": "what-are-the-basic-linux-commands-every-devops-engineer-should-know",
           "title": "What are the basic Linux commands every DevOps engineer should know?",
-          "topic": "linux-administration"
-        },
-        {
-          "id": 42,
-          "slug": "what-is-shell-scripting",
-          "title": "What is Shell Scripting?",
           "topic": "linux-administration"
         }
       ],
@@ -174,10 +174,10 @@
           "topic": "linux-administration"
         },
         {
-          "id": 45,
-          "slug": "what-is-linux-file-system-hierarchy",
-          "title": "What is Linux File System Hierarchy?",
-          "topic": "linux-administration"
+          "id": 408,
+          "slug": "how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes",
+          "title": "How do you troubleshoot a Kubernetes Job or CronJob that never completes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -206,21 +206,21 @@
       ],
       "related": [
         {
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
+          "topic": "linux-administration"
+        },
+        {
           "id": 497,
           "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
           "title": "How do you schedule work with cron and systemd timers?",
           "topic": "linux-administration"
         },
         {
-          "id": 41,
-          "slug": "what-are-the-basic-linux-commands-every-devops-engineer-should-know",
-          "title": "What are the basic Linux commands every DevOps engineer should know?",
-          "topic": "linux-administration"
-        },
-        {
-          "id": 42,
-          "slug": "what-is-shell-scripting",
-          "title": "What is Shell Scripting?",
+          "id": 265,
+          "slug": "how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed",
+          "title": "How do you analyse logs and text files with grep, awk, and sed?",
           "topic": "linux-administration"
         }
       ],
@@ -250,21 +250,21 @@
       ],
       "related": [
         {
-          "id": 497,
-          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
-          "title": "How do you schedule work with cron and systemd timers?",
-          "topic": "linux-administration"
-        },
-        {
-          "id": 238,
-          "slug": "how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers",
-          "title": "How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?",
-          "topic": "linux-administration"
-        },
-        {
           "id": 265,
           "slug": "how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed",
           "title": "How do you analyse logs and text files with grep, awk, and sed?",
+          "topic": "linux-administration"
+        },
+        {
+          "id": 469,
+          "slug": "how-do-you-manage-ansible-inventories-and-variables-across-environments",
+          "title": "How do you manage Ansible inventories and variables across environments?",
+          "topic": "configuration-management"
+        },
+        {
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
           "topic": "linux-administration"
         }
       ],
@@ -293,22 +293,22 @@
       ],
       "related": [
         {
-          "id": 497,
-          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
-          "title": "How do you schedule work with cron and systemd timers?",
-          "topic": "linux-administration"
-        },
-        {
           "id": 265,
           "slug": "how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed",
           "title": "How do you analyse logs and text files with grep, awk, and sed?",
           "topic": "linux-administration"
         },
         {
-          "id": 494,
-          "slug": "what-is-the-difference-between-a-hard-link-and-a-soft-link",
-          "title": "What is the difference between a hard link and a soft link?",
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
           "topic": "linux-administration"
+        },
+        {
+          "id": 450,
+          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
+          "title": "What is inside a Helm chart, and how do you customise one?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -347,22 +347,22 @@
       ],
       "related": [
         {
-          "id": 497,
-          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
-          "title": "How do you schedule work with cron and systemd timers?",
+          "id": 660,
+          "slug": "what-is-localstack-and-how-do-you-test-serverless-cloud-services-locally-in-development-and-ci",
+          "title": "What is LocalStack and how do you test serverless cloud services locally in development and CI?",
+          "topic": "serverless-architecture"
+        },
+        {
+          "id": 42,
+          "slug": "what-is-shell-scripting",
+          "title": "What is Shell Scripting?",
           "topic": "linux-administration"
         },
         {
-          "id": 466,
-          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
-          "title": "How do you run Terraform through a CI/CD pipeline?",
-          "topic": "infrastructure-as-code"
-        },
-        {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 254,
+          "slug": "how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation",
+          "title": "How do you use Git hooks for automated linting, testing, and commit validation?",
+          "topic": "version-control"
         }
       ],
       "quiz": null

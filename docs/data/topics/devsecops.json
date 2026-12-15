@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 36,
+          "slug": "what-is-devsecops",
+          "title": "What is DevSecOps?",
+          "topic": "security-and-compliance"
+        },
+        {
+          "id": 16,
+          "slug": "what-is-ci-cd-pipeline",
+          "title": "What is CI/CD Pipeline?",
           "topic": "cicd"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 749,
+          "slug": "how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments",
+          "title": "How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -76,21 +76,21 @@
       ],
       "related": [
         {
+          "id": 565,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA security testing tools?",
+          "topic": "security-and-compliance"
+        },
+        {
+          "id": 36,
+          "slug": "what-is-devsecops",
+          "title": "What is DevSecOps?",
+          "topic": "security-and-compliance"
+        },
+        {
           "id": 401,
           "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
           "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
-        },
-        {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
           "topic": "cicd"
         }
       ],
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 564,
+          "slug": "what-is-a-software-bill-of-materials-sbom-and-how-does-it-prevent-supply-chain-vulnerabilities",
+          "title": "What is a Software Bill of Materials (SBOM) and how does it prevent supply-chain vulnerabilities?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 767,
+          "slug": "what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used",
+          "title": "What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 539,
+          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
+          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
           "topic": "cicd"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 760,
+          "slug": "how-do-you-sign-git-commits-and-enforce-signed-commits",
+          "title": "How do you sign Git commits and enforce signed commits?",
+          "topic": "version-control"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 127,
+          "slug": "what-are-devops-best-practices",
+          "title": "What are DevOps Best Practices?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 539,
+          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
+          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 760,
+          "slug": "how-do-you-sign-git-commits-and-enforce-signed-commits",
+          "title": "How do you sign Git commits and enforce signed commits?",
+          "topic": "version-control"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 749,
+          "slug": "how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments",
+          "title": "How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 533,
+          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
+          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 457,
+          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
+          "title": "How do you write an efficient and secure GitHub Actions workflow?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 552,
+          "slug": "how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production",
+          "title": "How do you test and validate Infrastructure as Code before applying changes to production?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 143,
+          "slug": "what-is-policy-as-code",
+          "title": "What is Policy as Code?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -334,21 +334,21 @@
       ],
       "related": [
         {
+          "id": 441,
+          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
+          "title": "How do you harden a container image and a Dockerfile?",
+          "topic": "docker"
+        },
+        {
+          "id": 766,
+          "slug": "what-are-cspm-and-cnapp-and-how-do-they-find-cloud-misconfigurations",
+          "title": "What are CSPM and CNAPP, and how do they find cloud misconfigurations?",
+          "topic": "security-and-compliance"
+        },
+        {
           "id": 401,
           "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
           "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
-        },
-        {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
           "topic": "cicd"
         }
       ],
@@ -377,22 +377,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 143,
+          "slug": "what-is-policy-as-code",
+          "title": "What is Policy as Code?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 524,
+          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
+          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 753,
+          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
+          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -420,22 +420,22 @@
       ],
       "related": [
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 36,
+          "slug": "what-is-devsecops",
+          "title": "What is DevSecOps?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 565,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA security testing tools?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 510,
+          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
+          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -466,22 +466,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 631,
+          "slug": "what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials",
+          "title": "What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 442,
+          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
+          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -511,22 +511,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 442,
+          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
+          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 470,
+          "slug": "how-do-you-handle-secrets-in-ansible-with-vault",
+          "title": "How do you handle secrets in Ansible with Vault?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null
@@ -558,22 +558,22 @@
       ],
       "related": [
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
+          "id": 237,
+          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
+          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 714,
+          "slug": "how-do-you-implement-automated-credential-and-api-key-exposure-detection",
+          "title": "How Do You Implement Automated Credential and API Key Exposure Detection?",
+          "topic": "secops"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 254,
+          "slug": "how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation",
+          "title": "How do you use Git hooks for automated linting, testing, and commit validation?",
+          "topic": "version-control"
         }
       ],
       "quiz": {
@@ -615,22 +615,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 760,
+          "slug": "how-do-you-sign-git-commits-and-enforce-signed-commits",
+          "title": "How do you sign Git commits and enforce signed commits?",
+          "topic": "version-control"
+        },
+        {
+          "id": 539,
+          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
+          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
           "topic": "cicd"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
-        },
-        {
-          "id": 538,
-          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
-          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
-          "topic": "cicd"
+          "id": 749,
+          "slug": "how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments",
+          "title": "How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": {
@@ -672,22 +672,22 @@
       ],
       "related": [
         {
-          "id": 458,
-          "slug": "how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline",
-          "title": "How do you integrate SonarQube and quality gates into a pipeline?",
-          "topic": "cicd"
+          "id": 143,
+          "slug": "what-is-policy-as-code",
+          "title": "What is Policy as Code?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 524,
+          "slug": "what-is-the-difference-between-mutating-and-validating-admission-webhooks-in-kubernetes",
+          "title": "What is the difference between Mutating and Validating Admission Webhooks in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 753,
+          "slug": "what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them",
+          "title": "What are Pod Security Standards and how does Pod Security Admission enforce them?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -735,16 +735,16 @@
           "topic": "cicd"
         },
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
-          "topic": "cicd"
+          "id": 564,
+          "slug": "what-is-a-software-bill-of-materials-sbom-and-how-does-it-prevent-supply-chain-vulnerabilities",
+          "title": "What is a Software Bill of Materials (SBOM) and how does it prevent supply-chain vulnerabilities?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 565,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA security testing tools?",
+          "topic": "security-and-compliance"
         }
       ],
       "quiz": {
@@ -786,22 +786,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 565,
+          "slug": "what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools",
+          "title": "What is the difference between SAST, DAST, IAST, and SCA security testing tools?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 401,
-          "slug": "how-do-you-keep-dependencies-up-to-date-without-breaking-the-build",
-          "title": "How do you keep dependencies up to date without breaking the build?",
-          "topic": "cicd"
+          "id": 669,
+          "slug": "what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities",
+          "title": "What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?",
+          "topic": "network-security"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 119,
+          "slug": "what-is-a-web-application-firewall-waf",
+          "title": "What is a Web Application Firewall (WAF)?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -843,22 +843,22 @@
       ],
       "related": [
         {
+          "id": 713,
+          "slug": "how-do-you-design-and-execute-threat-modeling-for-cloud-native-infrastructure",
+          "title": "How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?",
+          "topic": "secops"
+        },
+        {
+          "id": 40,
+          "slug": "what-are-security-best-practices-in-devops",
+          "title": "What are Security Best Practices in DevOps?",
+          "topic": "security-and-compliance"
+        },
+        {
           "id": 510,
           "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
           "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
           "topic": "core-devops-concepts"
-        },
-        {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
         }
       ],
       "quiz": {
@@ -900,22 +900,22 @@
       ],
       "related": [
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 119,
+          "slug": "what-is-a-web-application-firewall-waf",
+          "title": "What is a Web Application Firewall (WAF)?",
+          "topic": "network-security"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 532,
-          "slug": "what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs",
-          "title": "What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?",
-          "topic": "cicd"
+          "id": 669,
+          "slug": "what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities",
+          "title": "What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -956,22 +956,22 @@
       ],
       "related": [
         {
-          "id": 456,
-          "slug": "how-do-you-run-and-secure-a-jenkins-controller-in-production",
-          "title": "How do you run and secure a Jenkins controller in production?",
+          "id": 804,
+          "slug": "how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work",
+          "title": "How do you use AI assistants and agents safely in day-to-day DevOps work?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 538,
+          "slug": "how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests",
+          "title": "How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?",
           "topic": "cicd"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         }
       ],
       "quiz": {

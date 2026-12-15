@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 777,
+          "slug": "how-do-you-manage-cloud-service-quotas-and-capacity-limits",
+          "title": "How do you manage cloud service quotas and capacity limits?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 457,
-          "slug": "how-do-you-write-an-efficient-and-secure-github-actions-workflow",
-          "title": "How do you write an efficient and secure GitHub Actions workflow?",
-          "topic": "cicd"
+          "id": 22,
+          "slug": "what-is-aws-amazon-web-services",
+          "title": "What is AWS (Amazon Web Services)?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 194,
+          "slug": "how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws",
+          "title": "How do Auto Scaling groups and load balancers work together on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 482,
+          "slug": "how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh",
+          "title": "How do you configure Auto Scaling group policies, health checks, and instance refresh?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 197,
+          "slug": "how-do-you-structure-a-multi-account-aws-organisation",
+          "title": "How do you structure a multi-account AWS organisation?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 795,
+          "slug": "how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr",
+          "title": "How do you control image sprawl and storage cost in Amazon ECR?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 547,
+          "slug": "what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them",
+          "title": "What are Cloud Egress fees and how do you architect networks to minimize them?",
+          "topic": "cloud-platforms"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
+        },
+        {
           "id": 396,
           "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
           "title": "How do you speed up a slow CI/CD pipeline?",
           "topic": "cicd"
-        },
-        {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -336,22 +336,22 @@
       ],
       "related": [
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 483,
+          "slug": "what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config",
+          "title": "What is the difference between CloudWatch, CloudTrail, and AWS Config?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 197,
+          "slug": "how-do-you-structure-a-multi-account-aws-organisation",
+          "title": "How do you structure a multi-account AWS organisation?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 474,
+          "slug": "what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint",
+          "title": "What are VPC endpoints, and when do you use a gateway versus an interface endpoint?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -383,22 +383,22 @@
       ],
       "related": [
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 142,
+          "slug": "what-is-finops",
+          "title": "What is FinOps?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 136,
+          "slug": "what-is-cloud-migration",
+          "title": "What is Cloud Migration?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 797,
+          "slug": "what-are-the-pillars-of-the-aws-well-architected-framework",
+          "title": "What are the pillars of the AWS Well-Architected Framework?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -441,22 +441,22 @@
       ],
       "related": [
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 777,
+          "slug": "how-do-you-manage-cloud-service-quotas-and-capacity-limits",
+          "title": "How do you manage cloud service quotas and capacity limits?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 693,
+          "slug": "what-is-the-difference-between-lift-and-shift-and-cloud-native-refactoring-and-what-is-the-technical-debt-risk",
+          "title": "What is the difference between Lift-and-Shift and Cloud-Native Refactoring and what is the technical debt risk?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": {
@@ -498,22 +498,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 482,
+          "slug": "how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh",
+          "title": "How do you configure Auto Scaling group policies, health checks, and instance refresh?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -555,22 +555,22 @@
       ],
       "related": [
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 795,
+          "slug": "how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr",
+          "title": "How do you control image sprawl and storage cost in Amazon ECR?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 796,
+          "slug": "what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget",
+          "title": "What baseline security controls would you apply to an AWS account on a tight budget?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 777,
+          "slug": "how-do-you-manage-cloud-service-quotas-and-capacity-limits",
+          "title": "How do you manage cloud service quotas and capacity limits?",
+          "topic": "cloud-engineering"
         }
       ],
       "quiz": {
@@ -612,22 +612,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 444,
+          "slug": "how-do-requests-limits-and-qos-classes-work-in-kubernetes",
+          "title": "How do requests, limits, and QoS classes work in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 521,
+          "slug": "what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler",
+          "title": "What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?",
+          "topic": "kubernetes"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 258,
+          "slug": "how-do-you-autoscale-workloads-and-nodes-in-kubernetes",
+          "title": "How do you autoscale workloads and nodes in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -670,16 +670,16 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 656,
+          "slug": "what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models",
+          "title": "What is the difference between AWS Lambda, Fargate, and EC2 compute models?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
         },
         {
           "id": 515,

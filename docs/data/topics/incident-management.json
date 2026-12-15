@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 132,
+          "slug": "what-are-monitoring-tools",
+          "title": "What are Monitoring Tools?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 64,
+          "slug": "what-is-business-continuity-planning",
+          "title": "What is Business Continuity Planning?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 128,
+          "slug": "what-is-blameless-culture",
+          "title": "What is Blameless Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 126,
+          "slug": "what-is-devops-culture",
+          "title": "What is DevOps Culture?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 189,
+          "slug": "how-do-you-report-sla-compliance-to-customers",
+          "title": "How do you report SLA compliance to customers?",
+          "topic": "sla-management"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 647,
+          "slug": "how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout",
+          "title": "How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 133,
+          "slug": "what-are-monitoring-best-practices",
+          "title": "What are Monitoring Best Practices?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
+        },
+        {
+          "id": 410,
+          "slug": "how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes",
+          "title": "How do you perform and roll back a rolling update in Kubernetes?",
+          "topic": "kubernetes"
+        },
+        {
           "id": 399,
           "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
           "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
-        },
-        {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
-        },
-        {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -340,22 +340,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 189,
+          "slug": "how-do-you-report-sla-compliance-to-customers",
+          "title": "How do you report SLA compliance to customers?",
+          "topic": "sla-management"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         }
       ],
       "quiz": {
@@ -396,22 +396,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 174,
+          "slug": "how-do-you-run-a-security-incident-response",
+          "title": "How do you run a security incident response?",
+          "topic": "secops"
         },
         {
-          "id": 783,
-          "slug": "what-are-the-three-ways-of-devops",
-          "title": "What are the Three Ways of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 728,
+          "slug": "how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency",
+          "title": "How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?",
+          "topic": "sla-management"
         }
       ],
       "quiz": {
@@ -452,22 +452,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 728,
+          "slug": "how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency",
+          "title": "How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?",
+          "topic": "sla-management"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 189,
+          "slug": "how-do-you-report-sla-compliance-to-customers",
+          "title": "How do you report SLA compliance to customers?",
+          "topic": "sla-management"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -508,22 +508,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 128,
+          "slug": "what-is-blameless-culture",
+          "title": "What is Blameless Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -565,22 +565,22 @@
       ],
       "related": [
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
-          "topic": "cicd"
+          "id": 158,
+          "slug": "what-is-a-self-healing-system",
+          "title": "What is a Self-Healing System?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 648,
+          "slug": "what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks",
+          "title": "What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 591,
+          "slug": "how-does-the-circuit-breaker-pattern-prevent-cascading-failures-in-microservice-architectures",
+          "title": "How does the Circuit Breaker pattern prevent cascading failures in microservice architectures?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -621,22 +621,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 645,
+          "slug": "what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes",
+          "title": "What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 722,
+          "slug": "how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership",
+          "title": "How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {

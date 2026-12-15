@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
-        },
-        {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "id": 284,
+          "slug": "what-is-container-orchestration-and-why-do-you-need-it",
+          "title": "What is container orchestration and why do you need it?",
           "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 158,
+          "slug": "what-is-a-self-healing-system",
+          "title": "What is a Self-Healing System?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         },
         {
           "id": 411,
           "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
           "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
           "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 605,
+          "slug": "what-are-sidecar-ambassador-and-adapter-container-design-patterns",
+          "title": "What are Sidecar, Ambassador, and Adapter container design patterns?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 704,
+          "slug": "what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul",
+          "title": "What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "id": 193,
+          "slug": "what-is-the-difference-between-ecs-eks-and-fargate",
+          "title": "What is the difference between ECS, EKS, and Fargate?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 284,
+          "slug": "what-is-container-orchestration-and-why-do-you-need-it",
+          "title": "What is container orchestration and why do you need it?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 625,
-          "slug": "what-is-the-difference-between-client-go-informers-listers-and-reflector-components",
-          "title": "What is the difference between client-go Informers, Listers, and Reflector components?",
-          "topic": "container-orchestration-advanced"
+          "id": 252,
+          "slug": "what-are-docker-network-types-bridge-host-overlay-macvlan",
+          "title": "What are Docker network types (Bridge, Host, Overlay, Macvlan)?",
+          "topic": "docker"
         }
       ],
       "quiz": null
@@ -248,21 +248,21 @@
       ],
       "related": [
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 793,
+          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
+          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
+          "topic": "docker"
+        },
+        {
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         },
         {
           "id": 412,
           "slug": "how-do-you-troubleshoot-a-failed-helm-release",
           "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 622,
-          "slug": "how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops",
-          "title": "How does the Kubernetes Controller Pattern implement declarative reconciliation loops?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
           "id": 413,
           "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
           "title": "How do you run and scale a stateful application on Kubernetes?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 451,
-          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
-          "title": "How do you back up and restore a Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 431,
+          "slug": "how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes",
+          "title": "How do you containerise a legacy application and move it to Kubernetes?",
+          "topic": "cloud-migration"
+        },
+        {
+          "id": 419,
+          "slug": "how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly",
+          "title": "How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -334,21 +334,21 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "id": 82,
+          "slug": "what-are-daemonsets-in-kubernetes",
+          "title": "What are DaemonSets in Kubernetes?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
+          "id": 240,
+          "slug": "how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes",
+          "title": "How do you orchestrate and autoscale GPU workloads in Kubernetes?",
+          "topic": "platform-engineering"
+        },
+        {
+          "id": 413,
+          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
+          "title": "How do you run and scale a stateful application on Kubernetes?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -377,21 +377,21 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 208,
+          "slug": "how-does-iam-work-in-google-cloud",
+          "title": "How does IAM work in Google Cloud?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 716,
+          "slug": "how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters",
+          "title": "How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?",
+          "topic": "secops"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -420,22 +420,22 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 420,
+          "slug": "why-did-your-autoscaling-not-kick-in-during-a-traffic-spike",
+          "title": "Why did your autoscaling not kick in during a traffic spike?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
+          "id": 639,
+          "slug": "how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning",
+          "title": "How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -463,22 +463,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -507,10 +507,10 @@
       ],
       "related": [
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
           "id": 415,
@@ -519,10 +519,10 @@
           "topic": "docker"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 427,
+          "slug": "how-do-you-debug-a-service-mesh-that-is-breaking-service-to-service-traffic",
+          "title": "How do you debug a service mesh that is breaking service-to-service traffic?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -552,22 +552,22 @@
       ],
       "related": [
         {
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
+        },
+        {
           "id": 453,
           "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
           "title": "How do you run a multi-tenant Kubernetes cluster?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 500,
-          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
-          "title": "How does Prometheus collect metrics, and what components sit around it?",
-          "topic": "monitoring-and-logging"
-        },
-        {
-          "id": 501,
-          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
-          "title": "How do the ELK and EFK stacks fit together?",
-          "topic": "monitoring-and-logging"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -597,22 +597,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 668,
+          "slug": "what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic",
+          "title": "What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?",
+          "topic": "network-security"
         },
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 739,
+          "slug": "how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni",
+          "title": "How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 472,
+          "slug": "what-is-the-difference-between-a-security-group-and-a-network-acl",
+          "title": "What is the difference between a security group and a network ACL?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -642,22 +642,22 @@
       ],
       "related": [
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -687,22 +687,22 @@
       ],
       "related": [
         {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
+          "id": 627,
+          "slug": "how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers",
+          "title": "How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 451,
-          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
-          "title": "How do you back up and restore a Kubernetes cluster?",
+          "id": 413,
+          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
+          "title": "How do you run and scale a stateful application on Kubernetes?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -732,22 +732,22 @@
       ],
       "related": [
         {
-          "id": 500,
-          "slug": "how-does-prometheus-collect-metrics-and-what-components-sit-around-it",
-          "title": "How does Prometheus collect metrics, and what components sit around it?",
-          "topic": "monitoring-and-logging"
+          "id": 497,
+          "slug": "how-do-you-schedule-work-with-cron-and-systemd-timers",
+          "title": "How do you schedule work with cron and systemd timers?",
+          "topic": "linux-administration"
         },
         {
-          "id": 501,
-          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
-          "title": "How do the ELK and EFK stacks fit together?",
-          "topic": "monitoring-and-logging"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": null
@@ -777,21 +777,21 @@
       ],
       "related": [
         {
+          "id": 516,
+          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
+          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
+          "topic": "docker"
+        },
+        {
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
+        },
+        {
           "id": 411,
           "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
           "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -822,22 +822,22 @@
       ],
       "related": [
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 425,
+          "slug": "how-do-you-respond-when-a-deployment-breaks-production",
+          "title": "How do you respond when a deployment breaks production?",
+          "topic": "incident-management"
         },
         {
-          "id": 451,
-          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
-          "title": "How do you back up and restore a Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": null
@@ -866,22 +866,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         },
         {
-          "id": 441,
-          "slug": "how-do-you-harden-a-container-image-and-a-dockerfile",
-          "title": "How do you harden a container image and a Dockerfile?",
-          "topic": "docker"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 429,
+          "slug": "how-do-you-rotate-secrets-without-downtime",
+          "title": "How do you rotate secrets without downtime?",
+          "topic": "devsecops"
         }
       ],
       "quiz": null
@@ -910,21 +910,21 @@
       ],
       "related": [
         {
+          "id": 479,
+          "slug": "how-do-you-choose-between-ebs-efs-and-s3",
+          "title": "How do you choose between EBS, EFS, and S3?",
+          "topic": "aws-engineering"
+        },
+        {
           "id": 413,
           "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
           "title": "How do you run and scale a stateful application on Kubernetes?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 450,
-          "slug": "what-is-inside-a-helm-chart-and-how-do-you-customise-one",
-          "title": "What is inside a Helm chart, and how do you customise one?",
+          "id": 627,
+          "slug": "how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers",
+          "title": "How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -955,22 +955,22 @@
       ],
       "related": [
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 639,
+          "slug": "how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning",
+          "title": "How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 516,
+          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
+          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
+          "topic": "docker"
         },
         {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
-          "topic": "container-orchestration-advanced"
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": null
@@ -999,22 +999,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 605,
+          "slug": "what-are-sidecar-ambassador-and-adapter-container-design-patterns",
+          "title": "What are Sidecar, Ambassador, and Adapter container design patterns?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -1055,10 +1055,10 @@
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
-          "topic": "container-orchestration-advanced"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -1088,22 +1088,22 @@
       ],
       "related": [
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 739,
+          "slug": "how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni",
+          "title": "How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?",
+          "topic": "azure-engineering"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 668,
+          "slug": "what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic",
+          "title": "What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?",
+          "topic": "network-security"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 704,
+          "slug": "what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul",
+          "title": "What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -1133,6 +1133,12 @@
       ],
       "related": [
         {
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
+        },
+        {
           "id": 411,
           "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
           "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
@@ -1142,12 +1148,6 @@
           "id": 413,
           "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
           "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 414,
-          "slug": "how-do-you-run-an-application-across-multiple-kubernetes-clusters",
-          "title": "How do you run an application across multiple Kubernetes clusters?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -1178,22 +1178,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 411,
+          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
+          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 507,
+          "slug": "what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504",
+          "title": "What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -1224,22 +1224,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 620,
+          "slug": "how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway",
+          "title": "How do you implement Canary Releases with weighted traffic shifting in an API Gateway?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 76,
+          "slug": "what-is-an-api-gateway",
+          "title": "What is an API Gateway?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -1280,22 +1280,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 639,
+          "slug": "how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning",
+          "title": "How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 420,
+          "slug": "why-did-your-autoscaling-not-kick-in-during-a-traffic-spike",
+          "title": "Why did your autoscaling not kick in during a traffic spike?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -1336,22 +1336,22 @@
       ],
       "related": [
         {
-          "id": 622,
-          "slug": "how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops",
-          "title": "How does the Kubernetes Controller Pattern implement declarative reconciliation loops?",
-          "topic": "container-orchestration-advanced"
+          "id": 639,
+          "slug": "how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning",
+          "title": "How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?",
+          "topic": "cloud-cost-optimization"
         },
         {
-          "id": 625,
-          "slug": "what-is-the-difference-between-client-go-informers-listers-and-reflector-components",
-          "title": "What is the difference between client-go Informers, Listers, and Reflector components?",
-          "topic": "container-orchestration-advanced"
+          "id": 516,
+          "slug": "what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill",
+          "title": "What happens under the hood when a container experiences an Out Of Memory (OOM) kill?",
+          "topic": "docker"
         },
         {
-          "id": 626,
-          "slug": "what-are-kubernetes-dynamic-resource-allocation-dra-and-device-plugins-for-gpu-fpga-workloads",
-          "title": "What are Kubernetes Dynamic Resource Allocation (DRA) and Device Plugins for GPU/FPGA workloads?",
-          "topic": "container-orchestration-advanced"
+          "id": 514,
+          "slug": "what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1",
+          "title": "What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?",
+          "topic": "docker"
         }
       ],
       "quiz": {
@@ -1392,22 +1392,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
+        },
+        {
+          "id": 513,
+          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
+          "title": "How does Docker multi-stage building optimize container security and image size?",
           "topic": "docker"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
-        },
-        {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 569,
+          "slug": "what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers",
+          "title": "What are Linux namespaces and how do they form the architectural foundation of containers?",
+          "topic": "linux-administration"
         }
       ],
       "quiz": {
@@ -1454,16 +1454,16 @@
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 513,
-          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
-          "title": "How does Docker multi-stage building optimize container security and image size?",
-          "topic": "docker"
+          "id": 707,
+          "slug": "what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance",
+          "title": "What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?",
+          "topic": "devsecops"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 244,
+          "slug": "how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper",
+          "title": "How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -1504,22 +1504,22 @@
       ],
       "related": [
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "id": 624,
+          "slug": "how-does-the-kubernetes-api-server-handle-optimistic-concurrency-control-using-resourceversion",
+          "title": "How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?",
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 601,
+          "slug": "what-are-split-brain-scenarios-in-clustered-storage-and-how-do-quorum-systems-prevent-data-corruption",
+          "title": "What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 451,
-          "slug": "how-do-you-back-up-and-restore-a-kubernetes-cluster",
-          "title": "How do you back up and restore a Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 772,
+          "slug": "how-do-you-monitor-a-kubernetes-cluster-end-to-end",
+          "title": "How do you monitor a Kubernetes cluster end to end?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": {
@@ -1560,21 +1560,21 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 413,
+          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
+          "title": "How do you run and scale a stateful application on Kubernetes?",
+          "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 82,
+          "slug": "what-are-daemonsets-in-kubernetes",
+          "title": "What are DaemonSets in Kubernetes?",
+          "topic": "container-orchestration-advanced"
         },
         {
           "id": 411,
           "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
           "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -1616,22 +1616,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 435,
+          "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+          "title": "How do you troubleshoot a DNS problem in production?",
+          "topic": "cloud-engineering"
         },
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 704,
+          "slug": "what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul",
+          "title": "What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 270,
+          "slug": "what-happens-when-a-user-opens-your-application-in-a-browser",
+          "title": "What happens when a user opens your application in a browser?",
+          "topic": "network-security"
         }
       ],
       "quiz": {
@@ -1672,22 +1672,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 490,
+          "slug": "how-do-you-plan-cidr-ranges-and-subnets",
+          "title": "How do you plan CIDR ranges and subnets?",
+          "topic": "network-security"
         },
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 191,
+          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
+          "title": "How do you design a production-ready VPC on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 739,
+          "slug": "how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni",
+          "title": "How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {
@@ -1728,21 +1728,21 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 452,
+          "slug": "what-are-customresourcedefinitions-and-operators-in-kubernetes",
+          "title": "What are CustomResourceDefinitions and operators in Kubernetes?",
+          "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 623,
+          "slug": "what-are-custom-resource-definitions-crds-and-how-do-custom-operators-extend-the-kubernetes-api",
+          "title": "What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?",
+          "topic": "container-orchestration-advanced"
         },
         {
           "id": 622,
           "slug": "how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops",
           "title": "How does the Kubernetes Controller Pattern implement declarative reconciliation loops?",
-          "topic": "container-orchestration-advanced"
-        },
-        {
-          "id": 625,
-          "slug": "what-is-the-difference-between-client-go-informers-listers-and-reflector-components",
-          "title": "What is the difference between client-go Informers, Listers, and Reflector components?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -1784,10 +1784,10 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 755,
+          "slug": "how-do-you-upgrade-an-amazon-eks-cluster-safely",
+          "title": "How do you upgrade an Amazon EKS cluster safely?",
+          "topic": "aws-engineering"
         },
         {
           "id": 411,
@@ -1796,9 +1796,9 @@
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
+          "id": 628,
+          "slug": "what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops",
+          "title": "What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -1840,22 +1840,22 @@
       ],
       "related": [
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
+          "id": 270,
+          "slug": "what-happens-when-a-user-opens-your-application-in-a-browser",
+          "title": "What happens when a user opens your application in a browser?",
+          "topic": "network-security"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
-          "topic": "container-orchestration-advanced"
+          "id": 704,
+          "slug": "what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul",
+          "title": "What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -1894,22 +1894,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
-        },
-        {
           "id": 793,
           "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
           "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
           "topic": "docker"
         },
         {
-          "id": 6,
-          "slug": "what-is-docker",
-          "title": "What is Docker?",
-          "topic": "docker"
+          "id": 795,
+          "slug": "how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr",
+          "title": "How do you control image sprawl and storage cost in Amazon ECR?",
+          "topic": "aws-engineering"
+        },
+        {
+          "id": 412,
+          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
+          "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -1947,10 +1947,10 @@
       ],
       "related": [
         {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
-          "topic": "container-orchestration-advanced"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         },
         {
           "id": 412,
@@ -1959,9 +1959,9 @@
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 413,
-          "slug": "how-do-you-run-and-scale-a-stateful-application-on-kubernetes",
-          "title": "How do you run and scale a stateful application on Kubernetes?",
+          "id": 82,
+          "slug": "what-are-daemonsets-in-kubernetes",
+          "title": "What are DaemonSets in Kubernetes?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -2001,22 +2001,22 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
+          "id": 518,
+          "slug": "why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution",
+          "title": "Why should you avoid running containers as the root user and how do you enforce non-root execution?",
           "topic": "docker"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 38,
+          "slug": "what-is-container-security",
+          "title": "What is Container Security?",
+          "topic": "security-and-compliance"
         },
         {
-          "id": 453,
-          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
-          "title": "How do you run a multi-tenant Kubernetes cluster?",
-          "topic": "container-orchestration-advanced"
+          "id": 244,
+          "slug": "how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper",
+          "title": "How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?",
+          "topic": "devsecops"
         }
       ],
       "quiz": {
@@ -2057,16 +2057,16 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 504,
+          "slug": "how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow",
+          "title": "How do you manage Kubernetes secrets in a GitOps workflow?",
+          "topic": "devsecops"
         },
         {
-          "id": 628,
-          "slug": "what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops",
-          "title": "What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?",
-          "topic": "container-orchestration-advanced"
+          "id": 486,
+          "slug": "how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines",
+          "title": "How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?",
+          "topic": "azure-engineering"
         },
         {
           "id": 416,
@@ -2113,21 +2113,21 @@
       ],
       "related": [
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 668,
+          "slug": "what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic",
+          "title": "What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?",
+          "topic": "network-security"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
+          "id": 452,
+          "slug": "what-are-customresourcedefinitions-and-operators-in-kubernetes",
+          "title": "What are CustomResourceDefinitions and operators in Kubernetes?",
           "topic": "container-orchestration-advanced"
         }
       ],
@@ -2169,10 +2169,10 @@
       ],
       "related": [
         {
-          "id": 513,
-          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
-          "title": "How does Docker multi-stage building optimize container security and image size?",
-          "topic": "docker"
+          "id": 453,
+          "slug": "how-do-you-run-a-multi-tenant-kubernetes-cluster",
+          "title": "How do you run a multi-tenant Kubernetes cluster?",
+          "topic": "container-orchestration-advanced"
         },
         {
           "id": 411,
@@ -2181,10 +2181,10 @@
           "topic": "container-orchestration-advanced"
         },
         {
-          "id": 412,
-          "slug": "how-do-you-troubleshoot-a-failed-helm-release",
-          "title": "How do you troubleshoot a failed Helm release?",
-          "topic": "container-orchestration-advanced"
+          "id": 639,
+          "slug": "how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning",
+          "title": "How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?",
+          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": {
@@ -2225,21 +2225,21 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
-        },
-        {
-          "id": 411,
-          "slug": "how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime",
-          "title": "How do you upgrade a production Kubernetes cluster with zero downtime?",
+          "id": 628,
+          "slug": "what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops",
+          "title": "What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?",
           "topic": "container-orchestration-advanced"
         },
         {
           "id": 412,
           "slug": "how-do-you-troubleshoot-a-failed-helm-release",
           "title": "How do you troubleshoot a failed Helm release?",
+          "topic": "container-orchestration-advanced"
+        },
+        {
+          "id": 81,
+          "slug": "what-are-statefulsets-in-kubernetes",
+          "title": "What are StatefulSets in Kubernetes?",
           "topic": "container-orchestration-advanced"
         }
       ],

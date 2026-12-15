@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 269,
+          "slug": "what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer",
+          "title": "What is the difference between a layer 4 and a layer 7 load balancer?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 493,
+          "slug": "what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy",
+          "title": "What is the difference between a reverse proxy and a forward proxy?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 493,
+          "slug": "what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy",
+          "title": "What is the difference between a reverse proxy and a forward proxy?",
+          "topic": "network-security"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 798,
+          "slug": "when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer",
+          "title": "When do you use Amazon API Gateway versus an Application Load Balancer?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 108,
+          "slug": "what-are-the-benefits-of-serverless",
+          "title": "What are the benefits of Serverless?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 492,
+          "slug": "how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos",
+          "title": "How do you protect a public web application against the OWASP Top 10 and DDoS?",
+          "topic": "network-security"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 119,
+          "slug": "what-is-a-web-application-firewall-waf",
+          "title": "What is a Web Application Firewall (WAF)?",
+          "topic": "network-security"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 798,
+          "slug": "when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer",
+          "title": "When do you use Amazon API Gateway versus an Application Load Balancer?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 595,
+          "slug": "what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ",
+          "title": "What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 300,
+          "slug": "how-do-you-design-a-system-to-degrade-gracefully-under-overload",
+          "title": "How do you design a system to degrade gracefully under overload?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 590,
+          "slug": "what-is-the-thundering-herd-problem-and-how-do-jitter-and-exponential-backoff-prevent-it",
+          "title": "What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 463,
+          "slug": "how-do-you-write-and-structure-a-reusable-terraform-module",
+          "title": "How do you write and structure a reusable Terraform module?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 26,
+          "slug": "what-is-infrastructure-as-code",
+          "title": "What is Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 156,
+          "slug": "what-is-a-service-mesh-control-plane",
+          "title": "What is a Service Mesh Control Plane?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -339,22 +339,22 @@
       ],
       "related": [
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 419,
+          "slug": "how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly",
+          "title": "How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 406,
+          "slug": "how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic",
+          "title": "How do you debug a Kubernetes Ingress that is not routing traffic?",
+          "topic": "kubernetes"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 487,
+          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
+          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -386,22 +386,22 @@
       ],
       "related": [
         {
-          "id": 517,
-          "slug": "how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation",
-          "title": "How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?",
-          "topic": "docker"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 794,
-          "slug": "how-do-you-containerise-a-three-tier-application-with-docker-and-docker-compose",
-          "title": "How do you containerise a three-tier application with Docker and Docker Compose?",
-          "topic": "docker"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 156,
+          "slug": "what-is-a-service-mesh-control-plane",
+          "title": "What is a Service Mesh Control Plane?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -442,22 +442,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 156,
+          "slug": "what-is-a-service-mesh-control-plane",
+          "title": "What is a Service Mesh Control Plane?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 19,
-          "slug": "what-is-gitlab-ci",
-          "title": "What is GitLab CI?",
-          "topic": "cicd"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -499,22 +499,22 @@
       ],
       "related": [
         {
-          "id": 533,
-          "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
-          "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 156,
+          "slug": "what-is-a-service-mesh-control-plane",
+          "title": "What is a Service Mesh Control Plane?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 539,
-          "slug": "what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity",
-          "title": "What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?",
-          "topic": "cicd"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 513,
-          "slug": "how-does-docker-multi-stage-building-optimize-container-security-and-image-size",
-          "title": "How does Docker multi-stage building optimize container security and image size?",
-          "topic": "docker"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -556,22 +556,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -613,22 +613,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 298,
+          "slug": "how-do-you-load-test-safely-against-production",
+          "title": "How do you load test safely against production?",
+          "topic": "performance-testing"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 536,
-          "slug": "how-do-you-detect-isolate-and-eradicate-flaky-tests-in-a-ci-cd-pipeline",
-          "title": "How do you detect, isolate, and eradicate flaky tests in a CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -675,15 +675,15 @@
           "topic": "core-devops-concepts"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 18,
-          "slug": "what-are-jenkins-pipelines",
-          "title": "What are Jenkins Pipelines?",
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
           "topic": "cicd"
         }
       ],
@@ -725,22 +725,22 @@
       ],
       "related": [
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 68,
+          "slug": "what-is-service-mesh",
+          "title": "What is Service Mesh?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 144,
+          "slug": "what-is-chaos-engineering",
+          "title": "What is Chaos Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 20,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "cicd"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         }
       ],
       "quiz": {
@@ -781,22 +781,22 @@
       ],
       "related": [
         {
+          "id": 546,
+          "slug": "how-does-cloud-iam-role-federation-differ-from-static-service-account-keys",
+          "title": "How does Cloud IAM Role Federation differ from static Service Account keys?",
+          "topic": "cloud-platforms"
+        },
+        {
           "id": 533,
           "slug": "how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines",
           "title": "How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?",
           "topic": "cicd"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 488,
+          "slug": "what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration",
+          "title": "What is the difference between a managed identity, a service principal, and an app registration?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": {

@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 149,
+          "slug": "what-is-a-service-level-objective-slo",
+          "title": "What is a Service Level Objective (SLO)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 642,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue",
+          "title": "What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 610,
+          "slug": "why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency",
+          "title": "Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 96,
+          "slug": "what-is-site-reliability-engineering",
+          "title": "What is Site Reliability Engineering?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 775,
+          "slug": "what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it",
+          "title": "What is the transactional outbox pattern and how do idempotent consumers complete it?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 57,
+          "slug": "what-is-high-availability",
+          "title": "What is High Availability?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 300,
+          "slug": "how-do-you-design-a-system-to-degrade-gracefully-under-overload",
+          "title": "How do you design a system to degrade gracefully under overload?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 621,
+          "slug": "what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh",
+          "title": "What is Fault Injection testing and how is it executed via a Service Mesh?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 642,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue",
+          "title": "What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 768,
+          "slug": "how-do-you-scale-prometheus-for-high-availability-and-long-term-storage-with-thanos-mimir-or-victoriametrics",
+          "title": "How do you scale Prometheus for high availability and long-term storage with Thanos, Mimir, or VictoriaMetrics?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -379,22 +379,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 642,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue",
+          "title": "What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -434,22 +434,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 562,
+          "slug": "how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries",
+          "title": "How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 396,
-          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
-          "title": "How do you speed up a slow CI/CD pipeline?",
-          "topic": "cicd"
+          "id": 659,
+          "slug": "what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems",
+          "title": "What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -489,22 +489,22 @@
       ],
       "related": [
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 725,
+          "slug": "how-are-service-credits-and-penalties-structured-in-enterprise-cloud-slas",
+          "title": "How Are Service Credits and Penalties Structured in Enterprise Cloud SLAs?",
+          "topic": "sla-management"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 724,
+          "slug": "what-is-the-difference-between-an-sla-an-slo-and-an-ola",
+          "title": "What is the Difference Between an SLA, an SLO, and an OLA?",
+          "topic": "sla-management"
         }
       ],
       "quiz": {
@@ -544,22 +544,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 642,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue",
+          "title": "What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 233,
+          "slug": "how-do-you-design-alerts-that-page-a-human",
+          "title": "How do you design alerts that page a human?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -599,22 +599,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 99,
+          "slug": "what-is-error-budget",
+          "title": "What is Error Budget?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 641,
+          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
+          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -655,22 +655,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 98,
+          "slug": "what-are-service-level-indicators-slis",
+          "title": "What are Service Level Indicators (SLIs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 69,
+          "slug": "what-is-event-driven-architecture",
+          "title": "What is Event-Driven Architecture?",
+          "topic": "cloud-native-architecture"
         }
       ],
       "quiz": {

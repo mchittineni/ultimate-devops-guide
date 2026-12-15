@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 56,
+          "slug": "what-is-scalability-in-devops",
+          "title": "What is Scalability in DevOps?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 431,
+          "slug": "how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes",
+          "title": "How do you containerise a legacy application and move it to Kubernetes?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 153,
+          "slug": "what-is-observability",
+          "title": "What is Observability?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -82,16 +82,16 @@
           "topic": "cicd"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 684,
+          "slug": "what-is-conway-s-law-and-how-does-the-reverse-conway-maneuver-architect-microservices",
+          "title": "What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 663,
+          "slug": "what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures",
+          "title": "What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 84,
+          "slug": "what-is-istio",
+          "title": "What is Istio?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 276,
+          "slug": "how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax",
+          "title": "How do you run a service mesh in production without the sidecar tax?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 618,
+          "slug": "what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed",
+          "title": "What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?",
+          "topic": "api-gateway-and-service-mesh"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 659,
+          "slug": "what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems",
+          "title": "What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 723,
+          "slug": "how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures",
+          "title": "How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 431,
+          "slug": "how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes",
+          "title": "How do you containerise a legacy application and move it to Kubernetes?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 421,
+          "slug": "what-is-immutable-infrastructure-and-how-do-you-adopt-it",
+          "title": "What is immutable infrastructure and how do you adopt it?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 127,
+          "slug": "what-are-devops-best-practices",
+          "title": "What are DevOps Best Practices?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
+          "id": 684,
+          "slug": "what-is-conway-s-law-and-how-does-the-reverse-conway-maneuver-architect-microservices",
+          "title": "What is Conway's Law and how does the Reverse Conway Maneuver architect microservices?",
+          "topic": "devops-culture-and-practices"
+        },
+        {
           "id": 400,
           "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
           "title": "How do you design CI/CD for a microservices architecture?",
           "topic": "cicd"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 287,
+          "slug": "how-do-you-scale-devops-culture-across-many-teams",
+          "title": "How do you scale DevOps culture across many teams?",
+          "topic": "devops-culture-and-practices"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 610,
+          "slug": "why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency",
+          "title": "Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?",
+          "topic": "performance-testing"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 417,
+          "slug": "how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load",
+          "title": "How do you troubleshoot a database that is slow or timing out under load?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 75,
+          "slug": "how-to-analyze-performance-test-results",
+          "title": "How to analyze Performance Test Results?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": null
@@ -340,22 +340,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 473,
+          "slug": "how-does-a-private-subnet-reach-the-internet",
+          "title": "How does a private subnet reach the internet?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 415,
-          "slug": "how-do-you-troubleshoot-docker-networking-between-containers",
-          "title": "How do you troubleshoot Docker networking between containers?",
-          "topic": "docker"
+          "id": 191,
+          "slug": "how-do-you-design-a-production-ready-vpc-on-aws",
+          "title": "How do you design a production-ready VPC on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 297,
+          "slug": "how-do-you-design-defence-in-depth-for-a-cloud-network",
+          "title": "How do you design defence in depth for a cloud network?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -386,22 +386,22 @@
       ],
       "related": [
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 431,
+          "slug": "how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes",
+          "title": "How do you containerise a legacy application and move it to Kubernetes?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 442,
+          "slug": "what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes",
+          "title": "What is the difference between a ConfigMap and a Secret in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 790,
+          "slug": "what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost",
+          "title": "What Kubernetes production best practices do you follow for reliability, security, and cost?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -443,22 +443,22 @@
       ],
       "related": [
         {
-          "id": 454,
-          "slug": "what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline",
-          "title": "What is the difference between a declarative and a scripted Jenkins pipeline?",
-          "topic": "cicd"
+          "id": 658,
+          "slug": "what-are-step-functions-and-how-do-serverless-state-machines-manage-distributed-microservice-workflows",
+          "title": "What are Step Functions and how do serverless state machines manage distributed microservice workflows?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 7,
-          "slug": "what-is-the-difference-between-docker-image-and-docker-container",
-          "title": "What is the difference between Docker Image and Docker Container?",
-          "topic": "docker"
+          "id": 659,
+          "slug": "what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems",
+          "title": "What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 440,
-          "slug": "what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker",
-          "title": "What is the difference between a bind mount and a volume in Docker?",
-          "topic": "docker"
+          "id": 723,
+          "slug": "how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures",
+          "title": "How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": {
@@ -499,22 +499,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 658,
+          "slug": "what-are-step-functions-and-how-do-serverless-state-machines-manage-distributed-microservice-workflows",
+          "title": "What are Step Functions and how do serverless state machines manage distributed microservice workflows?",
+          "topic": "serverless-architecture"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 663,
+          "slug": "what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures",
+          "title": "What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         }
       ],
       "quiz": {
@@ -556,22 +556,22 @@
       ],
       "related": [
         {
-          "id": 535,
-          "slug": "what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup",
-          "title": "What are ephemeral preview environments and how do you manage their lifecycle and cleanup?",
-          "topic": "cicd"
+          "id": 155,
+          "slug": "what-is-a-sidecar-pattern",
+          "title": "What is a Sidecar Pattern?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 793,
-          "slug": "why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs",
-          "title": "Why does a container image that works locally fail on Kubernetes or ECS?",
-          "topic": "docker"
+          "id": 13,
+          "slug": "what-is-a-pod-in-kubernetes",
+          "title": "What is a Pod in Kubernetes?",
+          "topic": "kubernetes"
         },
         {
-          "id": 416,
-          "slug": "why-does-a-container-fail-to-start-with-a-permission-denied-error",
-          "title": "Why does a container fail to start with a permission denied error?",
-          "topic": "docker"
+          "id": 445,
+          "slug": "what-are-init-containers-and-sidecar-containers-in-kubernetes",
+          "title": "What are init containers and sidecar containers in Kubernetes?",
+          "topic": "kubernetes"
         }
       ],
       "quiz": {
@@ -612,22 +612,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 139,
+          "slug": "what-is-application-modernization",
+          "title": "What is Application Modernization?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 432,
+          "slug": "how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider",
+          "title": "How do you migrate a Kubernetes cluster to another cloud provider?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 289,
+          "slug": "how-do-you-consolidate-a-sprawling-devops-toolchain",
+          "title": "How do you consolidate a sprawling DevOps toolchain?",
+          "topic": "devops-tools-and-automation"
         }
       ],
       "quiz": {
@@ -669,22 +669,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 663,
+          "slug": "what-are-acid-and-base-consistency-models-and-how-do-they-govern-sql-versus-nosql-architectures",
+          "title": "What are ACID and BASE consistency models and how do they govern SQL versus NoSQL architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 769,
+          "slug": "how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql",
+          "title": "How does Grafana Loki store logs, and how do you query them with LogQL?",
+          "topic": "monitoring-and-logging"
         }
       ],
       "quiz": {
@@ -725,22 +725,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 214,
+          "slug": "when-do-you-use-bigquery-cloud-sql-or-spanner",
+          "title": "When do you use BigQuery, Cloud SQL, or Spanner?",
+          "topic": "gcp-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -781,22 +781,22 @@
       ],
       "related": [
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 666,
+          "slug": "what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures",
+          "title": "What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?",
+          "topic": "database-management-in-devops"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 181,
+          "slug": "how-do-you-define-slos-for-batch-and-asynchronous-workloads",
+          "title": "How do you define SLOs for batch and asynchronous workloads?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null

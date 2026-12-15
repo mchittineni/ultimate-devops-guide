@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 722,
+          "slug": "how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership",
+          "title": "How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?",
           "topic": "slo-engineering"
         },
         {
-          "id": 178,
-          "slug": "what-is-multi-window-multi-burn-rate-alerting",
-          "title": "What is multi-window multi-burn-rate alerting?",
-          "topic": "slo-engineering"
-        },
-        {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
-          "topic": "slo-engineering"
+          "id": 149,
+          "slug": "what-is-a-service-level-objective-slo",
+          "title": "What is a Service Level Objective (SLO)?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -76,10 +76,10 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 149,
+          "slug": "what-is-a-service-level-objective-slo",
+          "title": "What is a Service Level Objective (SLO)?",
+          "topic": "advanced-devops-cloud"
         },
         {
           "id": 178,
@@ -88,9 +88,9 @@
           "topic": "slo-engineering"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
+          "id": 304,
+          "slug": "what-do-you-need-before-you-can-set-your-first-slo",
+          "title": "What do you need before you can set your first SLO?",
           "topic": "slo-engineering"
         }
       ],
@@ -119,21 +119,21 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
-        },
-        {
-          "id": 178,
-          "slug": "what-is-multi-window-multi-burn-rate-alerting",
-          "title": "What is multi-window multi-burn-rate alerting?",
-          "topic": "slo-engineering"
+          "id": 150,
+          "slug": "what-is-a-service-level-indicator-sli",
+          "title": "What is a Service Level Indicator (SLI)?",
+          "topic": "advanced-devops-cloud"
         },
         {
           "id": 179,
           "slug": "how-do-you-measure-a-latency-sli-correctly",
           "title": "How do you measure a latency SLI correctly?",
+          "topic": "slo-engineering"
+        },
+        {
+          "id": 718,
+          "slug": "what-is-the-difference-between-request-based-and-window-based-slis",
+          "title": "What is the Difference Between Request-Based and Window-Based SLIs?",
           "topic": "slo-engineering"
         }
       ],
@@ -162,21 +162,21 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
+        },
+        {
+          "id": 180,
+          "slug": "what-is-an-error-budget-policy",
+          "title": "What is an error budget policy?",
           "topic": "slo-engineering"
         },
         {
-          "id": 178,
-          "slug": "what-is-multi-window-multi-burn-rate-alerting",
-          "title": "What is multi-window multi-burn-rate alerting?",
-          "topic": "slo-engineering"
-        },
-        {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
+          "id": 721,
+          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
+          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
           "topic": "slo-engineering"
         }
       ],
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 2,
+          "slug": "what-are-the-benefits-of-devops",
+          "title": "What are the benefits of DevOps?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
-          "topic": "slo-engineering"
+          "id": 679,
+          "slug": "what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt",
+          "title": "What are Automated Remediation and Self-Healing systems and when should automation halt?",
+          "topic": "incident-management"
         },
         {
-          "id": 181,
-          "slug": "how-do-you-define-slos-for-batch-and-asynchronous-workloads",
-          "title": "How do you define SLOs for batch and asynchronous workloads?",
-          "topic": "slo-engineering"
+          "id": 285,
+          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
+          "title": "How do you take a monthly release process to daily deployments?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 771,
+          "slug": "what-is-little-s-law-and-how-do-you-use-it-in-load-testing-and-capacity-planning",
+          "title": "What is Little's Law and how do you use it in load testing and capacity planning?",
+          "topic": "performance-testing"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
-          "topic": "slo-engineering"
+          "id": 420,
+          "slug": "why-did-your-autoscaling-not-kick-in-during-a-traffic-spike",
+          "title": "Why did your autoscaling not kick in during a traffic spike?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 181,
-          "slug": "how-do-you-define-slos-for-batch-and-asynchronous-workloads",
-          "title": "How do you define SLOs for batch and asynchronous workloads?",
-          "topic": "slo-engineering"
+          "id": 59,
+          "slug": "what-is-auto-scaling",
+          "title": "What is Auto Scaling?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
+          "id": 182,
+          "slug": "how-do-you-handle-slos-for-dependencies-you-do-not-own",
+          "title": "How do you handle SLOs for dependencies you do not own?",
           "topic": "slo-engineering"
         },
         {
-          "id": 178,
-          "slug": "what-is-multi-window-multi-burn-rate-alerting",
-          "title": "What is multi-window multi-burn-rate alerting?",
-          "topic": "slo-engineering"
+          "id": 703,
+          "slug": "what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences",
+          "title": "What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 181,
-          "slug": "how-do-you-define-slos-for-batch-and-asynchronous-workloads",
-          "title": "How do you define SLOs for batch and asynchronous workloads?",
-          "topic": "slo-engineering"
+          "id": 147,
+          "slug": "what-is-a-service-catalog",
+          "title": "What is a Service Catalog?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -334,22 +334,22 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 287,
+          "slug": "how-do-you-scale-devops-culture-across-many-teams",
+          "title": "How do you scale DevOps culture across many teams?",
+          "topic": "devops-culture-and-practices"
         },
         {
-          "id": 178,
-          "slug": "what-is-multi-window-multi-burn-rate-alerting",
-          "title": "What is multi-window multi-burn-rate alerting?",
-          "topic": "slo-engineering"
+          "id": 141,
+          "slug": "what-is-platform-engineering",
+          "title": "What is Platform Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
-          "topic": "slo-engineering"
+          "id": 299,
+          "slug": "what-does-a-platform-engineer-actually-do-day-to-day",
+          "title": "What does a platform engineer actually do day to day?",
+          "topic": "platform-engineering"
         }
       ],
       "quiz": null
@@ -377,10 +377,10 @@
       ],
       "related": [
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 125,
+          "slug": "what-is-on-call-management",
+          "title": "What is On-Call Management?",
+          "topic": "incident-management"
         },
         {
           "id": 178,
@@ -389,9 +389,9 @@
           "topic": "slo-engineering"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
+          "id": 721,
+          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
+          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
           "topic": "slo-engineering"
         }
       ],
@@ -425,22 +425,22 @@
       ],
       "related": [
         {
+          "id": 184,
+          "slug": "what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola",
+          "title": "What is the difference between an SLA, an SLO, an SLI, and an OLA?",
+          "topic": "sla-management"
+        },
+        {
           "id": 724,
           "slug": "what-is-the-difference-between-an-sla-an-slo-and-an-ola",
           "title": "What is the Difference Between an SLA, an SLO, and an OLA?",
           "topic": "sla-management"
         },
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
-          "topic": "incident-management"
-        },
-        {
-          "id": 718,
-          "slug": "what-is-the-difference-between-request-based-and-window-based-slis",
-          "title": "What is the Difference Between Request-Based and Window-Based SLIs?",
-          "topic": "slo-engineering"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -489,16 +489,16 @@
           "topic": "slo-engineering"
         },
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
-          "topic": "incident-management"
+          "id": 178,
+          "slug": "what-is-multi-window-multi-burn-rate-alerting",
+          "title": "What is multi-window multi-burn-rate alerting?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 724,
-          "slug": "what-is-the-difference-between-an-sla-an-slo-and-an-ola",
-          "title": "What is the Difference Between an SLA, an SLO, and an OLA?",
-          "topic": "sla-management"
+          "id": 183,
+          "slug": "what-tooling-do-you-use-to-implement-slos",
+          "title": "What tooling do you use to implement SLOs?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": {
@@ -540,22 +540,22 @@
       ],
       "related": [
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
-          "topic": "incident-management"
+          "id": 2,
+          "slug": "what-are-the-benefits-of-devops",
+          "title": "What are the benefits of DevOps?",
+          "topic": "core-devops-concepts"
         },
         {
-          "id": 679,
-          "slug": "what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt",
-          "title": "What are Automated Remediation and Self-Healing systems and when should automation halt?",
-          "topic": "incident-management"
+          "id": 654,
+          "slug": "how-do-you-measure-and-reduce-developer-cognitive-load-to-accelerate-delivery-velocity",
+          "title": "How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?",
+          "topic": "devops-metrics-and-kpis"
         },
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 288,
+          "slug": "how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers",
+          "title": "How do you build a metrics program without teams gaming the numbers?",
+          "topic": "devops-metrics-and-kpis"
         }
       ],
       "quiz": {
@@ -597,22 +597,22 @@
       ],
       "related": [
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
-          "topic": "incident-management"
+          "id": 31,
+          "slug": "what-is-monitoring-in-devops",
+          "title": "What is monitoring in DevOps?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 177,
-          "slug": "how-do-you-choose-an-slo-target",
-          "title": "How do you choose an SLO target?",
-          "topic": "slo-engineering"
+          "id": 131,
+          "slug": "what-is-infrastructure-monitoring",
+          "title": "What is Infrastructure Monitoring?",
+          "topic": "infrastructure-monitoring"
         },
         {
-          "id": 179,
-          "slug": "how-do-you-measure-a-latency-sli-correctly",
-          "title": "How do you measure a latency SLI correctly?",
-          "topic": "slo-engineering"
+          "id": 433,
+          "slug": "how-do-you-add-monitoring-to-an-application-that-has-none",
+          "title": "How do you add monitoring to an application that has none?",
+          "topic": "infrastructure-monitoring"
         }
       ],
       "quiz": {
@@ -658,16 +658,16 @@
       ],
       "related": [
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
+          "id": 123,
+          "slug": "what-is-post-mortem-analysis",
+          "title": "What is Post-Mortem Analysis?",
           "topic": "incident-management"
         },
         {
-          "id": 678,
-          "slug": "what-is-the-five-whys-root-cause-analysis-technique-and-how-do-you-avoid-stopping-at-human-error",
-          "title": "What is the Five Whys root cause analysis technique and how do you avoid stopping at human error?",
-          "topic": "incident-management"
+          "id": 128,
+          "slug": "what-is-blameless-culture",
+          "title": "What is Blameless Culture?",
+          "topic": "devops-culture-and-practices"
         },
         {
           "id": 680,
@@ -715,22 +715,22 @@
       ],
       "related": [
         {
-          "id": 720,
-          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
-          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
-          "topic": "slo-engineering"
+          "id": 144,
+          "slug": "what-is-chaos-engineering",
+          "title": "What is Chaos Engineering?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 722,
-          "slug": "how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership",
-          "title": "How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?",
-          "topic": "slo-engineering"
+          "id": 621,
+          "slug": "what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh",
+          "title": "What is Fault Injection testing and how is it executed via a Service Mesh?",
+          "topic": "api-gateway-and-service-mesh"
         },
         {
-          "id": 190,
-          "slug": "what-do-you-do-when-you-breach-an-sla",
-          "title": "What do you do when you breach an SLA?",
-          "topic": "sla-management"
+          "id": 298,
+          "slug": "how-do-you-load-test-safely-against-production",
+          "title": "How do you load test safely against production?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": {
@@ -773,21 +773,21 @@
       ],
       "related": [
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
+          "id": 125,
+          "slug": "what-is-on-call-management",
+          "title": "What is On-Call Management?",
           "topic": "incident-management"
         },
         {
-          "id": 121,
-          "slug": "what-is-incident-management",
-          "title": "What is Incident Management?",
-          "topic": "incident-management"
+          "id": 721,
+          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
+          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 122,
-          "slug": "what-is-an-incident-response-plan",
-          "title": "What is an Incident Response Plan?",
+          "id": 124,
+          "slug": "what-are-incident-severity-levels",
+          "title": "What are Incident Severity Levels?",
           "topic": "incident-management"
         }
       ],
@@ -833,22 +833,22 @@
       ],
       "related": [
         {
-          "id": 675,
-          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
-          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
-          "topic": "incident-management"
+          "id": 151,
+          "slug": "what-is-a-runbook",
+          "title": "What is a Runbook?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 679,
-          "slug": "what-are-automated-remediation-and-self-healing-systems-and-when-should-automation-halt",
-          "title": "What are Automated Remediation and Self-Healing systems and when should automation halt?",
-          "topic": "incident-management"
+          "id": 152,
+          "slug": "what-is-a-playbook-in-incident-response",
+          "title": "What is a Playbook in Incident Response?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 721,
-          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
-          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
-          "topic": "slo-engineering"
+          "id": 176,
+          "slug": "what-is-soar-and-what-should-you-automate-first",
+          "title": "What is SOAR and what should you automate first?",
+          "topic": "secops"
         }
       ],
       "quiz": {

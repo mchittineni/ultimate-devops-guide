@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 641,
+          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
+          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -76,22 +76,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 57,
+          "slug": "what-is-high-availability",
+          "title": "What is High Availability?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 721,
+          "slug": "what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds",
+          "title": "What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 57,
+          "slug": "what-is-high-availability",
+          "title": "What is High Availability?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 182,
+          "slug": "how-do-you-handle-slos-for-dependencies-you-do-not-own",
+          "title": "How do you handle SLOs for dependencies you do not own?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 510,
-          "slug": "what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc",
-          "title": "What is Shift-Left and how is it practically implemented across the SDLC?",
-          "topic": "core-devops-concepts"
+          "id": 177,
+          "slug": "how-do-you-choose-an-slo-target",
+          "title": "How do you choose an SLO target?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 540,
-          "slug": "what-is-semantic-release-and-how-does-it-automate-versioning-and-changelogs-from-commits",
-          "title": "What is Semantic Release and how does it automate versioning and changelogs from commits?",
-          "topic": "cicd"
+          "id": 720,
+          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
+          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
+          "topic": "slo-engineering"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 720,
+          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
+          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 774,
+          "slug": "what-is-cell-based-architecture-and-how-does-it-limit-blast-radius",
+          "title": "What is cell-based architecture and how does it limit blast radius?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 677,
+          "slug": "how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages",
+          "title": "How do you manage Incident Communications and public status pages during high-visibility outages?",
+          "topic": "incident-management"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 675,
+          "slug": "what-are-incident-severity-levels-sev-1-to-sev-4-and-how-do-they-govern-response-slas-and-war-rooms",
+          "title": "What are Incident Severity Levels (Sev-1 to Sev-4) and how do they govern response SLAs and war rooms?",
+          "topic": "incident-management"
         }
       ],
       "quiz": null
@@ -291,22 +291,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 720,
+          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
+          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
-          "topic": "cicd"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": null
@@ -337,22 +337,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 641,
+          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
+          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
+          "topic": "site-reliability-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 97,
+          "slug": "what-are-service-level-objectives-slos",
+          "title": "What are Service Level Objectives (SLOs)?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -392,22 +392,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 720,
+          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
+          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 641,
+          "slug": "what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice",
+          "title": "What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?",
+          "topic": "site-reliability-engineering"
         }
       ],
       "quiz": {
@@ -447,22 +447,22 @@
       ],
       "related": [
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 237,
-          "slug": "how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines",
-          "title": "How do you prevent and handle secret leaks in CI/CD pipelines?",
-          "topic": "cicd"
+          "id": 720,
+          "slug": "how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations",
+          "title": "How Do You Handle Planned Maintenance Windows in Error Budget Calculations?",
+          "topic": "slo-engineering"
         },
         {
-          "id": 532,
-          "slug": "what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs",
-          "title": "What is Pipeline as Code and how do modern CI systems validate and isolate pipeline runs?",
-          "topic": "cicd"
+          "id": 543,
+          "slug": "how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas",
+          "title": "How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?",
+          "topic": "cloud-platforms"
         }
       ],
       "quiz": {
@@ -502,22 +502,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 57,
+          "slug": "what-is-high-availability",
+          "title": "What is High Availability?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -557,22 +557,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 677,
+          "slug": "how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages",
+          "title": "How do you manage Incident Communications and public status pages during high-visibility outages?",
+          "topic": "incident-management"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 148,
+          "slug": "what-is-a-service-level-agreement-sla",
+          "title": "What is a Service Level Agreement (SLA)?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 481,
+          "slug": "what-are-the-dns-record-types-and-how-do-you-delegate-a-domain",
+          "title": "What are the DNS record types, and how do you delegate a domain?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {

@@ -33,22 +33,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
+        },
+        {
+          "id": 285,
+          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
+          "title": "How do you take a monthly release process to daily deployments?",
           "topic": "core-devops-concepts"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 145,
+          "slug": "what-is-blue-green-deployment",
+          "title": "What is Blue/Green Deployment?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": null
@@ -76,16 +76,16 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 26,
+          "slug": "what-is-infrastructure-as-code",
+          "title": "What is Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         },
         {
           "id": 508,
@@ -119,22 +119,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 761,
+          "slug": "what-is-pulumi-and-how-does-it-compare-to-terraform",
+          "title": "What is Pulumi and how does it compare to Terraform?",
+          "topic": "infrastructure-as-code"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
-          "topic": "cicd"
+          "id": 553,
+          "slug": "what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code",
+          "title": "What is the difference between declarative and imperative Infrastructure as Code?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -162,22 +162,22 @@
       ],
       "related": [
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 62,
+          "slug": "what-are-different-types-of-backups",
+          "title": "What are different types of backups?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 61,
+          "slug": "what-is-backup-and-disaster-recovery",
+          "title": "What is Backup and Disaster Recovery?",
+          "topic": "backup-and-disaster-recovery"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 65,
+          "slug": "what-are-backup-best-practices",
+          "title": "What are backup best practices?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": null
@@ -205,22 +205,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 613,
+          "slug": "what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance",
+          "title": "What is Database Connection Pooling and how does improper pool sizing degrade application performance?",
+          "topic": "performance-testing"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 75,
+          "slug": "how-to-analyze-performance-test-results",
+          "title": "How to analyze Performance Test Results?",
+          "topic": "performance-testing"
         },
         {
-          "id": 285,
-          "slug": "how-do-you-take-a-monthly-release-process-to-daily-deployments",
-          "title": "How do you take a monthly release process to daily deployments?",
-          "topic": "core-devops-concepts"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
@@ -248,22 +248,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 196,
+          "slug": "how-do-you-run-a-highly-available-database-on-aws",
+          "title": "How do you run a highly available database on AWS?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 63,
+          "slug": "what-is-rpo-and-rto",
+          "title": "What is RPO and RTO?",
+          "topic": "backup-and-disaster-recovery"
         }
       ],
       "quiz": null
@@ -294,22 +294,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 5,
-          "slug": "what-is-continuous-deployment",
-          "title": "What is Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 613,
+          "slug": "what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance",
+          "title": "What is Database Connection Pooling and how does improper pool sizing degrade application performance?",
+          "topic": "performance-testing"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 657,
+          "slug": "how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion",
+          "title": "How do you manage relational database connections in serverless functions without port exhaustion?",
+          "topic": "serverless-architecture"
         }
       ],
       "quiz": null
@@ -340,22 +340,22 @@
       ],
       "related": [
         {
-          "id": 399,
-          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
-          "title": "How do you promote a release across dev, staging, and production?",
-          "topic": "cicd"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         },
         {
-          "id": 400,
-          "slug": "how-do-you-design-ci-cd-for-a-microservices-architecture",
-          "title": "How do you design CI/CD for a microservices architecture?",
-          "topic": "cicd"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -388,21 +388,21 @@
       ],
       "related": [
         {
-          "id": 511,
-          "slug": "what-is-the-difference-between-continuous-delivery-and-continuous-deployment",
-          "title": "What is the difference between Continuous Delivery and Continuous Deployment?",
-          "topic": "core-devops-concepts"
-        },
-        {
-          "id": 16,
-          "slug": "what-is-ci-cd-pipeline",
-          "title": "What is CI/CD Pipeline?",
+          "id": 762,
+          "slug": "how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline",
+          "title": "How do you roll back a failed deployment in a CI/CD pipeline?",
           "topic": "cicd"
         },
         {
-          "id": 17,
-          "slug": "what-is-jenkins",
-          "title": "What is Jenkins?",
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
+        },
+        {
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
         }
       ],
@@ -445,22 +445,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 90,
+          "slug": "what-are-deployment-strategies",
+          "title": "What are Deployment Strategies?",
+          "topic": "devops-tools-and-automation"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 145,
+          "slug": "what-is-blue-green-deployment",
+          "title": "What is Blue/Green Deployment?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -503,22 +503,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 589,
+          "slug": "what-is-the-cap-theorem-and-how-do-distributed-databases-navigate-the-trade-offs-in-practice",
+          "title": "What is the CAP Theorem and how do distributed databases navigate the trade-offs in practice?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 593,
+          "slug": "what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures",
+          "title": "What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 784,
-          "slug": "what-is-the-difference-between-devops-and-agile",
-          "title": "What is the difference between DevOps and Agile?",
-          "topic": "core-devops-concepts"
+          "id": 594,
+          "slug": "what-is-read-replica-lag-in-relational-databases-and-how-do-you-prevent-stale-reads",
+          "title": "What is Read-Replica Lag in relational databases and how do you prevent stale reads?",
+          "topic": "scalability-and-high-availability"
         }
       ],
       "quiz": {
@@ -561,22 +561,22 @@
       ],
       "related": [
         {
-          "id": 512,
-          "slug": "what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance",
-          "title": "What are the core capabilities measured by DORA metrics and why do they correlate with high performance?",
-          "topic": "core-devops-concepts"
+          "id": 769,
+          "slug": "how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql",
+          "title": "How does Grafana Loki store logs, and how do you query them with LogQL?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 541,
-          "slug": "how-do-you-design-a-robust-ci-cd-caching-strategy-to-minimize-build-duration-without-cache-poisoning",
-          "title": "How do you design a robust CI/CD caching strategy to minimize build duration without cache poisoning?",
-          "topic": "cicd"
+          "id": 501,
+          "slug": "how-do-the-elk-and-efk-stacks-fit-together",
+          "title": "How do the ELK and EFK stacks fit together?",
+          "topic": "monitoring-and-logging"
         },
         {
-          "id": 515,
-          "slug": "how-does-docker-buildkit-work-and-what-caching-and-build-features-does-it-unlock",
-          "title": "How does Docker BuildKit work and what caching and build features does it unlock?",
-          "topic": "docker"
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
         }
       ],
       "quiz": {
@@ -618,22 +618,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 592,
+          "slug": "what-is-consistent-hashing-and-how-is-it-used-in-distributed-caches-and-load-balancers",
+          "title": "What is Consistent Hashing and how is it used in distributed caches and load balancers?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 774,
+          "slug": "what-is-cell-based-architecture-and-how-does-it-limit-blast-radius",
+          "title": "What is cell-based architecture and how does it limit blast radius?",
+          "topic": "scalability-and-high-availability"
         },
         {
-          "id": 509,
-          "slug": "what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies",
-          "title": "What is progressive delivery and how does it differ from traditional deployment strategies?",
-          "topic": "core-devops-concepts"
+          "id": 214,
+          "slug": "when-do-you-use-bigquery-cloud-sql-or-spanner",
+          "title": "When do you use BigQuery, Cloud SQL, or Spanner?",
+          "topic": "gcp-engineering"
         }
       ],
       "quiz": {
@@ -676,22 +676,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 775,
+          "slug": "what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it",
+          "title": "What is the transactional outbox pattern and how do idempotent consumers complete it?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 701,
+          "slug": "what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads",
+          "title": "What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?",
+          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
@@ -734,22 +734,22 @@
       ],
       "related": [
         {
-          "id": 1,
-          "slug": "what-is-devops",
-          "title": "What is DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 775,
+          "slug": "what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it",
+          "title": "What is the transactional outbox pattern and how do idempotent consumers complete it?",
+          "topic": "cloud-native-architecture"
         },
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 628,
+          "slug": "what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops",
+          "title": "What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?",
+          "topic": "container-orchestration-advanced"
         },
         {
-          "id": 4,
-          "slug": "what-is-continuous-delivery",
-          "title": "What is Continuous Delivery?",
-          "topic": "core-devops-concepts"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": {
@@ -788,22 +788,22 @@
       ],
       "related": [
         {
-          "id": 2,
-          "slug": "what-are-the-benefits-of-devops",
-          "title": "What are the benefits of DevOps?",
-          "topic": "core-devops-concepts"
+          "id": 279,
+          "slug": "how-do-you-migrate-a-production-database-to-the-cloud-with-near-zero-downtime",
+          "title": "How do you migrate a production database to the cloud with near-zero downtime?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 3,
-          "slug": "what-is-continuous-integration",
-          "title": "What is Continuous Integration?",
-          "topic": "core-devops-concepts"
+          "id": 694,
+          "slug": "how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication",
+          "title": "How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?",
+          "topic": "cloud-migration"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
+          "id": 480,
+          "slug": "how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime",
+          "title": "How do you upgrade, scale, and resize an RDS instance without downtime?",
+          "topic": "aws-engineering"
         }
       ],
       "quiz": null
