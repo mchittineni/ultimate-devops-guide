@@ -399,6 +399,19 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       line-height: 1.45;
     }}
 
+    #practice-link {{
+      display: inline-flex;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-fg);
+    }}
+    #practice-link:focus-visible {{
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }}
+
     /* Theme switcher (segmented radiogroup: light / dark / system) */
     #theme-switch {{
       display: flex;
@@ -758,6 +771,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       #header > p {{
         display: none;
       }}
+      #practice-link {{
+        min-height: 44px;
+        margin-bottom: 4px;
+      }}
       h1 {{
         font-size: 1.05rem;
       }}
@@ -853,6 +870,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     </div>
     <h1>⚡ DevOps Knowledge Graph</h1>
     <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture wikilinks.</p>
+    <a id="practice-link" href="practice/">📝 Practise with the quiz</a>
 
     <div class="search-box">
       <span class="search-icon" aria-hidden="true">🔍</span>
