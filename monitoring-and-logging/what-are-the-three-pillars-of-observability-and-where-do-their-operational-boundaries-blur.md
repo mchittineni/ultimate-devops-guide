@@ -15,10 +15,10 @@ tags:
 quiz:
   stem: "How does modern OpenTelemetry correlate distributed traces with application logs?"
   options:
-    - "By sorting both logs and traces in alphabetical order"
+    - "By converting all log messages into Prometheus histograms"
     - "By injecting active `TraceID` and `SpanID` metadata into structured log messages"
     - "By storing all application logs inside etcd"
-    - "By converting all log messages into Prometheus histograms"
+    - "By sorting both logs and traces in alphabetical order"
   answer: 2
   explanation: "Injecting the current TraceID and SpanID into structured application logs allows operators to jump directly from a failing trace span to the exact corresponding log entries."
 ---

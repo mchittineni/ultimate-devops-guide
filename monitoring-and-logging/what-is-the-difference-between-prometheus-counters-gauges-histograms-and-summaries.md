@@ -15,10 +15,10 @@ quiz:
   stem: "Why do site reliability engineers prefer Prometheus Histograms over Summaries when calculating cluster-wide p99 latency SLOs?"
   options:
     - "Summaries use twice as much network bandwidth as Histograms"
-    - "Histograms store bucket counters that can be mathematically aggregated across hundreds of distributed pods, whereas quantiles calculated by Summaries cannot be combined"
-    - "Summaries cannot measure latency values greater than one second"
     - "Histograms automatically fix slow database queries"
-  answer: 2
+    - "Summaries cannot measure latency values greater than one second"
+    - "Histograms store bucket counters that can be mathematically aggregated across hundreds of distributed pods, whereas quantiles calculated by Summaries cannot be combined"
+  answer: 4
   explanation: "Summaries calculate quantiles on the client machine; statistically, you cannot average percentiles across multiple nodes. Histograms expose raw bucket counts that PromQL can aggregate across the entire cluster."
 ---
 

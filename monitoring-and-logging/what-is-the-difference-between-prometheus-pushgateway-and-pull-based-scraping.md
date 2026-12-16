@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What critical operational hazard occurs if Prometheus Pushgateway is used to ingest metrics from continuously running services?"
   options:
+    - "Metrics sent to Pushgateway cannot be queried using PromQL"
     - "Prometheus automatically shuts down after 100 pushes"
     - "Pushgateway retains and serves the last reported metric indefinitely, masking service outages because metrics never disappear"
     - "Pushgateway only supports UDP packets"
-    - "Metrics sent to Pushgateway cannot be queried using PromQL"
-  answer: 2
+  answer: 3
   explanation: "Pushgateway does not age out or expire metrics. If an instance dies, Pushgateway continues returning its last pushed values to Prometheus forever, masking failures."
 ---
 

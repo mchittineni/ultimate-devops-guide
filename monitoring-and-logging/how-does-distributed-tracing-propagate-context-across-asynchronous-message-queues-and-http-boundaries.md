@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Where does distributed tracing embed correlation metadata when passing messages through an asynchronous message broker like Apache Kafka?"
   options:
-    - "By renaming the Kafka topic dynamically for each message"
-    - "Inside the Kafka record's metadata headers as a standardized W3C `traceparent` field"
     - "By writing the trace ID to an external centralized MySQL database before producing"
     - "Inside the broker's underlying operating system kernel socket buffers"
-  answer: 2
+    - "By renaming the Kafka topic dynamically for each message"
+    - "Inside the Kafka record's metadata headers as a standardized W3C `traceparent` field"
+  answer: 4
   explanation: "Trace context is injected directly into Kafka record headers, allowing consumers to extract the TraceID and continue the distributed trace without modifying the application payload."
 ---
 
