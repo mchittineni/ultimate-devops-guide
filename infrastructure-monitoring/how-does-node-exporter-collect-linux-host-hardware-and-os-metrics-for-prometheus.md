@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "From which Linux kernel source does Prometheus Node Exporter collect raw CPU and memory metrics?"
   options:
-    - "By opening an SSH session to the kernel console"
     - "By reading virtual kernel pseudo-filesystems like `/proc/stat` and `/proc/meminfo`"
-    - "By running SQL queries against an embedded SQLite database"
+    - "By opening an SSH session to the kernel console"
     - "By intercepting BIOS hardware bus interrupts"
-  answer: 2
+    - "By running SQL queries against an embedded SQLite database"
+  answer: 1
   explanation: "Node Exporter reads the `/proc` and `/sys` virtual filesystems, where the Linux kernel dynamically exposes real-time hardware, process, and memory statistics."
 ---
 

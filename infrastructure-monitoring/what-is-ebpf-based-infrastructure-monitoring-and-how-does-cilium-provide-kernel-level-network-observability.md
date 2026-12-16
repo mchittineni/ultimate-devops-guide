@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "How does Cilium with eBPF achieve L7 HTTP observability and security filtering in Kubernetes without injecting sidecar proxy containers?"
   options:
-    - "By running an SSH tunnel inside every container"
     - "By using eBPF in the kernel datapath to transparently redirect selected traffic to a shared per-node Envoy proxy that parses HTTP, instead of injecting a proxy into every Pod"
+    - "By running an SSH tunnel inside every container"
     - "By modifying the source code of the Linux kernel itself"
     - "By compiling application code into WebAssembly"
-  answer: 2
+  answer: 1
   explanation: "Cilium enforces and observes L3/L4 traffic in eBPF directly; for L7 (HTTP, gRPC, Kafka, DNS) it uses eBPF to redirect only the flows that need it to a node-local Envoy, so no sidecar is injected into application Pods."
 ---
 

@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "When inspecting `iostat -xz 1`, which metric provides the most accurate indicator of real disk I/O response latency (including queue time)?"
   options:
-    - "`r/s`"
-    - "`await`"
-    - "`svctm`"
     - "`wMB/s`"
-  answer: 2
+    - "`r/s`"
+    - "`svctm`"
+    - "`await`"
+  answer: 4
   explanation: "`await` measures the average time in milliseconds that read and write requests spent both waiting in the OS device queue and being serviced by the physical drive."
 ---
 

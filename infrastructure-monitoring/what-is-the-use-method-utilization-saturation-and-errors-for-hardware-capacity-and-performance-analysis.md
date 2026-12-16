@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Under Brendan Gregg's USE Method, what does 'Saturation' specifically measure?"
   options:
+    - "The total amount of disk space occupied by logs"
     - "The physical temperature of the server rack"
     - "The degree to which extra work is queued waiting for a resource because it cannot be serviced immediately"
-    - "The total amount of disk space occupied by logs"
     - "The number of users logged into the system"
-  answer: 2
+  answer: 3
   explanation: "Saturation measures extra work that has queued up behind an overloaded resource (e.g. CPU run queue or disk I/O wait queue), which directly causes latency spikes."
 ---
 
