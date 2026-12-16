@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why can an application fail with 'No space left on device' when `df -h` reports 200 GB of free disk space?"
   options:
-    - "The Linux kernel limits files to 10MB in size"
+    - "The hard disk sector size was changed while the machine was running"
     - "The filesystem has exhausted its allocated inode table (`df -i`), typically caused by millions of tiny files"
     - "The CPU is overheating and throttling write operations"
-    - "The hard disk sector size was changed while the machine was running"
+    - "The Linux kernel limits files to 10MB in size"
   answer: 2
   explanation: "Filesystems pre-allocate a fixed number of inodes. Creating millions of tiny files can consume all available inodes before raw disk capacity is exhausted, preventing new file creation."
 ---

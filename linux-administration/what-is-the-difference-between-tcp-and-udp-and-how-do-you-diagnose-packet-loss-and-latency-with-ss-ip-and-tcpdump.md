@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "When inspecting a listening TCP port with `ss -lnt`, what does a high non-zero value in the `Recv-Q` column indicate?"
   options:
-    - "The network cable has been physically disconnected"
     - "The application has failed to call `accept()` quickly enough, and the TCP backlog queue is filling up"
+    - "The network cable has been physically disconnected"
     - "The remote client has disconnected cleanly"
     - "The server has run out of available hard drive storage"
-  answer: 2
+  answer: 1
   explanation: "For listening sockets, `Recv-Q` represents the number of established TCP connections waiting in the socket backlog queue to be accepted by the application process."
 ---
 

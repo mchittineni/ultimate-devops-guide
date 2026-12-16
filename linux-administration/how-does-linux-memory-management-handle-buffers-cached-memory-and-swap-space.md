@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which metric reported by `free -m` represents the actual amount of memory that can be allocated to a new application without forcing the system to swap?"
   options:
-    - "`free`"
-    - "`available`"
-    - "`shared`"
     - "`total`"
-  answer: 2
+    - "`shared`"
+    - "`available`"
+    - "`free`"
+  answer: 3
   explanation: "`available` estimates how much memory is available for starting new applications without swapping, combining unused memory with reclaimable page caches."
 ---
 

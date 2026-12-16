@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "How does systemd guarantee that stopping a service also terminates all background child worker processes spawned by that daemon?"
   options:
-    - "By parsing process names using regular expressions"
-    - "By tracking all processes spawned by the unit inside a dedicated Linux cgroup and terminating the entire cgroup"
     - "By restarting the entire operating system"
+    - "By parsing process names using regular expressions"
     - "By blocking fork() system calls across the host"
-  answer: 2
+    - "By tracking all processes spawned by the unit inside a dedicated Linux cgroup and terminating the entire cgroup"
+  answer: 4
   explanation: "systemd places each service in its own distinct cgroup. When `systemctl stop` is issued, systemd signals all processes residing in that cgroup, preventing orphaned background processes."
 ---
 

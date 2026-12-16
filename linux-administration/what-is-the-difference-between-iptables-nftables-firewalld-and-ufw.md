@@ -11,11 +11,11 @@ tags:
 quiz:
   stem: "On a current RHEL, Debian, or Ubuntu host, what usually happens when you run an `iptables` command?"
   options:
-    - "It programs the legacy x_tables kernel backend directly, bypassing nftables"
     - "It is the iptables-nft compatibility layer, which translates the rule into nftables objects in the kernel"
     - "It fails, because iptables has been removed from the kernel"
     - "It edits firewalld's XML zone files"
-  answer: 2
+    - "It programs the legacy x_tables kernel backend directly, bypassing nftables"
+  answer: 1
   explanation: "Modern distributions ship iptables-nft: the familiar iptables syntax, translated into nftables rules. Mixing it with iptables-legacy, or hand-written nft tables, is what produces rules that seem to be ignored."
 ---
 
