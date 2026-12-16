@@ -37,7 +37,7 @@ _Translated landing pages, committed to the repo. English is canonical; lesson p
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/mchittineni)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-24292F?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/mchittineni)
 
-[🌐 3D Knowledge Graph](https://mchittineni.github.io/ultimate-devops-guide/) · [Pick your role](#-pick-your-role) · [Browse topics](#-browse-all-topics) · [All questions](#-all-questions) · [How answers are structured](#-how-answers-are-structured) · [Contributing](./CONTRIBUTING.md)
+[🌐 3D Knowledge Graph](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Practice quiz](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [Pick your role](#-pick-your-role) · [Browse topics](#-browse-all-topics) · [All questions](#-all-questions) · [How answers are structured](#-how-answers-are-structured) · [Contributing](./CONTRIBUTING.md)
 
 ⭐ Star the project if it helps you land the role.
 
@@ -55,6 +55,16 @@ Explore the entire repository visually through our **Interactive 3D Telemetry Gr
 - **Cross-Topic Concept Wikilinks**: Discover cross-cutting concepts between Docker, Kubernetes, CI/CD, IaC, and SRE.
 - **Filterable Telemetry**: Filter nodes live by difficulty, domain group, or specific keywords.
 - **Globe Layout**: Every question sits on the surface of a globe, with each topic domain as its own region and topic hubs just below the surface.
+
+---
+
+## 📝 Practice quiz
+
+Test yourself before the interview: **[open the practice quiz](https://mchittineni.github.io/ultimate-devops-guide/practice/)**.
+
+- **Choose what to practise:** pick a role, topic, difficulty and number of questions.
+- **Learn from each answer:** read why an option is right, then open the full answer. Questions without multiple-choice options are available as flashcards.
+- **Retry what you missed:** results stay in your browser, so you can practise only new or missed questions next time.
 
 ---
 
