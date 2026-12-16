@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the static quiz data feed consumed by the quiz web app.
+"""Generate the static quiz data feed behind the practice page, ``docs/practice/index.html``.
 
 The markdown vault stays the single source of truth. This script flattens it into
 versioned JSON under ``docs/data/`` so it publishes with the GitHub Pages artifact
