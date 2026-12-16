@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "How does AWS Lambda SnapStart dramatically reduce cold start latency for Java applications?"
   options:
-    - "By rewriting Java bytecode into Python automatically"
-    - "By initializing the JVM ahead of time, taking an encrypted memory snapshot, and restoring new environments from that snapshot, typically in well under a second"
     - "By disabling TLS encryption on outgoing connections"
+    - "By initializing the JVM ahead of time, taking an encrypted memory snapshot, and restoring new environments from that snapshot, typically in well under a second"
     - "By running functions exclusively on bare-metal mainframes"
+    - "By rewriting Java bytecode into Python automatically"
   answer: 2
   explanation: "SnapStart initializes the Java execution environment, takes an immutable Firecracker VM memory snapshot, and caches it. New instances resume directly from the snapshot, bypassing JVM initialization."
 ---

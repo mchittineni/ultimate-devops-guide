@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which AWS compute option is optimal for a web scraping job that runs for 45 continuous minutes twice a day?"
   options:
-    - "AWS Lambda"
-    - "AWS Fargate or EC2"
-    - "AWS API Gateway"
     - "Amazon S3 Select"
-  answer: 2
+    - "AWS Lambda"
+    - "AWS API Gateway"
+    - "AWS Fargate or EC2"
+  answer: 4
   explanation: "AWS Lambda enforces a strict maximum execution timeout of 15 minutes. Jobs exceeding 15 minutes must execute on containerized runners like AWS Fargate, ECS, or EC2."
 ---
 
