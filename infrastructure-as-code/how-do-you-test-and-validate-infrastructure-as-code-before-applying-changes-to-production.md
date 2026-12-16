@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which tool in the IaC testing workflow validates organizational policy compliance (such as requiring cost center tags and restricting cloud regions) before deployment?"
   options:
-    - "Terraform fmt"
-    - "Open Policy Agent (OPA) / Conftest"
     - "Docker Compose"
+    - "Terraform fmt"
     - "Prometheus Alertmanager"
-  answer: 2
+    - "Open Policy Agent (OPA) / Conftest"
+  answer: 4
   explanation: "Open Policy Agent (OPA) and Conftest allow security and platform teams to author Policy as Code assertions over Terraform JSON plans before infrastructure is provisioned."
 ---
 

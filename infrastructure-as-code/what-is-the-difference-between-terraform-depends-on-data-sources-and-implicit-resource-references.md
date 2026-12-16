@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "When is using an explicit `depends_on` argument necessary in a Terraform configuration?"
   options:
-    - "Whenever creating more than two resources in the same file"
     - "When a resource has a behavioral dependency on another resource (such as an IAM policy attachment) that is not referenced via an attribute"
     - "When referencing an output from a data source"
     - "To force Terraform to execute in reverse alphabetical order"
-  answer: 2
+    - "Whenever creating more than two resources in the same file"
+  answer: 1
   explanation: "Terraform's graph automatically orders resources linked by attribute references (`aws_vpc.main.id`). `depends_on` is only required when a hidden dependency exists (e.g., an IAM role attachment must finish before a VM starts)."
 ---
 

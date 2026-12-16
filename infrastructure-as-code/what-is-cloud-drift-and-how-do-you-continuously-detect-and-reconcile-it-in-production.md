@@ -15,10 +15,10 @@ quiz:
   stem: "What does an exit code of `2` indicate when running `terraform plan -detailed-exitcode` in an automated drift detection pipeline?"
   options:
     - "Terraform crashed due to a syntax error"
-    - "The configuration matches reality exactly with no changes needed"
     - "Drift was detected between the Terraform code and the live infrastructure"
+    - "The configuration matches reality exactly with no changes needed"
     - "The state file backend is locked by another operator"
-  answer: 3
+  answer: 2
   explanation: "When invoked with `-detailed-exitcode`, 0 means clean with no changes, 1 indicates an error, and 2 indicates that a diff exists (drift detected)."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why should reusable child Terraform modules avoid declaring hard-coded provider configuration blocks?"
   options:
-    - "Child modules cannot communicate with cloud provider APIs"
     - "Child module provider blocks complicate multi-region deployments, create inheritance conflicts, and make the module non-portable"
     - "Terraform Enterprise charges additional license fees per child provider block"
     - "Declaring providers in child modules disables state locking"
-  answer: 2
+    - "Child modules cannot communicate with cloud provider APIs"
+  answer: 1
   explanation: "Provider configurations (regions, credentials, aliases) belong exclusively in the root module. Child modules should only declare required provider constraints to remain reusable and portable."
 ---
 

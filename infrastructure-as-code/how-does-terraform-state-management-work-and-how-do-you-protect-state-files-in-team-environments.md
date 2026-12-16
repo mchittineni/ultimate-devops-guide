@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why must Terraform remote state buckets be protected with strict IAM access and encryption?"
   options:
-    - "Terraform state files cannot exceed 100KB in size"
-    - "State files store plain-text attribute values, including database passwords, TLS private keys, and API tokens created by providers"
     - "Cloud providers charge double for unencrypted storage buckets"
     - "The state file contains compiled machine code that executes directly on AWS hardware"
-  answer: 2
+    - "Terraform state files cannot exceed 100KB in size"
+    - "State files store plain-text attribute values, including database passwords, TLS private keys, and API tokens created by providers"
+  answer: 4
   explanation: "Terraform state stores the full output of every provisioned resource, including initial passwords, private keys, and connection strings in plain text."
 ---
 

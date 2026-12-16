@@ -14,9 +14,9 @@ quiz:
   stem: "A Terraform configuration reads a database password with `data \"aws_secretsmanager_secret_version\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?"
   options:
     - "Nowhere - `sensitive = true` prevents it from being stored"
-    - "Only in the CLI output, which is redacted"
-    - "In plaintext in the state file (and in any saved plan), because both the data source result and the resource attribute are persisted; `sensitive` only redacts display"
     - "Only in AWS Secrets Manager"
+    - "In plaintext in the state file (and in any saved plan), because both the data source result and the resource attribute are persisted; `sensitive` only redacts display"
+    - "Only in the CLI output, which is redacted"
   answer: 3
   explanation: "`sensitive` hides values in plan and apply output but does not change what is written to state. Data source results and regular resource arguments are persisted. Ephemeral resources and write-only arguments (Terraform 1.10/1.11+, OpenTofu 1.11+) or provider-managed secrets avoid persisting the value."
 ---

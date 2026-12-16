@@ -12,9 +12,9 @@ tags:
 quiz:
   stem: "How does Pulumi behave at deployment time even though programs are written in TypeScript, Python, or Go?"
   options:
-    - "It runs the program imperatively, calling cloud APIs line by line"
-    - "The program registers resources to build a desired-state graph, and the Pulumi engine diffs that graph against state and applies only the differences"
     - "It converts the program to CloudFormation and submits it"
+    - "The program registers resources to build a desired-state graph, and the Pulumi engine diffs that graph against state and applies only the differences"
+    - "It runs the program imperatively, calling cloud APIs line by line"
     - "It has no state, so every run recreates all resources"
   answer: 2
   explanation: "A Pulumi program is general-purpose code that declares resources. The engine collects them into a desired-state graph, compares it with the stack's state, previews the diff (`pulumi preview`), and applies it (`pulumi up`) - declarative at apply time, like Terraform."
