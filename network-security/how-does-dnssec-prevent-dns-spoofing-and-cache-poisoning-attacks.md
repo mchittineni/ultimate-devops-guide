@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Does DNSSEC encrypt DNS queries to prevent internet service providers from seeing what domains users visit?"
   options:
-    - "Yes, DNSSEC uses AES-256 to encrypt all DNS traffic"
-    - "No, DNSSEC provides authentication and cryptographic integrity to prove records were not forged; it does not provide confidentiality or encryption (which is handled by DoH or DoT)"
     - "DNSSEC only encrypts `.gov` and `.mil` domains"
     - "DNSSEC converts DNS to IPv6"
-  answer: 2
+    - "No, DNSSEC provides authentication and cryptographic integrity to prove records were not forged; it does not provide confidentiality or encryption (which is handled by DoH or DoT)"
+    - "Yes, DNSSEC uses AES-256 to encrypt all DNS traffic"
+  answer: 3
   explanation: "DNSSEC provides authentication and integrity via digital signatures, proving records are genuine. It does not provide privacy; encryption is handled by DNS-over-HTTPS (DoH) or DNS-over-TLS (DoT)."
 ---
 

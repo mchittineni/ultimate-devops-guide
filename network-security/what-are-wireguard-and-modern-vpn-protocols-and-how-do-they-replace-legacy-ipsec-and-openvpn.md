@@ -14,9 +14,9 @@ tags:
 quiz:
   stem: "Why does WireGuard achieve significantly higher network throughput and lower latency than OpenVPN?"
   options:
-    - "WireGuard does not encrypt network traffic"
-    - "WireGuard runs directly inside the Linux kernel using modern stream ciphers (ChaCha20), eliminating the userspace-to-kernel context switching overhead of OpenVPN"
     - "OpenVPN only functions on satellite connections"
+    - "WireGuard runs directly inside the Linux kernel using modern stream ciphers (ChaCha20), eliminating the userspace-to-kernel context switching overhead of OpenVPN"
+    - "WireGuard does not encrypt network traffic"
     - "WireGuard compresses all packets with gzip"
   answer: 2
   explanation: "OpenVPN operates in userspace using `tun/tap` devices, copying packets between kernel and user memory. WireGuard runs in-kernel with optimized stream ciphers, delivering near line-rate speeds."

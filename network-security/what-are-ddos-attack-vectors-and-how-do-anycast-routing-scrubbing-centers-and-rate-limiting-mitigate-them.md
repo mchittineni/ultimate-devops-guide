@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How does BGP Anycast routing mitigate massive global volumetric DDoS attacks?"
   options:
+    - "By changing the application's domain name every hour"
     - "By blocking all UDP network packets automatically"
     - "By advertising the same IP address from hundreds of data centers worldwide, dispersing the attack traffic across global infrastructure rather than concentrating it on a single server"
     - "By encrypting the target server's hard drive"
-    - "By changing the application's domain name every hour"
-  answer: 2
+  answer: 3
   explanation: "Anycast allows multiple physical edge locations to share one IP. Incoming traffic routes to the nearest physical point of presence, diluting a massive global flood across hundreds of data centers."
 ---
 
