@@ -20,7 +20,7 @@ quiz:
     - "To bill clients for API requests exceeding rate limits"
     - "To purchase spare physical server hardware"
   answer: 2
-  explanation: "An error budget ($100\% - \text{SLO}$) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
+  explanation: "An error budget (100% minus the SLO) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
 ---
 
 # What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?
