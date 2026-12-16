@@ -13,9 +13,9 @@ tags:
 quiz:
   stem: "A CSPM reports 4,000 findings. Which prioritisation approach best reflects how modern CNAPP tools rank risk?"
   options:
-    - "Fix findings alphabetically by resource name"
-    - "Rank by attack path: combine misconfiguration, exposure to the internet, exploitable vulnerabilities, and privileged identities on the same resource, and fix the combinations that lead to sensitive data first"
     - "Fix only findings older than one year"
+    - "Rank by attack path: combine misconfiguration, exposure to the internet, exploitable vulnerabilities, and privileged identities on the same resource, and fix the combinations that lead to sensitive data first"
+    - "Fix findings alphabetically by resource name"
     - "Disable all rules that produce more than ten findings"
   answer: 2
   explanation: "Individual findings are rarely the risk; toxic combinations are. A public VM with a critical CVE and an admin role that can read customer data is an attack path, while the same CVE on an isolated, unprivileged host is backlog."

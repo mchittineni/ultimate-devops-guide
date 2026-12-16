@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does maintaining an automated SBOM catalog accelerate an organization's response to zero-day vulnerability disclosures (like Log4Shell)?"
   options:
+    - "SBOMs eliminate the need to use open-source libraries"
+    - "SBOMs encrypt all network connections between microservices"
     - "SBOM files automatically patch vulnerable code in production without downtime"
     - "Security teams can query the central component inventory to identify affected services instantly without rebuilding or rescanning every repository"
-    - "SBOMs encrypt all network connections between microservices"
-    - "SBOMs eliminate the need to use open-source libraries"
-  answer: 2
+  answer: 4
   explanation: "Because an SBOM provides a machine-readable manifest of all dependencies, teams can immediately search their global catalog for the vulnerable package version within minutes of a CVE announcement."
 ---
 

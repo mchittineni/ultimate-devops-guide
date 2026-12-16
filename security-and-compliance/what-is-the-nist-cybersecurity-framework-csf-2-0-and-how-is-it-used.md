@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which function did NIST CSF 2.0 add to the five functions of CSF 1.1?"
   options:
-    - "Deploy"
     - "Govern - covering risk strategy, roles and responsibilities, policy, oversight, and cybersecurity supply chain risk management"
+    - "Deploy"
     - "Encrypt"
     - "Audit"
-  answer: 2
+  answer: 1
   explanation: "CSF 2.0 (February 2024) added Govern to Identify, Protect, Detect, Respond, and Recover, making governance and supply-chain risk explicit and placing it at the centre of the framework."
 ---
 

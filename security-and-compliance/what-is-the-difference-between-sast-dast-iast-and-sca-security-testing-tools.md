@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which security testing tool scans third-party open-source libraries and package lockfiles (like `package-lock.json`) for known public CVEs?"
   options:
-    - "Static Application Security Testing (SAST)"
-    - "Software Composition Analysis (SCA)"
-    - "Dynamic Application Security Testing (DAST)"
     - "Web Application Firewall (WAF)"
-  answer: 2
+    - "Static Application Security Testing (SAST)"
+    - "Dynamic Application Security Testing (DAST)"
+    - "Software Composition Analysis (SCA)"
+  answer: 4
   explanation: "SCA tools (like Snyk and Trivy) specifically inventory open-source dependencies and match them against vulnerability databases (like the NVD) to flag known CVEs and license risks."
 ---
 

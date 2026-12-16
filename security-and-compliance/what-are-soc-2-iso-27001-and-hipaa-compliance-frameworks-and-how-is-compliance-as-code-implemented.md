@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "How does Compliance as Code fundamentally improve an organization's audit readiness compared to traditional annual audits?"
   options:
+    - "It eliminates all data retention requirements under GDPR"
     - "It exempts companies from hiring accredited third-party auditing firms"
     - "It continuously verifies security and regulatory controls in real-time pipelines rather than relying on point-in-time annual manual checks"
-    - "It eliminates all data retention requirements under GDPR"
     - "It automatically encrypts all code repositories"
-  answer: 2
+  answer: 3
   explanation: "Compliance as Code turns static compliance rules into continuous automated tests in CI/CD and runtime, preventing drift and ensuring continuous compliance."
 ---
 
