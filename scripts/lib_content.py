@@ -86,7 +86,11 @@ def landing_page(code: str) -> Path:
 
 
 def _scalar(raw: str) -> str:
-    return raw.strip().strip('"')
+    """Unquote a scalar. In a double-quoted one, unescape ``\\"`` and ``\\\\`` as YAML does."""
+    value = raw.strip()
+    if len(value) >= 2 and value[0] == value[-1] == '"':
+        return re.sub(r'\\(["\\])', r"\1", value[1:-1])
+    return value.strip('"')
 
 
 def _parse_block(lines: list[tuple[int, str]], index: int, indent: int) -> tuple[object, int]:
