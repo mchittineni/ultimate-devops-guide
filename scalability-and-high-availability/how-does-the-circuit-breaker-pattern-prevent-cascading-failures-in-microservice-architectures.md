@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What does a Circuit Breaker do when in the 'Open' state?"
   options:
+    - "It opens a persistent SSH debugging tunnel"
     - "It routes 100% of all production traffic to the database directly"
     - "It immediately fails incoming requests without making any downstream network call, returning a fallback response or error instantly"
     - "It restarts the target container pod"
-    - "It opens a persistent SSH debugging tunnel"
-  answer: 2
+  answer: 3
   explanation: "When Open, the breaker does not attempt downstream network calls, failing fast immediately to prevent resource exhaustion and allow the downstream system to recover."
 ---
 

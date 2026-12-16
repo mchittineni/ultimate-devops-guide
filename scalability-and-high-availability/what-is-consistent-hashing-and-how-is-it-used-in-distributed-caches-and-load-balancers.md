@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does consistent hashing use 'Virtual Nodes' (vnodes) for each physical server on the hash ring?"
   options:
+    - "To convert HTTP requests into TCP sockets"
     - "To reduce memory usage in the caching client"
     - "To distribute keys uniformly across all physical nodes and prevent data hotspots"
-    - "To convert HTTP requests into TCP sockets"
     - "To allow physical servers to reboot without downtime"
-  answer: 2
+  answer: 3
   explanation: "Without virtual nodes, random hash placement can leave large gaps on the ring, causing some physical servers to store significantly more keys than others. Vnodes ensure statistical uniformity."
 ---
 

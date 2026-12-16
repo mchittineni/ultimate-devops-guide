@@ -16,10 +16,10 @@ quiz:
   stem: "How does adding randomized 'Full Jitter' to exponential backoff algorithms protect recovering backend databases?"
   options:
     - "It compresses TCP packets by 50%"
+    - "It redirects failing traffic to an in-memory Redis cache"
     - "It randomizes retry timestamps across clients, desynchronizing request spikes into a smooth, manageable stream of traffic"
     - "It forces all clients to disconnect permanently after two retries"
-    - "It redirects failing traffic to an in-memory Redis cache"
-  answer: 2
+  answer: 3
   explanation: "Without jitter, all clients retry at identical mathematical intervals, creating destructive traffic waves. Jitter spreads retries randomly across the time window."
 ---
 
