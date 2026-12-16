@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which business scenario is better suited to centralized Orchestration (e.g. AWS Step Functions) rather than decentralized Choreography?"
   options:
-    - "Sending real-time telemetry metrics to five independent dashboards"
     - "A multi-step financial checkout transaction requiring strict compensation rollbacks (Saga) if any intermediate step fails"
     - "Broadcasting weather updates to millions of mobile phones"
     - "Stateless image thumbnail generation"
-  answer: 2
+    - "Sending real-time telemetry metrics to five independent dashboards"
+  answer: 1
   explanation: "Multi-step transactional workflows with compensation logic (like payment and inventory sagas) benefit heavily from orchestration, where the central state machine can coordinate rollbacks reliably."
 ---
 

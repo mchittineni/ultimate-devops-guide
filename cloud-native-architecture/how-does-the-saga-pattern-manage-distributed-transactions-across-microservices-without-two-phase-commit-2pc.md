@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the role of a 'Compensating Transaction' in the distributed Saga pattern?"
   options:
-    - "To calculate employee annual financial bonuses"
-    - "To explicitly undo the business effects of previously committed local transactions when a downstream step in the saga fails"
     - "To encrypt all database tables during transmission"
+    - "To calculate employee annual financial bonuses"
     - "To convert SQL queries into NoSQL JSON documents"
-  answer: 2
+    - "To explicitly undo the business effects of previously committed local transactions when a downstream step in the saga fails"
+  answer: 4
   explanation: "Since Sagas do not use distributed locks and commit each local step immediately, failure at step 4 requires executing compensating transactions to undo the business changes of steps 1, 2, and 3."
 ---
 

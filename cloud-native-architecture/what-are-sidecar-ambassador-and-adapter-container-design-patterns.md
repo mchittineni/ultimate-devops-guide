@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Which multi-container Pod design pattern is used when a secondary container intercepts outgoing database connections to `localhost:5432` and handles read/write splitting across cloud replicas?"
   options:
-    - "The Adapter pattern"
-    - "The Ambassador pattern"
-    - "The Init container pattern"
     - "The Singleton pattern"
+    - "The Ambassador pattern"
+    - "The Adapter pattern"
+    - "The Init container pattern"
   answer: 2
   explanation: "The Ambassador pattern acts as an outbound proxy representing the outside network to the main container, handling complex connection routing and retries transparently."
 ---

@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "In an Event Sourced banking architecture, how is a customer's current account balance determined?"
   options:
-    - "By querying a single mutable `balance` column in a SQL table"
-    - "By replaying the immutable historical sequence of deposit and withdrawal events from the event store"
-    - "By guessing based on the customer's average monthly income"
     - "By reading the browser's local storage cache"
-  answer: 2
+    - "By querying a single mutable `balance` column in a SQL table"
+    - "By guessing based on the customer's average monthly income"
+    - "By replaying the immutable historical sequence of deposit and withdrawal events from the event store"
+  answer: 4
   explanation: "Event sourcing stores all state modifications as an append-only stream of facts. Current state is reconstructed by replaying the historical sequence of events from genesis or a snapshot."
 ---
 

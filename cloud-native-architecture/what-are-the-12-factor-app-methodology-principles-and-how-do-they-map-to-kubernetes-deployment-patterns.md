@@ -14,10 +14,10 @@ quiz:
   stem: "How does Kubernetes implement the 12-Factor App principle of 'Disposability' (Factor IX: fast startup and graceful shutdown)?"
   options:
     - "By keeping pods running in memory for 30 days after deletion"
+    - "By requiring all pods to run as singletons"
     - "By sending a SIGTERM signal to container PID 1 and granting a `terminationGracePeriodSeconds` window to drain connections before issuing SIGKILL"
     - "By compiling source code directly into Linux kernel space"
-    - "By requiring all pods to run as singletons"
-  answer: 2
+  answer: 3
   explanation: "Disposability requires apps to stop cleanly on short notice. Kubernetes sends SIGTERM, waits for termination grace period for graceful drain, and issues SIGKILL only if the app fails to stop."
 ---
 
