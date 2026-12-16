@@ -14,10 +14,10 @@ quiz:
   stem: "Which source tells you that a Deployment has fewer available replicas than desired, as opposed to how much CPU its containers use?"
   options:
     - "node_exporter"
+    - "The blackbox exporter"
     - "kube-state-metrics, which reports Kubernetes object state from the API server"
     - "cAdvisor in the kubelet"
-    - "The blackbox exporter"
-  answer: 2
+  answer: 3
   explanation: "kube-state-metrics turns API objects into metrics such as kube_deployment_status_replicas_available, while cAdvisor reports container resource usage and node_exporter reports host metrics. Cluster monitoring needs all three."
 ---
 

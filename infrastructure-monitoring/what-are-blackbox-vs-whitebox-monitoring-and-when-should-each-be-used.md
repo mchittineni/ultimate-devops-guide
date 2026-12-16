@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which monitoring approach is best suited for detecting that an external SSL/TLS certificate is expiring in 14 days?"
   options:
+    - "Application thread dump analysis"
     - "Whitebox CPU profiling"
     - "Blackbox synthetic probing against the public domain port 443"
-    - "Application thread dump analysis"
     - "Database slow query logging"
-  answer: 2
+  answer: 3
   explanation: "Blackbox monitoring probes the public endpoint from the outside just like a real client, checking the presented TLS certificate expiration date and cipher negotiation."
 ---
 

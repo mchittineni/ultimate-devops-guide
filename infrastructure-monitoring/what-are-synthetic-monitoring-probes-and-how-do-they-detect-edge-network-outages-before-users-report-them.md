@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does Real User Monitoring (RUM) fail to alert during a catastrophic DNS outage that completely blocks users in a region from reaching your application?"
   options:
-    - "RUM only works on mobile phones"
     - "Because blocked users cannot load the application JavaScript bundle required to execute and transmit RUM telemetry back to your monitoring servers"
     - "DNS servers automatically disable RUM tracking"
     - "RUM metrics can only be computed once per month"
-  answer: 2
+    - "RUM only works on mobile phones"
+  answer: 1
   explanation: "RUM relies on client-side JavaScript executing in the user's browser. If a DNS failure prevents users from loading the site entirely, no RUM telemetry is ever generated."
 ---
 
