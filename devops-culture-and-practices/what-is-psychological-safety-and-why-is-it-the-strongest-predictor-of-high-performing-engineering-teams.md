@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What was the primary conclusion of Google's multi-year Project Aristotle study on high-performing teams?"
   options:
-    - "Teams with the highest average individual IQ scores consistently outperformed other teams"
-    - "Psychological safety—the feeling that team members can take risks and make mistakes without fear of punishment—was the single most important predictor of success"
     - "Remote teams are incapable of delivering enterprise software"
+    - "Teams with the highest average individual IQ scores consistently outperformed other teams"
     - "Teams must use identical programming languages to collaborate"
-  answer: 2
+    - "Psychological safety—the feeling that team members can take risks and make mistakes without fear of punishment—was the single most important predictor of success"
+  answer: 4
   explanation: "Project Aristotle found psychological safety to be the most important of the five team dynamics it identified, ahead of dependability, structure and clarity, meaning, and impact; who was on the team mattered less than how the team worked together."
 ---
 

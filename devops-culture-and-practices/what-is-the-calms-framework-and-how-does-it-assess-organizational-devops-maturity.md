@@ -14,9 +14,9 @@ tags:
 quiz:
   stem: "What does the 'L' in the CALMS DevOps framework represent?"
   options:
-    - "Logging"
-    - "Lean (minimizing work-in-progress, small batches, and eliminating waste)"
     - "Licensing"
+    - "Lean (minimizing work-in-progress, small batches, and eliminating waste)"
+    - "Logging"
     - "Linux"
   answer: 2
   explanation: "The 'L' stands for Lean, derived from Lean manufacturing principles focusing on small batch sizes, minimizing WIP, and eliminating process waste."

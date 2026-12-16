@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "In the Team Topologies framework, what is the primary relationship between a Stream-Aligned team and a Platform team?"
   options:
-    - "Stream-Aligned teams submit JIRA tickets for the Platform team to deploy their code manually"
-    - "The Platform team provides an internal product of self-service tools and APIs that enables Stream-Aligned teams to deliver features autonomously"
     - "The Platform team writes all application business logic"
+    - "Stream-Aligned teams submit JIRA tickets for the Platform team to deploy their code manually"
     - "Stream-Aligned teams report directly to Platform managers"
-  answer: 2
+    - "The Platform team provides an internal product of self-service tools and APIs that enables Stream-Aligned teams to deliver features autonomously"
+  answer: 4
   explanation: "Platform teams build and treat their developer platform as an internal product, empowering Stream-Aligned teams to provision infrastructure and ship code autonomously via self-service."
 ---
 
