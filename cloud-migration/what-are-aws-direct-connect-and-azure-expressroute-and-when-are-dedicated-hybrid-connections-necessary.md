@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary financial advantage of using AWS Direct Connect instead of an internet-based IPSec VPN for massive daily data transfers?"
   options:
-    - "Direct Connect eliminates all server CPU costs"
     - "AWS charges significantly lower per-gigabyte data egress rates over Direct Connect compared to standard public internet data transfer"
     - "Direct Connect provides free unlimited S3 storage"
     - "Direct Connect eliminates the need for network routers"
-  answer: 2
+    - "Direct Connect eliminates all server CPU costs"
+  answer: 1
   explanation: "In addition to high bandwidth and predictable latency, cloud providers offer heavily discounted per-GB egress rates over dedicated interconnects like Direct Connect."
 ---
 

@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How does AWS DMS allow a 10TB database to be migrated to the cloud with only a two-minute cutover window?"
   options:
+    - "It transfers database memory directly over satellite links"
+    - "It shuts down the on-premise database for two days"
     - "It compresses the 10TB database into a 1MB zip file"
     - "It performs an initial bulk load while the source is online, then continuously replicates transactions via Change Data Capture (CDC) until cutover"
-    - "It shuts down the on-premise database for two days"
-    - "It transfers database memory directly over satellite links"
-  answer: 2
+  answer: 4
   explanation: "DMS copies existing data while production continues operating, then streams ongoing transaction logs (CDC) to keep the target in sync. Cutover requires only a brief DNS switch."
 ---
 
