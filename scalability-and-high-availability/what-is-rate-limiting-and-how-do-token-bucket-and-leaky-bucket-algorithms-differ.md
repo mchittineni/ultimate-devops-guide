@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "What is the primary operational difference between the Token Bucket and Leaky Bucket rate limiting algorithms?"
   options:
-    - "Token Bucket can only be implemented in Python, while Leaky Bucket is written in C"
-    - "Token Bucket accommodates traffic bursts up to its token capacity, whereas Leaky Bucket forces requests to leave at a strictly uniform rate"
-    - "Leaky Bucket does not reject requests when full"
     - "Token Bucket requires dedicated hardware appliances"
+    - "Token Bucket accommodates traffic bursts up to its token capacity, whereas Leaky Bucket forces requests to leave at a strictly uniform rate"
+    - "Token Bucket can only be implemented in Python, while Leaky Bucket is written in C"
+    - "Leaky Bucket does not reject requests when full"
   answer: 2
   explanation: "Token Bucket permits momentary traffic bursts as long as tokens have accumulated. Leaky Bucket processes requests at a constant, fixed rate, smoothing out all bursts."
 ---

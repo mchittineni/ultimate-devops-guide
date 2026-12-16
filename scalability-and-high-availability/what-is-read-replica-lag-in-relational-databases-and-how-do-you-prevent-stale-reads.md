@@ -17,8 +17,8 @@ quiz:
   options:
     - "It disables all database caching permanently"
     - "It routes read requests from the authoring user's session directly to the Primary database for a brief window after a write, while other users read from replicas"
-    - "It forces all database transactions to execute in serializable isolation"
     - "It delays HTTP responses by 10 seconds to allow replicas to catch up"
+    - "It forces all database transactions to execute in serializable isolation"
   answer: 2
   explanation: "By routing reads back to the Primary database for the specific user who just made an update, that user sees their own changes immediately without forcing all global reads onto the Primary."
 ---

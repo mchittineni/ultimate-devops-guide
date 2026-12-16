@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary technical challenge when implementing a multi-region Active-Active architecture for transactional databases?"
   options:
-    - "Linux kernels cannot communicate across international boundaries"
     - "Speed-of-light network latency prevents low-latency synchronous writes, forcing complex asynchronous conflict resolution"
+    - "Linux kernels cannot communicate across international boundaries"
     - "Cloud providers prohibit the use of DNS across multiple regions"
     - "Active-Active databases cannot store binary data"
-  answer: 2
+  answer: 1
   explanation: "Because physical latency across global regions is tens of milliseconds, synchronous cross-region commits make transactions slow, while asynchronous writes risk data conflicts."
 ---
 

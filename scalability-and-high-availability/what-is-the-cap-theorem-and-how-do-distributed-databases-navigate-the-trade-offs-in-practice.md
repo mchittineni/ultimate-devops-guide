@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why do distributed database engineers state that the CAP theorem is effectively a choice between CP and AP rather than CA?"
   options:
-    - "Cloud providers charge extra fees for CA databases"
     - "Physical network partitions (cables severed, routers hung) are inevitable in distributed systems, making Partition Tolerance mandatory"
+    - "Cloud providers charge extra fees for CA databases"
     - "CA databases can only run on single-core processors"
     - "CAP theorem was superseded by the ACID model in 2020"
-  answer: 2
+  answer: 1
   explanation: "In real-world networks, partitions cannot be prevented. When a partition occurs, a distributed system must choose between returning an error (Consistency) or serving potentially stale data (Availability)."
 ---
 
