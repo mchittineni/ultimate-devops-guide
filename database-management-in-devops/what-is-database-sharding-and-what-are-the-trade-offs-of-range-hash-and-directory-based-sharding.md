@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is a major limitation of Hash-Based database sharding when executing queries that span numeric ranges (e.g. `WHERE id BETWEEN 50 AND 100`)?"
   options:
-    - "The database engine refuses to execute the query"
-    - "The query cannot be localized to a single shard and must scatter-gather query every database shard in the cluster"
     - "Hash sharding permanently corrupts primary keys"
     - "Hash sharding only supports string data types"
-  answer: 2
+    - "The database engine refuses to execute the query"
+    - "The query cannot be localized to a single shard and must scatter-gather query every database shard in the cluster"
+  answer: 4
   explanation: "Because hash functions scatter consecutive numbers across random shards, range queries cannot target one server and must broadcast across all shards, increasing latency."
 ---
 

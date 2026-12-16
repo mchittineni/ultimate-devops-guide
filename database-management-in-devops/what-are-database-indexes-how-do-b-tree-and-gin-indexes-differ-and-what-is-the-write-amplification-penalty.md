@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Which PostgreSQL index type is specifically optimized for querying inside semi-structured JSONB documents and array columns?"
   options:
-    - "B-Tree index"
-    - "Hash index"
     - "Generalized Inverted Index (GIN)"
+    - "Hash index"
+    - "B-Tree index"
     - "BRIN index"
-  answer: 3
+  answer: 1
   explanation: "GIN (Generalized Inverted Index) indexes decompose composite types (arrays, full-text documents, and JSONB keys), making it the optimal choice for JSONB containment operators (`@>`)."
 ---
 

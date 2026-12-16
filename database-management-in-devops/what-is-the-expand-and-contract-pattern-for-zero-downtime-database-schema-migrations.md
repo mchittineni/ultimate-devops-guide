@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why must breaking database schema changes (like renaming a column) follow the Expand and Contract pattern during rolling updates?"
   options:
-    - "Because SQL syntax prohibits renaming columns"
     - "Because during rolling updates, old and new application versions run concurrently; direct column renames break running older instances instantly"
     - "To reduce database licensing fees"
+    - "Because SQL syntax prohibits renaming columns"
     - "Because Kubernetes does not support relational databases"
-  answer: 2
+  answer: 1
   explanation: "During rolling updates, older pods expecting the old column name run alongside newer pods expecting the new column name. The Expand and Contract pattern maintains backward compatibility."
 ---
 

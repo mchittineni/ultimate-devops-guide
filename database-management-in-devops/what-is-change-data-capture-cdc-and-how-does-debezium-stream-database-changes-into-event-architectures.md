@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Why is Change Data Capture (CDC via Debezium) superior to periodic polling queries (`SELECT ... WHERE updated_at > ...`) for syncing databases to Elasticsearch?"
   options:
-    - "Polling queries can only run on weekends"
     - "CDC reads transaction logs directly, capturing hard row deletions and intermediate state transitions in real time with near-zero database load"
+    - "Polling queries can only run on weekends"
     - "CDC eliminates the need for Apache Kafka"
     - "Polling queries automatically lock the entire database"
-  answer: 2
+  answer: 1
   explanation: "Polling cannot detect rows that were deleted (since they no longer exist to be queried) and misses rapid intermediate state updates. CDC reads the commit log directly."
 ---
 
