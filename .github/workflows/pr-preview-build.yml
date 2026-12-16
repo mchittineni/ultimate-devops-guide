@@ -1,0 +1,71 @@
+name: PR Preview Build
+
+# First of two stages. This one runs pull request code, so it gets a read-only token and no
+# secrets. It uploads the built site, and pr-preview-deploy.yml publishes it. It is separate from
+# the validation workflow so that a lint error does not hide the preview.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "scripts/**"
+      - "*/*.md" # questions and topic indexes
+      - "!i18n/**"
+      - ".github/workflows/pr-preview-build.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-preview-build-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.13"
+
+jobs:
+  build:
+    name: Build site preview
+    # Skips copies of this workflow in forks, and Dependabot, which never changes the site.
+    if: >-
+      github.repository == 'mchittineni/ultimate-devops-guide' &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      # Links to answers normally open `main`, where a new question does not exist yet.
+      - name: Build the site with links to the pull request's commit
+        env:
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 scripts/build_knowledge_graph.py --output docs/index.html
+          python3 scripts/build_quiz_data.py --repo-url "https://github.com/${HEAD_REPO}" --branch "$HEAD_SHA"
+          sed -i "s#${GITHUB_REPOSITORY}/blob/main/#${HEAD_REPO}/blob/${HEAD_SHA}/#g" docs/index.html
+
+      - name: Collect the preview files
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir preview
+          cp -R docs preview/site
+          printf '%s\n' "$PR_NUMBER" > preview/pr-number
+
+      - name: Upload the preview
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site-preview
+          path: preview
+          if-no-files-found: error
+          retention-days: 3
