@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why are static inventory files (`hosts.ini`) unsuitable for configuration management in modern cloud autoscaling environments?"
   options:
-    - "Ansible cannot parse plain text files"
-    - "Instances are dynamically created and destroyed with ephemeral IP addresses, causing static inventories to drift instantly"
     - "Static inventories only work on Windows servers"
+    - "Instances are dynamically created and destroyed with ephemeral IP addresses, causing static inventories to drift instantly"
     - "Cloud providers block access to files ending in `.ini`"
+    - "Ansible cannot parse plain text files"
   answer: 2
   explanation: "Autoscaling groups continuously spin up and terminate instances with dynamic private IPs. Dynamic inventory plugins query cloud APIs in real-time to discover live instances by tag."
 ---

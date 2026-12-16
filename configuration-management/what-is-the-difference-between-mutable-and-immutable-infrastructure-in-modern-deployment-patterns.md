@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "How does an immutable infrastructure deployment strategy handle a software update on production servers?"
   options:
-    - "By opening an SSH session to run `yum update` on live instances"
-    - "By building a new versioned machine image/container, provisioning fresh instances, and terminating the old ones"
     - "By manually editing configuration files in `/etc` on each node"
+    - "By building a new versioned machine image/container, provisioning fresh instances, and terminating the old ones"
     - "By pausing all web traffic for 24 hours"
+    - "By opening an SSH session to run `yum update` on live instances"
   answer: 2
   explanation: "Immutable infrastructure never modifies instances in-place. Updates involve deploying brand-new instances provisioned from updated golden images and retiring the old instances."
 ---

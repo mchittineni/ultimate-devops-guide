@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What software prerequisites must be present on a remote target Linux host for standard Ansible management?"
   options:
-    - "An active Ansible Daemon process running on port 8080"
     - "A standard SSH server (OpenSSH) and a Python interpreter"
+    - "An active Ansible Daemon process running on port 8080"
     - "A local Docker engine and Kubernetes cluster"
     - "An active PostgreSQL database connection"
-  answer: 2
+  answer: 1
   explanation: "Ansible's agentless architecture connects via standard OpenSSH and executes dynamically generated module payloads using the target's existing Python interpreter."
 ---
 
