@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why does routing traffic to Amazon S3 through a VPC Gateway Endpoint reduce cloud expenditure compared to using a NAT Gateway?"
   options:
-    - "S3 charges a monthly fee for every bucket accessed over the internet"
     - "Gateway Endpoints are free and route traffic over the internal AWS network, avoiding NAT Gateway hourly and per-GB processing charges"
-    - "NAT Gateways automatically compress files to half their size"
+    - "S3 charges a monthly fee for every bucket accessed over the internet"
     - "VPC Endpoints reduce S3 storage tier prices automatically"
-  answer: 2
+    - "NAT Gateways automatically compress files to half their size"
+  answer: 1
   explanation: "Traffic destined for S3 through a NAT Gateway incurs both NAT per-GB processing fees and public network traversal costs. VPC Gateway Endpoints are free and route privately."
 ---
 

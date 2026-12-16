@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Under the cloud Shared Responsibility Model, which component is ALWAYS the customer's responsibility across IaaS, PaaS, and SaaS?"
   options:
-    - "Physical server hardware maintenance"
-    - "Hypervisor kernel vulnerability patching"
     - "Customer data classification, access control, and identity management"
+    - "Hypervisor kernel vulnerability patching"
     - "Facility physical security guards"
-  answer: 3
+    - "Physical server hardware maintenance"
+  answer: 1
   explanation: "Across all service models, the customer retains sole responsibility for securing their data, managing user identities, and granting least-privilege IAM permissions."
 ---
 
