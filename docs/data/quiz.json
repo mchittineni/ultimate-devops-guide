@@ -4,7 +4,7 @@
     "repo": "https://github.com/mchittineni/ultimate-devops-guide",
     "branch": "main"
   },
-  "count": 286,
+  "count": 300,
   "questions": [
     {
       "id": 508,
@@ -8555,6 +8555,365 @@
       }
     },
     {
+      "id": 218,
+      "slug": "how-do-you-design-for-multi-region-resilience",
+      "title": "How do you design for multi-region resilience?",
+      "topic": "cloud-engineering",
+      "category": "Cloud Engineering",
+      "difficulty": "Advanced",
+      "tags": [
+        "devops",
+        "cloud-engineering",
+        "interview-questions"
+      ],
+      "path": "cloud-engineering/how-do-you-design-for-multi-region-resilience.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/cloud-engineering/how-do-you-design-for-multi-region-resilience.md",
+      "shortAnswer": "Decide the recovery objectives first, then pick the cheapest pattern that meets them: multi-AZ within one region (covers most failures), active-passive with a warm standby, or active-active. The hard part is never compute - it is data replication, state, and whether you have actually rehearsed a failover.",
+      "quiz": {
+        "stem": "A team's only requirement is to survive the loss of one data centre. Which design is the cheapest that meets it?",
+        "options": [
+          "Active-active across two regions",
+          "Nightly backups copied to a second region",
+          "Multi-AZ deployment in one region",
+          "Warm standby in a second region"
+        ],
+        "answerIndex": 2,
+        "explanation": "Each Availability Zone is one or more separate data centres, so a multi-AZ design survives losing one without the cost and data-replication problems of a second region. Backups alone would mean an outage while everything is restored. Multi-region is for regional failure or strict recovery objectives."
+      }
+    },
+    {
+      "id": 220,
+      "slug": "how-do-you-manage-dns-and-global-traffic-routing",
+      "title": "How do you manage DNS and global traffic routing?",
+      "topic": "cloud-engineering",
+      "category": "Cloud Engineering",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "cloud-engineering",
+        "interview-questions"
+      ],
+      "path": "cloud-engineering/how-do-you-manage-dns-and-global-traffic-routing.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/cloud-engineering/how-do-you-manage-dns-and-global-traffic-routing.md",
+      "shortAnswer": "Manage zones as code with short TTLs on anything used for failover, use health-checked routing policies (latency, weighted, geolocation, failover) for cross-region steering, and prefer an anycast global load balancer over DNS-based failover when you need seconds rather than minutes. Split-horizon DNS keeps internal names private, and DNSSEC plus registrar locks protect the zone itself.",
+      "quiz": {
+        "stem": "You must move traffic away from a failed region in seconds. Why is an anycast global load balancer a better fit than DNS failover?",
+        "options": [
+          "Clients keep the same IP address, so cached DNS does not matter",
+          "Anycast copies session data between the two regions",
+          "DNS failover works only between zones of a single region",
+          "Anycast addresses are resolved without using DNS at all"
+        ],
+        "answerIndex": 0,
+        "explanation": "DNS failover depends on every resolver and client noticing a new record, and many cache answers beyond the TTL. With anycast, the address stays the same and the provider's edge sends new connections to a healthy backend. Neither approach replicates application state for you."
+      }
+    },
+    {
+      "id": 221,
+      "slug": "how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other",
+      "title": "How do the core services of AWS, Azure, and GCP map to each other?",
+      "topic": "cloud-engineering",
+      "category": "Cloud Engineering",
+      "difficulty": "Beginner",
+      "tags": [
+        "devops",
+        "cloud-engineering",
+        "interview-questions"
+      ],
+      "path": "cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md",
+      "shortAnswer": "Most primitives map closely - compute, object storage, managed Kubernetes, IAM, and monitoring exist everywhere with different names. The mappings that are _not_ one-to-one are the interesting ones: GCP's VPC is global while AWS and Azure networks are regional, Azure adds resource groups and a management-group layer above subscriptions, and each provider's serverless and data services differ in semantics as well as naming.",
+      "quiz": {
+        "stem": "An engineer who knows AWS is designing a network on Google Cloud. Which difference matters most?",
+        "options": [
+          "A Google Cloud VPC can hold only one subnet per region",
+          "A Google Cloud VPC is zonal, so each zone needs its own",
+          "A Google Cloud VPC has no firewall rules of its own",
+          "A Google Cloud VPC is global, and its subnets are regional"
+        ],
+        "answerIndex": 3,
+        "explanation": "In AWS a VPC belongs to one region and a subnet to one Availability Zone. In Google Cloud one VPC spans all regions and each subnet covers a region, so resources in different regions can talk privately without peering VPCs together."
+      }
+    },
+    {
+      "id": 435,
+      "slug": "how-do-you-troubleshoot-a-dns-problem-in-production",
+      "title": "How do you troubleshoot a DNS problem in production?",
+      "topic": "cloud-engineering",
+      "category": "Cloud Engineering",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "cloud-engineering",
+        "interview-questions",
+        "network-security",
+        "incident-management",
+        "scalability-and-high-availability"
+      ],
+      "path": "cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md",
+      "shortAnswer": "Query the authoritative server directly and compare it with what clients are actually getting - the gap between those two answers is the whole diagnosis. `dig +trace` walks the delegation from the root, `dig @ns1.provider.net name` gives you the authoritative truth, and `dig name` from an affected client shows what the resolver chain is really returning, including a cached stale record. Then classify: **a wrong record** (fix it, and wait out the TTL), **a delegation or NS problem** (registrar or parent zone), **propagation and caching** (nothing to fix but time, which is why low TTLs are a change-management tool), **DNSSEC validation failure** (SERVFAIL everywhere, and the scariest of the set), or **not-DNS-at-all** (resolution is fine and the target is unhealthy). The prevention that matters more than any of the debugging: manage records as code, lower the TTL **before** a planned change, and monitor resolution from outside your network.",
+      "quiz": {
+        "stem": "A record was changed an hour ago. `dig @ns1.provider.net app.example.com` shows the new address, but `dig app.example.com` on a client shows the old one. What is the most likely cause?",
+        "options": [
+          "The change was saved in the wrong hosted zone",
+          "A resolver is still serving the cached record",
+          "The registrar points to the wrong name servers",
+          "DNSSEC validation is failing for the domain"
+        ],
+        "answerIndex": 1,
+        "explanation": "The authoritative server already has the right answer, so the zone is correct and the difference comes from caching. Wait for the TTL to expire, and lower it before the next planned change. A DNSSEC failure would return SERVFAIL rather than an old address."
+      }
+    },
+    {
+      "id": 777,
+      "slug": "how-do-you-manage-cloud-service-quotas-and-capacity-limits",
+      "title": "How do you manage cloud service quotas and capacity limits?",
+      "topic": "cloud-engineering",
+      "category": "Cloud Engineering",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "cloud-engineering",
+        "interview-questions",
+        "quotas",
+        "capacity-planning",
+        "aws"
+      ],
+      "path": "cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md",
+      "shortAnswer": "Treat limits as three different things. **Quotas** are per-account (or subscription, or project) ceilings you can usually raise on request: vCPUs, IP addresses, Lambda concurrency. **API rate limits** throttle control-plane calls. **Physical capacity** is whether the provider actually has the instance type in that zone right now, which no quota increase fixes. Manage them by monitoring utilisation against every quota that matters, alerting at 70-80%, raising limits ahead of launches and **in your DR region**, managing quota values as code for new accounts, and reserving capacity (capacity reservations, GPU capacity blocks) for anything you cannot afford to be refused.",
+      "quiz": {
+        "stem": "Launching GPU instances fails with `InsufficientInstanceCapacity`, although the account is well below its quota. What helps?",
+        "options": [
+          "Try other zones or instance types, or reserve capacity",
+          "Move the instances to a new account with a fresh quota",
+          "Add exponential backoff to the control-plane API calls",
+          "Request a higher quota for that instance family"
+        ],
+        "answerIndex": 0,
+        "explanation": "A quota is only the most you are allowed to run. This error means the provider has no free hardware of that type in that zone, so a higher quota or a new account changes nothing. Spread across zones and types, and use capacity reservations when you cannot afford to be refused."
+      }
+    },
+    {
+      "id": 223,
+      "slug": "what-is-a-golden-path",
+      "title": "What is a golden path?",
+      "topic": "platform-engineering",
+      "category": "Platform Engineering",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "platform-engineering",
+        "interview-questions"
+      ],
+      "path": "platform-engineering/what-is-a-golden-path.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/platform-engineering/what-is-a-golden-path.md",
+      "shortAnswer": "A golden path is the supported, opinionated route through the platform for a common task - creating a service, adding a database, shipping to production - where the default choices are already made, compliant, and maintained by the platform team. It is a recommendation made irresistible by being the easiest option, not a rule enforced by policy.",
+      "quiz": {
+        "stem": "A team wants to build a service in a way the golden path does not support. How should a healthy platform respond?",
+        "options": [
+          "Ask the platform team to build and run the service",
+          "Block the deployment until they move to the golden path",
+          "Move the golden path to match what the team has built",
+          "Let them, and explain what they must then support themselves"
+        ],
+        "answerIndex": 3,
+        "explanation": "A golden path wins by being the easiest supported route, not by being compulsory. Teams may leave it, but they take on the maintenance, security and on-call work it would have covered. Repeated departures are useful feedback about a missing feature. Security guardrails still apply everywhere."
+      }
+    },
+    {
+      "id": 226,
+      "slug": "what-is-crossplane-and-how-does-it-compare-to-terraform",
+      "title": "What is Crossplane and how does it compare to Terraform?",
+      "topic": "platform-engineering",
+      "category": "Platform Engineering",
+      "difficulty": "Advanced",
+      "tags": [
+        "devops",
+        "platform-engineering",
+        "interview-questions"
+      ],
+      "path": "platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md",
+      "shortAnswer": "Crossplane turns cloud infrastructure into Kubernetes resources reconciled continuously by controllers, and lets a platform team publish composite abstractions (a `PostgresInstance` that expands into a real database, subnet group, secret, and firewall rule) as custom resources. Terraform runs as a batch job producing a plan you review and apply. Crossplane's advantage is continuous reconciliation and a native self-service API; Terraform's is maturity, ecosystem, and the trustworthiness of `plan`.",
+      "quiz": {
+        "stem": "Someone deletes a cloud database by hand in the console. What happens if Crossplane manages it, compared with Terraform?",
+        "options": [
+          "Both recreate it as soon as the provider reports the change",
+          "Crossplane marks it as deleted; Terraform recreates it at once",
+          "Neither notices until an engineer imports the resource again",
+          "Crossplane recreates it; Terraform waits for the next run"
+        ],
+        "answerIndex": 3,
+        "explanation": "Crossplane controllers reconcile continuously, so they see the missing resource and create it again, although the data is not restored. Terraform compares state with reality only when someone or something runs a plan or apply."
+      }
+    },
+    {
+      "id": 227,
+      "slug": "how-do-you-provide-self-service-environments-to-developers",
+      "title": "How do you provide self-service environments to developers?",
+      "topic": "platform-engineering",
+      "category": "Platform Engineering",
+      "difficulty": "Advanced",
+      "tags": [
+        "devops",
+        "platform-engineering",
+        "interview-questions"
+      ],
+      "path": "platform-engineering/how-do-you-provide-self-service-environments-to-developers.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/platform-engineering/how-do-you-provide-self-service-environments-to-developers.md",
+      "shortAnswer": "Make environments ephemeral, created from a pull request and destroyed on merge, using a namespace or lightweight cluster with the service under test deployed fresh and its dependencies either shared-but-isolated or virtualised. The three problems to solve are data seeding, dependency simulation, and cost - and the discipline that makes it work is a hard time-to-live on every environment.",
+      "quiz": {
+        "stem": "Preview environments are created for every pull request. Which control matters most for keeping their cost under control?",
+        "options": [
+          "A hard time-to-live that deletes each environment",
+          "A manual approval step before each environment starts",
+          "A weekly report of what each environment has cost",
+          "A larger shared cluster that all environments run on"
+        ],
+        "answerIndex": 0,
+        "explanation": "Environments are easy to create and easy to forget, so expiry has to be automatic. A TTL also catches the ones whose pull-request close event was missed. Reports only describe the waste, and approvals remove the self-service that makes previews useful."
+      }
+    },
+    {
+      "id": 229,
+      "slug": "how-do-you-roll-out-breaking-platform-changes-safely",
+      "title": "How do you roll out breaking platform changes safely?",
+      "topic": "platform-engineering",
+      "category": "Platform Engineering",
+      "difficulty": "Advanced",
+      "tags": [
+        "devops",
+        "platform-engineering",
+        "interview-questions"
+      ],
+      "path": "platform-engineering/how-do-you-roll-out-breaking-platform-changes-safely.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/platform-engineering/how-do-you-roll-out-breaking-platform-changes-safely.md",
+      "shortAnswer": "Treat the platform interface as a versioned public API: ship the new version alongside the old, announce a deprecation with a dated removal, provide automated migration (a codemod or bot-raised pull requests), track consumer migration progress, and only then remove the old path. For changes you cannot version - a Kubernetes upgrade, a base-image bump - stage them across environments and cohorts with a tested rollback.",
+      "quiz": {
+        "stem": "A platform team must remove an input from a shared pipeline template that 60 services use. What is the safest order?",
+        "options": [
+          "Copy the template into every service, then delete the original",
+          "Remove the input, then fix the services whose builds fail",
+          "Announce a date, then remove the input from the template",
+          "Ship a new version, migrate the users, then remove the old one"
+        ],
+        "answerIndex": 3,
+        "explanation": "A shared template is a public API. Running both versions side by side lets teams move at different times, automated pull requests do most of the work, and tracking shows when nobody uses the old version. An announcement on its own still breaks everyone who missed it."
+      }
+    },
+    {
+      "id": 241,
+      "slug": "how-do-you-deploy-and-scale-llm-inference-serving-with-vllm-or-triton-on-kubernetes",
+      "title": "How do you deploy and scale LLM inference serving with vLLM or Triton on Kubernetes?",
+      "topic": "platform-engineering",
+      "category": "Platform Engineering",
+      "difficulty": "Advanced",
+      "tags": [
+        "devops",
+        "platform-engineering",
+        "interview-questions"
+      ],
+      "path": "platform-engineering/how-do-you-deploy-and-scale-llm-inference-serving-with-vllm-or-triton-on-kubernetes.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/platform-engineering/how-do-you-deploy-and-scale-llm-inference-serving-with-vllm-or-triton-on-kubernetes.md",
+      "shortAnswer": "Deploy LLM inference engines (such as vLLM or Triton Inference Server) on Kubernetes by mounting model weights via fast local NVMe caches or streaming from S3/OCI, relying on the engine's KV-cache management (vLLM's PagedAttention, on by default) and continuous batching for throughput, using tensor parallelism when a model does not fit on one GPU, autoscaling on queue depth or time-to-first-token rather than GPU utilisation, and managing zero-downtime model deployments with progressive traffic routing.",
+      "quiz": {
+        "stem": "Why is GPU utilisation a poor signal for autoscaling an LLM inference service?",
+        "options": [
+          "It can be near 100% whether or not requests are waiting",
+          "It always falls as more requests arrive in a batch",
+          "It is reported only when the model server is restarted",
+          "It measures the memory used by weights, not compute"
+        ],
+        "answerIndex": 0,
+        "explanation": "With continuous batching, a GPU can look fully busy while it still meets its latency target, and the figure does not rise further as a queue builds. Queue depth and time to first token show whether users are waiting, so scale on those."
+      }
+    },
+    {
+      "id": 266,
+      "slug": "how-do-you-write-a-production-grade-bash-script",
+      "title": "How do you write a production-grade Bash script?",
+      "topic": "scripting-and-automation",
+      "category": "Scripting and Automation",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "scripting-and-automation",
+        "interview-questions"
+      ],
+      "path": "scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md",
+      "shortAnswer": "Start with `set -euo pipefail` so failures stop the script instead of cascading, quote every variable expansion, use a `trap` to clean up on exit, validate inputs and required commands before doing any work, and make the script idempotent so re-running it is safe. Lint it with `shellcheck`. Know when to stop - once you need data structures, HTTP clients, or real error handling, switch to Python.",
+      "quiz": {
+        "stem": "A script changes into `$BUILD_DIR` with `cd` and then runs `rm -rf ./*`. What does `set -e` protect you from here?",
+        "options": [
+          "Deleting files that another process has open",
+          "Running `rm` in the wrong directory if `cd` fails",
+          "Expanding `$BUILD_DIR` when the variable is not set",
+          "Deleting hidden files that the `*` pattern skips"
+        ],
+        "answerIndex": 1,
+        "explanation": "Without `set -e`, a failed `cd` is ignored and `rm` runs wherever the script started. An unset variable is the job of `set -u`, and this matters here because `cd` with an empty argument can succeed without moving. Add `|| exit 1` to the `cd` as well when the next command is destructive."
+      }
+    },
+    {
+      "id": 502,
+      "slug": "what-bash-scripting-exercises-come-up-in-devops-interviews",
+      "title": "What Bash scripting exercises come up in DevOps interviews?",
+      "topic": "scripting-and-automation",
+      "category": "Scripting and Automation",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "scripting-and-automation",
+        "interview-questions",
+        "linux-administration"
+      ],
+      "path": "scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md",
+      "shortAnswer": "The same eight tasks, in different clothing: **delete or archive files older than N days**, **alert when disk usage crosses a threshold**, **check a service and restart it if it is down**, **count or extract patterns from a log**, **rename or move files with a date stamp**, **find and replace text in a file**, **watch a directory for new files**, and **rotate or compress logs on a schedule**. What is being tested is rarely the algorithm - it is whether you write a script someone can run in production: `set -euo pipefail` at the top, quoted variables, `mktemp` instead of a hard-coded `/tmp` path, `find -print0 | xargs -0` instead of parsing `ls`, a `trap` for cleanup, `flock` so cron cannot run two copies, meaningful exit codes, and logging that says what happened. Write the safe version, say why each guard is there, and volunteer the failure mode you are preventing - that is what separates a candidate from a copy-paste answer.",
+      "quiz": {
+        "stem": "A cron job runs a backup script every five minutes, but a run sometimes takes ten. Which change stops two copies running at once?",
+        "options": [
+          "Start the script with `set -euo pipefail`",
+          "Run the script in the background with `nohup`",
+          "Write output to a file created with `mktemp`",
+          "Wrap the job in `flock -n` with a lock file"
+        ],
+        "answerIndex": 3,
+        "explanation": "`flock -n` takes a lock and gives up at once if another run holds it. The kernel releases the lock when the process exits, even after a crash, so there is no stale lock to clean up. The other options are useful habits, but none of them prevents overlap."
+      }
+    },
+    {
+      "id": 503,
+      "slug": "what-python-exercises-come-up-in-devops-interviews",
+      "title": "What Python exercises come up in DevOps interviews?",
+      "topic": "scripting-and-automation",
+      "category": "Scripting and Automation",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "scripting-and-automation",
+        "interview-questions",
+        "aws-engineering"
+      ],
+      "path": "scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md",
+      "shortAnswer": "Two categories, and they are graded differently. The **operational** ones are what the job actually is: parse a log and aggregate it, filter a list of dictionaries (job records, API responses) by a field, extract unique IP addresses from a live log, check disk usage and alert above a threshold, list cloud resources with boto3 filtered by tag, retrieve a secret, and watch a directory for new files. The **language** ones are quick screens: reverse a string, palindrome, count word occurrences, longest substring without repeats, find pairs summing to N, list versus tuple versus set, shallow versus deep copy, decorators, `5/2` versus `5//2`, and what the GIL means. For the operational ones you are being judged on **using the right data structure, handling errors, and not loading a 4 GB file into memory**; for the language ones, on picking `set` when you need membership testing and `dict`/`Counter` when you need counting - and on saying the complexity out loud. The habit that earns most of the credit: iterate over a file line by line rather than `read()`, use `collections.Counter` and `defaultdict` instead of hand-rolled loops, and pass subprocess arguments as a list so nothing is ever interpreted by a shell.",
+      "quiz": {
+        "stem": "You need the ten most frequent IP addresses in a 4 GB access log. Which Python approach is best?",
+        "options": [
+          "Append each address to a list and call `count()`",
+          "Load every line with `readlines()` and sort it",
+          "Loop over the file and update a `Counter`",
+          "Call `read()` and split the text into a list"
+        ],
+        "answerIndex": 2,
+        "explanation": "Iterating over the file object reads one line at a time, so memory depends on the number of distinct addresses and not on the file size. `Counter.most_common(10)` then gives the answer. Calling `count()` on a list for each address also scans the whole list every time."
+      }
+    },
+    {
       "id": 780,
       "slug": "how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq",
       "title": "How do you process JSON and YAML on the command line with jq and yq?",
@@ -8579,6 +8938,34 @@
         ],
         "answerIndex": 3,
         "explanation": "Text tools match characters, not structure: a reformatted document, a nested 'name' field, or an escaped quote silently breaks them. jq addresses fields by path, so the extraction is correct by construction."
+      }
+    },
+    {
+      "id": 781,
+      "slug": "how-do-you-test-and-lint-shell-and-python-automation-scripts",
+      "title": "How do you test and lint shell and Python automation scripts?",
+      "topic": "scripting-and-automation",
+      "category": "Scripting and Automation",
+      "difficulty": "Intermediate",
+      "tags": [
+        "devops",
+        "scripting-and-automation",
+        "interview-questions",
+        "cicd"
+      ],
+      "path": "scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md",
+      "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md",
+      "shortAnswer": "In layers, the same as application code, because automation holds production credentials and runs unattended. **Static checks** on every commit: `shellcheck` and `shfmt` for Bash, `ruff` (lint and format) plus `mypy` or `pyright` for Python, all wired into pre-commit and CI. **Unit tests** for the logic: **bats-core** for shell functions, **pytest** for Python, with external systems replaced by stubs - a fake `kubectl` on `PATH`, botocore's `Stubber` or `moto` for AWS. **Integration or smoke tests** against something real but disposable: a kind cluster, a LocalStack or sandbox account, a container with the target OS. And design for testability - put logic in functions, keep side effects at the edges, and give every destructive script a `--dry-run` - because a script that is one long sequence of commands can only be tested by running it.",
+      "quiz": {
+        "stem": "You want to unit test a Bash function that calls `kubectl delete`, without touching a cluster. What is the usual approach?",
+        "options": [
+          "Run the script with `bash -n` and check the output",
+          "Run the tests against the production cluster with `--dry-run`",
+          "Lint the script with `shellcheck` in the pipeline",
+          "Put a fake `kubectl` earlier on the `PATH`"
+        ],
+        "answerIndex": 3,
+        "explanation": "A stub on the `PATH` records the arguments it was called with, so a bats test can check the exact command and simulate failures. `bash -n` only checks syntax and `shellcheck` only reads the code, so neither runs the function."
       }
     },
     {

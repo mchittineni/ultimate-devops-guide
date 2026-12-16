@@ -7,7 +7,7 @@
   "counts": {
     "topics": 40,
     "questions": 805,
-    "quiz": 286,
+    "quiz": 300,
     "byDifficulty": {
       "Beginner": 184,
       "Intermediate": 404,
@@ -636,7 +636,7 @@
       "file": "topics/cloud-engineering.json",
       "counts": {
         "questions": 9,
-        "quiz": 0,
+        "quiz": 5,
         "byDifficulty": {
           "Beginner": 1,
           "Intermediate": 5,
@@ -653,7 +653,7 @@
       "file": "topics/platform-engineering.json",
       "counts": {
         "questions": 14,
-        "quiz": 0,
+        "quiz": 5,
         "byDifficulty": {
           "Beginner": 1,
           "Intermediate": 5,
@@ -670,7 +670,7 @@
       "file": "topics/scripting-and-automation.json",
       "counts": {
         "questions": 8,
-        "quiz": 1,
+        "quiz": 5,
         "byDifficulty": {
           "Beginner": 1,
           "Intermediate": 6,

@@ -180,7 +180,17 @@
           "topic": "scalability-and-high-availability"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A team's only requirement is to survive the loss of one data centre. Which design is the cheapest that meets it?",
+        "options": [
+          "Active-active across two regions",
+          "Nightly backups copied to a second region",
+          "Multi-AZ deployment in one region",
+          "Warm standby in a second region"
+        ],
+        "answerIndex": 2,
+        "explanation": "Each Availability Zone is one or more separate data centres, so a multi-AZ design survives losing one without the cost and data-replication problems of a second region. Backups alone would mean an outage while everything is restored. Multi-region is for regional failure or strict recovery objectives."
+      }
     },
     {
       "id": 219,
@@ -266,7 +276,17 @@
           "topic": "gcp-engineering"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "You must move traffic away from a failed region in seconds. Why is an anycast global load balancer a better fit than DNS failover?",
+        "options": [
+          "Clients keep the same IP address, so cached DNS does not matter",
+          "Anycast copies session data between the two regions",
+          "DNS failover works only between zones of a single region",
+          "Anycast addresses are resolved without using DNS at all"
+        ],
+        "answerIndex": 0,
+        "explanation": "DNS failover depends on every resolver and client noticing a new record, and many cache answers beyond the TTL. With anycast, the address stays the same and the provider's edge sends new connections to a healthy backend. Neither approach replicates application state for you."
+      }
     },
     {
       "id": 221,
@@ -309,7 +329,17 @@
           "topic": "cloud-platforms"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "An engineer who knows AWS is designing a network on Google Cloud. Which difference matters most?",
+        "options": [
+          "A Google Cloud VPC can hold only one subnet per region",
+          "A Google Cloud VPC is zonal, so each zone needs its own",
+          "A Google Cloud VPC has no firewall rules of its own",
+          "A Google Cloud VPC is global, and its subnets are regional"
+        ],
+        "answerIndex": 3,
+        "explanation": "In AWS a VPC belongs to one region and a subnet to one Availability Zone. In Google Cloud one VPC spans all regions and each subnet covers a region, so resources in different regions can talk privately without peering VPCs together."
+      }
     },
     {
       "id": 435,
@@ -355,7 +385,17 @@
           "topic": "network-security"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A record was changed an hour ago. `dig @ns1.provider.net app.example.com` shows the new address, but `dig app.example.com` on a client shows the old one. What is the most likely cause?",
+        "options": [
+          "The change was saved in the wrong hosted zone",
+          "A resolver is still serving the cached record",
+          "The registrar points to the wrong name servers",
+          "DNSSEC validation is failing for the domain"
+        ],
+        "answerIndex": 1,
+        "explanation": "The authoritative server already has the right answer, so the zone is correct and the difference comes from caching. Wait for the TTL to expire, and lower it before the next planned change. A DNSSEC failure would return SERVFAIL rather than an old address."
+      }
     },
     {
       "id": 777,
@@ -401,7 +441,17 @@
           "topic": "serverless-architecture"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "Launching GPU instances fails with `InsufficientInstanceCapacity`, although the account is well below its quota. What helps?",
+        "options": [
+          "Try other zones or instance types, or reserve capacity",
+          "Move the instances to a new account with a fresh quota",
+          "Add exponential backoff to the control-plane API calls",
+          "Request a higher quota for that instance family"
+        ],
+        "answerIndex": 0,
+        "explanation": "A quota is only the most you are allowed to run. This error means the provider has no free hardware of that type in that zone, so a higher quota or a new account changes nothing. Spread across zones and types, and use capacity reservations when you cannot afford to be refused."
+      }
     }
   ]
 }
