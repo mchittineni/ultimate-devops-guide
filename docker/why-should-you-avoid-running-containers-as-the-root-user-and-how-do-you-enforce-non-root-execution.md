@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary security consequence of running a container process as root without user namespace remapping?"
   options:
-    - "The container cannot write files to ephemeral storage"
-    - "If the process breaks out of the container via a kernel exploit, it possesses root privileges on the underlying host"
-    - "The container will fail Docker health checks automatically"
-    - "Network throughput is throttled to prevent DDoS attacks"
-  answer: 2
+    - "The process can change the image stored in the registry"
+    - "The container ignores its CPU and memory limits"
+    - "A container escape gives the attacker root on the host"
+    - "Other containers can read its environment variables"
+  answer: 3
   explanation: "Because containers share the host kernel, UID 0 in a container is UID 0 on the host. An escape leaves the attacker with full host administrative control."
 ---
 

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "In a Compose file for a React frontend, a Node.js API, and MySQL, how should the database be exposed?"
   options:
-    - "Publish 3306 on the host so the frontend can query it directly"
-    - "Put it on a backend network shared only with the API and publish no ports for it"
-    - "Put all three services on the default network and publish every port"
-    - "Run MySQL inside the API container to avoid networking"
+    - "On the host network, so that the API can reach it on localhost"
+    - "On a backend network shared only with the API, with no published ports"
+    - "On a network shared with the API and the frontend, with no published ports"
+    - "On the default network with port 3306 published to `127.0.0.1`"
   answer: 2
   explanation: "Only the API needs the database. A separate backend network keeps the frontend from reaching it, and not publishing 3306 means nothing outside the Docker host can connect to it."
 ---

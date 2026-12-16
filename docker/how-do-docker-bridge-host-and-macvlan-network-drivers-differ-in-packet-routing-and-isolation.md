@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "When running a container with `--network host`, what happens if the containerized app attempts to bind to port 80?"
   options:
-    - "Docker automatically remaps port 80 to port 8080 on the host"
-    - "The container binds directly to port 80 on the host's network interface and will fail if another host process is using port 80"
-    - "Traffic is routed through the default `docker0` bridge via NAT"
-    - "The container fails to start because host mode only supports UDP traffic"
-  answer: 2
+    - "It is reachable only through the `docker0` bridge address"
+    - "Docker maps it to a free high port on the host"
+    - "It binds port 80 on the host and fails if the port is taken"
+    - "It binds port 80 inside its own network namespace only"
+  answer: 3
   explanation: "Host networking shares the host network namespace. There is no port translation or isolation; conflicts with host ports will cause port binding errors."
 ---
 

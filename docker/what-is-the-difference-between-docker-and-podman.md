@@ -10,11 +10,11 @@ tags:
 quiz:
   stem: "What is the main architectural difference between Docker and Podman?"
   options:
-    - "Podman cannot run OCI images built by Docker"
-    - "Docker routes commands through a long-running daemon, while Podman forks containers directly from the CLI with no central daemon"
-    - "Podman only runs on Windows"
-    - "Docker does not use namespaces or cgroups"
-  answer: 2
+    - "Docker shares the host kernel; Podman boots a VM per container"
+    - "Docker uses OCI images; Podman uses its own image format"
+    - "Docker supports rootless mode; Podman always needs root"
+    - "Docker uses a central daemon; Podman does not"
+  answer: 4
   explanation: "Docker's CLI talks to dockerd, which supervises containers. Podman's CLI starts each container itself (via conmon and an OCI runtime), so there is no root daemon to compromise, and rootless operation is the default."
 ---
 

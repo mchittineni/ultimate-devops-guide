@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which problem with container I/O throttling did Linux cgroups v2 resolve that existed in cgroups v1?"
   options:
-    - "cgroups v1 could only throttle network packets, not disk writes"
-    - "In v1, buffered page cache writes were not attributed to the container, allowing write starvation of the host"
-    - "cgroups v1 prohibited the use of NVMe solid-state storage"
-    - "cgroups v2 requires containers to run with root privileges to throttle disk reads"
-  answer: 2
+    - "Buffered writes were not charged to the container"
+    - "Write limits were enforced, but read limits were ignored"
+    - "Limits applied per image, so replicas shared one quota"
+    - "Disk limits applied only to containers running as root"
+  answer: 1
   explanation: "In cgroups v1, asynchronous buffered writes through the page cache lost their cgroup association, preventing effective I/O limits. v2 unified memory and I/O tracking."
 ---
 

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why does copying an executable into a distroless runtime stage in a multi-stage Dockerfile enhance security?"
   options:
-    - "Distroless images automatically encrypt outgoing network packets"
-    - "It eliminates shells, package managers, and compilers that attackers exploit during remote code execution"
-    - "It prevents the container from ever consuming more than 512MB of RAM"
-    - "Distroless images bypass kernel namespace isolation"
+    - "It scans the copied binary for known CVEs at start-up"
+    - "It leaves attackers no shell or package manager"
+    - "Its filesystem is mounted read-only, so nothing can be written"
+    - "It runs the process in a separate kernel from the host"
   answer: 2
   explanation: "Excluding shells (`/bin/sh`), package managers, and compilers strips away the utilities attackers rely upon to download payloads and establish reverse shells."
 ---

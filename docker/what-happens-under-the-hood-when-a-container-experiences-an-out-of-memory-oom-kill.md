@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why does a container process killed by the OOM killer typically exit with exit code 137?"
   options:
-    - "137 is the standard HTTP error code for memory overload"
-    - "Unix processes killed by a signal exit with 128 + signal number; SIGKILL is signal 9 (128 + 9 = 137)"
-    - "The Docker daemon reserves exit code 137 for configuration syntax errors"
-    - "The kernel sends SIGTERM (signal 15) which maps to code 137"
+    - "It is the code an application returns when a memory allocation fails"
+    - "It is 128 plus 9, the number of the SIGKILL signal"
+    - "It is a Docker-specific code reserved for memory errors"
+    - "It is 128 plus 15, the number of the SIGTERM signal"
   answer: 2
   explanation: "Standard Linux shells and container runtimes report process termination due to a signal as 128 + signal_number. SIGKILL is signal 9, resulting in exit code 137."
 ---
