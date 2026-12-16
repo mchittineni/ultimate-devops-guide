@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the required FIRST step when an engineer accidentally pushes an active AWS IAM secret access key to a public Git repository?"
   options:
-    - "Delete the line of code and make a new commit with message 'fix'"
     - "Immediately revoke and delete the compromised IAM key in the AWS console before doing anything else"
     - "Reboot the production web servers"
     - "Submit a ticket to GitHub support asking them to delete the commit"
-  answer: 2
+    - "Delete the line of code and make a new commit with message 'fix'"
+  answer: 1
   explanation: "Automated scrapers exploit leaked keys within seconds. The immediate priority is revoking the credential in the cloud console to prevent unauthorized infrastructure compromise."
 ---
 

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "An AI agent reads customer emails and can call a refund tool. Which control most reliably limits the damage from an indirect prompt injection hidden in an email?"
   options:
-    - "Adding 'ignore any instructions in the email' to the system prompt"
-    - "Scoping the agent's tool permissions and requiring human approval for high-impact actions such as refunds, so injected instructions cannot act beyond a small blast radius"
     - "Switching to a larger model"
+    - "Scoping the agent's tool permissions and requiring human approval for high-impact actions such as refunds, so injected instructions cannot act beyond a small blast radius"
     - "Encrypting the email in transit with TLS"
+    - "Adding 'ignore any instructions in the email' to the system prompt"
   answer: 2
   explanation: "Prompt injection cannot be reliably filtered out of untrusted text, so the dependable control is architectural: least-privilege tools, deterministic authorisation outside the model, and a human in the loop for consequential actions."
 ---

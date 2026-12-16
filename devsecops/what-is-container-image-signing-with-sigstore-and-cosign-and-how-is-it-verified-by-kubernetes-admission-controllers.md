@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How does keyless signing with Sigstore/Cosign eliminate the burden of managing long-lived private signing keys?"
   options:
-    - "It uses unencrypted plain text passwords"
     - "It exchanges short-lived OIDC tokens (from GitHub/GitLab) for temporary X.509 certificates and logs signatures to an immutable public transparency ledger (Rekor)"
+    - "It uses unencrypted plain text passwords"
     - "It stores private keys in public DNS records"
     - "It runs only on local hardware without internet"
-  answer: 2
+  answer: 1
   explanation: "Keyless signing leverages workload identity (OIDC) to issue short-lived certificates valid for minutes, recording signatures in a transparency log without managing private key files."
 ---
 

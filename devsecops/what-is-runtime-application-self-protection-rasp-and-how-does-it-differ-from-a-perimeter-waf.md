@@ -15,10 +15,10 @@ quiz:
   stem: "Why does Runtime Application Self-Protection (RASP) generate significantly fewer false-positive security alerts than a perimeter Web Application Firewall (WAF)?"
   options:
     - "RASP only runs on weekends"
-    - "RASP operates inside the application runtime, evaluating whether an attack payload actually affects application execution rather than guessing based on surface-level network regex matching"
     - "RASP ignores all SQL injection attempts"
     - "WAFs do not inspect HTTP headers"
-  answer: 2
+    - "RASP operates inside the application runtime, evaluating whether an attack payload actually affects application execution rather than guessing based on surface-level network regex matching"
+  answer: 4
   explanation: "Because RASP resides inside the runtime environment, it observes whether a payload successfully alters underlying SQL or file commands, preventing alerts when attacks are harmless."
 ---
 
