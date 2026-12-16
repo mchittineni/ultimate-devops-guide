@@ -24,23 +24,23 @@ tags:
 
 ### Round set 1 — AWS networking and audit
 
-- **Which node types did you deploy in AWS?**
-- **What is the difference between an interface VPC endpoint and a gateway VPC endpoint?**
-- **How did you set up ECS backed by EC2 instances?**
-- **What are the node group types in Amazon EKS, and which did you use?**
-- **What is Route 53, and could it not be used here?**
-- **How do you use a third-party registrar's domain — say one bought from GoDaddy — with Route 53?**
-- **What is the difference between AWS Config and AWS CloudTrail?**
-- **What is the full process for granting a user access to an S3 bucket?**
-- **How does VPC peering work?**
-- **How does Transit Gateway work, and how did you configure it?**
-- **When you attach VPCs to a Transit Gateway, what do you have to update in each VPC's route table?**
-- **Do you configure the Transit Gateway attachment with a CIDR range for every VPC?**
-- **What is a web application firewall, and what would an "application access firewall" be?**
-- **What are VPC Flow Logs, and how do you use them to track which IPs are hitting your VPC?**
-- **How do you filter for one specific IP inside a CloudWatch log group?**
-- **If those logs are in an S3 bucket instead, how do you find that same IP?**
-- **How do you back up AWS services?**
+- **[Which node types did you deploy in AWS?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
+- **[What is the difference between an interface VPC endpoint and a gateway VPC endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)**
+- **[How did you set up ECS backed by EC2 instances?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)**
+- **[What are the node group types in Amazon EKS, and which did you use?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
+- **[What is Route 53, and could it not be used here?](../cloud-engineering/how-do-you-manage-dns-and-global-traffic-routing.md)**
+- **[How do you use a third-party registrar's domain — say one bought from GoDaddy — with Route 53?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)**
+- **[What is the difference between AWS Config and AWS CloudTrail?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)**
+- **[What is the full process for granting a user access to an S3 bucket?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[How does VPC peering work?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[How does Transit Gateway work, and how did you configure it?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[When you attach VPCs to a Transit Gateway, what do you have to update in each VPC's route table?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[Do you configure the Transit Gateway attachment with a CIDR range for every VPC?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[What is a web application firewall, and what would an "application access firewall" be?](../network-security/what-is-a-web-application-firewall-waf.md)**
+- **[What are VPC Flow Logs, and how do you use them to track which IPs are hitting your VPC?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
+- **[How do you filter for one specific IP inside a CloudWatch log group?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)**
+- **[If those logs are in an S3 bucket instead, how do you find that same IP?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)**
+- **[How do you back up AWS services?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)**
 - **Can an AWS backup be driven from a shell script?**
 - **Once a backup has run, where do the log files go?**
 
@@ -48,73 +48,73 @@ tags:
 
 **Round 1 — technical screening**
 
-- **Explain the CI/CD workflow you follow and the kind of pipeline you use. How do you define and invoke pipelines in Jenkins?**
-- **What are Jenkins shared libraries, how are they written, and how are they declared?**
-- **What kinds of application do you deploy through Jenkins, and with which deployment tools?**
-- **The Jenkins pipeline runs but no build happens. What could cause that?**
-- **What is a webhook for, and how is it used in a CI/CD pipeline?**
-- **How do you create and manage Kubernetes clusters — with Terraform, for instance — and what do the control-plane and worker nodes each do?**
-- **Which Kubernetes errors have you hit — `CrashLoopBackOff`, `ImagePullBackOff` — and how did you resolve them?**
-- **What is the command to get a shell inside a Pod, and how do you define a Kubernetes object?**
-- **Explain the folder structure of a Helm chart, and which commands you use to deploy with Helm.**
-- **What are the stages of a Docker image build, and why do `ENTRYPOINT` and `CMD` both exist?**
-- **How do you manage and connect to services such as databases, EC2, EKS, or ECS — including the command to connect to ECS?**
-- **Which container registry do you store images in?**
+- **[Explain the CI/CD workflow you follow and the kind of pipeline you use. How do you define and invoke pipelines in Jenkins?](../cicd/what-are-jenkins-pipelines.md)**
+- **[What are Jenkins shared libraries, how are they written, and how are they declared?](../cicd/how-do-you-use-jenkins-shared-libraries.md)**
+- **[What kinds of application do you deploy through Jenkins, and with which deployment tools?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[The Jenkins pipeline runs but no build happens. What could cause that?](../cicd/how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue.md)**
+- **[What is a webhook for, and how is it used in a CI/CD pipeline?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[How do you create and manage Kubernetes clusters — with Terraform, for instance — and what do the control-plane and worker nodes each do?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[Which Kubernetes errors have you hit — `CrashLoopBackOff`, `ImagePullBackOff` — and how did you resolve them?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[What is the command to get a shell inside a Pod, and how do you define a Kubernetes object?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)**
+- **[Explain the folder structure of a Helm chart, and which commands you use to deploy with Helm.](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)**
+- **[What are the stages of a Docker image build, and why do `ENTRYPOINT` and `CMD` both exist?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
+- **[How do you manage and connect to services such as databases, EC2, EKS, or ECS — including the command to connect to ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)**
+- **[Which container registry do you store images in?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)**
 
 **Round 2 — in-depth technical screening**
 
-- **What branching strategy do you follow, how do you keep merges from breaking the release branch, and what is your approach when a bug reaches production?**
-- **Describe your deployment flow and the stages in your Jenkins pipeline, and how you enforce full quality checks during deployment.**
-- **How do you use Jenkins shared libraries — their structure, and how they are wired into your `Jenkinsfile`s?**
-- **Which security scanning tools do you know? How do you scan Docker images both at build time and in the registry?**
+- **[What branching strategy do you follow, how do you keep merges from breaking the release branch, and what is your approach when a bug reaches production?](../version-control/what-is-git-branching-strategy.md)**
+- **[Describe your deployment flow and the stages in your Jenkins pipeline, and how you enforce full quality checks during deployment.](../cicd/what-are-jenkins-pipelines.md)**
+- **[How do you use Jenkins shared libraries — their structure, and how they are wired into your `Jenkinsfile`s?](../cicd/how-do-you-use-jenkins-shared-libraries.md)**
+- **[Which security scanning tools do you know? How do you scan Docker images both at build time and in the registry?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)**
 - **How do you pass environment variables into a `docker build`, and where do you store the resulting images?**
 - **How do you establish database connections in your deployments and infrastructure?**
-- **How do you handle EKS cluster authentication, and how do you store secrets securely?**
-- **How do you create Lambda functions and manage their deployment artefacts — what options do you use to push the artefact?**
+- **[How do you handle EKS cluster authentication, and how do you store secrets securely?](../aws-engineering/how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa.md)**
+- **[How do you create Lambda functions and manage their deployment artefacts — what options do you use to push the artefact?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)**
 - **What is signing in this context — email signing and Helm chart signing — and which tools sign Helm charts?**
 
 ### Round set 3 — breadth round (5 YOE)
 
-- **How do you migrate a Git repository between hosts — GitHub to GitLab — while preserving full commit history? What are the steps?**
-- **What is the difference between `git fetch` and `git pull`, and when do you use each?**
-- **What is `git cherry-pick` and how do you use it?**
-- **How do you handle merge conflicts, and when resolving one, do you inspect commit history on the source branch or the target?**
-- **Which CI/CD tools do you use?**
-- **Given a fresh Jenkins installation, how do you connect it to GitHub? How many ways are there, and is webhook-based communication achievable out of the box or does something else need doing first?**
-- **What kinds of stage appear in a pipeline?**
-- **Can more than two stages run at the same time?**
-- **Have you written Groovy from scratch? What is a declarative pipeline, and how does it differ from a scripted one?**
-- **What is the difference between EKS and ECS?**
+- **[How do you migrate a Git repository between hosts — GitHub to GitLab — while preserving full commit history? What are the steps?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)**
+- **[What is the difference between `git fetch` and `git pull`, and when do you use each?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)**
+- **[What is `git cherry-pick` and how do you use it?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)**
+- **[How do you handle merge conflicts, and when resolving one, do you inspect commit history on the source branch or the target?](../version-control/how-to-handle-merge-conflicts-in-git.md)**
+- **[Which CI/CD tools do you use?](../cicd/what-is-ci-cd-pipeline.md)**
+- **[Given a fresh Jenkins installation, how do you connect it to GitHub? How many ways are there, and is webhook-based communication achievable out of the box or does something else need doing first?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[What kinds of stage appear in a pipeline?](../cicd/what-are-jenkins-pipelines.md)**
+- **[Can more than two stages run at the same time?](../cicd/what-are-jenkins-pipelines.md)**
+- **[Have you written Groovy from scratch? What is a declarative pipeline, and how does it differ from a scripted one?](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)**
+- **[What is the difference between EKS and ECS?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
 - **What are the prerequisites for standing up an EKS cluster with two worker nodes and some number of Pods?**
-- **With two or more Pods running, how do you handle load balancing — and are you certain an ALB is the right choice?**
-- **When do you use an ALB and when an NLB?**
+- **[With two or more Pods running, how do you handle load balancing — and are you certain an ALB is the right choice?](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
+- **[When do you use an ALB and when an NLB?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)**
 - **You have a Dockerfile for a Tomcat application listening on 8080. You must build it and run a container that exposes port 9090. How do you do that?**
-- **What are Helm charts for?**
-- **What have you done on Linux, and what kinds of installation have you performed?**
-- **Which command returns the number of CPU cores?**
-- **What is a cron job and how is it used?**
-- **Given a directory tree, how do you find the size of one particular file?**
-- **Have you worked on Ansible automation?**
-- **What have you done with Terraform on AWS?**
-- **What is the difference between Terraform and CloudFormation?**
-- **Given an empty AWS account, if I ask you to create a VPC and everything needed to expose a service running on EC2 to the internet, which services come into play?**
-- **What is Transit Gateway?**
-- **Explain the high-level architecture of Kubernetes.**
-- **What have you done with monitoring solutions?**
+- **[What are Helm charts for?](../container-orchestration-advanced/what-is-helm.md)**
+- **[What have you done on Linux, and what kinds of installation have you performed?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[Which command returns the number of CPU cores?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)**
+- **[What is a cron job and how is it used?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)**
+- **[Given a directory tree, how do you find the size of one particular file?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
+- **[Have you worked on Ansible automation?](../infrastructure-as-code/what-is-ansible.md)**
+- **[What have you done with Terraform on AWS?](../infrastructure-as-code/what-is-terraform.md)**
+- **[What is the difference between Terraform and CloudFormation?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)**
+- **[Given an empty AWS account, if I ask you to create a VPC and everything needed to expose a service running on EC2 to the internet, which services come into play?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[What is Transit Gateway?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[Explain the high-level architecture of Kubernetes.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What have you done with monitoring solutions?](../infrastructure-monitoring/what-are-monitoring-tools.md)**
 - **What are the top five technologies you are strongest in?**
 
 ### Round set 4 — cost and cluster operations (4 YOE)
 
-- **The web application is unreachable but the EC2 instance is healthy. What are the major causes?**
-- **What measures would you take to cut infrastructure cost by 20%?**
-- **Have you written automation specifically for cost optimisation?**
+- **[The web application is unreachable but the EC2 instance is healthy. What are the major causes?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)**
+- **[What measures would you take to cut infrastructure cost by 20%?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
+- **[Have you written automation specifically for cost optimisation?](../cloud-cost-optimization/what-are-zombie-cloud-resources-and-how-do-you-identify-and-automate-their-cleanup.md)**
 - **Write a Terraform configuration for an EC2 instance with an EBS volume attached.**
-- **What is your Terraform file structure for a VPC and for EKS?**
-- **What do `terraform init` and `terraform refresh` do?**
-- **How do you achieve zero downtime during an EKS cluster upgrade?**
+- **[What is your Terraform file structure for a VPC and for EKS?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
+- **[What do `terraform init` and `terraform refresh` do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)**
+- **[How do you achieve zero downtime during an EKS cluster upgrade?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
 - **I want a count of running EC2 instances and attached EBS volumes across 50 to 60 AWS accounts, without logging into each one. How?**
-- **How do you integrate SonarQube into your pipeline?**
-- **What is the biggest issue you have resolved in Kubernetes?**
+- **[How do you integrate SonarQube into your pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
+- **[What is the biggest issue you have resolved in Kubernetes?](./how-do-you-answer-tell-me-about-a-challenge-you-faced-in-a-devops-interview.md)**
 
 ## Example
 

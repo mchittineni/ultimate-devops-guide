@@ -24,84 +24,84 @@ tags:
 
 ### Round 1 — internals (6+ years overall, 3 in DevOps)
 
-- **How do you assign memory to a Pod, how do you make sure it never hits a memory constraint, and what do you do when it does?**
-- **How do you pass variables into an Azure pipeline, and how do you parameterise a pipeline?**
-- **What is an availability zone? Explain the physical layout on the ground, in depth.**
-- **How does MySQL interact with Azure Key Vault so that the traffic stays private and nothing traverses the public internet?**
-- **What is the difference between `git fetch` and `git pull` — what happens in the background in each case?**
-- **What happens under the hood when you run `git add`? The file is staged, but how does Git know what to do, and what changes in Git's object database?**
+- **[How do you assign memory to a Pod, how do you make sure it never hits a memory constraint, and what do you do when it does?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)**
+- **[How do you pass variables into an Azure pipeline, and how do you parameterise a pipeline?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)**
+- **[What is an availability zone? Explain the physical layout on the ground, in depth.](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)**
+- **[How does MySQL interact with Azure Key Vault so that the traffic stays private and nothing traverses the public internet?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)**
+- **[What is the difference between `git fetch` and `git pull` — what happens in the background in each case?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)**
+- **[What happens under the hood when you run `git add`? The file is staged, but how does Git know what to do, and what changes in Git's object database?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)**
 
 ### Round 2 — Ansible, Kubernetes, AWS (9 years, 5 in DevOps)
 
 **Ansible**
 
-- **What is an Ansible playbook?**
+- **[What is an Ansible playbook?](../infrastructure-as-code/what-is-ansible.md)**
 - **How do you install Ansible on Ubuntu and on RedHat, and how do you start the services?**
 - **How do you create three users and map them to the `prod`, `task`, and `QA` groups in a single task?**
-- **How do you include and pass input parameters into a playbook?**
-- **What are Ansible roles?**
-- **What are templates used for in Ansible?**
-- **What is the difference between a template and a role?**
-- **How do you initialise a role and publish it to Ansible Galaxy for public use?**
-- **How do you encrypt a playbook?**
-- **How do you execute an encrypted Vault file?**
-- **How do you use an environment variable to supply a password?**
+- **[How do you include and pass input parameters into a playbook?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)**
+- **[What are Ansible roles?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[What are templates used for in Ansible?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[What is the difference between a template and a role?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[How do you initialise a role and publish it to Ansible Galaxy for public use?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[How do you encrypt a playbook?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)**
+- **[How do you execute an encrypted Vault file?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)**
+- **[How do you use an environment variable to supply a password?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)**
 - **How do you take a MySQL dump of encrypted data using an Ansible playbook, step by step?**
-- **How do you run a play against all database servers except one?**
+- **[How do you run a play against all database servers except one?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)**
 - **How do you shut down every server using a single ad-hoc command?**
-- **How do you reduce playbook execution time against an RDBMS server, and how do you configure that from the Ansible side?**
-- **How do you increase the debug log level?**
-- **What is the difference between a static and a dynamic inventory?**
+- **[How do you reduce playbook execution time against an RDBMS server, and how do you configure that from the Ansible side?](../configuration-management/how-do-you-run-ansible-at-scale-across-thousands-of-hosts.md)**
+- **[How do you increase the debug log level?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)**
+- **[What is the difference between a static and a dynamic inventory?](../configuration-management/what-are-dynamic-inventories-in-ansible-and-how-do-they-automate-cloud-fleet-discovery.md)**
 
 **Kubernetes**
 
-- **What is the architecture of Kubernetes?**
-- **What does `kubectl apply` do, and how are Services used with it?**
-- **Walk me through a Deployment YAML file.**
-- **What are labels and annotations, and how do they differ in purpose?**
-- **How does traffic from outside reach a workload inside the cluster?**
-- **What is the controller manager responsible for?**
-- **What are node affinity and anti-affinity, and when do you use each?**
-- **How do you run two Pods where one depends on the other, and how do you configure that ordering?**
-- **What are taints and tolerations?**
-- **Why would you taint a worker node?**
-- **How do you limit resources in Kubernetes?**
-- **Explain blue-green deployment.**
-- **Explain canary deployment.**
-- **What is the CSI, and what problem does it solve?**
+- **[What is the architecture of Kubernetes?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What does `kubectl apply` do, and how are Services used with it?](../container-orchestration-advanced/how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops.md)**
+- **[Walk me through a Deployment YAML file.](../kubernetes/what-is-the-difference-between-a-deployment-and-a-replicaset-in-kubernetes.md)**
+- **[What are labels and annotations, and how do they differ in purpose?](../kubernetes/what-are-labels-and-selectors-in-kubernetes-and-where-are-they-used.md)**
+- **[How does traffic from outside reach a workload inside the cluster?](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
+- **[What is the controller manager responsible for?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What are node affinity and anti-affinity, and when do you use each?](../kubernetes/how-do-you-control-which-node-a-pod-runs-on.md)**
+- **[How do you run two Pods where one depends on the other, and how do you configure that ordering?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)**
+- **[What are taints and tolerations?](../kubernetes/how-do-you-control-which-node-a-pod-runs-on.md)**
+- **[Why would you taint a worker node?](../kubernetes/how-do-you-control-which-node-a-pod-runs-on.md)**
+- **[How do you limit resources in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)**
+- **[Explain blue-green deployment.](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[Explain canary deployment.](../advanced-devops-cloud/what-is-canary-analysis.md)**
+- **[What is the CSI, and what problem does it solve?](../container-orchestration-advanced/how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers.md)**
 
 **AWS**
 
-- **What are Lambda and Step Functions, and when do you use each?**
-- **What are the autoscaling policy types and what is each one for?**
-- **What is the target tracking value — the "target" — in an autoscaling policy?**
-- **Which IAM role do you use to grant access to AWS services from a workload?**
-- **How do you attach an IAM role to a Kubernetes service account, end to end?**
+- **[What are Lambda and Step Functions, and when do you use each?](../serverless-architecture/what-are-step-functions-and-how-do-serverless-state-machines-manage-distributed-microservice-workflows.md)**
+- **[What are the autoscaling policy types and what is each one for?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[What is the target tracking value — the "target" — in an autoscaling policy?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[Which IAM role do you use to grant access to AWS services from a workload?](../aws-engineering/how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa.md)**
+- **[How do you attach an IAM role to a Kubernetes service account, end to end?](../aws-engineering/how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa.md)**
 - **How do you create a secret for a service account?**
-- **What is the difference between static and dynamic storage provisioning?**
-- **What kind of error do you get from a malformed Pod label?**
+- **[What is the difference between static and dynamic storage provisioning?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)**
+- **[What kind of error do you get from a malformed Pod label?](../kubernetes/what-are-labels-and-selectors-in-kubernetes-and-where-are-they-used.md)**
 
 ### Round 3 — AWS, RDS, and Terraform scenarios
 
-- **What is the difference between a NAT gateway and an internet gateway?**
-- **Your Pod is stuck in `Pending`. What are your troubleshooting steps?**
-- **What is the difference between an RDS secondary (standby) and a read-only replica?**
+- **[What is the difference between a NAT gateway and an internet gateway?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[Your Pod is stuck in `Pending`. What are your troubleshooting steps?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[What is the difference between an RDS secondary (standby) and a read-only replica?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)**
 - **Have you built RDS yourself, or only operated one somebody else built?**
 - **As your client, I want the RDS configured so only one user can access it at a time. How would you configure that, and where would you set it?**
-- **What is the process for upgrading an RDS database engine — say MySQL 7.0 to 8.0 or above?**
-- **In a multi-account setup where resources live in one account and users in another, how do you configure access?**
-- **You answered from the IAM angle — what about the VPC side of that same problem?**
+- **[What is the process for upgrading an RDS database engine — say MySQL 7.0 to 8.0 or above?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)**
+- **[In a multi-account setup where resources live in one account and users in another, how do you configure access?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)**
+- **[You answered from the IAM angle — what about the VPC side of that same problem?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
 - **How do you migrate an EC2 instance from one region to another?**
-- **You try to create an EC2 instance and get an error that the IP address allocation has been exceeded. How do you troubleshoot and fix it?**
-- **Can a subnet's CIDR be extended after it has been created?**
-- **Once the new subnet exists and the instance is created there, will it be able to communicate with the older instances?**
-- **What Terraform provisioners are there, and what is each used for?**
-- **How do you remove a lock from the Terraform state file?**
-- **You created an EC2 instance manually in the console and now want to manage it with Terraform. How do you do that?**
-- **If `terraform import` handles existing AWS resources that Terraform did not create, what is the point of a data source?**
-- **What are the different Service types in Kubernetes?**
-- **In a multi-cloud environment, how would you stop a Pod from being scheduled onto a particular node?**
-- **Explain PersistentVolumeClaims.**
+- **[You try to create an EC2 instance and get an error that the IP address allocation has been exceeded. How do you troubleshoot and fix it?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[Can a subnet's CIDR be extended after it has been created?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[Once the new subnet exists and the instance is created there, will it be able to communicate with the older instances?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[What Terraform provisioners are there, and what is each used for?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)**
+- **[How do you remove a lock from the Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)**
+- **[You created an EC2 instance manually in the console and now want to manage it with Terraform. How do you do that?](../infrastructure-as-code/how-do-you-import-existing-cloud-infrastructure-into-terraform.md)**
+- **[If `terraform import` handles existing AWS resources that Terraform did not create, what is the point of a data source?](../infrastructure-as-code/what-is-the-difference-between-terraform-depends-on-data-sources-and-implicit-resource-references.md)**
+- **[What are the different Service types in Kubernetes?](../kubernetes/what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname.md)**
+- **[In a multi-cloud environment, how would you stop a Pod from being scheduled onto a particular node?](../kubernetes/how-do-you-control-which-node-a-pod-runs-on.md)**
+- **[Explain PersistentVolumeClaims.](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)**
 
 ## Example
 

@@ -26,90 +26,90 @@ tags:
 
 **Terraform and drift**
 
-- **What is Terraform and how does it work?**
-- **Where do you run your Terraform code — your local machine or a dedicated server?**
-- **What is a `tfstate` file, what does it actually do, and where does your organisation store it?**
-- **Another engineer changed an instance through the console. You now run `terraform plan`. What does the output show?**
-- **What do the `+` and `-` symbols mean in plan output?**
-- **If changes were made through the console and you run `terraform apply` without planning first, what happens — will it error, and will it still execute?**
+- **[What is Terraform and how does it work?](../infrastructure-as-code/what-is-terraform.md)**
+- **[Where do you run your Terraform code — your local machine or a dedicated server?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)**
+- **[What is a `tfstate` file, what does it actually do, and where does your organisation store it?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[Another engineer changed an instance through the console. You now run `terraform plan`. What does the output show?](../infrastructure-as-code/what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production.md)**
+- **[What do the `+` and `-` symbols mean in plan output?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)**
+- **[If changes were made through the console and you run `terraform apply` without planning first, what happens — will it error, and will it still execute?](../infrastructure-as-code/what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production.md)**
 
 **Vulnerability handling**
 
-- **A vulnerability appears in a running application. How do you handle it?**
-- **What changes if it is a production server?**
-- **It is a Python application, the vulnerability is in production, and the fix could take six months. What is your approach?**
-- **Do you follow any standard or framework for handling these?**
+- **[A vulnerability appears in a running application. How do you handle it?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)**
+- **[What changes if it is a production server?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)**
+- **[It is a Python application, the vulnerability is in production, and the fix could take six months. What is your approach?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)**
+- **[Do you follow any standard or framework for handling these?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)**
 
 **Ansible**
 
-- **What is Ansible, and have you worked with it?**
-- **Can you write a playbook?**
-- **How do you store credentials in Ansible, and is there another approach you use for storing secrets securely?**
-- **How do you store variables in Ansible?**
-- **How do you debug errors in a playbook — what is the command?**
+- **[What is Ansible, and have you worked with it?](../infrastructure-as-code/what-is-ansible.md)**
+- **[Can you write a playbook?](../infrastructure-as-code/what-is-ansible.md)**
+- **[How do you store credentials in Ansible, and is there another approach you use for storing secrets securely?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)**
+- **[How do you store variables in Ansible?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)**
+- **[How do you debug errors in a playbook — what is the command?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)**
 - **You want to run a single command without writing a playbook. What is the command and how do you write it?**
-- **Which Ansible modules have you used? Name them.**
+- **[Which Ansible modules have you used? Name them.](../infrastructure-as-code/what-is-ansible.md)**
 
 **AWS, scripting, and Linux**
 
-- **How do you deploy your application on AWS, and which services do you use?**
-- **When deploying to EKS, which other services do you use alongside it?**
-- **Have you done shell and Python scripting? Where have you used Python, and for what tasks?**
-- **Have you used monitoring tools, and what was your role with them?**
+- **[How do you deploy your application on AWS, and which services do you use?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)**
+- **[When deploying to EKS, which other services do you use alongside it?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)**
+- **[Have you done shell and Python scripting? Where have you used Python, and for what tasks?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
+- **[Have you used monitoring tools, and what was your role with them?](../infrastructure-monitoring/what-are-monitoring-tools.md)**
 - **How do you disable root login on a server — and what is the exact file and path you change?**
-- **Tell me about yourself and your day-to-day activities.**
+- **[Tell me about yourself and your day-to-day activities.](./how-do-you-answer-tell-me-about-yourself-in-a-devops-interview.md)**
 
 ### Round set 2 — DevOps Engineer (7 YOE)
 
-- **How do you encrypt an EBS volume?**
+- **[How do you encrypt an EBS volume?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)**
 - **A Jenkins pipeline is randomly failing at the EKS deployment stage, and the logs show timeouts during `kubectl apply`. How do you diagnose it?**
-- **How do you securely manage Terraform state files, secrets, and environment isolation?**
-- **How would you design an event-driven data ingestion architecture using S3, Lambda, and SNS?**
-- **How do you create an HPA?**
-- **You have three control-plane nodes and one goes down. What happens?**
-- **How do you do global load balancing in Kubernetes?**
+- **[How do you securely manage Terraform state files, secrets, and environment isolation?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[How would you design an event-driven data ingestion architecture using S3, Lambda, and SNS?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)**
+- **[How do you create an HPA?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)**
+- **[You have three control-plane nodes and one goes down. What happens?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)**
+- **[How do you do global load balancing in Kubernetes?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)**
 - **What is A/B testing and how would you implement it?**
-- **How do you check your code for vulnerabilities?**
-- **Two clusters run in different regions. One has a problem — how do you shift traffic to the other?**
-- **In a log file, how do you extract only the entries with a 200 status code?**
-- **When you run `kubectl get pods`, what happens in the background?**
-- **How do you read the logs of a Pod from before it restarted?**
-- **What is a reverse proxy?**
-- **How would you resolve a Git conflict automatically?**
+- **[How do you check your code for vulnerabilities?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)**
+- **[Two clusters run in different regions. One has a problem — how do you shift traffic to the other?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)**
+- **[In a log file, how do you extract only the entries with a 200 status code?](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)**
+- **[When you run `kubectl get pods`, what happens in the background?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[How do you read the logs of a Pod from before it restarted?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[What is a reverse proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)**
+- **[How would you resolve a Git conflict automatically?](../version-control/how-to-handle-merge-conflicts-in-git.md)**
 
 ### Round set 3 — DevOps Engineer, scenario-led (5 YOE)
 
-- **Our application is a Node.js app. How would you set up the CI/CD pipeline, and which tools would you use?**
-- **We are launching a website with many products and many services, expecting very high load on Black Friday. How do you set it up and make it highly available?**
-- **Users are reporting slowness. What do you do to resolve it?**
-- **One of the services is leaking memory. How do you troubleshoot that?**
-- **Between AWS and Azure, which would you choose and why?**
-- **The bill is too high and the client wants it reduced. What do you do?**
-- **What is the difference between Terraform, CloudFormation, and ARM templates, and which would you prefer?**
-- **How would you store sensitive information inside S3?**
-- **In a Lambda function, how do you handle failures and configure retries?**
-- **The application is already live and changes have been made. How do you redeploy with zero downtime?**
+- **[Our application is a Node.js app. How would you set up the CI/CD pipeline, and which tools would you use?](../cicd/what-is-ci-cd-pipeline.md)**
+- **[We are launching a website with many products and many services, expecting very high load on Black Friday. How do you set it up and make it highly available?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)**
+- **[Users are reporting slowness. What do you do to resolve it?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)**
+- **[One of the services is leaking memory. How do you troubleshoot that?](../performance-testing/how-do-you-profile-cpu-memory-and-i-o-bottlenecks-in-production-with-ebpf-and-flame-graphs.md)**
+- **[Between AWS and Azure, which would you choose and why?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)**
+- **[The bill is too high and the client wants it reduced. What do you do?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
+- **[What is the difference between Terraform, CloudFormation, and ARM templates, and which would you prefer?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)**
+- **[How would you store sensitive information inside S3?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[In a Lambda function, how do you handle failures and configure retries?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)**
+- **[The application is already live and changes have been made. How do you redeploy with zero downtime?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
 
 ### Round set 4 — Linux, Jenkins, and EKS (5+ YOE)
 
-- **Write a script to delete files older than 10 days.**
-- **What is the difference between a hard link and a soft link?**
-- **What is `iptables` in Linux?**
-- **How do servers connect to each other in Linux? Explain.**
-- **Which configuration management tools do you use?**
-- **How do you install a patch across more than 20 servers with Ansible?**
-- **How do you reduce build time in Jenkins?**
-- **What is a Jenkins agent?**
-- **How do you trigger an automatic build in Jenkins?**
-- **Write a Jenkins script that runs stages simultaneously, in parallel.**
+- **[Write a script to delete files older than 10 days.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[What is the difference between a hard link and a soft link?](../linux-administration/what-is-the-difference-between-a-hard-link-and-a-soft-link.md)**
+- **[What is `iptables` in Linux?](../linux-administration/what-is-the-difference-between-iptables-nftables-firewalld-and-ufw.md)**
+- **[How do servers connect to each other in Linux? Explain.](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
+- **[Which configuration management tools do you use?](../configuration-management/compare-different-configuration-management-tools.md)**
+- **[How do you install a patch across more than 20 servers with Ansible?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)**
+- **[How do you reduce build time in Jenkins?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)**
+- **[What is a Jenkins agent?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)**
+- **[How do you trigger an automatic build in Jenkins?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[Write a Jenkins script that runs stages simultaneously, in parallel.](../cicd/what-are-jenkins-pipelines.md)**
 - **Write Terraform to create an EKS cluster.**
-- **How do Pods interact with each other?**
+- **[How do Pods interact with each other?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)**
 - **What problems have you hit with an EKS cluster?**
-- **What do you do when etcd in EKS goes down?**
-- **How do you run a container on an ECS cluster?**
-- **My EKS cluster has two node groups, and before deploying any Pods, node group 2 shows as unhealthy. I have all the permissions needed to investigate. How do you troubleshoot it, and how do you prevent it in future?**
+- **[What do you do when etcd in EKS goes down?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)**
+- **[How do you run a container on an ECS cluster?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)**
+- **[My EKS cluster has two node groups, and before deploying any Pods, node group 2 shows as unhealthy. I have all the permissions needed to investigate. How do you troubleshoot it, and how do you prevent it in future?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)**
 - **Two containers run on an EC2 instance — a backend and a frontend. How do I connect the backend container to RDS?**
-- **The Terraform state file has been deleted, and it was never synced to S3 or version control, so there is no backup. How do you recover?**
+- **[The Terraform state file has been deleted, and it was never synced to S3 or version control, so there is no backup. How do you recover?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)**
 
 ## Example
 

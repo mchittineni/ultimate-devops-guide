@@ -24,81 +24,81 @@ tags:
 
 ### Round set 1 — DevOps fundamentals
 
-- **Introduce yourself.**
-- **Which Git commands do you use day to day?**
-- **Write a sample Dockerfile.**
-- **Write a sample Terraform resource file.**
-- **What is the difference between `git rebase` and `git merge`?**
-- **What is the difference between `CMD` and `ENTRYPOINT`?**
-- **Explain Prometheus and Grafana.**
+- **[Introduce yourself.](./how-do-you-answer-tell-me-about-yourself-in-a-devops-interview.md)**
+- **[Which Git commands do you use day to day?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)**
+- **[Write a sample Dockerfile.](../docker/what-is-dockerfile.md)**
+- **[Write a sample Terraform resource file.](../infrastructure-as-code/what-is-terraform.md)**
+- **[What is the difference between `git rebase` and `git merge`?](../version-control/what-is-the-difference-between-git-merge-and-git-rebase-and-when-should-each-be-used.md)**
+- **[What is the difference between `CMD` and `ENTRYPOINT`?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
+- **[Explain Prometheus and Grafana.](../monitoring-and-logging/what-is-grafana.md)**
 - **What is your approach when a `pod.yaml` fails to apply?**
-- **Explain the blue-green deployment strategy.**
-- **Explain the Kubernetes architecture.**
+- **[Explain the blue-green deployment strategy.](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[Explain the Kubernetes architecture.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
 - **Which `kubectl` commands do you use?**
-- **The application you are deploying has crashed and you cannot get a shell into the Pod. What is your approach?**
-- **Explain your project's pipeline.**
-- **Have you done production deployment work, and how often do you deploy to production?**
+- **[The application you are deploying has crashed and you cannot get a shell into the Pod. What is your approach?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)**
+- **[Explain your project's pipeline.](./how-do-you-explain-your-devops-project-in-an-interview.md)**
+- **[Have you done production deployment work, and how often do you deploy to production?](../devops-metrics-and-kpis/what-is-deployment-frequency.md)**
 
 ### Round set 2 — monitoring and platform operations
 
-- **What are Prometheus, Grafana, and Loki?**
-- **How does Prometheus collect metrics, and how is it set up?**
-- **What is Kibana and how is it set up?**
-- **What are indices and an index in Kibana?**
-- **What are the data sources for Grafana and Kibana?**
-- **How do you receive alerts in your project, and how is that set up?**
-- **What is a log-rotate job and how does it work?**
-- **How do you handle disk and CPU alerts?**
+- **[What are Prometheus, Grafana, and Loki?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)**
+- **[How does Prometheus collect metrics, and how is it set up?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)**
+- **[What is Kibana and how is it set up?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)**
+- **[What are indices and an index in Kibana?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)**
+- **[What are the data sources for Grafana and Kibana?](../monitoring-and-logging/what-is-grafana.md)**
+- **[How do you receive alerts in your project, and how is that set up?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)**
+- **[What is a log-rotate job and how does it work?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[How do you handle disk and CPU alerts?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
 - **What are Jenkins and Ansible?**
-- **What is Terraform, how do you use it in your project, and which resources have you provisioned?**
-- **What are Deployments, DaemonSets, and StatefulSets?**
-- **What is a Pod?**
+- **[What is Terraform, how do you use it in your project, and which resources have you provisioned?](../infrastructure-as-code/what-is-terraform.md)**
+- **[What are Deployments, DaemonSets, and StatefulSets?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)**
+- **[What is a Pod?](../kubernetes/what-is-a-pod-in-kubernetes.md)**
 - **Which basic Kubernetes commands do you use?**
-- **What is Docker, how do you use it in your project, and have you written a Dockerfile?**
-- **How is traffic routed inside a Kubernetes cluster?**
-- **Questions on ELB and Ingress.**
-- **What are cron jobs?**
-- **Which Kubernetes issues have you worked on?**
-- **If a Pod or node goes down, how do you troubleshoot and monitor it — through the cluster and through your monitoring tools?**
-- **What are your daily tasks and activities, and questions about your current project?**
-- **PaaS questions.**
+- **[What is Docker, how do you use it in your project, and have you written a Dockerfile?](../docker/what-is-docker.md)**
+- **[How is traffic routed inside a Kubernetes cluster?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)**
+- **[Questions on ELB and Ingress.](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
+- **[What are cron jobs?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)**
+- **[Which Kubernetes issues have you worked on?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[If a Pod or node goes down, how do you troubleshoot and monitor it — through the cluster and through your monitoring tools?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)**
+- **[What are your daily tasks and activities, and questions about your current project?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[PaaS questions.](../cloud-platforms/what-are-the-different-types-of-cloud-services.md)**
 
 ### Round set 3 — DevOps Engineer (3 YOE)
 
-- **What are your day-to-day activities?**
-- **How do you reduce Docker image size?**
+- **[What are your day-to-day activities?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[How do you reduce Docker image size?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)**
 - **What difficulties have you faced building a Docker image?**
-- **What is an HPA and how do you implement one?**
-- **What is your branching strategy?**
-- **What is Pod affinity?**
-- **Explain the Kubernetes architecture.**
-- **What is a security group, and what is the default traffic rule in one?**
-- **Why is Terraform used, and which Terraform modules do you use?**
-- **How do you set up a Prometheus dashboard, and how does data get into Prometheus?**
-- **Which alerts have you set up in Grafana?**
-- **Do you have experience with Python scripting?**
-- **What do you work on in Kubernetes, and which tools do you use in your project?**
-- **What is your team size, and how many Pods do you manage?**
-- **Tell me one task or tool you built from scratch.**
-- **Give me a crisp overview of your client — is it a banking project?**
+- **[What is an HPA and how do you implement one?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)**
+- **[What is your branching strategy?](../version-control/what-is-git-branching-strategy.md)**
+- **[What is Pod affinity?](../kubernetes/how-do-you-control-which-node-a-pod-runs-on.md)**
+- **[Explain the Kubernetes architecture.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What is a security group, and what is the default traffic rule in one?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
+- **[Why is Terraform used, and which Terraform modules do you use?](../infrastructure-as-code/what-is-terraform.md)**
+- **[How do you set up a Prometheus dashboard, and how does data get into Prometheus?](../monitoring-and-logging/what-is-grafana.md)**
+- **[Which alerts have you set up in Grafana?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)**
+- **[Do you have experience with Python scripting?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
+- **[What do you work on in Kubernetes, and which tools do you use in your project?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[What is your team size, and how many Pods do you manage?](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[Tell me one task or tool you built from scratch.](./how-do-you-answer-tell-me-about-a-challenge-you-faced-in-a-devops-interview.md)**
+- **[Give me a crisp overview of your client — is it a banking project?](./how-do-you-explain-your-devops-project-in-an-interview.md)**
 
 ### Round set 4 — SRE (5+ YOE)
 
-- **What are SLI, SLA, SLO, and error budget?**
-- **What is the difference between monitoring and observability?**
-- **Users are complaining of latency on an application you support, and you have monitoring tools in place. How do those tools help you identify and fix the latency?**
-- **What is chaos engineering?**
-- **Which AWS services have you used?**
-- **How do you make your cloud infrastructure more secure?**
-- **How do you secure an S3 bucket?**
-- **You have a VPC with a public and a private subnet, each holding instances that must be patched regularly. The public-subnet instances have internet access and update fine. How do you update the instances in the private subnet?**
-- **Which Ansible modules have you used in your playbooks?**
-- **What is your experience with Terraform?**
-- **Which CI/CD tool have you used, and can you explain a CD pipeline you built — the steps and the tools you integrated?**
-- **How do you manage your Kubernetes cluster — Helm, the command line, Rancher, or Argo CD?**
-- **A Pod in your cluster is in `CrashLoopBackOff`. What could be wrong with it?**
-- **What is your experience with Python?**
-- **Which monitoring tools have you used, and what did you do with them?**
+- **[What are SLI, SLA, SLO, and error budget?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)**
+- **[What is the difference between monitoring and observability?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)**
+- **[Users are complaining of latency on an application you support, and you have monitoring tools in place. How do those tools help you identify and fix the latency?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)**
+- **[What is chaos engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)**
+- **[Which AWS services have you used?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)**
+- **[How do you make your cloud infrastructure more secure?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)**
+- **[How do you secure an S3 bucket?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[You have a VPC with a public and a private subnet, each holding instances that must be patched regularly. The public-subnet instances have internet access and update fine. How do you update the instances in the private subnet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[Which Ansible modules have you used in your playbooks?](../infrastructure-as-code/what-is-ansible.md)**
+- **[What is your experience with Terraform?](../infrastructure-as-code/what-is-terraform.md)**
+- **[Which CI/CD tool have you used, and can you explain a CD pipeline you built — the steps and the tools you integrated?](../cicd/what-is-ci-cd-pipeline.md)**
+- **[How do you manage your Kubernetes cluster — Helm, the command line, Rancher, or Argo CD?](../devops-tools-and-automation/what-is-gitops.md)**
+- **[A Pod in your cluster is in `CrashLoopBackOff`. What could be wrong with it?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[What is your experience with Python?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
+- **[Which monitoring tools have you used, and what did you do with them?](../infrastructure-monitoring/what-are-monitoring-tools.md)**
 - **Do you have experience managing a team?**
 - **Have you worked on writing client proposals?**
 
