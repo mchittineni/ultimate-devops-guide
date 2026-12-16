@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which statement best describes how the SPACE framework should be applied?"
   options:
-    - "Pick the single SPACE dimension that is easiest to automate and use it to rank engineers"
-    - "Measure several dimensions at once, mixing system data with survey data, and never rely on activity counts alone"
     - "Replace DORA metrics entirely with lines of code and commit counts"
+    - "Pick the single SPACE dimension that is easiest to automate and use it to rank engineers"
     - "Use it only for individual performance reviews"
-  answer: 2
+    - "Measure several dimensions at once, mixing system data with survey data, and never rely on activity counts alone"
+  answer: 4
   explanation: "SPACE's core guidance is to use metrics from at least three of its five dimensions together, combine perceptual (survey) and system data, and avoid treating activity metrics such as commits or PR counts as productivity on their own."
 ---
 

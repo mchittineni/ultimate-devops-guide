@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary counter-intuitive finding of DORA research regarding high deployment frequency?"
   options:
-    - "Teams that deploy multiple times per day have lower change failure rates than teams deploying once a month"
-    - "High deployment frequency requires quadrupling the QA testing team"
-    - "Deploying frequently is only possible for static websites"
     - "Frequent deployments make software development more expensive"
-  answer: 1
+    - "Teams that deploy multiple times per day have lower change failure rates than teams deploying once a month"
+    - "Deploying frequently is only possible for static websites"
+    - "High deployment frequency requires quadrupling the QA testing team"
+  answer: 2
   explanation: "DORA survey research has repeatedly found that the highest-performing teams achieve both higher deployment frequency AND lower change failure rates simultaneously, because small batches are easier to review, test, and debug."
 ---
 

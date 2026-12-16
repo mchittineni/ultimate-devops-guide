@@ -14,8 +14,8 @@ tags:
 quiz:
   stem: "Under the Team Topologies framework, which type of cognitive load is considered waste that platform engineering teams should minimize?"
   options:
-    - "Germane cognitive load (understanding business logic)"
     - "Intrinsic cognitive load (fundamental programming language syntax)"
+    - "Germane cognitive load (understanding business logic)"
     - "Extraneous cognitive load (wrestling with complex deployment scripts and infrastructure configuration)"
     - "User interface design load"
   answer: 3

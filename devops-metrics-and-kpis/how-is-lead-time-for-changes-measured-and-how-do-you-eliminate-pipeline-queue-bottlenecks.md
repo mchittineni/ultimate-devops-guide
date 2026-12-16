@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "According to DORA research, what impact do manual Change Advisory Boards (CABs) have on software delivery performance?"
   options:
-    - "They decrease change failure rates by 50%"
     - "They significantly worsen lead time for changes without providing any measurable improvement to production stability"
-    - "They are legally required by all cloud providers"
     - "They speed up continuous integration build times"
-  answer: 2
+    - "They are legally required by all cloud providers"
+    - "They decrease change failure rates by 50%"
+  answer: 1
   explanation: "DORA's survey research (2019 onwards) found heavyweight external change approval was associated with worse lead time and deployment frequency and no evidence of a lower change failure rate. It is a correlation from survey data, but a consistent one."
 ---
 
