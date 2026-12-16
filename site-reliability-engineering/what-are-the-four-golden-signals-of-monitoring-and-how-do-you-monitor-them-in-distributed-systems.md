@@ -15,10 +15,10 @@ quiz:
   stem: "Which of Google's Four Golden Signals measures the fraction of constrained system resources currently in use (such as thread pool queues or memory headroom)?"
   options:
     - "Latency"
-    - "Traffic"
-    - "Errors"
     - "Saturation"
-  answer: 4
+    - "Errors"
+    - "Traffic"
+  answer: 2
   explanation: "Saturation measures how full the most constrained system resource is, providing early warning before memory exhaustion or thread queue overflows degrade user experience."
 ---
 

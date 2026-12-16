@@ -16,10 +16,10 @@ quiz:
   stem: "Why does Google SRE recommend checking both a long window (e.g. 1 hour) and a short window (e.g. 5 minutes) in Multi-Window Burn Rate alerting?"
   options:
     - "Because Prometheus cannot compute metrics over a single window"
-    - "To ensure that brief, self-resolving error spikes reset the alert quickly and prevent unnecessary on-call pages"
     - "To reduce the number of Prometheus servers required"
     - "To guarantee that all alerts result in immediate server reboots"
-  answer: 2
+    - "To ensure that brief, self-resolving error spikes reset the alert quickly and prevent unnecessary on-call pages"
+  answer: 4
   explanation: "If a spike lasts only 2 minutes, it burns budget briefly but poses no threat to the monthly SLO. The short window check clears as soon as the spike subsides, preventing noisy on-call wake-ups."
 ---
 

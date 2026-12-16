@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary danger of practicing 'blameful' post-mortems where engineers are punished for operational mistakes?"
   options:
-    - "It violates cloud provider terms of service"
     - "Engineers become fearful and cover up mistakes, delay reporting incidents, and stop innovating or refactoring legacy systems"
-    - "Blameful post-mortems consume too much disk storage"
     - "It forces all systems to use relational databases"
-  answer: 2
+    - "It violates cloud provider terms of service"
+    - "Blameful post-mortems consume too much disk storage"
+  answer: 1
   explanation: "Blaming individuals creates a culture of fear. Employees conceal failures, avoid taking risks, and delay reporting incidents, leaving underlying systemic vulnerabilities unpatched."
 ---
 

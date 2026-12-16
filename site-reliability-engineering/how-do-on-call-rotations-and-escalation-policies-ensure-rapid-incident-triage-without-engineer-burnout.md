@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Under Google SRE best practices, what should happen if an alert repeatedly pages an on-call engineer for an issue that resolves itself automatically within three minutes?"
   options:
+    - "The server should be rebooted every three minutes"
     - "The engineer should be disciplined for not responding fast enough"
     - "The alert should be demoted to a non-paging ticket or adjusted with longer evaluation windows because it is non-actionable toil"
-    - "The server should be rebooted every three minutes"
     - "The on-call shift duration should be doubled"
-  answer: 2
+  answer: 3
   explanation: "If a condition self-heals without human action, paging a human is pure toil and causes alert fatigue. Alerts must be reserved strictly for events requiring immediate human intervention."
 ---
 

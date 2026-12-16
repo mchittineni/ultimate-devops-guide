@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "What is the first step in conducting a scientific Chaos Engineering experiment?"
   options:
-    - "Deleting all production Kubernetes namespaces"
-    - "Defining a measurable 'Steady State' metric baseline representing normal, healthy system operation"
     - "Submitting a ticket to cancel cloud backups"
+    - "Defining a measurable 'Steady State' metric baseline representing normal, healthy system operation"
     - "Restarting all network routers"
+    - "Deleting all production Kubernetes namespaces"
   answer: 2
   explanation: "Chaos experiments require a measurable 'steady state' baseline (e.g. latency and order completion rate) so engineers can verify whether the system maintains normal function under simulated stress."
 ---
