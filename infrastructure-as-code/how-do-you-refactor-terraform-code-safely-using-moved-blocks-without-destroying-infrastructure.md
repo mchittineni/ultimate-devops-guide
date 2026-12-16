@@ -14,10 +14,10 @@ quiz:
   stem: "What is the primary benefit of using a Terraform `moved` block when refactoring resource names in code?"
   options:
     - "It automatically migrates virtual machines across physical cloud data centers"
-    - "It updates the internal state address mapping without destroying and recreating the live cloud resource"
-    - "It encrypts the Terraform code using AES-GCM"
     - "It bypasses the need to run `terraform plan`"
-  answer: 2
+    - "It encrypts the Terraform code using AES-GCM"
+    - "It updates the internal state address mapping without destroying and recreating the live cloud resource"
+  answer: 4
   explanation: "Without `moved`, renaming a resource looks like a deletion of the old name and creation of a new one. `moved` blocks inform Terraform of the address change, avoiding recreation."
 ---
 

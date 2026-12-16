@@ -12,10 +12,10 @@ tags:
 quiz:
   stem: "Why did the OpenTofu project fork Terraform in 2023?"
   options:
-    - "Terraform stopped supporting the AWS provider"
-    - "HashiCorp relicensed Terraform from the open-source MPL 2.0 to the source-available Business Source License (BSL) starting with 1.6"
-    - "Terraform removed support for remote state backends"
     - "OpenTofu wanted to replace HCL with YAML"
+    - "HashiCorp relicensed Terraform from the open-source MPL 2.0 to the source-available Business Source License (BSL) starting with 1.6"
+    - "Terraform stopped supporting the AWS provider"
+    - "Terraform removed support for remote state backends"
   answer: 2
   explanation: "In August 2023 HashiCorp moved Terraform to the BSL 1.1. OpenTofu forked the last MPL-licensed code (Terraform 1.5.x) and is now maintained under the Linux Foundation and CNCF with an open governance model, staying largely compatible with Terraform configurations, providers, and state."
 ---

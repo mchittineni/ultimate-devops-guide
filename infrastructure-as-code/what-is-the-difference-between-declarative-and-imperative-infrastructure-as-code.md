@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary benefit of declarative IaC over imperative bash scripts when applying changes repeatedly?"
   options:
-    - "Declarative code compiles directly to C libraries"
-    - "Declarative tools are inherently idempotent: they inspect the existing state and execute only the delta needed to match desired state"
     - "Declarative code cannot be stored in Git repositories"
     - "Declarative scripts execute without network connectivity"
-  answer: 2
+    - "Declarative tools are inherently idempotent: they inspect the existing state and execute only the delta needed to match desired state"
+    - "Declarative code compiles directly to C libraries"
+  answer: 3
   explanation: "Declarative tools compute the diff between desired state and reality. If the resource already exists in the desired configuration, running the tool makes zero changes (idempotency)."
 ---
 

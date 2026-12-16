@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why is using `for_each` with a map or set preferred over `count` with a list when creating multiple cloud resources in Terraform?"
   options:
-    - "Terraform prohibits the use of `count` in production code"
     - "Removing an item from the middle of a `count` list shifts all subsequent array indices, forcing unnecessary resource destruction and recreation"
     - "`count` can only create up to three resources simultaneously"
     - "`for_each` compiles faster than `count`"
-  answer: 2
+    - "Terraform prohibits the use of `count` in production code"
+  answer: 1
   explanation: "`count` identifies resources by numeric index (`aws_instance.web[1]`). Removing item 0 shifts item 1 into index 0, forcing Terraform to modify or recreate all subsequent resources. `for_each` binds by static key."
 ---
 
