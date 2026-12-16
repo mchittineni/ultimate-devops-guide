@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary security risk mitigated by Google Cloud VPC Service Controls that standard IAM permissions cannot prevent?"
   options:
+    - "Physical server hardware theft from Google data centers."
     - "Denial of Service attacks against public DNS nameservers."
     - "Data exfiltration where a valid or compromised credential is used to copy sensitive data from an internal corporate project to an external, unauthorized cloud storage bucket."
-    - "Physical server hardware theft from Google data centers."
     - "Compromise of developer operating system display settings."
-  answer: 2
+  answer: 3
   explanation: "Standard IAM only verifies identity permissions. VPC Service Controls creates a perimeter boundary that blocks data transfers between internal projects and external unauthorized storage buckets, preventing exfiltration even with valid credentials."
 ---
 

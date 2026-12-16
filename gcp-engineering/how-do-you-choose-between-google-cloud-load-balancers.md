@@ -12,10 +12,10 @@ tags:
 quiz:
   stem: "A game server on Compute Engine needs a UDP load balancer that preserves the client's source IP. Which Google Cloud load balancer fits?"
   options:
-    - "Global external Application Load Balancer"
+    - "Regional internal Application Load Balancer"
     - "External passthrough Network Load Balancer"
     - "Global external proxy Network Load Balancer"
-    - "Regional internal Application Load Balancer"
+    - "Global external Application Load Balancer"
   answer: 2
   explanation: "Passthrough Network Load Balancers do not terminate connections: packets reach the backend with the original client IP and the backend replies directly, and they support UDP. Application Load Balancers are HTTP(S) only, and proxy Network Load Balancers terminate TCP at a Google proxy, so backends see the proxy's address and UDP is not supported."
 ---
