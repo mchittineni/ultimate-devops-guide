@@ -13,10 +13,10 @@ quiz:
   stem: "A service handles 400 requests per second with an average response time of 250 ms. By Little's Law, how many requests are in flight on average?"
   options:
     - "16"
+    - "400"
     - "100"
     - "1,600"
-    - "400"
-  answer: 2
+  answer: 3
   explanation: "Little's Law says L = lambda x W: 400 requests per second x 0.25 seconds = 100 concurrent requests. That figure sizes thread pools, connection pools, and the virtual users a closed-model load test needs."
 ---
 

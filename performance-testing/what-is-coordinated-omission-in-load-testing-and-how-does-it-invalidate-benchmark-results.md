@@ -15,10 +15,10 @@ quiz:
   stem: "What is the primary consequence of Coordinated Omission in load testing results?"
   options:
     - "It causes test runners to consume all local CPU cores"
-    - "It drastically under-reports tail latency percentiles by omitting the queued requests that would have piled up during server pauses"
-    - "It generates invalid JSON reports"
     - "It prevents load generators from using HTTPS connections"
-  answer: 2
+    - "It generates invalid JSON reports"
+    - "It drastically under-reports tail latency percentiles by omitting the queued requests that would have piled up during server pauses"
+  answer: 4
   explanation: "If a testing client blocks on a frozen server, it fails to send subsequent requests on schedule. The tool records one slow request instead of hundreds of backed-up requests, artificially deflating measured latency."
 ---
 

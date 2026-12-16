@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "What does a wide horizontal plateau at the very top of a CPU Flame Graph indicate?"
   options:
-    - "The application has entered a deadlocked state"
-    - "A specific function is consuming a large percentage of total CPU time directly on the processor without delegating to child functions"
     - "The network socket buffer has overflowed"
     - "The function was compiled without optimization flags"
-  answer: 2
+    - "The application has entered a deadlocked state"
+    - "A specific function is consuming a large percentage of total CPU time directly on the processor without delegating to child functions"
+  answer: 4
   explanation: "On a Flame Graph, width corresponds directly to CPU time. A wide box with nothing on top of it means that specific leaf function is directly burning CPU cycles."
 ---
 

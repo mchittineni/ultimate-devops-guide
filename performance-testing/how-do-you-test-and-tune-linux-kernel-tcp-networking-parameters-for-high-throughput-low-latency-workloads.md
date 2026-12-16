@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Which Linux kernel setting allows a high-throughput reverse proxy (like NGINX or Envoy) to safely reuse outgoing client TCP connections stuck in TIME_WAIT state?"
   options:
-    - "`net.ipv4.tcp_tw_reuse = 1`"
     - "`net.ipv4.icmp_echo_ignore_all = 1`"
-    - "`vm.swappiness = 0`"
+    - "`net.ipv4.tcp_tw_reuse = 1`"
     - "`fs.file-max = 1000`"
-  answer: 1
+    - "`vm.swappiness = 0`"
+  answer: 2
   explanation: "`net.ipv4.tcp_tw_reuse = 1` allows the kernel to safely reallocate outgoing TCP sockets residing in TIME_WAIT state if timestamps show the old connection is terminated, preventing ephemeral port exhaustion."
 ---
 
