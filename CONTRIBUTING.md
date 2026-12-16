@@ -152,6 +152,12 @@ pipx run ruff==0.17.3 format scripts tests  # format
 
 Topic labels are added automatically from the frontmatter tags of the files you changed. This does not work for pull requests from forks, so a maintainer labels those by hand.
 
+#### Site preview
+
+If your pull request changes a question, `docs/`, or `scripts/`, a bot comments a link to a temporary copy of the site with your changes. Answer links in the preview open your version of the page. The comment is updated when you push again, and the preview is removed within about a day of the pull request closing. This works for forks too.
+
+Maintainers: previews are published to [Surge](https://surge.sh) and need a `SURGE_TOKEN` repository secret. Without it, no preview is published and the checks still pass. To set it up, run `npx surge@0.58.0 login` and `npx surge@0.58.0 token`, then save the token with `gh secret set SURGE_TOKEN`. `pr-preview-deploy.yml` runs with that secret, so it must never check out or run code from a pull request.
+
 ## Interview question lists
 
 Pages in `interview-experience/` that record what an employer asked have a `## Questions` section instead of a short answer. Link each question to the answer that covers it, and keep the question in bold:
