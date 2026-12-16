@@ -7,6 +7,15 @@ tags:
   - devops
   - platform-engineering
   - interview-questions
+quiz:
+  stem: "A team wants to build a service in a way the golden path does not support. How should a healthy platform respond?"
+  options:
+    - "Ask the platform team to build and run the service"
+    - "Block the deployment until they move to the golden path"
+    - "Move the golden path to match what the team has built"
+    - "Let them, and explain what they must then support themselves"
+  answer: 4
+  explanation: "A golden path wins by being the easiest supported route, not by being compulsory. Teams may leave it, but they take on the maintenance, security and on-call work it would have covered. Repeated departures are useful feedback about a missing feature. Security guardrails still apply everywhere."
 ---
 
 # What is a golden path?

@@ -7,6 +7,15 @@ tags:
   - devops
   - platform-engineering
   - interview-questions
+quiz:
+  stem: "Why is GPU utilisation a poor signal for autoscaling an LLM inference service?"
+  options:
+    - "It can be near 100% whether or not requests are waiting"
+    - "It always falls as more requests arrive in a batch"
+    - "It is reported only when the model server is restarted"
+    - "It measures the memory used by weights, not compute"
+  answer: 1
+  explanation: "With continuous batching, a GPU can look fully busy while it still meets its latency target, and the figure does not rise further as a queue builds. Queue depth and time to first token show whether users are waiting, so scale on those."
 ---
 
 # How do you deploy and scale LLM inference serving with vLLM or Triton on Kubernetes?
