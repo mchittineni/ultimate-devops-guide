@@ -39,6 +39,10 @@ class ParseFrontmatterTests(unittest.TestCase):
         self.assertEqual(meta["quiz"]["answer"], "2")
         self.assertTrue(body.lstrip().startswith("# What is a Pod?"))
 
+    def test_escaped_quotes_are_unescaped(self):
+        meta, _ = parse_frontmatter('---\na: "say \\"hi\\""\nb: "C:\\\\dir"\nc: plain\n---\n')
+        self.assertEqual(meta, {"a": 'say "hi"', "b": "C:\\dir", "c": "plain"})
+
     def test_missing_frontmatter_returns_body_unchanged(self):
         meta, body = parse_frontmatter("# No frontmatter\n")
         self.assertEqual(meta, {})
