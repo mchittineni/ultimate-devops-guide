@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "What is the most critical architectural requirement when deploying a customer-facing incident status page?"
   options:
+    - "It must update only once every 24 hours to prevent customer concern."
     - "It must run inside the exact same Kubernetes cluster as the production application."
     - "It must be hosted completely out-of-band on independent external infrastructure and DNS so it remains operational during core platform outages."
     - "It must display unredacted database connection logs directly to the public."
-    - "It must update only once every 24 hours to prevent customer concern."
-  answer: 2
+  answer: 3
   explanation: "If your status page is hosted on the same infrastructure or relies on the same DNS as your production app, a major outage will bring down the status page as well, leaving customers with zero communication."
 ---
 

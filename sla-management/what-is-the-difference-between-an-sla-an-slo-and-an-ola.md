@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why should an organization's internal Service Level Objective (SLO) always be stricter than its customer-facing Service Level Agreement (SLA)?"
   options:
-    - "Because internal monitoring tools calculate time zones differently than customer clocks."
-    - "To provide an operational safety margin that allows engineering teams to detect and remediate failures before legally binding financial penalties are triggered."
     - "To prevent developers from using version control systems during deployments."
+    - "To provide an operational safety margin that allows engineering teams to detect and remediate failures before legally binding financial penalties are triggered."
     - "Because cloud providers prohibit aligning SLOs with SLAs."
+    - "Because internal monitoring tools calculate time zones differently than customer clocks."
   answer: 2
   explanation: "If your SLO is 99.9% and your SLA is 99.9%, the moment your internal budget is exhausted you are already incurring contractual liabilities and customer penalties. Stricter SLOs provide a critical buffer."
 ---

@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "Why are standard cloud provider regional outages (e.g., AWS us-east-1 failing) typically NOT eligible for Force Majeure relief in enterprise contracts?"
   options:
+    - "Because cloud contracts require judicial approval before any outage occurs."
+    - "Because Force Majeure only applies to open-source software licenses."
     - "Because cloud providers do not use physical data centers."
     - "Because regional cloud outages are foreseeable operational risks that can be mitigated through multi-region or resilient architectural design."
-    - "Because Force Majeure only applies to open-source software licenses."
-    - "Because cloud contracts require judicial approval before any outage occurs."
-  answer: 2
+  answer: 4
   explanation: "Force Majeure applies only to unforeseeable, unavoidable events like natural catastrophes or war. Cloud infrastructure disruptions are foreseeable operational risks that enterprises expect vendors to engineer around."
 ---
 
