@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "In a 'challenge you faced' answer about upgrading EKS clusters three minor versions behind, which detail is technically correct?"
   options:
-    - "The control plane can jump straight to the target version, and nodes must always match it exactly"
     - "Since Kubernetes 1.28 the kubelet may be up to three minor versions older than the API server, so nodes need not be upgraded at every control-plane hop"
     - "The kubelet may be newer than the API server, so upgrading nodes first is the safest order"
     - "Tainting old nodes is enough to move workloads safely, so PodDisruptionBudgets are unnecessary"
-  answer: 2
+    - "The control plane can jump straight to the target version, and nodes must always match it exactly"
+  answer: 1
   explanation: "The control plane moves one minor version at a time. From 1.28 the supported skew lets kubelets lag the API server by up to three minor versions (never lead it), and workloads move with cordon and drain, which respects PodDisruptionBudgets."
 ---
 

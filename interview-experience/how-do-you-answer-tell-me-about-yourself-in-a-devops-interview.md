@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which opening best answers 'tell me about yourself' in a DevOps interview?"
   options:
-    - "A chronological recital of every job since graduation, followed by a list of every tool you have touched"
-    - "A 60-90 second story: your current role and scope, one result with a number, how you got here, and why this role is the next step"
-    - "A short personal biography covering hometown, hobbies, and family, leaving technical topics for later rounds"
     - "A description of a course project presented as if it ran at your current employer, because interviewers prefer production work"
-  answer: 2
+    - "A short personal biography covering hometown, hobbies, and family, leaving technical topics for later rounds"
+    - "A 60-90 second story: your current role and scope, one result with a number, how you got here, and why this role is the next step"
+    - "A chronological recital of every job since graduation, followed by a list of every tool you have touched"
+  answer: 3
   explanation: "The opener sets the agenda for the rest of the interview. A short present-past-future story with one measurable result gives the interviewer threads to pull, while a tool list or an inflated project invites probing you cannot survive."
 ---
 
