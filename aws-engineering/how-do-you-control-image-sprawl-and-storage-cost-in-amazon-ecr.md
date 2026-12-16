@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "A team wants ECR to delete untagged images after 7 days and keep only the 30 most recent `build-` images. What is the recommended mechanism?"
   options:
-    - "A scheduled Lambda function that lists images and calls batch-delete-image every night"
     - "An ECR lifecycle policy with one rule for untagged images (sinceImagePushed) and one for the build- prefix (imageCountMoreThan)"
+    - "A scheduled Lambda function that lists images and calls batch-delete-image every night"
     - "An S3 lifecycle rule on the bucket that stores ECR layers"
     - "Enabling tag immutability, which removes older images automatically"
-  answer: 2
+  answer: 1
   explanation: "ECR lifecycle policies are the native, free way to expire images by age or count, selected by tag status and tag prefix or pattern. ECR's backing storage is not exposed as an S3 bucket, and tag immutability only prevents tags being overwritten - it deletes nothing."
 ---
 

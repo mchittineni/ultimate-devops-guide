@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Under S3 Object Lock in 'Compliance Mode', who has permission to delete an object or shorten its retention period before the retention duration expires?"
   options:
-    - "The AWS account root user."
     - "Any IAM administrator with the 'AdministratorAccess' policy."
     - "Nobody, including the AWS account root user and AWS Support."
+    - "The AWS account root user."
     - "Only members of the AWS Organizations billing team."
-  answer: 3
+  answer: 2
   explanation: "In S3 Object Lock Compliance Mode, a locked object version cannot be overwritten or deleted by any user, including the root user in your AWS account, until the retention period expires."
 ---
 

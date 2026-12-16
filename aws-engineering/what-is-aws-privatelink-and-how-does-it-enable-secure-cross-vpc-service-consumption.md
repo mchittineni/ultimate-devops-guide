@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which major networking problem does AWS PrivateLink resolve that traditional AWS VPC Peering cannot handle?"
   options:
-    - "PrivateLink eliminates the need for DNS servers across the organization."
     - "PrivateLink connects services across VPCs with overlapping CIDR IP blocks without requiring network re-addressing."
+    - "PrivateLink eliminates the need for DNS servers across the organization."
     - "PrivateLink enables public internet users to bypass web application firewalls."
     - "PrivateLink allows physical on-premises servers to run EC2 AMIs natively."
-  answer: 2
+  answer: 1
   explanation: "VPC Peering strictly prohibits overlapping IP address ranges between VPCs. PrivateLink connects services via an ENI in the consumer VPC, entirely avoiding IP conflicts and routing table peering requirements."
 ---
 

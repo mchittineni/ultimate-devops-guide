@@ -14,10 +14,10 @@ quiz:
   stem: "How do Service Control Policies (SCPs) differ from IAM Identity-based policies in AWS Organizations?"
   options:
     - "SCPs grant permissions directly to users, whereas identity-based policies only apply to EC2 instances."
-    - "SCPs define the maximum allowed permissions for entire accounts or OUs and do not grant permissions on their own, whereas identity-based policies grant specific permissions to principals."
-    - "SCPs only apply to billing and invoice generation."
     - "Identity-based policies override explicit Deny statements in SCPs."
-  answer: 2
+    - "SCPs only apply to billing and invoice generation."
+    - "SCPs define the maximum allowed permissions for entire accounts or OUs and do not grant permissions on their own, whereas identity-based policies grant specific permissions to principals."
+  answer: 4
   explanation: "SCPs act as organizational guardrails that set the outer limit of allowable permissions across accounts; they never grant permissions on their own and an identity policy is still required to perform actions."
 ---
 

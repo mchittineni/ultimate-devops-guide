@@ -13,10 +13,10 @@ quiz:
   stem: "Under the AWS shared responsibility model for sustainability, which of these is the customer's responsibility?"
   options:
     - "The energy efficiency of AWS data-centre cooling systems"
-    - "Rightsizing instances, scaling idle non-production resources to zero, and applying data lifecycle policies"
     - "Choosing renewable energy contracts for AWS regions"
     - "Nothing - the Sustainability pillar is entirely handled by AWS"
-  answer: 2
+    - "Rightsizing instances, scaling idle non-production resources to zero, and applying data lifecycle policies"
+  answer: 4
   explanation: "AWS is responsible for sustainability of the cloud (facilities, hardware, power). Customers are responsible for sustainability in the cloud: using only the resources a workload needs, choosing efficient instance types such as Graviton, and deleting or tiering data they no longer need."
 ---
 

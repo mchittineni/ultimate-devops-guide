@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which requirement most clearly points to Amazon API Gateway (REST API) rather than an Application Load Balancer?"
   options:
-    - "TLS termination with an ACM certificate"
     - "Attaching AWS WAF managed rules"
     - "Per-client API keys with usage plans that enforce throttling and monthly quotas"
+    - "TLS termination with an ACM certificate"
     - "Routing requests to different target groups by URL path"
-  answer: 3
+  answer: 2
   explanation: "ALBs also terminate TLS with ACM certificates, integrate with AWS WAF, and route by path and host. Per-client API keys, usage plans, quotas and per-client throttling are API-management features that API Gateway REST APIs provide and ALB does not."
 ---
 

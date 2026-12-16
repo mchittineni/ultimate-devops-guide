@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "In AWS KMS envelope encryption, where is the encrypted Data Encryption Key (DEK) stored after data has been encrypted?"
   options:
-    - "It is stored permanently in the AWS KMS hardware security module (HSM) database."
-    - "It is stored alongside the encrypted data itself (e.g., in S3 metadata or the volume header)."
-    - "It is stored in AWS Systems Manager Parameter Store."
     - "It must be discarded and cannot be saved anywhere."
+    - "It is stored alongside the encrypted data itself (e.g., in S3 metadata or the volume header)."
+    - "It is stored permanently in the AWS KMS hardware security module (HSM) database."
+    - "It is stored in AWS Systems Manager Parameter Store."
   answer: 2
   explanation: "The encrypted DEK is stored alongside the encrypted ciphertext data. Because it is securely encrypted under the KMS Key, it can be safely stored anywhere without risking data exposure."
 ---
