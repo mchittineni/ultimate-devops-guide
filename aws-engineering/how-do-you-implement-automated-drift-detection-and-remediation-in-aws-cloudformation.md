@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "What does a CloudFormation stack status of 'DRIFTED' signify?"
   options:
-    - "The CloudFormation template contains invalid YAML syntax."
-    - "One or more actual cloud resource configurations differ from the property values declared in the stack template due to manual or out-of-band changes."
     - "The AWS account has reached its maximum EC2 quota limit."
+    - "One or more actual cloud resource configurations differ from the property values declared in the stack template due to manual or out-of-band changes."
     - "The stack has been scheduled for permanent deletion."
+    - "The CloudFormation template contains invalid YAML syntax."
   answer: 2
   explanation: "A status of 'DRIFTED' means that someone or something modified, added, or removed properties on live cloud resources directly outside of CloudFormation management."
 ---

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "A cost-conscious customer says they cannot afford Shield or WAF. Which statement about their baseline is accurate?"
   options:
-    - "Without paying for Shield Advanced they have no DDoS protection at all"
-    - "Shield Standard is already applied to every account at no extra cost, and most of the highest-value baseline controls (root MFA, Block Public Access, default EBS encryption, IMDSv2, SCPs) are free settings"
-    - "Security groups and network ACLs alone are a sufficient security baseline"
     - "CloudTrail must be bought as an add-on before any API activity is recorded"
+    - "Shield Standard is already applied to every account at no extra cost, and most of the highest-value baseline controls (root MFA, Block Public Access, default EBS encryption, IMDSv2, SCPs) are free settings"
+    - "Without paying for Shield Advanced they have no DDoS protection at all"
+    - "Security groups and network ACLs alone are a sufficient security baseline"
   answer: 2
   explanation: "Shield Standard protects every AWS customer automatically. The cheapest, highest-return controls are account settings and identity hygiene, not paid services; network rules matter but cover only one of several layers. CloudTrail event history records management events for 90 days at no cost."
 ---

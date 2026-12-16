@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary advantage of keeping the original 'Blue' ECS tasks running while CodeDeploy shifts traffic to the 'Green' tasks?"
   options:
-    - "It halves the cost of AWS Fargate compute billing."
     - "It enables near-instantaneous rollback without rebuilding containers if an error occurs during traffic shifting."
-    - "It allows two different versions of code to write to the same SQLite database file concurrently."
     - "It eliminates the need for an Application Load Balancer."
-  answer: 2
+    - "It allows two different versions of code to write to the same SQLite database file concurrently."
+    - "It halves the cost of AWS Fargate compute billing."
+  answer: 1
   explanation: "Because the healthy original tasks remain active and registered during the shift, CodeDeploy can immediately swing the ALB listener back to the original target group in seconds if a CloudWatch alarm triggers."
 ---
 

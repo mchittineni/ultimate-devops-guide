@@ -14,10 +14,10 @@ quiz:
   stem: "How does AWS Lambda SnapStart drastically reduce cold start times for supported runtimes such as Java?"
   options:
     - "It permanently keeps physical EC2 instances running 24/7 in every availability zone."
-    - "It initializes the code during deployment and takes an encrypted snapshot of the MicroVM memory and disk, resuming subsequent invocations from this snapshot."
-    - "It converts all Java bytecode directly into static HTML web pages."
     - "It bypasses all AWS IAM and VPC network security checks."
-  answer: 2
+    - "It converts all Java bytecode directly into static HTML web pages."
+    - "It initializes the code during deployment and takes an encrypted snapshot of the MicroVM memory and disk, resuming subsequent invocations from this snapshot."
+  answer: 4
   explanation: "SnapStart initializes the execution environment at deployment time and caches a snapshot of the MicroVM memory state. New execution environments are restored directly from this snapshot in under 200ms."
 ---
 

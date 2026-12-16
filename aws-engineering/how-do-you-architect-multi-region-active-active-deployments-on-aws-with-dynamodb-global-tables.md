@@ -15,8 +15,8 @@ quiz:
   options:
     - "It raises an unhandled exception and rolls back both writes in all regions."
     - "It employs a last-writer-wins reconciliation strategy based on internal update timestamps."
-    - "It prompts a system administrator via AWS SNS to resolve the conflict manually."
     - "It preserves only the record written in the primary us-east-1 region."
+    - "It prompts a system administrator via AWS SNS to resolve the conflict manually."
   answer: 2
   explanation: "DynamoDB Global Tables resolves concurrent write conflicts using a last-writer-wins reconciliation mechanism, where the update with the latest timestamp prevails across all replica tables."
 ---

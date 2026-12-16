@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why can AWS Network Firewall filter outbound HTTPS traffic by domain name (e.g., allow only *.github.com) without breaking TLS encryption?"
   options:
-    - "It forces all clients to use unencrypted HTTP ports."
-    - "It inspects the plaintext Server Name Indication (SNI) field present in the client's initial TLS handshake."
-    - "It installs a private root certificate inside every internet web server."
     - "It translates all outbound domain names to private RFC 1918 IP addresses."
+    - "It inspects the plaintext Server Name Indication (SNI) field present in the client's initial TLS handshake."
+    - "It forces all clients to use unencrypted HTTP ports."
+    - "It installs a private root certificate inside every internet web server."
   answer: 2
   explanation: "During the initial TLS handshake, the client sends the Server Name Indication (SNI) in plaintext before encryption is established. AWS Network Firewall inspects this SNI header to enforce domain allowlists."
 ---

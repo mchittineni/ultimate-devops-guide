@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "What is the primary architectural limitation of AWS VPC Peering when attempting to scale connections across dozens of VPCs?"
   options:
-    - "VPC Peering forces all traffic to route across the public internet."
-    - "VPC Peering does not support transitive routing, requiring a complex point-to-point mesh where every pair of VPCs must have an individual connection."
-    - "VPC Peering caps network throughput at 10 Mbps per connection."
     - "VPC Peering can only connect VPCs located in different AWS geographic regions."
+    - "VPC Peering does not support transitive routing, requiring a complex point-to-point mesh where every pair of VPCs must have an individual connection."
+    - "VPC Peering forces all traffic to route across the public internet."
+    - "VPC Peering caps network throughput at 10 Mbps per connection."
   answer: 2
   explanation: "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting $N$ VPCs requires a full mesh of $N(N-1)/2$ separate peering connections and complex route table updates."
 ---
