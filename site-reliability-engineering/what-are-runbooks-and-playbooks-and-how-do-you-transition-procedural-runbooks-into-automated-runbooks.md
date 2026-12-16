@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Why must every production PagerDuty alert include a direct link to a verified Runbook?"
   options:
-    - "To satisfy cloud billing requirements"
-    - "To provide stressed on-call engineers with clear diagnostic commands and immediate mitigation steps without relying on tribal memory under pressure"
     - "To prevent the alert from triggering SMS messages"
+    - "To provide stressed on-call engineers with clear diagnostic commands and immediate mitigation steps without relying on tribal memory under pressure"
     - "To automatically restart the affected container"
+    - "To satisfy cloud billing requirements"
   answer: 2
   explanation: "During high-severity incidents, cognitive stress is extreme. Linking direct runbooks ensures on-call engineers have clear, tested triage and mitigation steps ready immediately."
 ---

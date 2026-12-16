@@ -15,10 +15,10 @@ quiz:
   stem: "According to Google SRE guidelines, which of the following activities qualifies as 'Toil'?"
   options:
     - "Writing a Terraform module to automate VPC creation"
-    - "Conducting a blameless post-mortem analysis"
     - "Manually executing an SSH script every morning to clean up disk space on servers"
+    - "Conducting a blameless post-mortem analysis"
     - "Designing a multi-region failover architecture"
-  answer: 3
+  answer: 2
   explanation: "Toil is manual, repetitive, automatable, and scales with service growth. Manually SSHing into servers to delete logs produces no enduring value and should be automated."
 ---
 
