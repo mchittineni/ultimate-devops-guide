@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How can an engineering team prevent a failing Validating Admission Webhook from blocking its own controller pod from starting after a cluster reboot?"
   options:
-    - "By disabling the Linux kernel on the API server"
     - "By configuring `namespaceSelector` to exempt `kube-system` and the webhook's own namespace from webhook evaluation"
-    - "By running the API server inside Docker Desktop"
     - "By deleting etcd snapshots every hour"
-  answer: 2
+    - "By running the API server inside Docker Desktop"
+    - "By disabling the Linux kernel on the API server"
+  answer: 1
   explanation: "Exempting system and webhook namespaces ensures the API server allows the webhook's own pods to boot up without being intercepted by a dead validation endpoint."
 ---
 

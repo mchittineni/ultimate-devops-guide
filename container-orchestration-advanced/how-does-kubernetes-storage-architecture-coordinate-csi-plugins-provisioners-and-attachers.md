@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Which CSI component formats a newly attached volume and bind-mounts it into a Pod's directory on the node?"
   options:
-    - "The central `csi-provisioner` controller"
+    - "The kube-scheduler"
     - "The node-level CSI plugin executing `NodeStageVolume` and `NodePublishVolume`"
     - "The CoreDNS daemon"
-    - "The kube-scheduler"
+    - "The central `csi-provisioner` controller"
   answer: 2
   explanation: "While control-plane sidecars handle API provisioning and attachment, the node-level CSI daemon (running on the target worker) executes `NodeStageVolume` (formatting) and `NodePublishVolume` (mounting into the pod)."
 ---

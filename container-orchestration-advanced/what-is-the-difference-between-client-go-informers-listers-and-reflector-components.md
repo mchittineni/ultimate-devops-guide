@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why do Kubernetes controllers query objects using client-go Listers rather than making direct GET requests to the Kubernetes API server?"
   options:
-    - "Listers bypass Kubernetes RBAC authentication"
-    - "Listers read directly from a local in-memory cache synchronized via watches, avoiding API server network roundtrips and protecting etcd from read saturation"
-    - "Listers can only run inside the master control plane nodes"
     - "API servers do not support GET requests"
-  answer: 2
+    - "Listers can only run inside the master control plane nodes"
+    - "Listers read directly from a local in-memory cache synchronized via watches, avoiding API server network roundtrips and protecting etcd from read saturation"
+    - "Listers bypass Kubernetes RBAC authentication"
+  answer: 3
   explanation: "Direct API server queries would saturate etcd. Listers query a synchronized local in-memory cache maintained by Informers, providing instantaneous lookups with zero cluster load."
 ---
 

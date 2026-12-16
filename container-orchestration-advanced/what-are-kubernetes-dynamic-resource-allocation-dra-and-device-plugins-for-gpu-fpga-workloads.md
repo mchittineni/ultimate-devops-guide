@@ -15,10 +15,10 @@ quiz:
   stem: "What key limitation of traditional Kubernetes Device Plugins does Dynamic Resource Allocation (DRA) address for AI/ML workloads?"
   options:
     - "Device Plugins were unable to run on Linux servers"
-    - "Device Plugins only supported coarse integer allocations of whole devices, whereas DRA enables fine-grained claims, fractional partitioning, and dynamic parameter configuration"
     - "Device Plugins required disabling all container security contexts"
+    - "Device Plugins only supported coarse integer allocations of whole devices, whereas DRA enables fine-grained claims, fractional partitioning, and dynamic parameter configuration"
     - "Device Plugins do not support NVIDIA GPUs"
-  answer: 2
+  answer: 3
   explanation: "Device Plugins only permitted requesting whole integer devices (`nvidia.com/gpu: 1`). DRA provides a flexible claim architecture supporting fractional slices, custom configs, and topology awareness."
 ---
 

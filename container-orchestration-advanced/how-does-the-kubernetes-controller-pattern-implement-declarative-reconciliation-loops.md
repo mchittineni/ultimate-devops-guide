@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why did Kubernetes architect its controllers to be level-triggered rather than edge-triggered?"
   options:
-    - "Level-triggered systems consume zero network bandwidth"
     - "Level-triggered controllers inspect current state against desired state on every pass, ensuring self-healing even if intermediate event notifications were missed during network drops"
     - "Edge-triggered controllers cannot run on multi-core processors"
+    - "Level-triggered systems consume zero network bandwidth"
     - "Level-triggered systems do not require etcd storage"
-  answer: 2
+  answer: 1
   explanation: "If a controller relies purely on edge-triggered notifications, a missed network event causes permanent desynchronization. Level-triggered loops inspect current reality vs desired state repeatedly."
 ---
 

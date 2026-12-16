@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary role of a Custom Operator in a Kubernetes cluster?"
   options:
-    - "To replace the Linux kernel on worker nodes"
     - "To encode human operational expertise into automated software that manages complex, stateful applications (like databases and message queues)"
+    - "To replace the Linux kernel on worker nodes"
     - "To provide an alternative to Docker desktop"
     - "To automatically generate HTML user interfaces"
-  answer: 2
+  answer: 1
   explanation: "The Operator pattern pairs a custom resource with automated controller logic to manage stateful application lifecycles (automated backups, failover, scaling) without human operator toil."
 ---
 
