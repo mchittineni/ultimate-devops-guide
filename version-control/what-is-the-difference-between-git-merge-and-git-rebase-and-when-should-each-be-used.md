@@ -14,10 +14,10 @@ quiz:
   stem: "Why does the 'Golden Rule of Rebasing' advise against rebasing commits that have already been pushed to a shared branch?"
   options:
     - "Rebasing deletes all automated test configurations"
+    - "Rebasing requires continuous internet connectivity"
     - "Rebasing rewrites commit SHA hashes, causing the branch history to diverge and breaking collaboration for other teammates"
     - "Git repositories cannot store rebased code in remote cloud hosts"
-    - "Rebasing requires continuous internet connectivity"
-  answer: 2
+  answer: 3
   explanation: "Rebasing creates brand new commits with new cryptographic hashes. If teammates have based their work on the original commits, rewriting shared history creates severe synchronization conflicts."
 ---
 

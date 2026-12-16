@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What does a valid signature on a Git commit actually prove?"
   options:
-    - "That the code in the commit has been reviewed and is safe"
-    - "That the commit was created by the holder of the signing key and has not been altered since it was signed"
     - "That the commit passed CI"
     - "That the author email in the commit is the real author"
-  answer: 2
+    - "That the commit was created by the holder of the signing key and has not been altered since it was signed"
+    - "That the code in the commit has been reviewed and is safe"
+  answer: 3
   explanation: "A commit signature binds the commit object (tree, parents, metadata, message) to a key. It proves possession of that key and integrity of the commit, not code quality or review. The author field itself is unauthenticated text, which is exactly why signing matters: anyone can set user.email to someone else's address."
 ---
 
