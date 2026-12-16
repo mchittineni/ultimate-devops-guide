@@ -13,9 +13,9 @@ tags:
 quiz:
   stem: "What makes a description of your day-to-day DevOps work most convincing to an interviewer?"
   options:
-    - "Listing every tool on the job description, whether or not you have used it in production"
-    - "Explaining how work reaches you, the three or four areas you own, one improvement with a measured result, and how you handle interruptions"
     - "Saying the job is mostly firefighting, so there is no typical day to describe"
+    - "Explaining how work reaches you, the three or four areas you own, one improvement with a measured result, and how you handle interruptions"
+    - "Listing every tool on the job description, whether or not you have used it in production"
     - "Describing tutorial projects as work done for your current client so the list looks complete"
   answer: 2
   explanation: "Interviewers want to see how you actually work: where tasks come from, what you own, how you balance planned work against interrupts, and evidence of improvement. A tool list or borrowed projects collapse under the first follow-up."

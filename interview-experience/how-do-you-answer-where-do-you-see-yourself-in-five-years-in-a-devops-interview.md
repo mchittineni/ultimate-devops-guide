@@ -14,9 +14,9 @@ quiz:
   options:
     - "\"In your job\" - it shows ambition"
     - "\"I haven't really thought about it\" - it shows flexibility"
-    - "\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\""
     - "\"Running my own consultancy\" - it shows entrepreneurial drive"
-  answer: 3
+    - "\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\""
+  answer: 4
   explanation: "A strong answer is honest, fits the role on offer, names a direction with a reason, and shows concrete steps already taken. Architect paths in DevOps stay hands-on, which reassures an interviewer hiring for hands-on work."
 ---
 
