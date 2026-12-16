@@ -4,13 +4,13 @@
 
 <!-- HEADLINE:START -->
 
-**805 questions across 40 topics - answered to the depth an interviewer actually expects.**
+**714 questions across 40 topics - answered to the depth an interviewer actually expects, plus 91 lists of real interview questions.**
 
 <!-- HEADLINE:END -->
 
 Role tracks: **DevOps** (junior → senior) · **DevSecOps** · **SecOps** · **SRE** · **SLO** · **SLA** · **AWS** · **Azure** · **GCP** · **Cloud** · **Platform Engineering**
 
-Every answer gives you a short answer you can say out loud, the detail and trade-offs behind it, a runnable example, and the follow-ups to expect.
+Every answer gives you a short answer you can say out loud, the detail and trade-offs behind it, a runnable example, and the follow-ups to expect. The [interview question lists](./interview-experience/README.md) record what employers asked. The longest ones link each question to its answer, and [questions without an answer](./docs/unanswered-questions.md) are tracked.
 
 <!-- LANGS:START -->
 
