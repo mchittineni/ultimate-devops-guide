@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the expected outcome when an idempotent Ansible playbook task is executed against a server that is already in the desired state?"
   options:
-    - "The task terminates with an error"
     - "The task reports 'ok' (no changes made) and the host state remains completely unchanged"
     - "The task restarts the server to ensure consistency"
     - "The task deletes existing configuration files and rebuilds them"
-  answer: 2
+    - "The task terminates with an error"
+  answer: 1
   explanation: "An idempotent task checks the current state against the desired state. If they match, it takes no action and reports zero changes made."
 ---
 

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "What is the primary advantage of using Ansible Vault's `!vault` inline variable encryption over full-file encryption?"
   options:
-    - "Inline encryption runs three times faster"
-    - "It allows variable keys and non-sensitive settings to remain readable in Git diffs, preventing merge conflicts on unrelated parameters"
     - "Inline encryption does not require a vault password to decrypt"
+    - "It allows variable keys and non-sensitive settings to remain readable in Git diffs, preventing merge conflicts on unrelated parameters"
     - "It automatically changes passwords every 30 days"
+    - "Inline encryption runs three times faster"
   answer: 2
   explanation: "Full-file encryption turns the entire YAML file into binary ciphertext, making Git diffs opaque and merge conflicts impossible to review. Inline encryption encrypts only the sensitive scalar value."
 ---

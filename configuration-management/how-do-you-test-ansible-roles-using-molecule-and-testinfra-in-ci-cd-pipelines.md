@@ -15,10 +15,10 @@ quiz:
   stem: "What does the `idempotence` phase of a `molecule test` execution specifically verify?"
   options:
     - "That the role installs in under ten seconds"
-    - "That executing the role a second time against the target results in zero changed tasks"
-    - "That the Docker daemon has not run out of memory"
     - "That all YAML files pass indentation checks"
-  answer: 2
+    - "That the Docker daemon has not run out of memory"
+    - "That executing the role a second time against the target results in zero changed tasks"
+  answer: 4
   explanation: "Molecule's idempotence check applies the role a second consecutive time and asserts that `changed=0`. If any task reports a change, the test fails because the role is not truly idempotent."
 ---
 
