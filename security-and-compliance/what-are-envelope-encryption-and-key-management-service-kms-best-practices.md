@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary performance and security benefit of envelope encryption over encrypting data directly via KMS API calls?"
   options:
-    - "It eliminates the need for mathematical encryption algorithms"
     - "It avoids sending large payloads over the network to KMS and protects the root key inside an HSM, using ephemeral data keys for local bulk encryption"
-    - "Envelope encryption can only be cracked by quantum computers"
     - "It allows encryption without managing access permissions"
-  answer: 2
+    - "Envelope encryption can only be cracked by quantum computers"
+    - "It eliminates the need for mathematical encryption algorithms"
+  answer: 1
   explanation: "Envelope encryption uses fast local symmetric encryption with a unique DEK, avoiding network payload limits while keeping the master root key securely anchored inside the HSM."
 ---
 

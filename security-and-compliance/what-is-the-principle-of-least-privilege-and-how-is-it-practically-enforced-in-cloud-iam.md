@@ -13,12 +13,12 @@ tags:
 quiz:
   stem: "Which IAM policy statement demonstrates proper enforcement of the Principle of Least Privilege for an app reading objects from a single S3 bucket?"
   options:
-    - "`Action: s3:*, Resource: *`"
     - "`Action: s3:GetObject, Resource: arn:aws:s3:::app-data-prod/*`"
     - "`Action: *, Resource: arn:aws:s3:::app-data-prod/*`"
     - "`Action: s3:GetObject, Resource: *`"
-  answer: 2
-  explanation: "Option 2 restricts the action to the single read operation (`s3:GetObject`) and scopes the target resource strictly to the specific bucket ARN."
+    - "`Action: s3:*, Resource: *`"
+  answer: 1
+  explanation: "Allowing only `s3:GetObject` on `app-data-prod/*` restricts the action to the single read operation (`s3:GetObject`) and scopes the target resource strictly to the specific bucket ARN."
 ---
 
 # What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?

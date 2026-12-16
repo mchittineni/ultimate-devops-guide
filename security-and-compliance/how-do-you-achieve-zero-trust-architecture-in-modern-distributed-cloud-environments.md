@@ -14,10 +14,10 @@ quiz:
   stem: "What foundational assumption of the traditional 'castle-and-moat' perimeter security model does Zero Trust reject?"
   options:
     - "That web applications require transport layer encryption (TLS)"
-    - "That any device, user, or workload located inside the internal network perimeter is inherently trustworthy"
     - "That passwords should exceed eight characters"
     - "That databases should be backed up regularly"
-  answer: 2
+    - "That any device, user, or workload located inside the internal network perimeter is inherently trustworthy"
+  answer: 4
   explanation: "Zero Trust assumes threats exist both outside and inside the network, rejecting the assumption that internal network location implies trustworthiness."
 ---
 
