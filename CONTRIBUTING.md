@@ -152,6 +152,17 @@ pipx run ruff==0.17.3 format scripts tests  # format
 
 Topic labels are added automatically from the frontmatter tags of the files you changed. This does not work for pull requests from forks, so a maintainer labels those by hand.
 
+## Interview question lists
+
+Pages in `interview-experience/` that record what an employer asked have a `## Questions` section instead of a short answer. Link each question to the answer that covers it, and keep the question in bold:
+
+```markdown
+- **[How do you recover a lost Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)**
+- **A question that no page answers yet**
+```
+
+`python3 scripts/suggest_answer_links.py --page cisco` suggests the closest answers with a score. Check each one: a high score means shared words, not a correct match. If nothing covers the question, leave it without a link. It then appears in [questions without an answer](./docs/unanswered-questions.md).
+
 ## Adding a new topic
 
 1. Create `topic-slug/` (no number).
