@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Which type of performance test is specifically engineered to detect slow JVM garbage collection degradation and OS file descriptor leaks that occur over extended periods?"
   options:
-    - "Spike testing"
+    - "Unit testing"
     - "Soak (Endurance) testing"
     - "Smoke testing"
-    - "Unit testing"
+    - "Spike testing"
   answer: 2
   explanation: "Soak testing maintains continuous operational load over 24 to 72 hours, making it the primary method for surfacing slow memory leaks, thread starvation, and storage exhaustion."
 ---

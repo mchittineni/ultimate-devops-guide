@@ -15,10 +15,10 @@ tags:
 quiz:
   stem: "Why does setting an application's database connection pool size to 500 on an 8-core database server frequently cause query latency to skyrocket?"
   options:
-    - "Database engines shut down when handling more than 50 connections"
-    - "The 8 CPU cores become overwhelmed by thread context-switching overhead and disk I/O contention trying to execute 500 tasks simultaneously"
     - "Network routers drop TCP connections with pool numbers higher than 100"
+    - "The 8 CPU cores become overwhelmed by thread context-switching overhead and disk I/O contention trying to execute 500 tasks simultaneously"
     - "Connection poolers only work with single-threaded applications"
+    - "Database engines shut down when handling more than 50 connections"
   answer: 2
   explanation: "Hardware CPUs can only execute as many threads simultaneously as physical cores exist. Over-allocating connections forces the kernel to spend CPU time thrashing between context switches."
 ---

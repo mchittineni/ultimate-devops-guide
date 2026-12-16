@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does an application with an average latency of 50ms still cause widespread user dissatisfaction if its p99 latency is 8 seconds?"
   options:
+    - "Average latency cannot be calculated in distributed microservices"
     - "Browsers refuse to render web pages with average latency under 100ms"
     - "The average masks severe tail-end latency outliers affecting the slowest 1% of calls, which is amplified when a single page load makes multiple backend calls"
     - "p99 latency only measures network packet transmission speed"
-    - "Average latency cannot be calculated in distributed microservices"
-  answer: 2
+  answer: 3
   explanation: "Averages conceal extreme tail latency. When a user action triggers dozens of backend microservice calls, the probability of hitting that 8-second p99 tail skyrockets to over 50%."
 ---
 
