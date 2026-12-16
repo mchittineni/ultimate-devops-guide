@@ -1,8 +1,0 @@
-{
-  "name": "site-preview-tools",
-  "description": "Pins the Surge CLI and its dependencies for the PR preview workflows.",
-  "private": true,
-  "dependencies": {
-    "surge": "0.58.0"
-  }
-}
