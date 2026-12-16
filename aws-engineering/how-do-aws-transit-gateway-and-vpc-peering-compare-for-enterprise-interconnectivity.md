@@ -18,7 +18,7 @@ quiz:
     - "VPC Peering forces all traffic to route across the public internet."
     - "VPC Peering caps network throughput at 10 Mbps per connection."
   answer: 2
-  explanation: "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting $N$ VPCs requires a full mesh of $N(N-1)/2$ separate peering connections and complex route table updates."
+  explanation: "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting many VPCs requires a full mesh, for example 45 separate peering connections for 10 VPCs, and complex route table updates."
 ---
 
 # How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?
