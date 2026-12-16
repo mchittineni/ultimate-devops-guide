@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the most common operational failure when organizations execute a rapid 'Lift-and-Shift' cloud migration without post-migration optimization?"
   options:
-    - "Cloud providers shut down VMs after 30 days"
-    - "Cloud infrastructure costs explode because statically oversized on-premise VMs run 24/7 on expensive cloud IaaS without autoscaling or managed services"
     - "Virtual machines lose all network connectivity"
     - "The application source code is deleted"
-  answer: 2
+    - "Cloud providers shut down VMs after 30 days"
+    - "Cloud infrastructure costs explode because statically oversized on-premise VMs run 24/7 on expensive cloud IaaS without autoscaling or managed services"
+  answer: 4
   explanation: "On-premise hardware was sized for peak capacity. Lifting and shifting oversized VMs directly to cloud IaaS without rightsizing or autoscaling leads to severe cloud bill shock."
 ---
 

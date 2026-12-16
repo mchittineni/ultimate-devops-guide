@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary risk of planning cloud migration waves based on outdated corporate architecture spreadsheets rather than automated dependency discovery?"
   options:
-    - "Cloud providers will reject the migration plan"
     - "Undocumented legacy network dependencies between servers will be severed, causing unexpected production outages when one service moves to the cloud while its dependency remains on-premise"
-    - "Automated dependency discovery deletes server files"
     - "Spreadsheets consume too much memory"
-  answer: 2
+    - "Automated dependency discovery deletes server files"
+    - "Cloud providers will reject the migration plan"
+  answer: 1
   explanation: "Architecture diagrams are notoriously stale. Automated discovery maps live network sockets, identifying hidden cross-server dependencies so tightly coupled systems can be migrated together."
 ---
 

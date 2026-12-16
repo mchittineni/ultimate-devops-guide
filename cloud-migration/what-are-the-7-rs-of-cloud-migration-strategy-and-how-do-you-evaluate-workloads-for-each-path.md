@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which cloud migration strategy involves moving an on-premise MySQL database onto Amazon RDS without rewriting the core application code?"
   options:
-    - "Rehost"
-    - "Replatform"
-    - "Retire"
     - "Repurchase"
-  answer: 2
+    - "Rehost"
+    - "Retire"
+    - "Replatform"
+  answer: 4
   explanation: "Replatforming swaps unmanaged infrastructure components for managed cloud services (like self-hosted MySQL to AWS RDS) without altering core application business logic."
 ---
 

@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why must engineering teams lower their domain's DNS Time-To-Live (TTL) to 60 seconds several days before a production cloud cutover?"
   options:
+    - "Because cloud load balancers cannot resolve long TTLs"
     - "DNS servers refuse to update records with TTLs higher than 300 seconds"
     - "To ensure that recursive resolvers clear their caches quickly, allowing global traffic to switch to the new cloud endpoint in seconds and enabling instant rollback if needed"
     - "To reduce DNS query costs"
-    - "Because cloud load balancers cannot resolve long TTLs"
-  answer: 2
+  answer: 3
   explanation: "If TTL remains at 24 hours, client DNS resolvers cache the old IP for a day. Lowering TTL to 60s ensures traffic switches to the new cloud IP within one minute and allows instant rollback."
 ---
 
