@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "A release included a database migration that dropped a column the previous application version still reads. Why does redeploying the previous image not fix the outage?"
   options:
-    - "Container registries delete old images after a deployment"
-    - "Rollback restores code, not data or schema - the old version now runs against a schema it is incompatible with, so migrations must follow expand/contract to keep the previous version working"
-    - "Kubernetes cannot run two image versions at once"
-    - "The previous image must be rebuilt from source first"
-  answer: 2
+    - "The old image must first be rebuilt against the new schema"
+    - "The migration runs again each time the previous image starts"
+    - "A rollback does not bring the dropped column back"
+    - "The database rejects connections from older application versions"
+  answer: 3
   explanation: "Redeploying an artefact only changes code. Schema and data changes persist, so a destructive migration makes the previous version incompatible. Expand/contract migrations - additive first, destructive only after the old version is gone - keep rollback possible."
 ---
 

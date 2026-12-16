@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary operational flaw of managing CI pipelines through manual GUI configuration rather than Pipeline as Code?"
   options:
-    - "GUI pipelines cannot compile compiled programming languages like C++ or Go"
-    - "Pipeline changes are unversioned, lack code review audit trails, and drift silently between environments"
-    - "GUI pipelines cannot connect to GitHub or GitLab"
-    - "Pipeline as Code requires proprietary paid hardware"
-  answer: 2
+    - "Pipelines cannot be triggered by a push to the repository"
+    - "Secrets have to be stored in plain text in each job"
+    - "Changes are not versioned or reviewed, and they drift"
+    - "Builds run one at a time and cannot use parallel jobs"
+  answer: 3
   explanation: "Manual GUI configurations cannot be reviewed in pull requests, tested on feature branches, or rolled back via git history, making changes error-prone and untraceable."
 ---
 

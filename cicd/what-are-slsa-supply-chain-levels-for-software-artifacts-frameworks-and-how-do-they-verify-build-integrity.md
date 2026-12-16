@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "What is the primary function of a signed SLSA build provenance attestation?"
   options:
-    - "It serves as a software license key verifying enterprise billing"
-    - "It provides tamper-evident cryptographic proof detailing which source repository, commit, and build environment generated the binary"
-    - "It converts container images into virtual machine snapshots"
-    - "It encrypts the application source code so developers cannot read it"
+    - "It proves the artifact has no known vulnerabilities"
+    - "It proves which source, commit and build system made the artifact"
+    - "It proves the artifact was approved by a human reviewer"
+    - "It lists every dependency and licence inside the artifact"
   answer: 2
   explanation: "Provenance attestations cryptographically link the compiled artifact to its exact source repository, commit hash, and build system, proving the artifact was not modified or replaced post-build."
 ---

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why is pinning third-party CI/CD actions by full 40-character commit SHA more secure than pinning by version tag (like `@v4`)?"
   options:
-    - "Commit SHAs download 50% faster than semantic tags"
-    - "Git tags are mutable and can be quietly rewritten by an attacker to point to malicious code; commit SHAs are immutable cryptographic hashes"
-    - "GitHub Actions rejects any workflow referencing semantic version tags"
-    - "Commit SHAs automatically execute automated vulnerability scans"
-  answer: 2
+    - "A tag skips the signature check that runs for a commit SHA"
+    - "A tag is downloaded over HTTP; a commit SHA uses HTTPS"
+    - "A tag can be moved to malicious code; a commit SHA cannot"
+    - "A tag gives the action write access; a commit SHA is read-only"
+  answer: 3
   explanation: "A compromised action maintainer account or compromised repository can retag `v4` to point to a malicious commit that steals secrets. Cryptographic SHAs are immutable."
 ---
 

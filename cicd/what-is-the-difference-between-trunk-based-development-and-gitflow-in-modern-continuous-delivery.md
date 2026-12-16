@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "How do developers using Trunk-Based Development prevent incomplete features from impacting production users if code is merged daily?"
   options:
-    - "By commenting out unfinished source code before merging"
-    - "By wrapping unfinished features in Feature Flags (feature toggles) keeping them disabled in production"
-    - "By storing unfinished commits on unshared local USB drives"
-    - "By disabling CI/CD pipelines during active development"
-  answer: 2
+    - "They revert unfinished commits before each production release"
+    - "They deploy to production only when every feature is finished"
+    - "They keep unfinished features on a long-lived release branch"
+    - "They keep unfinished features behind disabled feature flags"
+  answer: 4
   explanation: "Feature flags decouple deployment from release, allowing unfinished code to be merged continuously to trunk without exposing the functionality to end users until ready."
 ---
 

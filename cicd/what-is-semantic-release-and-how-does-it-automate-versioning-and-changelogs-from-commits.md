@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "In a repository configured with Semantic Release, what type of version bump is triggered by a commit containing `BREAKING CHANGE:` in its footer?"
   options:
-    - "Patch version bump (e.g. 1.2.3 to 1.2.4)"
-    - "Major version bump (e.g. 1.2.3 to 2.0.0)"
-    - "Minor version bump (e.g. 1.2.3 to 1.3.0)"
-    - "No version bump; the pipeline pauses for manual review"
-  answer: 2
+    - "A pre-release, such as 1.2.3 to 1.2.4-rc.1"
+    - "A patch bump, such as 1.2.3 to 1.2.4"
+    - "A major bump, such as 1.2.3 to 2.0.0"
+    - "A minor bump, such as 1.2.3 to 1.3.0"
+  answer: 3
   explanation: "Under the Conventional Commits specification, a `BREAKING CHANGE:` footer or `feat!:` prefix signifies backward-incompatible changes, triggering an automated Major version increment."
 ---
 

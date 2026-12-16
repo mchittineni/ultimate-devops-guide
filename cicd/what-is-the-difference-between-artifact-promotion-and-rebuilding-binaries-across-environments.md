@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why is rebuilding a Docker image for production instead of promoting the existing staging image considered dangerous?"
   options:
-    - "Docker limits image builds to one per calendar day per organization"
-    - "Upstream package dependencies or base image updates may silently introduce untested changes into the production build"
-    - "Rebuilding images corrupts the host's Linux kernel modules"
-    - "Production images cannot run on Linux servers if built from source"
-  answer: 2
+    - "The new image loses the environment variables set in staging"
+    - "The registry deletes the staging image when the new one is pushed"
+    - "The new image cannot use the same tag as the staging image"
+    - "Dependencies may have changed since staging"
+  answer: 4
   explanation: "If an image is rebuilt, dynamic dependencies (`apt-get upgrade`, unlocked packages) can differ from the artifact tested in staging, breaking the guarantee of pre-production validation."
 ---
 
