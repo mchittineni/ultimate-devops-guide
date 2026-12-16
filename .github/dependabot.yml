@@ -11,13 +11,13 @@ updates:
     commit-message:
       prefix: ci
 
-  # The Surge CLI used by the PR preview workflows.
+  # Node.js tools in package.json, such as the Surge CLI for PR previews.
   - package-ecosystem: npm
-    directory: /.github/preview
+    directory: /
     schedule:
       interval: semiannually
     groups:
-      preview-tools:
+      npm-tools:
         patterns: ["*"]
     commit-message:
       prefix: ci
