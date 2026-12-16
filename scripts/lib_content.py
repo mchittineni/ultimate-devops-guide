@@ -199,6 +199,50 @@ def all_questions(topics: list[Topic]) -> list[Question]:
     return [q for topic in topics for q in topic.questions]
 
 
+SHORT_ANSWER_RE = re.compile(r"^\*\*Short answer:\*\*\s*(.+?)\s*$", re.M)
+QUESTION_SECTION_RE = re.compile(r"^## Questions[^\n]*\n(.*?)(?=^## |\Z)", re.M | re.S)
+# A listed question is a top-level bullet whose text starts in bold or is a link:
+#   - **Question?**   - **[Question?](../topic/answer.md)**   - [Question?](../topic/answer.md)
+LISTED_RE = re.compile(r"^(?:-|\d+\.) (?:\*\*(?P<bold>.+?)\*\*|(?P<plain>\[.+\]\([^)\s]+\)))", re.M)
+LISTED_LINK_RE = re.compile(r"^\[(?P<text>.+)\]\((?P<target>[^)\s]+)\)$")
+
+
+@dataclass(frozen=True)
+class ListedQuestion:
+    """One question on an interview page, and the answer it links to (or '')."""
+
+    text: str
+    target: str = ""
+
+
+def is_question_list(question: Question) -> bool:
+    """True for pages that record what an employer asked rather than answer one question."""
+    return not SHORT_ANSWER_RE.search(question.body) and bool(QUESTION_SECTION_RE.search(question.body))
+
+
+def listed_questions(question: Question) -> list[ListedQuestion]:
+    """Questions in the page's "Questions" section. Follow-ups in nested bullets are not counted."""
+    section = QUESTION_SECTION_RE.search(question.body)
+    items = []
+    for match in LISTED_RE.finditer(section.group(1) if section else ""):
+        text = match["bold"] or match["plain"]
+        link = LISTED_LINK_RE.match(text)
+        items.append(ListedQuestion(link["text"], link["target"]) if link else ListedQuestion(text))
+    return items
+
+
+def asked_in_counts(topics: list[Topic]) -> dict[Path, int]:
+    """Answer file -> number of interview pages that link at least one listed question to it."""
+    counts: dict[Path, int] = {}
+    for page in all_questions(topics):
+        if not is_question_list(page):
+            continue
+        targets = {(page.path.parent / item.target).resolve() for item in listed_questions(page) if item.target}
+        for target in targets:
+            counts[target] = counts.get(target, 0) + 1
+    return counts
+
+
 def normalize_markdown(text: str) -> str:
     """Collapse formatting-only differences so generated and formatted files compare equal.
 

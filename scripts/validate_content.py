@@ -275,7 +275,7 @@ def check_indexes(topics, errors: list[str]) -> None:
             errors.append(f"{topic.directory}/README.md: missing topic index")
             continue
         current = readme.read_text(encoding="utf-8")
-        if normalize_markdown(render_topic_readme(topic, current)) != normalize_markdown(current):
+        if normalize_markdown(render_topic_readme(topic, current, topics)) != normalize_markdown(current):
             errors.append(f"{topic.directory}/README.md: stale - run `python3 scripts/generate_indexes.py`")
 
     root = normalize_markdown((REPO_ROOT / "README.md").read_text(encoding="utf-8"))
