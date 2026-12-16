@@ -1,0 +1,8 @@
+{
+  "name": "ultimate-devops-guide",
+  "description": "Node.js tools used by the GitHub Actions workflows.",
+  "private": true,
+  "devDependencies": {
+    "surge": "0.58.0"
+  }
+}

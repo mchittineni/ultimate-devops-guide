@@ -10,3 +10,14 @@ updates:
         patterns: ["*"]
     commit-message:
       prefix: ci
+
+  # Node.js tools in package.json, such as the Surge CLI for PR previews.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: semiannually
+    groups:
+      npm-tools:
+        patterns: ["*"]
+    commit-message:
+      prefix: ci

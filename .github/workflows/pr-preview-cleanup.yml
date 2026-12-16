@@ -1,0 +1,97 @@
+name: PR Preview Cleanup
+
+# Removes the previews of closed pull requests. It runs daily from `main` because a pull request
+# from a fork gets no secrets when it closes. Skips when the SURGE_TOKEN secret is not set.
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Remove previews of pull requests closed in the last N days (1-99)"
+        required: false
+        default: "7"
+
+permissions: {}
+
+concurrency:
+  group: pr-preview-cleanup
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: "24"
+  SURGE: node_modules/.bin/surge
+
+jobs:
+  cleanup:
+    name: Remove old previews
+    if: github.repository == 'mchittineni/ultimate-devops-guide'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: read # check out the pinned Surge version
+      pull-requests: read # list closed pull requests
+
+    steps:
+      - name: Find previews to remove
+        id: find
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          DAYS: ${{ inputs.days || '7' }}
+        run: |
+          if [ -z "$SURGE_TOKEN" ]; then
+            echo "::notice::SURGE_TOKEN secret is not set - skipping the cleanup."
+            exit 0
+          fi
+          if ! [[ "$DAYS" =~ ^[1-9][0-9]?$ ]]; then
+            echo "::error::days must be a number from 1 to 99"
+            exit 1
+          fi
+          since=$(date -u -d "$DAYS days ago" +%Y-%m-%d)
+          numbers=$(gh pr list --repo "$GITHUB_REPOSITORY" --state closed --limit 500 \
+            --search "closed:>=$since" --json number --jq '.[].number')
+          domains=""
+          for number in $numbers; do
+            domain="ultimate-devops-guide-pr-${number}.surge.sh"
+            status=$(curl -s -o /dev/null --max-time 20 -w '%{http_code}' "https://${domain}/" || true)
+            if [ "$status" != "404" ]; then
+              domains="$domains $domain"
+            fi
+          done
+          echo "Previews to remove:${domains:- none}"
+          echo "domains=${domains# }" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout package.json
+        if: steps.find.outputs.domains != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            /package.json
+            /package-lock.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Set up Node.js
+        if: steps.find.outputs.domains != ''
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          package-manager-cache: false
+
+      - name: Remove the previews
+        if: steps.find.outputs.domains != ''
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+          DOMAINS: ${{ steps.find.outputs.domains }}
+        run: |
+          npm ci --ignore-scripts
+          failed=0
+          for domain in $DOMAINS; do
+            if ! "$SURGE" teardown "$domain" --token "$SURGE_TOKEN" < /dev/null; then
+              echo "::error::Could not remove $domain"
+              failed=1
+            fi
+          done
+          exit "$failed"
