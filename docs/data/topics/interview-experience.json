@@ -4984,10 +4984,10 @@
       "quiz": {
         "stem": "Which answer to 'where do you see yourself in five years' is strongest for a hands-on senior DevOps role?",
         "options": [
-          "\\\"In your job\\\" - it shows ambition",
-          "\\\"I haven't really thought about it\\\" - it shows flexibility",
-          "\\\"Running my own consultancy\\\" - it shows entrepreneurial drive",
-          "\\\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\\"
+          "\"In your job\" - it shows ambition",
+          "\"I haven't really thought about it\" - it shows flexibility",
+          "\"Running my own consultancy\" - it shows entrepreneurial drive",
+          "\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\""
         ],
         "answerIndex": 3,
         "explanation": "A strong answer is honest, fits the role on offer, names a direction with a reason, and shows concrete steps already taken. Architect paths in DevOps stay hands-on, which reassures an interviewer hiring for hands-on work."

@@ -312,7 +312,7 @@
         }
       ],
       "quiz": {
-        "stem": "Why is `jq -r '.items[].metadata.name'` preferred over `grep '\\\"name\\\"' | cut -d'\\\"' -f4` for extracting Kubernetes resource names?",
+        "stem": "Why is `jq -r '.items[].metadata.name'` preferred over `grep '\"name\"' | cut -d'\"' -f4` for extracting Kubernetes resource names?",
         "options": [
           "jq is faster on files under 1 KB",
           "cut only works on CSV",
