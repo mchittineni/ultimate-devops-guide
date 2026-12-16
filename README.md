@@ -1480,6 +1480,7 @@ Difficulty is marked 🟢 Beginner · 🟡 Intermediate · 🔴 Advanced.
 │   └── topic_meta.json             # topic registry: order, group, description, study notes
 └── .github/workflows/
     ├── validate-and-format.yml     # runs validation + Prettier on every PR
+    ├── pr-preview-*.yml            # builds, publishes and removes a site preview per PR
     └── translate-lessons.yml       # publishes machine-translated lessons to `translations`
 ```
 
