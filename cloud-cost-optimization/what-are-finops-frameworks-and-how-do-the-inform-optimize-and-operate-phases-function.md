@@ -15,10 +15,10 @@ quiz:
   stem: "Which activity takes place during the 'Inform' phase of the FinOps lifecycle?"
   options:
     - "Deleting all non-production database clusters"
+    - "Migrating all workloads back to an on-premise data center"
     - "Establishing tagging taxonomies, attributing cloud spend to engineering teams, and creating visibility dashboards"
     - "Purchasing 3-year upfront Reserved Instances"
-    - "Migrating all workloads back to an on-premise data center"
-  answer: 2
+  answer: 3
   explanation: "The Inform phase is the foundation of FinOps, focused on transparency, cost allocation via tagging, and visibility so teams understand what they are spending and why."
 ---
 

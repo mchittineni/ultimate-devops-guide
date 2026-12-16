@@ -15,10 +15,10 @@ tags:
 quiz:
   stem: "What must engineering teams update in their CI/CD build pipelines to deploy containerized applications onto AWS Graviton instances?"
   options:
-    - "They must rewrite their entire application in C++"
+    - "They must purchase an enterprise license from ARM Holdings"
     - "They must build and publish multi-architecture container images targeting `linux/arm64` (e.g. via `docker buildx`)"
     - "They must disable all unit tests"
-    - "They must purchase an enterprise license from ARM Holdings"
+    - "They must rewrite their entire application in C++"
   answer: 2
   explanation: "Because Graviton uses ARM64 architecture, pipelines must compile binaries and package container images targeting `linux/arm64` using tools like Docker Buildx."
 ---

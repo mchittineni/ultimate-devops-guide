@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does AWS charge an hourly fee for allocated Elastic IP addresses that are NOT attached to a running EC2 instance?"
   options:
+    - "Because DNS servers cannot route unattached IPs"
     - "Because unattached IPs consume double the network bandwidth"
     - "To discourage IPv4 address hoarding and incentivize customers to release scarce public IP addresses back to the global pool"
     - "To cover encryption licensing costs"
-    - "Because DNS servers cannot route unattached IPs"
-  answer: 2
+  answer: 3
   explanation: "Public IPv4 addresses are a scarce resource. Cloud providers impose fees on idle, unassociated Elastic IPs to prevent hoarding - and since February 2024 AWS charges for every public IPv4 address, attached or not."
 ---
 
