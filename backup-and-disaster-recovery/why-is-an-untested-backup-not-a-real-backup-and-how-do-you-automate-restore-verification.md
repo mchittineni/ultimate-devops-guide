@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Why do mature engineering teams run automated daily restore pipelines into sandbox environments instead of relying on backup success logs?"
   options:
-    - "Cloud providers require daily restores to maintain snapshot licenses"
-    - "To prove that backup images can actually boot, decrypt, and serve application queries without discovering silent corruption during a real disaster"
     - "Because snapshots are deleted automatically if not restored within 24 hours"
+    - "To prove that backup images can actually boot, decrypt, and serve application queries without discovering silent corruption during a real disaster"
     - "To accelerate database write throughput"
+    - "Cloud providers require daily restores to maintain snapshot licenses"
   answer: 2
   explanation: "A successful backup log only proves data was written to disk. Automated restore testing guarantees that snapshots can be decrypted, mounted, and queried successfully."
 ---

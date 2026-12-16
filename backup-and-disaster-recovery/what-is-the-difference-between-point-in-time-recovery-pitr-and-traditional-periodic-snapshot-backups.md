@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "How does Point-in-Time Recovery (PITR) achieve restoration to an exact second before a data corruption incident occurred?"
   options:
-    - "By taking a full multi-terabyte disk snapshot every single second"
-    - "By restoring the latest base snapshot and replaying continuous Write-Ahead Logs (WAL) up to the target timestamp"
-    - "By reversing the system clock on the database operating system"
     - "By querying the Git commit history of the database application"
-  answer: 2
+    - "By taking a full multi-terabyte disk snapshot every single second"
+    - "By reversing the system clock on the database operating system"
+    - "By restoring the latest base snapshot and replaying continuous Write-Ahead Logs (WAL) up to the target timestamp"
+  answer: 4
   explanation: "PITR restores the closest preceding base snapshot and rolls forward by replaying transaction logs (WAL) entry by entry until reaching the exact millisecond requested."
 ---
 

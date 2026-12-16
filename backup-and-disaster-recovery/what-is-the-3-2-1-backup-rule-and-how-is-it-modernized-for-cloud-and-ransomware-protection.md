@@ -14,9 +14,9 @@ tags:
 quiz:
   stem: "Why should critical cloud backups be stored in S3 buckets with Object Lock in Compliance Mode?"
   options:
-    - "Compliance Mode compresses backups by 80%"
-    - "It makes objects immutable (WORM), preventing any user—including the AWS root account—from deleting backups during a ransomware attack"
     - "It allows backups to be restored directly without a network connection"
+    - "It makes objects immutable (WORM), preventing any user—including the AWS root account—from deleting backups during a ransomware attack"
+    - "Compliance Mode compresses backups by 80%"
     - "It bypasses AWS billing charges for object storage"
   answer: 2
   explanation: "In Compliance Mode, S3 Object Lock enforces strict WORM guarantees. Even compromised root or administrator credentials cannot delete or alter protected snapshots until the retention timer expires."
