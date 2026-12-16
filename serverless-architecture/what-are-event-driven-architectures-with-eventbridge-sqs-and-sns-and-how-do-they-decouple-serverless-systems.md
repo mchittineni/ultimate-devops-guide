@@ -16,8 +16,8 @@ quiz:
   options:
     - "Amazon SQS Standard"
     - "Amazon EventBridge"
-    - "Amazon DynamoDB Streams"
     - "AWS Direct Connect"
+    - "Amazon DynamoDB Streams"
   answer: 2
   explanation: "Amazon EventBridge is an enterprise event bus featuring advanced JSON content-based filtering rules, schema registries, and native integrations with third-party SaaS providers."
 ---

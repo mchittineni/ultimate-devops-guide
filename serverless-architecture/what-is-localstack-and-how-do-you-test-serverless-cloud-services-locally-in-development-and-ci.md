@@ -15,10 +15,10 @@ quiz:
   stem: "What is the primary architectural value of using LocalStack in CI/CD pipeline integration tests?"
   options:
     - "It automatically converts serverless code into Kubernetes pods"
-    - "It emulates AWS cloud APIs locally in Docker, allowing integration tests to execute offline without cloud costs or IAM credential exposure"
-    - "It speeds up physical internet connections"
     - "It replaces the need for Linux operating systems"
-  answer: 2
+    - "It speeds up physical internet connections"
+    - "It emulates AWS cloud APIs locally in Docker, allowing integration tests to execute offline without cloud costs or IAM credential exposure"
+  answer: 4
   explanation: "LocalStack mocks AWS services in a local container, allowing test suites to validate S3, DynamoDB, SQS, and Lambda integrations rapidly without cloud expenditure or live AWS credentials."
 ---
 

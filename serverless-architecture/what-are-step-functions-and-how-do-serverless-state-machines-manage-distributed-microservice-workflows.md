@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which AWS Step Functions workflow type is designed for processing high-volume event streams (like IoT telemetry) running for under 5 minutes with at-least-once execution?"
   options:
+    - "Singleton Workflows"
     - "Standard Workflows"
     - "Express Workflows"
     - "Batch Workflows"
-    - "Singleton Workflows"
-  answer: 2
+  answer: 3
   explanation: "Express Workflows are built for high-throughput, short-duration event processing workloads up to 5 minutes, offering significant cost savings over Standard Workflows."
 ---
 

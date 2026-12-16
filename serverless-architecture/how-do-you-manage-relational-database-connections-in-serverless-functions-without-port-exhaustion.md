@@ -15,10 +15,10 @@ quiz:
   stem: "Why does a sudden traffic surge in an AWS Lambda function connecting directly to a standard PostgreSQL RDS instance frequently crash the database?"
   options:
     - "PostgreSQL cannot run inside an Amazon VPC"
+    - "PostgreSQL does not support JSON data"
     - "Each concurrent Lambda microVM opens a separate TCP database connection, quickly exceeding PostgreSQL's `max_connections` limit"
     - "Lambda functions automatically delete SQL tables on startup"
-    - "PostgreSQL does not support JSON data"
-  answer: 2
+  answer: 3
   explanation: "Because Lambda functions run in independent isolated containers, scaling to 1,000 concurrent invocations attempts to open 1,000 direct database connections, exhausting database memory and connection limits."
 ---
 
