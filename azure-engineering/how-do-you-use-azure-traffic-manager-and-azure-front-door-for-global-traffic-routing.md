@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why does Azure Front Door achieve significantly faster regional failover than Azure Traffic Manager for web applications?"
   options:
-    - "Front Door does not use Microsoft network infrastructure."
-    - "Front Door acts as a Layer 7 anycast reverse proxy terminating connections at edge POPs, bypassing DNS caching delays that limit Traffic Manager."
-    - "Traffic Manager only supports FTP and SMTP protocols."
     - "Front Door requires no health probe configurations."
+    - "Front Door acts as a Layer 7 anycast reverse proxy terminating connections at edge POPs, bypassing DNS caching delays that limit Traffic Manager."
+    - "Front Door does not use Microsoft network infrastructure."
+    - "Traffic Manager only supports FTP and SMTP protocols."
   answer: 2
   explanation: "Traffic Manager relies on DNS responses, which are subject to client and ISP caching (TTL). Front Door terminates connections at anycast edge nodes and dynamically routes traffic over Microsoft's backbone, shifting traffic as soon as edge health probes mark an origin unhealthy."
 ---

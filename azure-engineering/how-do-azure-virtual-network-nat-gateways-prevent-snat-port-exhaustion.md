@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why does an Azure VNet NAT Gateway prevent SNAT port exhaustion more effectively than default Azure Load Balancer outbound rules?"
   options:
-    - "It disables all outbound TCP handshakes."
-    - "It maintains a unified, dynamic pool of up to 64,512 SNAT ports per public IP allocated on-demand, rather than statically pre-allocating fixed port slices per VM."
-    - "It forces all external web traffic to use UDP instead of TCP."
     - "It converts all outbound traffic into internal ExpressRoute circuits."
+    - "It maintains a unified, dynamic pool of up to 64,512 SNAT ports per public IP allocated on-demand, rather than statically pre-allocating fixed port slices per VM."
+    - "It disables all outbound TCP handshakes."
+    - "It forces all external web traffic to use UDP instead of TCP."
   answer: 2
   explanation: "Standard Load Balancers statically divide ports among VMs, causing busy nodes to run out quickly. NAT Gateway dynamically assigns ports on demand from a shared pool across all subnet instances."
 ---

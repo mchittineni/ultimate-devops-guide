@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "In the Azure resource hierarchy, what is the primary operational role of Management Groups?"
   options:
-    - "They replace individual virtual machine operating system kernels."
-    - "They provide a hierarchical governance scope above subscriptions to apply Azure Policy and RBAC permissions that inherit downward across all child subscriptions."
-    - "They act as physical data centers within an Azure geographic region."
     - "They are used exclusively for paying invoices via credit card."
+    - "They provide a hierarchical governance scope above subscriptions to apply Azure Policy and RBAC permissions that inherit downward across all child subscriptions."
+    - "They replace individual virtual machine operating system kernels."
+    - "They act as physical data centers within an Azure geographic region."
   answer: 2
   explanation: "Management Groups organize subscriptions in a container tree, enabling centralized governance, compliance enforcement via Azure Policy, and access control via Azure RBAC that automatically inherit to all nested resources."
 ---
