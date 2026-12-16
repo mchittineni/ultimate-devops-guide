@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice quiz - DevOps interview questions</title>
+  <meta name="description" content="Practise DevOps, SRE, cloud and platform engineering interview questions by role, topic and difficulty.">
+  <link rel="canonical" href="https://mchittineni.github.io/ultimate-devops-guide/practice/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+
+  <!-- Same theme setting as the knowledge graph. Inline so the page never flashes the wrong palette. -->
+  <script>
+    (function () {
+      var mode;
+      try { mode = localStorage.getItem('devops-graph-theme'); } catch (e) { /* storage blocked */ }
+      if (mode === 'light' || mode === 'dark') document.documentElement.setAttribute('data-theme', mode);
+    })();
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef2f7;
+      --panel: #ffffff;
+      --border: #cbd5e1;
+      --control-border: #64748b;
+      --text: #1e293b;
+      --text-strong: #0f172a;
+      --muted: #475569;
+      --accent: #0e7490;
+      --btn: #0369a1;
+      --btn-hover: #075985;
+      --good: #047857;
+      --good-bg: #ecfdf5;
+      --bad: #b91c1c;
+      --bad-bg: #fef2f2;
+      --code-bg: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #0b0f19;
+        --panel: #0f172a;
+        --border: #334155;
+        --control-border: #94a3b8;
+        --text: #e2e8f0;
+        --text-strong: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #22d3ee;
+        --good: #34d399;
+        --good-bg: #052e25;
+        --bad: #f87171;
+        --bad-bg: #371518;
+        --code-bg: #1e293b;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b0f19;
+      --panel: #0f172a;
+      --border: #334155;
+      --control-border: #94a3b8;
+      --text: #e2e8f0;
+      --text-strong: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --good: #34d399;
+      --good-bg: #052e25;
+      --bad: #f87171;
+      --bad-bg: #371518;
+      --code-bg: #1e293b;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    header, main { max-width: 760px; margin: 0 auto; padding: 16px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; }
+    header a { display: inline-flex; align-items: center; min-height: 44px; }
+    h1 { margin: 0; font-size: 1.3rem; color: var(--text-strong); }
+    h2 { margin: 0 0 16px; font-size: 1.2rem; line-height: 1.4; color: var(--text-strong); }
+    h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    a { color: var(--accent); }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    label { display: block; margin-bottom: 4px; font-weight: 600; }
+    select, button, .button {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 1px solid var(--control-border);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--text);
+      font: inherit;
+    }
+    select { width: 100%; }
+    button { cursor: pointer; }
+    .button { display: inline-flex; align-items: center; }
+    .primary { background: var(--btn); border-color: var(--btn); color: #fff; font-weight: 600; }
+    .primary:hover { background: var(--btn-hover); }
+    .primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    h2:focus, h3:focus { outline: none; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .options { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .options button { width: 100%; text-align: left; }
+    .options button:not([aria-disabled]):hover { border-color: var(--accent); }
+    .options [aria-disabled] { cursor: default; }
+    .options .correct { border: 2px solid var(--good); background: var(--good-bg); }
+    .options .wrong { border: 2px solid var(--bad); background: var(--bad-bg); }
+    .verdict { display: block; font-weight: 700; font-size: 0.9rem; }
+    .correct .verdict, .good { color: var(--good); }
+    .wrong .verdict, .bad { color: var(--bad); }
+    .feedback { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); }
+    code { padding: 1px 5px; border-radius: 4px; background: var(--code-bg); font: 0.9em ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .missed li { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📝 Practice quiz</h1>
+    <nav aria-label="Site">
+      <a href="../">Knowledge graph</a> &nbsp;·&nbsp;
+      <a href="https://github.com/mchittineni/ultimate-devops-guide">All questions on GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <noscript><p class="panel">The quiz needs JavaScript. You can read every question <a href="https://github.com/mchittineni/ultimate-devops-guide#-all-questions">on GitHub</a>.</p></noscript>
+    <p id="message" class="panel" role="status">Loading questions…</p>
+
+    <form id="setup" class="panel" hidden>
+      <h2 id="setup-title" tabindex="-1">Choose what to practise</h2>
+      <div class="fields">
+        <div><label for="track">Role</label><select id="track"></select></div>
+        <div><label for="topic">Topic</label><select id="topic"></select></div>
+        <div>
+          <label for="difficulty">Difficulty</label>
+          <select id="difficulty">
+            <option value="">Any difficulty</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+        <div>
+          <label for="kind">Question type</label>
+          <select id="kind">
+            <option value="quiz">Multiple choice</option>
+            <option value="card">Flashcards</option>
+            <option value="">Both</option>
+          </select>
+        </div>
+        <div>
+          <label for="history">Include</label>
+          <select id="history">
+            <option value="">All questions</option>
+            <option value="new">Only new to me</option>
+            <option value="missed">Only ones I missed</option>
+          </select>
+        </div>
+        <div>
+          <label for="length">Number of questions</label>
+          <select id="length">
+            <option>5</option>
+            <option selected>10</option>
+            <option>20</option>
+            <option value="0">All that match</option>
+          </select>
+        </div>
+      </div>
+      <p id="available" class="muted" role="status"></p>
+      <div class="actions"><button id="start" class="primary" type="submit">Start</button></div>
+      <p class="muted"><span id="progress"></span> <button id="reset" type="button">Clear my results</button></p>
+      <p id="storage-note" class="muted" hidden>Your browser blocks storage for this page, so results are lost when you close or reload it.</p>
+    </form>
+
+    <section id="question" class="panel" aria-labelledby="stem" hidden>
+      <p id="position" class="muted"></p>
+      <h2 id="stem" tabindex="-1"></h2>
+      <ul id="options" class="options"></ul>
+      <button id="reveal" class="primary" type="button">Show the answer</button>
+      <div id="feedback" class="feedback" hidden>
+        <h3 id="result" tabindex="-1"></h3>
+        <p id="explanation"></p>
+        <p><a id="full-answer" target="_blank" rel="noopener">Read the full answer (opens in a new tab)</a></p>
+        <div id="grade" class="actions">
+          <button id="knew" class="primary" type="button">I knew it</button>
+          <button id="missed-card" type="button">I missed it</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="next" class="primary" type="button" hidden>Next question</button>
+        <button id="quit" type="button">End session</button>
+      </div>
+    </section>
+
+    <section id="summary" class="panel" aria-labelledby="score" hidden>
+      <h2 id="score" tabindex="-1"></h2>
+      <div id="missed-block">
+        <h3>Questions to review</h3>
+        <ul id="missed" class="missed"></ul>
+      </div>
+      <div class="actions">
+        <button id="retry" class="primary" type="button">Retry the missed questions</button>
+        <button id="again" type="button">New session</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reading orders from the "Pick your role" table in README.md. tests/test_practice_page.py checks they match. -->
+  <script type="application/json" id="tracks">
+  {
+    "Interviewing now": ["interview-experience", "linux-administration", "version-control", "docker", "kubernetes", "infrastructure-as-code"],
+    "Junior / Associate DevOps": ["core-devops-concepts", "docker", "linux-administration", "version-control", "scripting-and-automation", "cicd"],
+    "DevSecOps Engineer": ["devsecops", "security-and-compliance", "network-security", "cicd"],
+    "SecOps Engineer": ["secops", "network-security", "incident-management", "security-and-compliance"],
+    "SRE Engineer": ["site-reliability-engineering", "slo-engineering", "incident-management", "infrastructure-monitoring", "devops-metrics-and-kpis"],
+    "SLO Engineer": ["slo-engineering", "site-reliability-engineering", "infrastructure-monitoring", "monitoring-and-logging"],
+    "SLA Engineer": ["sla-management", "slo-engineering", "scalability-and-high-availability", "backup-and-disaster-recovery"],
+    "AWS Engineer": ["aws-engineering", "cloud-engineering", "infrastructure-as-code", "kubernetes", "cloud-cost-optimization"],
+    "Azure Engineer": ["azure-engineering", "cloud-engineering", "infrastructure-as-code", "kubernetes", "cloud-cost-optimization"],
+    "GCP Engineer": ["gcp-engineering", "cloud-engineering", "infrastructure-as-code", "kubernetes", "cloud-cost-optimization"],
+    "Cloud Engineer": ["cloud-engineering", "cloud-platforms", "infrastructure-as-code", "cloud-migration", "scalability-and-high-availability"],
+    "Platform Engineer": ["platform-engineering", "kubernetes", "container-orchestration-advanced", "devops-tools-and-automation", "advanced-devops-cloud"],
+    "Senior / Lead": ["cloud-native-architecture", "platform-engineering", "cloud-cost-optimization", "devops-culture-and-practices", "advanced-devops-cloud"]
+  }
+  </script>
+
+  <script>
+    'use strict';
+    const $ = (id) => document.getElementById(id);
+    const DATA = '../data/';
+    const RESULTS_KEY = 'devops-practice-results'; // { [question id]: 1 (correct) or 0 (missed), last attempt }
+    const SESSION_KEY = 'devops-practice-session';
+    const tracks = JSON.parse($('tracks').textContent);
+
+    /* ---------- Storage: falls back to memory when it is blocked or full ---------- */
+    let storageWorks = true;
+    function load(key, fallback) {
+      try {
+        const value = JSON.parse(localStorage.getItem(key));
+        return value && typeof value === 'object' ? value : fallback;
+      } catch (e) {
+        if (!(e instanceof SyntaxError)) storageWorks = false;
+        return fallback;
+      }
+    }
+    function save(key, value) {
+      try {
+        if (value === null) localStorage.removeItem(key);
+        else localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) { storageWorks = false; }
+    }
+
+    let results = load(RESULTS_KEY, {});
+    let session = null; // { ids, topics, index, missed, graded }
+    let manifest;
+    const files = new Map();     // topic slug -> promise of its questions
+    const questions = new Map(); // id -> question
+
+    /* ---------- Data ---------- */
+    async function getJson(path) {
+      const response = await fetch(DATA + path);
+      if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+      return response.json();
+    }
+    function loadTopic(slug) {
+      if (!files.has(slug)) {
+        const topic = manifest.topics.find((t) => t.slug === slug);
+        const request = getJson(topic.file).then((data) => {
+          data.questions.forEach((q) => questions.set(q.id, q));
+          return data.questions;
+        });
+        request.catch(() => files.delete(slug)); // allow another try
+        files.set(slug, request);
+      }
+      return files.get(slug);
+    }
+
+    /* ---------- Text: the feed uses `code`, **bold**, _italic_ and links ---------- */
+    const INLINE = /`([^`]+)`|\*\*(.+?)\*\*|\[([^\]]+)\]\([^)]*\)|(?<![\w*])[*_]([^*_\s][^*_]*?)[*_](?![\w*])/;
+    function addText(parent, text) {
+      let rest = text;
+      for (let m; (m = INLINE.exec(rest)); rest = rest.slice(m.index + m[0].length)) {
+        parent.append(rest.slice(0, m.index));
+        if (m[1] !== undefined) {
+          const code = document.createElement('code');
+          code.textContent = m[1];
+          parent.append(code);
+        } else if (m[3] !== undefined) {
+          addText(parent, m[3]);
+        } else {
+          const el = document.createElement(m[2] !== undefined ? 'strong' : 'em');
+          addText(el, m[2] ?? m[4]);
+          parent.append(el);
+        }
+      }
+      parent.append(rest);
+    }
+    function setText(el, text) { el.replaceChildren(); addText(el, text); }
+
+    /* ---------- Views ---------- */
+    function show(id, focusId) {
+      for (const view of ['message', 'setup', 'question', 'summary']) $(view).hidden = view !== id;
+      if (focusId) $(focusId).focus();
+      window.scrollTo(0, 0);
+    }
+    function fail(error) {
+      console.error(error);
+      const retry = document.createElement('button');
+      retry.textContent = 'Try again';
+      retry.onclick = () => location.reload();
+      $('message').replaceChildren('The questions could not be loaded. Check your connection. ', retry);
+      show('message');
+    }
+
+    /* ---------- Setup ---------- */
+    function addOptions(select, entries) {
+      select.replaceChildren(...entries.map(([value, text]) => new Option(text, value)));
+    }
+    function fillTopics() {
+      const allowed = tracks[$('track').value];
+      const list = allowed
+        ? allowed.map((slug) => manifest.topics.find((t) => t.slug === slug))
+        : manifest.topics;
+      addOptions($('topic'), [['', allowed ? 'All topics for this role' : 'All topics'], ...list.map((t) => [t.slug, t.title])]);
+    }
+    function selectedTopics() {
+      if ($('topic').value) return [$('topic').value];
+      return tracks[$('track').value] || manifest.topics.map((t) => t.slug);
+    }
+    function matches(q) {
+      if (!q.quiz && !q.shortAnswer) return false; // question lists have nothing to reveal
+      const kind = q.quiz ? 'quiz' : 'card';
+      const seen = results[q.id];
+      return (!$('kind').value || $('kind').value === kind)
+        && (!$('difficulty').value || $('difficulty').value === q.difficulty)
+        && (!$('history').value || ($('history').value === 'new' ? seen === undefined : seen === 0));
+    }
+    async function findMatches() {
+      const lists = await Promise.all(selectedTopics().map(loadTopic));
+      return lists.flat().filter(matches);
+    }
+    let countRequest = 0;
+    async function updateCount() {
+      const request = ++countRequest;
+      $('start').disabled = true;
+      $('available').textContent = 'Counting questions…';
+      try {
+        const found = (await findMatches()).length;
+        if (request !== countRequest) return; // a newer choice replaced this one
+        $('available').textContent = found
+          ? `${found} ${found === 1 ? 'question matches' : 'questions match'}.`
+          : 'No questions match. Try another topic, difficulty or question type.';
+        $('start').disabled = !found;
+      } catch (error) {
+        if (request === countRequest) fail(error);
+      }
+    }
+    function showSetup(focus) {
+      const seen = Object.values(results);
+      $('progress').textContent = seen.length
+        ? `You have answered ${seen.length} ${seen.length === 1 ? 'question' : 'questions'} and got ${seen.filter(Boolean).length} right on the last try.`
+        : 'You have no saved results yet.';
+      $('reset').hidden = !seen.length;
+      $('storage-note').hidden = storageWorks;
+      updateCount();
+      show('setup', focus && 'setup-title');
+    }
+    function shuffle(list) {
+      for (let i = list.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [list[i], list[j]] = [list[j], list[i]];
+      }
+      return list;
+    }
+
+    /* ---------- Session ---------- */
+    function begin(ids) {
+      session = { ids, topics: [...new Set(ids.map((id) => questions.get(id).topic))], index: 0, missed: [], graded: false };
+      save(SESSION_KEY, session);
+      showQuestion(true);
+    }
+    function showQuestion(focus) {
+      const q = questions.get(session.ids[session.index]);
+      session.graded = false;
+      $('position').textContent = `Question ${session.index + 1} of ${session.ids.length} · ${q.category} · ${q.difficulty}`;
+      setText($('stem'), q.quiz ? q.quiz.stem : q.title);
+      $('full-answer').href = q.url;
+      $('feedback').hidden = true;
+      $('next').hidden = true;
+      $('reveal').hidden = Boolean(q.quiz);
+      $('options').hidden = !q.quiz;
+      $('options').replaceChildren(...(q.quiz ? q.quiz.options : []).map((text, i) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        addText(button, text);
+        button.onclick = () => answer(i);
+        const item = document.createElement('li');
+        item.append(button);
+        return item;
+      }));
+      show('question', focus && 'stem');
+    }
+    function grade(correct) {
+      if (session.graded) return;
+      const id = session.ids[session.index];
+      session.graded = true;
+      results[id] = correct ? 1 : 0;
+      if (!correct) session.missed.push(id);
+      save(RESULTS_KEY, results);
+      save(SESSION_KEY, session);
+      $('next').textContent = session.index + 1 < session.ids.length ? 'Next question' : 'See my score';
+    }
+    function showFeedback(heading, className, text, isCard) {
+      $('result').textContent = heading;
+      $('result').className = className;
+      setText($('explanation'), text);
+      $('grade').hidden = !isCard;
+      $('next').hidden = isCard;
+      $('feedback').hidden = false;
+      $('result').focus();
+    }
+    function answer(choice) {
+      if (session.graded) return;
+      const { quiz } = questions.get(session.ids[session.index]);
+      const correct = choice === quiz.answerIndex;
+      grade(correct);
+      $('options').querySelectorAll('button').forEach((button, i) => {
+        button.setAttribute('aria-disabled', 'true');
+        if (i !== quiz.answerIndex && i !== choice) return;
+        const right = i === quiz.answerIndex;
+        const verdict = document.createElement('span');
+        verdict.className = 'verdict';
+        verdict.textContent = right ? (correct ? '✓ Your answer, correct' : '✓ Correct answer') : '✗ Your answer';
+        button.className = right ? 'correct' : 'wrong';
+        button.prepend(verdict);
+      });
+      showFeedback(correct ? 'Correct' : 'Not quite', correct ? 'good' : 'bad', quiz.explanation, false);
+    }
+    function reveal() {
+      $('reveal').hidden = true;
+      showFeedback('Short answer', '', questions.get(session.ids[session.index]).shortAnswer, true);
+    }
+    function gradeCard(correct) { grade(correct); next(); }
+    function next() {
+      if (session.index + 1 >= session.ids.length) { finish(session.ids.length); return; }
+      session.index += 1;
+      session.graded = false;
+      save(SESSION_KEY, session);
+      showQuestion(true);
+    }
+    function finish(answered) {
+      save(SESSION_KEY, null);
+      if (!answered) { session = null; showSetup(true); return; }
+      const { missed } = session;
+      $('score').textContent = `You got ${answered - missed.length} of ${answered} right`;
+      $('missed-block').hidden = $('retry').hidden = !missed.length;
+      $('missed').replaceChildren(...missed.map((id) => {
+        const q = questions.get(id);
+        const link = document.createElement('a');
+        Object.assign(link, { href: q.url, target: '_blank', rel: 'noopener' });
+        setText(link, q.title);
+        const item = document.createElement('li');
+        item.append(link);
+        return item;
+      }));
+      show('summary', 'score');
+    }
+
+    /* ---------- Events ---------- */
+    $('track').onchange = () => { fillTopics(); updateCount(); };
+    for (const id of ['topic', 'difficulty', 'kind', 'history']) $(id).onchange = updateCount;
+    $('setup').onsubmit = async (event) => {
+      event.preventDefault();
+      try {
+        const ids = shuffle((await findMatches()).map((q) => q.id));
+        if (ids.length) begin(ids.slice(0, Number($('length').value) || ids.length));
+      } catch (error) { fail(error); }
+    };
+    $('reset').onclick = () => {
+      if (!confirm('Clear all your saved quiz results?')) return;
+      results = {};
+      save(RESULTS_KEY, null);
+      showSetup(true);
+    };
+    $('reveal').onclick = reveal;
+    $('knew').onclick = () => gradeCard(true);
+    $('missed-card').onclick = () => gradeCard(false);
+    $('next').onclick = next;
+    $('quit').onclick = () => finish(session.index + (session.graded ? 1 : 0));
+    $('retry').onclick = () => begin(shuffle([...session.missed]));
+    $('again').onclick = () => { session = null; showSetup(true); };
+
+    /* ---------- Start: continue an unfinished session after a reload ---------- */
+    async function resume() {
+      const saved = load(SESSION_KEY, null);
+      if (!saved || !Array.isArray(saved.ids) || !Array.isArray(saved.topics) || !Array.isArray(saved.missed)) return false;
+      const known = saved.topics.filter((slug) => manifest.topics.some((t) => t.slug === slug));
+      await Promise.all(known.map(loadTopic));
+      // A question can be removed or lose its quiz between visits.
+      if (!saved.ids.length || !saved.ids.every((id) => questions.has(id)) || !(saved.index < saved.ids.length)) return false;
+      session = saved;
+      if (saved.graded) next();
+      else showQuestion(false);
+      return true;
+    }
+    (async () => {
+      try {
+        manifest = await getJson('manifest.json');
+        addOptions($('track'), [['', 'Any role'], ...Object.keys(tracks).map((name) => [name, name])]);
+        fillTopics();
+        if (!(await resume())) showSetup(false);
+      } catch (error) { fail(error); }
+    })();
+  </script>
+</body>
+</html>
