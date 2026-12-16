@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why must automated self-healing systems incorporate circuit breakers that halt automated restarts after repeated failures?"
   options:
-    - "To prevent automated loops from amplifying the outage by repeatedly restarting services, clearing caches, and crashing backend databases"
-    - "Because cloud providers charge a penalty for restarting containers"
     - "Automated scripts cannot run more than three times per month"
+    - "Because cloud providers charge a penalty for restarting containers"
     - "To allow CPU temperatures to cool down"
-  answer: 1
+    - "To prevent automated loops from amplifying the outage by repeatedly restarting services, clearing caches, and crashing backend databases"
+  answer: 4
   explanation: "Uncontrolled automated restarts during an external dependency failure can cause cascading destruction, thrashing connection pools and worsening the outage."
 ---
 

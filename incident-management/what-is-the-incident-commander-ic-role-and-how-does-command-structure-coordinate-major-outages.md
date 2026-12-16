@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why must the Incident Commander (IC) refrain from actively debugging code or running terminal commands during a major Sev-1 outage?"
   options:
-    - "Incident Commanders are not allowed to have terminal access"
     - "Direct technical troubleshooting causes tunnel vision, destroying the IC's high-level situational awareness required to coordinate responders, communication, and mitigation"
     - "Only external consultants can run commands during outages"
+    - "Incident Commanders are not allowed to have terminal access"
     - "To prevent git merge conflicts"
-  answer: 2
+  answer: 1
   explanation: "If the IC gets bogged down debugging a technical detail, they lose oversight of the broader incident response, leaving communication neglected and technical teams uncoordinated."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "In an effective Five Whys root-cause investigation, why is concluding that 'the operator made a human error' considered a failure of the analysis?"
   options:
-    - "Because human operators are legally immune from blame"
-    - "Human error is a symptom of poor system design; the analysis must discover why the system permitted a single human mistake to cause catastrophic failure without guardrails"
-    - "The Five Whys technique can only be applied to computer hardware"
     - "Software systems never involve human operators"
-  answer: 2
+    - "Because human operators are legally immune from blame"
+    - "The Five Whys technique can only be applied to computer hardware"
+    - "Human error is a symptom of poor system design; the analysis must discover why the system permitted a single human mistake to cause catastrophic failure without guardrails"
+  answer: 4
   explanation: "Resilient systems must tolerate human error. An investigation that blames the human fails to address why automated guardrails, permissions, or validation checks were missing."
 ---
 
