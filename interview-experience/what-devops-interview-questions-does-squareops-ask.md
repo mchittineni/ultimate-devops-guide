@@ -28,7 +28,7 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **Infrastructure and architecture**
 
-- **Explain the infrastructure and application setup of your last project — how is the application hosted?**
+- **[Explain the infrastructure and application setup of your last project — how is the application hosted?](./how-do-you-explain-your-devops-project-in-an-interview.md)**
   - Where exactly is the frontend hosted, where is the backend hosted, and where is the database?
   - Is everything on AWS, or is it multi-cloud?
   - Which part of the infrastructure do you personally manage?
@@ -36,13 +36,13 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **AWS responsibilities**
 
-- **What exactly do you do in AWS on this project?**
+- **[What exactly do you do in AWS on this project?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)**
   - Do you manage VPCs, subnets, and security groups?
   - Do you create EC2, EKS, or ECS resources?
   - Do you manage S3 lifecycle policies?
   - Do you handle IAM and Kubernetes RBAC?
   - Do you take part in cost optimisation?
-- **Which compute platform are the applications hosted on?** The expected answer was EKS.
+- **[Which compute platform are the applications hosted on?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)** The expected answer was EKS.
   - Why EKS over ECS?
   - How do you manage the worker nodes?
   - How many replicas do you run?
@@ -55,7 +55,7 @@ This is the most systematically drilled interview in the collection. The submitt
   - Which VPC and subnet configuration did you use?
   - How did you configure the node groups?
   - How do you bootstrap `kubectl` access?
-- **Have you upgraded an EKS cluster before? How?**
+- **[Have you upgraded an EKS cluster before? How?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
   - What risks come with upgrading?
   - How do you handle node draining?
   - Do deployments get recreated?
@@ -71,17 +71,17 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **Helm and application deployment**
 
-- **Have you worked with Helm and Helm charts?**
+- **[Have you worked with Helm and Helm charts?](../container-orchestration-advanced/what-is-helm.md)**
   - Why use Helm instead of plain YAML?
   - Show the folder structure of a Helm chart.
   - What is the `templates` folder, and what is `values.yaml` used for?
   - How do you manage multiple environments?
-- **How do you securely inject sensitive data into Helm?**
+- **[How do you securely inject sensitive data into Helm?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)**
   - Do you use AWS Secrets Manager?
   - Do you avoid committing secrets in `values.yaml`?
   - What are Sealed Secrets?
   - What are the `--set` and `--set-file` flags for?
-- **Can a public Helm chart be customised?**
+- **[Can a public Helm chart be customised?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)**
   - Why is editing the chart directly not recommended?
   - How do you update configuration safely?
   - What happens during chart upgrades?
@@ -93,53 +93,53 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **Kubernetes storage**
 
-- **How do you implement shared storage across multiple Pods running on multiple nodes in EKS?**
+- **[How do you implement shared storage across multiple Pods running on multiple nodes in EKS?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)**
   - Why EFS over EBS?
   - What is the EFS CSI driver?
   - What are the access modes?
   - How do you mount the PVC in a Deployment?
-- **If there is one node but multiple Pods, can you use EBS for shared storage?**
+- **[If there is one node but multiple Pods, can you use EBS for shared storage?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)**
   - Which access mode does EBS support?
   - Why can EBS not work across multiple nodes?
   - When is EFS mandatory?
-- **Why choose EFS over EBS — which supports multi-node, which is cheaper, and which is faster?**
-- **Can EBS be attached to multiple nodes, and why not?**
+- **[Why choose EFS over EBS — which supports multi-node, which is cheaper, and which is faster?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)**
+- **[Can EBS be attached to multiple nodes, and why not?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)**
   - Explain ReadWriteOnce versus ReadWriteMany.
   - Who enforces the mount restriction?
 
 **Kubernetes reliability and troubleshooting**
 
-- **What is a PodDisruptionBudget?**
+- **[What is a PodDisruptionBudget?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)**
   - What is a voluntary disruption, and what is an involuntary one?
   - When do you use `minAvailable` versus `maxUnavailable`?
-- **What is your approach to debugging a `CrashLoopBackOff`?**
+- **[What is your approach to debugging a `CrashLoopBackOff`?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
   - Which logs do you check, and how do you check events?
   - How do you inspect the liveness and readiness probes?
   - How do you check resource limits?
   - How do you inspect environment variables and ConfigMaps?
-- **During peak traffic the ingress controller is routing requests slowly. How do you debug it?**
+- **[During peak traffic the ingress controller is routing requests slowly. How do you debug it?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)**
   - Do you check the ingress controller logs, and its CPU and memory usage?
   - Do you check Pod replicas, and do you use an HPA?
   - Could it be load balancer throttling, or endpoint misconfiguration?
   - Are readiness probes failing, and is target response latency high?
-- **Should you increase ingress controller replicas permanently or dynamically?**
+- **[Should you increase ingress controller replicas permanently or dynamically?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)**
   - Why is static scaling bad?
   - When do you use an HPA, and when the Cluster Autoscaler?
 
 **CI/CD and Terraform**
 
-- **Which CI/CD tools have you worked with?**
+- **[Which CI/CD tools have you worked with?](../cicd/what-is-ci-cd-pipeline.md)**
   - Explain your GitHub Actions pipeline.
   - How do you run iOS build automation?
   - How do you handle secrets in pipelines?
   - How do you deploy to EKS through GitHub Actions?
-- **How do you handle multi-environment pipelines — dev to QA to production?**
+- **[How do you handle multi-environment pipelines — dev to QA to production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
   - What is the promotion strategy, and are there manual approvals?
   - What is your Git branching strategy?
-- **How do you implement rolling deployments?**
+- **[How do you implement rolling deployments?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
   - What happens to the old Pods?
   - What are `maxSurge` and `maxUnavailable`?
-- **Have you used Terraform?**
+- **[Have you used Terraform?](../infrastructure-as-code/what-is-terraform.md)**
   - Show the module structure and the provider file.
   - How do you manage a remote backend, and how do you manage state locking?
   - What is a `data` block, and what is a `module` block?
@@ -148,11 +148,11 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **AWS breadth**
 
-- **Which AWS services do you have the most hands-on experience with — EC2, IAM, VPC, S3, RDS, CloudWatch? Are you confident in these, and have you worked on cost optimisation?**
+- **[Which AWS services do you have the most hands-on experience with — EC2, IAM, VPC, S3, RDS, CloudWatch? Are you confident in these, and have you worked on cost optimisation?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)**
 
 **IAM and policies**
 
-- **Create an EC2 IAM role that allows access only to S3 and DynamoDB and denies access to every other service.**
+- **[Create an EC2 IAM role that allows access only to S3 and DynamoDB and denies access to every other service.](../security-and-compliance/what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam.md)**
   - What is the logic behind a custom policy?
   - What is an explicit deny?
   - How would you restrict everything except two services?
@@ -160,7 +160,7 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **Cost optimisation**
 
-- **What exact cost optimisation steps have you implemented?**
+- **[What exact cost optimisation steps have you implemented?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
   - What was the percentage saving?
   - Have you used Reserved Instances or Savings Plans?
   - Do you know the cost difference between a public and a private ALB, and which scenario costs more?
@@ -174,7 +174,7 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **Auto scaling on memory and disk**
 
-- **How do you create auto-scaling policies based on memory and disk usage?**
+- **[How do you create auto-scaling policies based on memory and disk usage?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
   - Are memory and disk metrics available by default?
   - Why do you need the CloudWatch agent, and how do you configure it?
   - Where do you create the CloudWatch alarms?
@@ -182,59 +182,59 @@ This is the most systematically drilled interview in the collection. The submitt
 
 **S3 lifecycle and versioning**
 
-- **In a versioned bucket, how do you delete objects and all their older versions after 10 days?**
+- **[In a versioned bucket, how do you delete objects and all their older versions after 10 days?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
   - Which options appear in a lifecycle rule?
   - Do you explicitly delete previous versions?
   - What is the difference between current and previous versions?
 
 **RDS troubleshooting**
 
-- **The application is slow and you suspect RDS. What do you check?**
+- **[The application is slow and you suspect RDS. What do you check?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)**
   - CPU, memory, latency, IOPS, connections, disk queue depth?
   - Slow query logs, error logs, Performance Insights?
-- **You found memory pressure on RDS and cannot resize it. What immediate action can you take with no downtime?**
+- **[You found memory pressure on RDS and cannot resize it. What immediate action can you take with no downtime?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)**
   - Can you kill heavy queries, or remove idle connections?
   - Can you create a read replica?
   - Which action applies instantly, and which causes zero downtime?
 
 **VPC, NACLs, and CIDR maths**
 
-- **A request arrives from the internet and enters the VPC through the internet gateway. Which security layer evaluates it first — the NACL or the security group?**
+- **[A request arrives from the internet and enters the VPC through the internet gateway. Which security layer evaluates it first — the NACL or the security group?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
   - Why the NACL first?
   - Which is stateless and which is stateful?
   - Which takes precedence if they conflict?
-- **If a NACL denies a CIDR but a security group allows the same IP, can that IP reach the load balancer?**
+- **[If a NACL denies a CIDR but a security group allows the same IP, can that IP reach the load balancer?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
   - Why not, and which one checks traffic first?
-- **Does the address `10.11.7.44` fall within `10.11.0.0/16`?**
-- **Does the address `10.11.44.76` fall within `10.1.0.0/16`?**
-- **What does a `/32` prefix represent — how many addresses does it cover, and which exact address? How do you calculate whether an IP is inside a CIDR block?**
+- **[Does the address `10.11.7.44` fall within `10.11.0.0/16`?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[Does the address `10.11.44.76` fall within `10.1.0.0/16`?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[What does a `/32` prefix represent — how many addresses does it cover, and which exact address? How do you calculate whether an IP is inside a CIDR block?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
 
 **CI/CD branch triggers and rollback**
 
-- **The repository has three branches — dev, staging, and prod. How do you ensure that pushing to staging triggers only the staging deployment?**
+- **[The repository has three branches — dev, staging, and prod. How do you ensure that pushing to staging triggers only the staging deployment?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
   - Separate pipelines or a single pipeline?
   - Branch conditions, environment variables, webhooks?
   - Should the pipeline constantly poll the repository?
   - Which type of Jenkins job is best for this?
-- **Have you ever set up rollback in CI/CD?**
+- **[Have you ever set up rollback in CI/CD?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)**
   - How do you implement automatic rollback, and what triggers it?
   - Is rollback handled by the CI/CD system or by Kubernetes?
-- **Have you integrated SonarQube into your pipeline?**
+- **[Have you integrated SonarQube into your pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
   - How do you get a Sonar token, and where do you store it?
   - How do you insert the scanner stage?
   - What is a quality gate?
-- **A Jenkins job starts but gets stuck. How do you debug it?**
+- **[A Jenkins job starts but gets stuck. How do you debug it?](../cicd/how-do-you-troubleshoot-a-jenkins-pipeline-that-never-starts-or-hangs-in-the-queue.md)**
   - Console logs, node resources, agent logs, external API calls?
   - When do you restart the agent?
 
 **Terraform advanced**
 
-- **Terraform generated an RDS password and you did not save it. Can you retrieve it?**
+- **[Terraform generated an RDS password and you did not save it. Can you retrieve it?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)**
   - Where does Terraform store generated values?
   - Local state or remote backend?
   - Why is storing secrets in plain text dangerous?
-- **What is a custom Terraform module, and what does a module contain?**
-- **What goes in `main.tf`, `variables.tf`, `outputs.tf`, and `providers.tf`, and how do you call a module from the root module?**
+- **[What is a custom Terraform module, and what does a module contain?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)**
+- **[What goes in `main.tf`, `variables.tf`, `outputs.tf`, and `providers.tf`, and how do you call a module from the root module?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)**
 
 ## Example
 

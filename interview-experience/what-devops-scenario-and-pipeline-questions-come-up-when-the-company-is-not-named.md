@@ -26,193 +26,193 @@ Eight further reported DevOps Engineer rounds whose submitters did not name the 
 
 ### Round 9 — pure scenarios
 
-- **The `/var` partition is 90% full. What is your immediate action?**
-- **You are locked out over SSH with no root access. How do you recover?**
-- **Add 50 GB to `/opt` using LVM with no downtime. What are the steps?**
+- **[The `/var` partition is 90% full. What is your immediate action?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
+- **[You are locked out over SSH with no root access. How do you recover?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
+- **[Add 50 GB to `/opt` using LVM with no downtime. What are the steps?](../linux-administration/how-do-you-manage-disks-filesystems-and-lvm-on-linux.md)**
 - **Jenkins is failing to push a Docker image to the registry. How do you troubleshoot?**
-- **An Ansible playbook times out on one host out of twenty. What do you check?**
-- **An EC2 instance is unreachable and it is not a security group problem. What is your next step?**
-- **An S3 bucket was made public by mistake. How do you secure and audit it?**
-- **How would you approach an RDS migration with minimal downtime?**
-- **A CI/CD pipeline needs rollback capability. How would you implement it?**
-- **Write a shell script that checks whether a service is running, restarts it if not, and logs the event.**
-- **Write Terraform to provision an EC2 instance with a custom security group and a `user_data` script.**
-- **Design a highly available backend on AWS — which services and what architecture?**
+- **[An Ansible playbook times out on one host out of twenty. What do you check?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)**
+- **[An EC2 instance is unreachable and it is not a security group problem. What is your next step?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)**
+- **[An S3 bucket was made public by mistake. How do you secure and audit it?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[How would you approach an RDS migration with minimal downtime?](../cloud-migration/how-do-you-migrate-a-production-database-to-the-cloud-with-near-zero-downtime.md)**
+- **[A CI/CD pipeline needs rollback capability. How would you implement it?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)**
+- **[Write a shell script that checks whether a service is running, restarts it if not, and logs the event.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[Write Terraform to provision an EC2 instance with a custom security group and a `user_data` script.](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)**
+- **[Design a highly available backend on AWS — which services and what architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)**
 
 ### Round 10 — fundamentals with project follow-ups
 
-- **What is a Dockerfile and what goes in it?**
-- **Why Kubernetes instead of Docker Swarm?**
-- **Explain the Kubernetes architecture.**
-- **What is blue-green deployment? Explain a project where you used it, and how canary differs from it.**
-- **What happens if etcd stops working?**
-- **What are the Service types, and what is the difference between a Service and a Deployment?**
-- **Explain a project where you used Docker, Kubernetes, and CI/CD, and describe your CI/CD in detail.**
-- **If the Docker image exposes port 8080 but the application listens on a different port, what happens?**
-- **Why is a load balancer used?**
-- **What are your Git branching strategies?**
-- **What is Terraform state file locking?**
-- **Which Linux commands do you use, and can you write an Ansible file?**
-- **Explain your CI/CD pipeline in detail and the stages of your `Jenkinsfile`.**
-- **Questions on VPC.**
+- **[What is a Dockerfile and what goes in it?](../docker/what-is-dockerfile.md)**
+- **[Why Kubernetes instead of Docker Swarm?](../kubernetes/explain-the-difference-between-docker-swarm-and-kubernetes.md)**
+- **[Explain the Kubernetes architecture.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What is blue-green deployment? Explain a project where you used it, and how canary differs from it.](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[What happens if etcd stops working?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)**
+- **[What are the Service types, and what is the difference between a Service and a Deployment?](../kubernetes/what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname.md)**
+- **[Explain a project where you used Docker, Kubernetes, and CI/CD, and describe your CI/CD in detail.](./how-do-you-explain-your-devops-project-in-an-interview.md)**
+- **[If the Docker image exposes port 8080 but the application listens on a different port, what happens?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)**
+- **[Why is a load balancer used?](../scalability-and-high-availability/what-is-load-balancing.md)**
+- **[What are your Git branching strategies?](../version-control/what-is-git-branching-strategy.md)**
+- **[What is Terraform state file locking?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[Which Linux commands do you use, and can you write an Ansible file?](../linux-administration/what-are-the-basic-linux-commands-every-devops-engineer-should-know.md)**
+- **[Explain your CI/CD pipeline in detail and the stages of your `Jenkinsfile`.](../cicd/what-are-jenkins-pipelines.md)**
+- **[Questions on VPC.](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)**
 
 ### Round 11 — identity, DR, and Azure monitoring
 
-- **How do you host a static S3 website without enabling public access?**
+- **[How do you host a static S3 website without enabling public access?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
 - **What is the difference between Secrets Manager and Parameter Store?**
-- **Why would you use a self-hosted runner instead of the default runner?**
-- **What CI/CD does your project use for Terraform infrastructure?**
-- **What is the difference between IAM users, a GitHub OIDC role, and a Terraform Cloud role? Which is more secure, and when do you use each?**
-- **Write a simple Dockerfile, and write Terraform to provision an EC2 instance.**
-- **You have a Lambda function and its role set up correctly, but no logs are appearing in the CloudWatch log group. How do you troubleshoot?**
-- **When do you use EC2 and when Lambda? Give scenario-based answers.**
+- **[Why would you use a self-hosted runner instead of the default runner?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[What CI/CD does your project use for Terraform infrastructure?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)**
+- **[What is the difference between IAM users, a GitHub OIDC role, and a Terraform Cloud role? Which is more secure, and when do you use each?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)**
+- **[Write a simple Dockerfile, and write Terraform to provision an EC2 instance.](../docker/what-is-dockerfile.md)**
+- **[You have a Lambda function and its role set up correctly, but no logs are appearing in the CloudWatch log group. How do you troubleshoot?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)**
+- **[When do you use EC2 and when Lambda? Give scenario-based answers.](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)**
 - **How does DRS work — explain the architecture — and how do failover and failback happen?**
 - **How do you create a user without SSH access?**
-- **What is the difference between `terraform validate` and `terraform fmt`?**
-- **What are provisioners and how do you use them?**
-- **What is the difference between an Azure managed identity and a service principal, and how do you explain that in an interview?**
-- **How is an alert created for high CPU and memory on a VM, on which metrics, what is an action group, and how do you create the alert step by step? Also some basic KQL troubleshooting queries in a Log Analytics workspace, and any scripted automation for monitoring.**
+- **[What is the difference between `terraform validate` and `terraform fmt`?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)**
+- **[What are provisioners and how do you use them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)**
+- **[What is the difference between an Azure managed identity and a service principal, and how do you explain that in an interview?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)**
+- **[How is an alert created for high CPU and memory on a VM, on which metrics, what is an action group, and how do you create the alert step by step? Also some basic KQL troubleshooting queries in a Log Analytics workspace, and any scripted automation for monitoring.](../azure-engineering/how-do-you-monitor-azure-with-azure-monitor-and-kql.md)**
 
 ### Round 12 — a four-round process (2 in person, 2 virtual)
 
 **Round 1 — technical discussion (client, virtual)**
 
-- **Tell me about yourself, and what were your roles and responsibilities on your project?**
-- **How have you used Python in your projects, and what tasks did you do with it?**
-- **Write a Python program to reverse a string.**
-- **Do you know slicing in Python? Slice a string from 0 to 4.**
-- **What is the difference between a list and a tuple in Python?**
+- **[Tell me about yourself, and what were your roles and responsibilities on your project?](./how-do-you-answer-tell-me-about-yourself-in-a-devops-interview.md)**
+- **[How have you used Python in your projects, and what tasks did you do with it?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
+- **[Write a Python program to reverse a string.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Do you know slicing in Python? Slice a string from 0 to 4.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[What is the difference between a list and a tuple in Python?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
 - **Have you created your own Python module? Create one that prints "Hello, World".**
 - **Explain inheritance in Python.**
 - **Have you customised an operating system for a project requirement? How, and what did you customise?**
-- **Write a shell script that takes the names of files being created in a directory and stores them in a file.**
-- **What is the difference between `ADD` and `COPY`, and between `CMD` and `ENTRYPOINT`?**
-- **How do you check the system load on a server?**
-- **What is the difference between `git fetch` and `git pull`, and between `git rebase` and `git merge`?**
-- **Write a shell script that compresses logs older than 30 days and deletes logs older than 90 days, and run it daily via cron.**
-- **What is DNS?**
+- **[Write a shell script that takes the names of files being created in a directory and stores them in a file.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[What is the difference between `ADD` and `COPY`, and between `CMD` and `ENTRYPOINT`?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
+- **[How do you check the system load on a server?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)**
+- **[What is the difference between `git fetch` and `git pull`, and between `git rebase` and `git merge`?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)**
+- **[Write a shell script that compresses logs older than 30 days and deletes logs older than 90 days, and run it daily via cron.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[What is DNS?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)**
 - **Questions on bare-metal servers and storage — HP and Dell.**
-- **How would you optimise AWS resource costs, and by which methods?**
+- **[How would you optimise AWS resource costs, and by which methods?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
 
 **Round 2 — technical manager (internal, in person)**
 
-- **Create Terraform S3 resources and ensure the resource is deleted automatically after 7 days.**
-- **What is a state file and how do you store it?**
-- **What is Terraform lifecycle management and what does it do?**
-- **Write both Jenkins pipeline syntaxes with examples — declarative and scripted.**
-- **How do you secure secrets and credentials in your CI/CD process?**
-- **Write an Ansible playbook and explain it.**
-- **Reverse the words in a given list using Python, and remove the first duplicate element from a list.**
-- **Explain the Kubernetes architecture and its components.**
-- **What is the difference between a Pod and a Deployment, and what Services does Kubernetes have?**
-- **Would you recommend a NodePort Service or a LoadBalancer Service, and why?**
+- **[Create Terraform S3 resources and ensure the resource is deleted automatically after 7 days.](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[What is a state file and how do you store it?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[What is Terraform lifecycle management and what does it do?](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[Write both Jenkins pipeline syntaxes with examples — declarative and scripted.](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)**
+- **[How do you secure secrets and credentials in your CI/CD process?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)**
+- **[Write an Ansible playbook and explain it.](../infrastructure-as-code/what-is-ansible.md)**
+- **[Reverse the words in a given list using Python, and remove the first duplicate element from a list.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Explain the Kubernetes architecture and its components.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[What is the difference between a Pod and a Deployment, and what Services does Kubernetes have?](../kubernetes/what-is-the-difference-between-a-deployment-and-a-replicaset-in-kubernetes.md)**
+- **[Would you recommend a NodePort Service or a LoadBalancer Service, and why?](../kubernetes/what-is-the-difference-between-service-types-clusterip-nodeport-loadbalancer-and-externalname.md)**
 
 **Round 3 — technical (client, in person)**
 
-- **Have you worked on Salt, and what is the difference between Ansible and Salt?**
-- **How did you use Ansible in your project and what tasks did you do?**
-- **What are Ansible roles? Explain them.**
-- **What is the inventory file, and how do you group hosts in it?**
-- **Have you worked on Ansible Tower?**
-- **Write an Ansible playbook and explain it.**
-- **What are modules in Ansible, how many have you used, and can you name them?**
-- **How do you debug an Ansible playbook?**
-- **Write a Dockerfile and explain it, and how would you expose your application in Docker?**
-- **You have a CI/CD process where manual intervention is required after the image is built. How and where would you configure that?**
-- **What is IAM and how does it work?**
-- **How did you migrate an application from an on-premises server to AWS — the process and the method?**
+- **[Have you worked on Salt, and what is the difference between Ansible and Salt?](../configuration-management/compare-different-configuration-management-tools.md)**
+- **[How did you use Ansible in your project and what tasks did you do?](../infrastructure-as-code/what-is-ansible.md)**
+- **[What are Ansible roles? Explain them.](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[What is the inventory file, and how do you group hosts in it?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)**
+- **[Have you worked on Ansible Tower?](../configuration-management/how-do-you-run-ansible-at-scale-across-thousands-of-hosts.md)**
+- **[Write an Ansible playbook and explain it.](../infrastructure-as-code/what-is-ansible.md)**
+- **[What are modules in Ansible, how many have you used, and can you name them?](../infrastructure-as-code/what-is-ansible.md)**
+- **[How do you debug an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)**
+- **[Write a Dockerfile and explain it, and how would you expose your application in Docker?](../docker/what-is-dockerfile.md)**
+- **[You have a CI/CD process where manual intervention is required after the image is built. How and where would you configure that?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
+- **[What is IAM and how does it work?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)**
+- **[How did you migrate an application from an on-premises server to AWS — the process and the method?](../cloud-migration/what-are-cloud-migration-strategies.md)**
 
 **Round 4 — client reporting manager (virtual)**
 
-- **How do you check CPU details, and how do you check network details and traffic flow on a system — which command?**
+- **[How do you check CPU details, and how do you check network details and traffic flow on a system — which command?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)**
 - **In C++, if you do not want to store duplicate values, would you use a list or a set, and why?**
-- **What are blue-green and canary deployment, and what is the difference?**
+- **[What are blue-green and canary deployment, and what is the difference?](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
 - **How do you create a copy of an existing Jenkins job?**
-- **You have a microservices application that must scale dynamically with traffic. How would you design that on AWS?**
-- **A critical production deployment failed and caused downtime. How would you handle the situation?**
-- **What is the difference between liveness and readiness probes?**
-- **What challenges have you faced in your organisation and how did you overcome them?**
+- **[You have a microservices application that must scale dynamically with traffic. How would you design that on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)**
+- **[A critical production deployment failed and caused downtime. How would you handle the situation?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)**
+- **[What is the difference between liveness and readiness probes?](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
+- **[What challenges have you faced in your organisation and how did you overcome them?](./how-do-you-answer-tell-me-about-a-challenge-you-faced-in-a-devops-interview.md)**
 
 ### Round 13 — GitHub Actions and supply chain
 
-- **What is the difference between `import` and `include` in Ansible?**
-- **Can the same Terraform code be used for different cloud providers?**
-- **What is the difference between a Deployment and a StatefulSet?**
-- **Give a command to find a process and kill it.**
+- **[What is the difference between `import` and `include` in Ansible?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
+- **[Can the same Terraform code be used for different cloud providers?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
+- **[What is the difference between a Deployment and a StatefulSet?](../container-orchestration-advanced/what-are-statefulsets-in-kubernetes.md)**
+- **[Give a command to find a process and kill it.](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)**
 - **What is MongoDB and how does it work, and how does high availability work with primary and secondary nodes?**
-- **What is artifact management, and which tool does your organisation use?**
-- **How do you reduce the size of a Docker image?**
-- **Write a Bash script for log analysis, one to get the total number of lines in a file, and one to count occurrences of the keyword `ERR` in a log.**
-- **How do SSL and TLS certificates work?**
-- **Explain the Maven lifecycle.**
-- **What is the difference between continuous delivery and continuous deployment, and how do you implement them in Jenkins?**
-- **Write a GitHub or GitLab pipeline that deploys a microservice with three services running in parallel.**
-- **What is `runs-on` in a pipeline? Which runners does your organisation use, and do you know how to configure self-hosted runners — including for the application environment?**
-- **How do you trigger a pipeline when code is pushed to a specific branch, ignore pushes to other branches, and trigger when a pull request is raised?**
-- **What is a base image in a Dockerfile, and can you write a Dockerfile without one?**
-- **What are decorators in Python?**
-- **What is SonarQube and why is it used? Which is the optimised approach — running it on every pull request or on every push?**
-- **How do you set up a manual trigger in GitHub Actions?**
-- **If you use GitHub Marketplace actions, which are third-party, how do you address the security concerns?**
-- **What is a matrix in GitHub Actions, and what does the `needs` keyword do? How do you run jobs in parallel?**
-- **Briefly explain the architecture of your current project.**
-- **Write the structure for building and pushing a Docker image in GitHub Actions.**
-- **What GitHub branching strategy do you use? Explain it.**
-- **How do you check the integrity of a Docker image or a file?**
-- **How do you handle secrets in your project?**
-- **What steps are in your GitHub Actions workflow file, and how is static code analysis configured in it?**
-- **What are webhooks, and have you used them?**
-- **How do you configure a pipeline with AWS or Docker?**
+- **[What is artifact management, and which tool does your organisation use?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)**
+- **[How do you reduce the size of a Docker image?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)**
+- **[Write a Bash script for log analysis, one to get the total number of lines in a file, and one to count occurrences of the keyword `ERR` in a log.](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)**
+- **[How do SSL and TLS certificates work?](../network-security/what-is-ssl-tls.md)**
+- **[Explain the Maven lifecycle.](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)**
+- **[What is the difference between continuous delivery and continuous deployment, and how do you implement them in Jenkins?](../core-devops-concepts/what-is-the-difference-between-continuous-delivery-and-continuous-deployment.md)**
+- **[Write a GitHub or GitLab pipeline that deploys a microservice with three services running in parallel.](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[What is `runs-on` in a pipeline? Which runners does your organisation use, and do you know how to configure self-hosted runners — including for the application environment?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[How do you trigger a pipeline when code is pushed to a specific branch, ignore pushes to other branches, and trigger when a pull request is raised?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[What is a base image in a Dockerfile, and can you write a Dockerfile without one?](../docker/what-is-dockerfile.md)**
+- **[What are decorators in Python?](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[What is SonarQube and why is it used? Which is the optimised approach — running it on every pull request or on every push?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
+- **[How do you set up a manual trigger in GitHub Actions?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[If you use GitHub Marketplace actions, which are third-party, how do you address the security concerns?](../cicd/how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests.md)**
+- **[What is a matrix in GitHub Actions, and what does the `needs` keyword do? How do you run jobs in parallel?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[Briefly explain the architecture of your current project.](./how-do-you-explain-your-devops-project-in-an-interview.md)**
+- **[Write the structure for building and pushing a Docker image in GitHub Actions.](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[What GitHub branching strategy do you use? Explain it.](../version-control/what-is-git-branching-strategy.md)**
+- **[How do you check the integrity of a Docker image or a file?](../devsecops/how-do-you-sign-and-verify-container-images.md)**
+- **[How do you handle secrets in your project?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)**
+- **[What steps are in your GitHub Actions workflow file, and how is static code analysis configured in it?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[What are webhooks, and have you used them?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)**
+- **[How do you configure a pipeline with AWS or Docker?](../aws-engineering/how-do-you-build-a-ci-cd-pipeline-using-aws-codepipeline-codebuild-and-codedeploy.md)**
 
 ### Round 14 — cluster operations under failure
 
-- **A Kubernetes node is in `Pending` — how do you debug it?**
-- **A Pod is `Pending` because of a disk issue. How do you resolve it?**
-- **Have you done a Kubernetes cluster upgrade?**
-- **You are unable to evict Pods from a node. How do you resolve that?**
-- **Describe the flow of network packets from the user hitting the application URL.**
-- **During an upgrade the storage plugin has a problem and you cannot proceed. What do you do?** The candidate noted they could not answer this well.
-- **What is a pull secret in OpenShift?**
-- **What is a Kubernetes operator, and if you need to run a shell script before any container starts, how would you do it with an operator?**
-- **How do you handle a Sev-1 issue?**
-- **What extra component or service is present in a managed Kubernetes cluster in the cloud?**
+- **[A Kubernetes node is in `Pending` — how do you debug it?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)**
+- **[A Pod is `Pending` because of a disk issue. How do you resolve it?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)**
+- **[Have you done a Kubernetes cluster upgrade?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)**
+- **[You are unable to evict Pods from a node. How do you resolve that?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)**
+- **[Describe the flow of network packets from the user hitting the application URL.](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)**
+- **[During an upgrade the storage plugin has a problem and you cannot proceed. What do you do?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)** The candidate noted they could not answer this well.
+- **[What is a pull secret in OpenShift?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)**
+- **[What is a Kubernetes operator, and if you need to run a shell script before any container starts, how would you do it with an operator?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)**
+- **[How do you handle a Sev-1 issue?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)**
+- **[What extra component or service is present in a managed Kubernetes cluster in the cloud?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
 
 ### Round 15 — traffic, debugging, and platform breadth
 
-- **The Pod is running fine and all parameters look good, but traffic is not reaching it when a user tries to access the application. What could be the reason?**
-- **Why and when does `ImagePullBackOff` usually occur?**
-- **How do you debug inside a container?**
-- **If there are multiple Pods, how do they identify each other?**
-- **How do Helm charts work, and do you actually use Helm for deployments?**
-- **Explain the rolling update.**
-- **If there is a deployment failure, what are your next steps and how do you approach debugging it?**
-- **If sensitive data must be passed in a deployment, how do you pass it? What are Secrets, and which applications need them?**
-- **Your deployment succeeded but the application returns 404. What is happening?**
-- **Which API errors have you seen? What is a 504, and what is a 501? And explain what an API is.**
-- **Questions on APIs and the difference between authorisation and authentication.**
-- **Explain your observability stack.**
-- **A new image has been deployed to production and it fails immediately. What steps do you take?**
-- **How does Pod-to-Pod communication work, and what is the difference between an Ingress and an ingress controller?**
-- **What cost optimisation strategies did you follow in your project?**
-- **Explain trunk-based branching.**
-- **Which errors have you faced working with Kubernetes?**
-- **What is the difference between `CMD` and `ENTRYPOINT`?**
-- **A PVC is in `Pending`. How do you debug it?**
-- **If the application is responding slowly, how do you debug it and what could be the cause?**
+- **[The Pod is running fine and all parameters look good, but traffic is not reaching it when a user tries to access the application. What could be the reason?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints.md)**
+- **[Why and when does `ImagePullBackOff` usually occur?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)**
+- **[How do you debug inside a container?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)**
+- **[If there are multiple Pods, how do they identify each other?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)**
+- **[How do Helm charts work, and do you actually use Helm for deployments?](../container-orchestration-advanced/what-is-helm.md)**
+- **[Explain the rolling update.](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
+- **[If there is a deployment failure, what are your next steps and how do you approach debugging it?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)**
+- **[If sensitive data must be passed in a deployment, how do you pass it? What are Secrets, and which applications need them?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)**
+- **[Your deployment succeeded but the application returns 404. What is happening?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)**
+- **[Which API errors have you seen? What is a 504, and what is a 501? And explain what an API is.](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)**
+- **[Questions on APIs and the difference between authorisation and authentication.](../api-gateway-and-service-mesh/what-is-api-security.md)**
+- **[Explain your observability stack.](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)**
+- **[A new image has been deployed to production and it fails immediately. What steps do you take?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)**
+- **[How does Pod-to-Pod communication work, and what is the difference between an Ingress and an ingress controller?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)**
+- **[What cost optimisation strategies did you follow in your project?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
+- **[Explain trunk-based branching.](../version-control/what-is-trunk-based-development.md)**
+- **[Which errors have you faced working with Kubernetes?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[What is the difference between `CMD` and `ENTRYPOINT`?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
+- **[A PVC is in `Pending`. How do you debug it?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)**
+- **[If the application is responding slowly, how do you debug it and what could be the cause?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)**
 - **How do you give a developer read-only access to RDS?**
-- **What is a NAT gateway?**
-- **Prometheus memory is growing enormously. How do you debug that?**
-- **Production RDS storage is at 95%. How do you debug it and prevent it in future?**
-- **Do you have migration experience?**
-- **Explain the Kubernetes architecture and the Argo CD architecture, and do you have Helm experience?**
-- **How did you manage secrets in your project?**
-- **How do you map an SSL certificate to the Ingress file?**
-- **How does a service mesh work, and do you have experience with one?**
-- **A developer asks you to remove the code-quality stage from the pipeline because scanning is slow. What steps would you take?**
-- **You have ten frontend and ten backend microservices. How would you design the CI/CD pipeline with Jenkins?**
-- **How do you manage the Terraform state file and where do you store it?**
-- **Write your Jenkins pipeline, and explain the purpose of the `agent`, `post`, and `environment` blocks.**
-- **How do you take a complete Jenkins backup including jobs, configuration, and authentication? What are the ways to trigger a pipeline? And how would you give five Jenkins jobs view-only access to other users?**
+- **[What is a NAT gateway?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[Prometheus memory is growing enormously. How do you debug that?](../monitoring-and-logging/what-is-high-cardinality-in-metrics-systems-and-why-does-it-crash-time-series-databases.md)**
+- **[Production RDS storage is at 95%. How do you debug it and prevent it in future?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)**
+- **[Do you have migration experience?](../cloud-migration/what-are-cloud-migration-strategies.md)**
+- **[Explain the Kubernetes architecture and the Argo CD architecture, and do you have Helm experience?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[How did you manage secrets in your project?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)**
+- **[How do you map an SSL certificate to the Ingress file?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)**
+- **[How does a service mesh work, and do you have experience with one?](../cloud-native-architecture/what-is-service-mesh.md)**
+- **[A developer asks you to remove the code-quality stage from the pipeline because scanning is slow. What steps would you take?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
+- **[You have ten frontend and ten backend microservices. How would you design the CI/CD pipeline with Jenkins?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)**
+- **[How do you manage the Terraform state file and where do you store it?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[Write your Jenkins pipeline, and explain the purpose of the `agent`, `post`, and `environment` blocks.](../cicd/what-are-jenkins-pipelines.md)**
+- **[How do you take a complete Jenkins backup including jobs, configuration, and authentication? What are the ways to trigger a pipeline? And how would you give five Jenkins jobs view-only access to other users?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)**
 
 ### Round 16 — Azure DevOps pipelines and AWS forensics
 
@@ -220,39 +220,39 @@ Eight further reported DevOps Engineer rounds whose submitters did not name the 
 
 - **What is the difference between build artefacts and pipeline artefacts, and which is better?**
 - **Elaborate the pipeline steps to move a file from Azure Blob Storage to Google Cloud Storage in an automated way.**
-- **If a pipeline is deleted by a team member, how would you recreate it and how would you prevent that in future?**
+- **[If a pipeline is deleted by a team member, how would you recreate it and how would you prevent that in future?](../cicd/what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs.md)**
 - **What is the difference between a stakeholder and an admin in Azure DevOps?**
-- **How would you build a single or minimal set of reusable pipeline templates for 50 different applications?**
-- **What is the syntax to reference a variable output from a previous stage in the current stage?**
-- **How is sensitive data managed in pipelines, and how are authentication and networking established between an Azure DevOps pipeline and Azure Key Vault?**
+- **[How would you build a single or minimal set of reusable pipeline templates for 50 different applications?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)**
+- **[What is the syntax to reference a variable output from a previous stage in the current stage?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)**
+- **[How is sensitive data managed in pipelines, and how are authentication and networking established between an Azure DevOps pipeline and Azure Key Vault?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)**
 - **How are pipeline logs stored in Azure DevOps?**
 
 **Terraform**
 
-- **Why are dynamic blocks used in Terraform? Write the skeleton for an Azure resource using one.**
-- **How do you pass the subnet ID output of a VNet module as an input to a VM module?**
-- **What is the difference between CloudFormation and Terraform, and how do you apply least privilege in CloudFormation stacks versus Terraform?**
+- **[Why are dynamic blocks used in Terraform? Write the skeleton for an Azure resource using one.](../infrastructure-as-code/what-is-the-difference-between-terraform-dynamic-blocks-and-count-for-each-loops.md)**
+- **[How do you pass the subnet ID output of a VNet module as an input to a VM module?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)**
+- **[What is the difference between CloudFormation and Terraform, and how do you apply least privilege in CloudFormation stacks versus Terraform?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)**
 
 **AKS and storage access**
 
 - **How do you give only one Pod or application access to a storage account and restrict all other Pods in AKS?**
-- **In a 32 GB AKS cluster where 30 GB is already used, can a new Pod with a 500 MB request and a 4 GiB limit be scheduled using HPA or VPA?**
-- **Which Application Gateway setting is used to upload the SSL certificate, and why?**
-- **Which alternative ingress controllers would you suggest, given the nginx ingress controller's deprecation?**
+- **[In a 32 GB AKS cluster where 30 GB is already used, can a new Pod with a 500 MB request and a 4 GiB limit be scheduled using HPA or VPA?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)**
+- **[Which Application Gateway setting is used to upload the SSL certificate, and why?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)**
+- **[Which alternative ingress controllers would you suggest, given the nginx ingress controller's deprecation?](../kubernetes/how-does-the-kubernetes-gateway-api-evolve-beyond-standard-ingress-resources.md)**
 
 **AWS, IAM, and Jenkins**
 
 - **List the running instances across five accounts.** The candidate answered using STS.
-- **What do you do if an EC2 instance is compromised?** The candidate's answer was to set permissions to deny-all and then terminate the instance if it is not needed.
-- **What types of IAM policy are there?**
-- **List the IAM users whose access keys have not been used for more than 90 days, and delete the inline policy for users where `*` appears in the policy.**
-- **How do you copy jobs from one Jenkins worker node to another, and how do you set up communication between Jenkins and Kubernetes?**
-- **How is connectivity established from on-premises to the cloud, and how do you access S3 from a VPC securely?**
+- **[What do you do if an EC2 instance is compromised?](../secops/how-do-you-run-a-security-incident-response.md)** The candidate's answer was to set permissions to deny-all and then terminate the instance if it is not needed.
+- **[What types of IAM policy are there?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)**
+- **[List the IAM users whose access keys have not been used for more than 90 days, and delete the inline policy for users where `*` appears in the policy.](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)**
+- **[How do you copy jobs from one Jenkins worker node to another, and how do you set up communication between Jenkins and Kubernetes?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)**
+- **[How is connectivity established from on-premises to the cloud, and how do you access S3 from a VPC securely?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)**
 
 **Linux**
 
-- **The filesystem is 50% full but cannot be written to, and `df -ih` shows it is full. What is happening?**
-- **What is a zombie process?**
+- **[The filesystem is 50% full but cannot be written to, and `df -ih` shows it is full. What is happening?](../linux-administration/how-do-you-manage-disks-filesystems-and-lvm-on-linux.md)**
+- **[What is a zombie process?](../linux-administration/what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them.md)**
 
 ## Example
 

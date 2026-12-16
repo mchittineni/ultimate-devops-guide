@@ -25,82 +25,82 @@ tags:
 ### Round set 1 — deployment scenarios and customer handling
 
 - **A file is used by two customers and must be deployed both into a Kubernetes cluster and on-premises. How do you do that?**
-- **What is the problem with using a very large image in a Dockerfile?**
-- **How do you deploy an application to a Kubernetes cluster — the application deployment only, so explain the CD part.**
-- **A secret is stored in Vault inside a Pod and that Pod is down. How do you troubleshoot?**
-- **How is Azure Key Vault integrated into CI/CD?**
-- **What do you do if an application is down?**
-- **A service has been down for more than two weeks and the customer is asking for an update. What do you tell the customer, how do you troubleshoot it, and what steps do you take so it cannot happen again?**
-- **What goes inside a Dockerfile?**
-- **What goes inside a `deployment.yaml` or a Helm chart?**
+- **[What is the problem with using a very large image in a Dockerfile?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)**
+- **[How do you deploy an application to a Kubernetes cluster — the application deployment only, so explain the CD part.](../devops-tools-and-automation/what-is-gitops.md)**
+- **[A secret is stored in Vault inside a Pod and that Pod is down. How do you troubleshoot?](../devops-tools-and-automation/what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials.md)**
+- **[How is Azure Key Vault integrated into CI/CD?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)**
+- **[What do you do if an application is down?](./how-do-you-answer-scenario-based-troubleshooting-questions.md)**
+- **[A service has been down for more than two weeks and the customer is asking for an update. What do you tell the customer, how do you troubleshoot it, and what steps do you take so it cannot happen again?](../incident-management/how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages.md)**
+- **[What goes inside a Dockerfile?](../docker/what-is-dockerfile.md)**
+- **[What goes inside a `deployment.yaml` or a Helm chart?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)**
 
 ### Round set 2 — automation, APIs, and Ansible at scale (7 YOE)
 
-- **Elaborate on your experience automating and optimising deployment across large infrastructure using AWS, Terraform, and Ansible.**
-- **Describe your experience building CI/CD pipelines and using Docker, Grafana, and Prometheus — and a project where those skills were critical.**
-- **With multi-tenant applications, how do you enforce tenant isolation at the API layer?**
-- **Clients are reporting 504 Gateway Timeout errors. Describe your approach to debugging that.**
+- **[Elaborate on your experience automating and optimising deployment across large infrastructure using AWS, Terraform, and Ansible.](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[Describe your experience building CI/CD pipelines and using Docker, Grafana, and Prometheus — and a project where those skills were critical.](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
+- **[With multi-tenant applications, how do you enforce tenant isolation at the API layer?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)**
+- **[Clients are reporting 504 Gateway Timeout errors. Describe your approach to debugging that.](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)**
 - **How would you implement optimistic locking on a RESTful update endpoint to avoid lost updates?**
-- **If you had to run pre-task checks, main tasks, and post-task validation for patch automation, how would you structure your RedHat automation and virtualisation scripts?**
+- **[If you had to run pre-task checks, main tasks, and post-task validation for patch automation, how would you structure your RedHat automation and virtualisation scripts?](../configuration-management/how-do-you-patch-hundreds-of-servers-safely.md)**
 - **Describe an approach to automating the secure decommissioning of VMs, including data shredding.**
-- **To keep very large Ansible inventories clear, what naming conventions should you follow for groups and hosts?**
-- **Describe the structure and advantages of using an Ansible role to manage a three-tier web application — and what do you mean by a three-tier web application?**
+- **[To keep very large Ansible inventories clear, what naming conventions should you follow for groups and hosts?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)**
+- **[Describe the structure and advantages of using an Ansible role to manage a three-tier web application — and what do you mean by a three-tier web application?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)**
 - **If you have custom plugins that several roles depend on, how do you manage them?**
 - **What is a cloud-agnostic strategy, and how do you use conditionals to make a role cloud-agnostic across AWS, Azure, and GCP?**
-- **How would you structure a multi-stage pipeline in GitHub Actions that builds, tests, and deploys a containerised application to Kubernetes?**
-- **How would you parameterise a workflow so downstream jobs know which environment to deploy to?**
-- **What are the security implications of storing Kubernetes Secrets in etcd without encryption?**
-- **How does Python's global interpreter lock affect multi-threaded web service performance, and what alternatives exist?**
-- **How would you implement feature toggles in a deployment pipeline?**
-- **How would you schedule a task to run every 15 minutes on Windows with PowerShell and on Linux with cron?**
+- **[How would you structure a multi-stage pipeline in GitHub Actions that builds, tests, and deploys a containerised application to Kubernetes?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[How would you parameterise a workflow so downstream jobs know which environment to deploy to?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)**
+- **[What are the security implications of storing Kubernetes Secrets in etcd without encryption?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)**
+- **[How does Python's global interpreter lock affect multi-threaded web service performance, and what alternatives exist?](../scripting-and-automation/what-do-you-use-python-for-as-a-devops-engineer.md)**
+- **[How would you implement feature toggles in a deployment pipeline?](../advanced-devops-cloud/what-is-feature-flagging.md)**
+- **[How would you schedule a task to run every 15 minutes on Windows with PowerShell and on Linux with cron?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)**
 - **How do you reduce the risk of miscommunication when multi-lingual stakeholders are involved in email threads?**
 
 ### Round set 3 — microservices and service mesh (4 YOE)
 
-- **You have a monolith that must become microservices. What prerequisites would you ask of the development and technical teams before starting?**
-- **When designing a microservices infrastructure, which technologies and components — load balancer, service mesh, Kubernetes — would you bring in, and how would you design the estate?**
+- **[You have a monolith that must become microservices. What prerequisites would you ask of the development and technical teams before starting?](../cloud-native-architecture/what-is-the-strangler-fig-pattern-and-how-is-it-used-to-safely-decommission-monolithic-applications.md)**
+- **[When designing a microservices infrastructure, which technologies and components — load balancer, service mesh, Kubernetes — would you bring in, and how would you design the estate?](../cloud-native-architecture/what-are-microservices.md)**
 - **With many services in a service mesh, how do you decide how many control planes and data planes you need?**
-- **What security measures and policies should be in place when using a service mesh?**
-- **Since some service mesh features are available through other tools, is it worth the burden of installing Istio?**
-- **Is a service mesh always needed, or are alternative tools sometimes enough?**
-- **How do you handle service discovery when moving from a monolith to microservices?**
-- **You have a Kubernetes cluster with Pods running, but hitting the URL returns HTTP errors — 403, 404, or 503. What are your troubleshooting steps?**
-- **In your four-year career, what is the biggest achievement you are most satisfied with? And do achievements always need to be big and complex, or can they be simple improvements?**
+- **[What security measures and policies should be in place when using a service mesh?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)**
+- **[Since some service mesh features are available through other tools, is it worth the burden of installing Istio?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)**
+- **[Is a service mesh always needed, or are alternative tools sometimes enough?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)**
+- **[How do you handle service discovery when moving from a monolith to microservices?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)**
+- **[You have a Kubernetes cluster with Pods running, but hitting the URL returns HTTP errors — 403, 404, or 503. What are your troubleshooting steps?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)**
+- **[In your four-year career, what is the biggest achievement you are most satisfied with? And do achievements always need to be big and complex, or can they be simple improvements?](./how-do-you-answer-tell-me-about-a-challenge-you-faced-in-a-devops-interview.md)**
 
 ### Round set 4 — Terraform and AWS focus (4 YOE)
 
 The candidate noted the interviewers were mainly looking for Terraform and AWS experience.
 
-- **Which Terraform commands do you know, and what are the different types of module and why are they used?**
-- **How do you manage the state file, and what is the command to use S3 native locking?**
+- **[Which Terraform commands do you know, and what are the different types of module and why are they used?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)**
+- **[How do you manage the state file, and what is the command to use S3 native locking?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
 - **Explain the process by which you receive a request to create cloud resources.**
-- **Have you come across a scenario where you used `terraform destroy`?**
-- **Explain your Terraform modules.**
-- **Explain your CI/CD pipeline, and what policies do you apply to it?**
-- **What is the difference between GitHub Actions and Argo CD?**
-- **What is the difference between a NAT gateway and an internet gateway?**
-- **What is a route table, and where is it placed?**
+- **[Have you come across a scenario where you used `terraform destroy`?](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[Explain your Terraform modules.](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)**
+- **[Explain your CI/CD pipeline, and what policies do you apply to it?](../cicd/what-is-ci-cd-pipeline.md)**
+- **[What is the difference between GitHub Actions and Argo CD?](../devops-tools-and-automation/what-is-gitops.md)**
+- **[What is the difference between a NAT gateway and an internet gateway?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[What is a route table, and where is it placed?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
 - **What types of alert are there in Dynatrace, and did you install the OneAgent in your applications?**
-- **Explain your roles and responsibilities.**
+- **[Explain your roles and responsibilities.](./how-do-you-describe-your-day-to-day-responsibilities-as-a-devops-engineer.md)**
 
 ### Round set 5 — troubleshooting breadth (9 YOE)
 
-- **Brief me on yourself, your project, and your responsibilities.**
-- **An application on EC2 behind a load balancer suddenly becomes unavailable. How do you troubleshoot?**
-- **AWS billing increased suddenly. How do you identify the cost?**
+- **[Brief me on yourself, your project, and your responsibilities.](./how-do-you-answer-tell-me-about-yourself-in-a-devops-interview.md)**
+- **[An application on EC2 behind a load balancer suddenly becomes unavailable. How do you troubleshoot?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)**
+- **[AWS billing increased suddenly. How do you identify the cost?](../cloud-cost-optimization/how-do-you-investigate-a-sudden-spike-in-your-cloud-bill.md)**
 - **A developer asks for an EC2 instance for local deployment. How do you provide it, and what instance type would you create?**
-- **A Pod is going into `CrashLoopBackOff`. How do you troubleshoot?**
-- **The Kubernetes deployment succeeded but you cannot access the application externally. How do you troubleshoot?**
-- **When a Kubernetes node fails, what happens?**
-- **From a production perspective, what should you configure in a Pod specification?**
-- **What is Git, why do we use it, and what is a branching strategy?**
-- **How do you write YAML for a CI/CD pipeline from scratch to test and deploy from dev to UAT?**
-- **What is Maven, and explain its repositories.**
-- **You must deploy an application to 100 servers using Ansible. How do you do it?**
+- **[A Pod is going into `CrashLoopBackOff`. How do you troubleshoot?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)**
+- **[The Kubernetes deployment succeeded but you cannot access the application externally. How do you troubleshoot?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints.md)**
+- **[When a Kubernetes node fails, what happens?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)**
+- **[From a production perspective, what should you configure in a Pod specification?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)**
+- **[What is Git, why do we use it, and what is a branching strategy?](../version-control/what-is-git-branching-strategy.md)**
+- **[How do you write YAML for a CI/CD pipeline from scratch to test and deploy from dev to UAT?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
+- **[What is Maven, and explain its repositories.](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)**
+- **[You must deploy an application to 100 servers using Ansible. How do you do it?](../configuration-management/how-do-you-run-ansible-at-scale-across-thousands-of-hosts.md)**
 - **Docker containers stopped suddenly after starting. How do you troubleshoot?**
-- **A Jenkins pipeline deployment failed in production but works in dev. How do you troubleshoot and fix it?**
-- **What is Argo CD and why do we use it? And what is GitOps?**
-- **In AWS, how do you configure subdomains registered with an external registrar?**
+- **[A Jenkins pipeline deployment failed in production but works in dev. How do you troubleshoot and fix it?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)**
+- **[What is Argo CD and why do we use it? And what is GitOps?](../devops-tools-and-automation/what-is-gitops.md)**
+- **[In AWS, how do you configure subdomains registered with an external registrar?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)**
 
 ## Example
 

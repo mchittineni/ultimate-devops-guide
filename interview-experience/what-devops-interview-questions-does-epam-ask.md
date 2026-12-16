@@ -26,129 +26,129 @@ tags:
 
 **Kubernetes**
 
-- **How do you create and use custom resources — CRDs — in Kubernetes?**
-- **What are namespaces in Kubernetes and what do they isolate?**
-- **What is the difference between a Deployment and a StatefulSet?**
-- **What is role-based access control?**
-- **What is the difference between the cluster autoscaler and the horizontal Pod autoscaler?**
+- **[How do you create and use custom resources — CRDs — in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)**
+- **[What are namespaces in Kubernetes and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)**
+- **[What is the difference between a Deployment and a StatefulSet?](../container-orchestration-advanced/what-are-statefulsets-in-kubernetes.md)**
+- **[What is role-based access control?](../kubernetes/how-does-rbac-work-in-kubernetes.md)**
+- **[What is the difference between the cluster autoscaler and the horizontal Pod autoscaler?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)**
 
 **Terraform**
 
-- **What is a provider?**
-- **How do you manage Terraform state?**
-- **Do you keep state locally or remotely, and which configuration block do you use to store it remotely?**
-- **What is a Terraform module?**
-- **How do you manage multiple environments in Terraform?**
+- **[What is a provider?](../infrastructure-as-code/what-are-terraform-providers.md)**
+- **[How do you manage Terraform state?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[Do you keep state locally or remotely, and which configuration block do you use to store it remotely?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[What is a Terraform module?](../infrastructure-as-code/how-do-you-write-and-structure-a-reusable-terraform-module.md)**
+- **[How do you manage multiple environments in Terraform?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
 
 **AWS**
 
-- **What are the use cases for CloudWatch?**
-- **What are ECS and EKS, and how do they differ?**
-- **What is Fargate?**
-- **What are the limitations of Lambda?**
-- **How does Lambda work with container images?**
-- **What is an EC2 instance?**
-- **What is Direct Connect?**
+- **[What are the use cases for CloudWatch?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)**
+- **[What are ECS and EKS, and how do they differ?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
+- **[What is Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
+- **[What are the limitations of Lambda?](../serverless-architecture/what-is-aws-lambda.md)**
+- **[How does Lambda work with container images?](../serverless-architecture/what-is-aws-lambda.md)**
+- **[What is an EC2 instance?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)**
+- **[What is Direct Connect?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)**
 - **What is Storage Gateway?**
-- **Explain VPC, NAT gateway, S3, Route 53, VPC peering, Transit Gateway, and auto-scaling groups.**
-- **What is the difference between a security group and a network ACL?**
+- **[Explain VPC, NAT gateway, S3, Route 53, VPC peering, Transit Gateway, and auto-scaling groups.](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)**
+- **[What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
 
 **Docker and Linux**
 
-- **What is the difference between `COPY` and `ADD` in a Dockerfile?**
-- **What is the difference between `CMD` and `ENTRYPOINT`?**
+- **[What is the difference between `COPY` and `ADD` in a Dockerfile?](../docker/what-is-the-difference-between-the-copy-and-add-instructions-in-a-dockerfile.md)**
+- **[What is the difference between `CMD` and `ENTRYPOINT`?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
 - **What do `RUN` and `docker exec` each do, and how do they differ?**
-- **What lives under `/var` and `/opt` on a Linux filesystem?**
-- **Write a script that takes `test.log` as an argument, searches it for the patterns `error` and `warning`, and writes the error matches to one file and the warning matches to another.**
+- **[What lives under `/var` and `/opt` on a Linux filesystem?](../linux-administration/what-is-linux-file-system-hierarchy.md)**
+- **[Write a script that takes `test.log` as an argument, searches it for the patterns `error` and `warning`, and writes the error matches to one file and the warning matches to another.](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)**
 
 ### Round set 2 — AWS specialist round (7 YOE, AWS DevOps)
 
 **Load balancing, networking, and IP addressing**
 
-- **What is the difference between an ALB and an NLB?**
-- **What is a VPC endpoint for, with a use case?**
-- **What is Transit Gateway in AWS?**
-- **Having connected several VPCs through a Transit Gateway, how do you block traffic from A to B and from B to C?**
-- **An EC2 instance in a private subnet needs to receive inbound traffic. How do you enable that — without using a NAT gateway?**
-- **How do you tighten security on your load balancer?**
-- **Can you attach multiple load balancers to different sub-pages of one site?**
-- **Can a single VPC carry two different CIDR blocks — a `172.` range and a `192.` range?**
-- **What is the difference between a public and a private IP address?**
-- **Given an address, how do you determine whether it is public or private? For example, is `90.0.0.9/0` public or private, and is `192.90.90.88/12` a private address or a host address?**
+- **[What is the difference between an ALB and an NLB?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)**
+- **[What is a VPC endpoint for, with a use case?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)**
+- **[What is Transit Gateway in AWS?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[Having connected several VPCs through a Transit Gateway, how do you block traffic from A to B and from B to C?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)**
+- **[An EC2 instance in a private subnet needs to receive inbound traffic. How do you enable that — without using a NAT gateway?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)**
+- **[How do you tighten security on your load balancer?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)**
+- **[Can you attach multiple load balancers to different sub-pages of one site?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)**
+- **[Can a single VPC carry two different CIDR blocks — a `172.` range and a `192.` range?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[What is the difference between a public and a private IP address?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[Given an address, how do you determine whether it is public or private? For example, is `90.0.0.9/0` public or private, and is `192.90.90.88/12` a private address or a host address?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
 
 **Images, instances, and scaling**
 
-- **What is the difference between an AMI and a snapshot?**
+- **[What is the difference between an AMI and a snapshot?](../devops-tools-and-automation/what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds.md)**
 - **Can you derive AMI details from a snapshot?**
-- **The development team changed the AMI in an auto-scaling group's launch template. How do you make sure the new version actually gets deployed?**
-- **What is `user_data` on an EC2 instance used for?**
+- **[The development team changed the AMI in an auto-scaling group's launch template. How do you make sure the new version actually gets deployed?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[What is `user_data` on an EC2 instance used for?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)**
 - **What are the different instance profile types?**
 - **What are the different EC2 instance families?**
-- **What is the difference between Spot and Reserved Instances?**
-- **The auto-scaling group is under heavy load and has launched two instances, but provisioning takes two to three minutes and the ASG terminates them before they are ready. How do you prevent that?**
-- **Traffic is consistently heavy between 5 PM and 8 PM every day. How do you configure the ASG for that?**
-- **What is AWS Image Builder?**
+- **[What is the difference between Spot and Reserved Instances?](../cloud-cost-optimization/what-is-the-difference-between-aws-savings-plans-reserved-instances-and-on-demand-pricing.md)**
+- **[The auto-scaling group is under heavy load and has launched two instances, but provisioning takes two to three minutes and the ASG terminates them before they are ready. How do you prevent that?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[Traffic is consistently heavy between 5 PM and 8 PM every day. How do you configure the ASG for that?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[What is AWS Image Builder?](../devops-tools-and-automation/what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds.md)**
 
 **Containers**
 
-- **What is the difference between Fargate and EKS worker nodes?**
-- **How do you update an EKS cluster?**
+- **[What is the difference between Fargate and EKS worker nodes?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
+- **[How do you update an EKS cluster?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
 
 **Monitoring and logs**
 
-- **How do you check load balancer health through an AWS service?**
-- **How do you separate the critical entries out of VPC Flow Logs?**
+- **[How do you check load balancer health through an AWS service?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[How do you separate the critical entries out of VPC Flow Logs?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)**
 - **If all your VPC Flow Logs are going to an S3 bucket, how do you actually query them?**
 
 **Edge and API**
 
-- **How do you customise a WAF?**
+- **[How do you customise a WAF?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)**
 - **How do you configure CloudFront?**
-- **How do you configure API Gateway?**
+- **[How do you configure API Gateway?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)**
 
 ### Round set 3 — architecture and DevSecOps round (6 YOE)
 
 **Platform and CI/CD design**
 
-- **How would you design a scalable, highly available CI/CD system serving microservices across multiple teams?**
-- **What are the best practices for managing pipeline-as-code in large, distributed teams?**
-- **How would you dynamically provision ephemeral dev and test environments from pipelines?**
-- **In a monorepo, how do you ensure only the affected services are built and deployed?**
-- **How do you implement GitOps in a Kubernetes environment?**
-- **How would you build a fully automated blue-green deployment for Kubernetes microservices?**
-- **How do you implement canary deployment with real-time monitoring and automatic rollback?**
+- **[How would you design a scalable, highly available CI/CD system serving microservices across multiple teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)**
+- **[What are the best practices for managing pipeline-as-code in large, distributed teams?](../cicd/what-is-pipeline-as-code-and-how-do-modern-ci-systems-validate-and-isolate-pipeline-runs.md)**
+- **[How would you dynamically provision ephemeral dev and test environments from pipelines?](../cicd/what-are-ephemeral-preview-environments-and-how-do-you-manage-their-lifecycle-and-cleanup.md)**
+- **[In a monorepo, how do you ensure only the affected services are built and deployed?](../cicd/how-do-you-design-ci-cd-for-a-microservices-architecture.md)**
+- **[How do you implement GitOps in a Kubernetes environment?](../devops-tools-and-automation/what-is-gitops.md)**
+- **[How would you build a fully automated blue-green deployment for Kubernetes microservices?](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[How do you implement canary deployment with real-time monitoring and automatic rollback?](../api-gateway-and-service-mesh/how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway.md)**
 
 **Kubernetes at scale**
 
-- **Explain the Kubernetes control-plane components and how you would harden each for production.**
-- **How would you scale a cluster horizontally across regions while still guaranteeing zero-downtime upgrades?**
-- **What is a PodDisruptionBudget and how do you use one for critical workloads?**
-- **How do you implement and manage network policies for strict inter-service communication?**
-- **How do you manage secrets and configuration securely at scale in Kubernetes without breaking a GitOps workflow?**
+- **[Explain the Kubernetes control-plane components and how you would harden each for production.](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[How would you scale a cluster horizontally across regions while still guaranteeing zero-downtime upgrades?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)**
+- **[What is a PodDisruptionBudget and how do you use one for critical workloads?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)**
+- **[How do you implement and manage network policies for strict inter-service communication?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)**
+- **[How do you manage secrets and configuration securely at scale in Kubernetes without breaking a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)**
 
 **Terraform at scale**
 
-- **How would you manage cross-region deployments with Terraform in a multi-cloud setup?**
-- **How would you refactor a legacy Terraform codebase shared by several teams to follow DRY and modular practice?**
-- **Explain the internals of how Terraform builds its dependency graph during planning.**
-- **How do you isolate state files across multiple environments and teams?**
-- **What is your strategy for preventing and recovering from a corrupted or deleted remote backend state file?**
-- **Have you implemented policy-as-code with Sentinel or OPA alongside Terraform? Give a real use case.**
+- **[How would you manage cross-region deployments with Terraform in a multi-cloud setup?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
+- **[How would you refactor a legacy Terraform codebase shared by several teams to follow DRY and modular practice?](../infrastructure-as-code/how-do-you-refactor-terraform-code-safely-using-moved-blocks-without-destroying-infrastructure.md)**
+- **[Explain the internals of how Terraform builds its dependency graph during planning.](../infrastructure-as-code/what-is-the-difference-between-terraform-depends-on-data-sources-and-implicit-resource-references.md)**
+- **[How do you isolate state files across multiple environments and teams?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
+- **[What is your strategy for preventing and recovering from a corrupted or deleted remote backend state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)**
+- **[Have you implemented policy-as-code with Sentinel or OPA alongside Terraform? Give a real use case.](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)**
 
 **Security, compliance, and DR**
 
-- **How would you design an end-to-end DevSecOps pipeline for a fintech application under strict compliance requirements such as PCI-DSS?**
-- **What is your strategy for container image security across every stage of the pipeline?**
-- **How would you add runtime threat detection to Kubernetes using Falco or Sysdig?**
-- **How do you enforce compliance and auditability in CI/CD across global regions — GDPR, HIPAA?**
-- **How do you secure cloud-native DevOps infrastructure using identity federation, for example Entra ID with AWS IAM?**
-- **How do you set up workload identity federation between GitHub Actions and Google Cloud or Azure securely?**
+- **[How would you design an end-to-end DevSecOps pipeline for a fintech application under strict compliance requirements such as PCI-DSS?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)**
+- **[What is your strategy for container image security across every stage of the pipeline?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)**
+- **[How would you add runtime threat detection to Kubernetes using Falco or Sysdig?](../secops/how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters.md)**
+- **[How do you enforce compliance and auditability in CI/CD across global regions — GDPR, HIPAA?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)**
+- **[How do you secure cloud-native DevOps infrastructure using identity federation, for example Entra ID with AWS IAM?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)**
+- **[How do you set up workload identity federation between GitHub Actions and Google Cloud or Azure securely?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)**
 
 **Observability, cost, and resilience**
 
-- **How would you implement centralised logging across multiple cloud platforms and environments?**
-- **How do you keep autoscaling cost-efficient when CI/CD drives high workloads?**
-- **Describe a case where you designed a disaster recovery strategy for DevOps infrastructure.**
+- **[How would you implement centralised logging across multiple cloud platforms and environments?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)**
+- **[How do you keep autoscaling cost-efficient when CI/CD drives high workloads?](../cloud-cost-optimization/how-do-you-leverage-spot-preemptible-instances-in-kubernetes-without-impacting-production-workloads.md)**
+- **[Describe a case where you designed a disaster recovery strategy for DevOps infrastructure.](../backup-and-disaster-recovery/how-do-you-execute-a-disaster-recovery-failover-with-minimal-rto-and-rpo.md)**
 
 ## Example
 

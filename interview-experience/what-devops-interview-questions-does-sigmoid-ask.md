@@ -25,112 +25,112 @@ tags:
 
 ### Round set 1 — coding and Kubernetes basics (7 YOE)
 
-- **Reverse a string using a `for` loop.**
-- **Check whether a string is a palindrome using a `for` loop.**
-- **Given `"Hello World Hello"`, count how many times `Hello` is repeated.**
-- **What is the difference between a ReplicaSet and a ReplicationController?**
-- **What are your Kubernetes backup policies?**
-- **How do you handle deployment failures?**
-- **What happens if the control-plane node fails suddenly?**
+- **[Reverse a string using a `for` loop.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Check whether a string is a palindrome using a `for` loop.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Given `"Hello World Hello"`, count how many times `Hello` is repeated.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[What is the difference between a ReplicaSet and a ReplicationController?](../kubernetes/what-is-the-difference-between-a-deployment-and-a-replicaset-in-kubernetes.md)**
+- **[What are your Kubernetes backup policies?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)**
+- **[How do you handle deployment failures?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)**
+- **[What happens if the control-plane node fails suddenly?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)**
 
 ### Round set 2 — Kubernetes resources, Terraform, and log parsing (7 YOE)
 
-- **What is `terraform taint`?**
-- **How do you limit resource usage in Kubernetes? Write the YAML showing requests and limits.**
-- **Write a Deployment named `space-alien-welcome-message-generator` using image `httpd:alpine` with one replica, and a readiness probe that runs `stat /tmp/ready` so the Pod becomes ready once that file exists — with `initialDelaySeconds: 10` and `periodSeconds: 5`.**
-- **If the liveness probe is healthy but the readiness probe is failing, what happens?**
+- **[What is `terraform taint`?](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[How do you limit resource usage in Kubernetes? Write the YAML showing requests and limits.](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)**
+- **[Write a Deployment named `space-alien-welcome-message-generator` using image `httpd:alpine` with one replica, and a readiness probe that runs `stat /tmp/ready` so the Pod becomes ready once that file exists — with `initialDelaySeconds: 10` and `periodSeconds: 5`.](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
+- **[If the liveness probe is healthy but the readiness probe is failing, what happens?](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
 - **How would you find out whether data was lost when switching back between databases?**
-- **Have you integrated a global load balancer with a Kubernetes cluster?**
-- **How do you enable RBAC for service accounts?**
-- **You created a resource through Terraform and it failed during provisioning. What happens?**
-- **What is `null_resource` for in Terraform?**
-- **If a developer accidentally hardcoded a password in source code and pushed it, how do you catch and fix that in the CI process?**
-- **If a Terraform deployment fails, what is your approach?**
-- **Write a script that reads a log and alerts when the same error message occurs more than three times.** The sample input mixes `ERROR` and `INFO` lines, and the expected output is one `[ALERT]` line per repeated message.
+- **[Have you integrated a global load balancer with a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)**
+- **[How do you enable RBAC for service accounts?](../kubernetes/how-does-rbac-work-in-kubernetes.md)**
+- **[You created a resource through Terraform and it failed during provisioning. What happens?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)**
+- **[What is `null_resource` for in Terraform?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)**
+- **[If a developer accidentally hardcoded a password in source code and pushed it, how do you catch and fix that in the CI process?](../cicd/how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines.md)**
+- **[If a Terraform deployment fails, what is your approach?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)**
+- **[Write a script that reads a log and alerts when the same error message occurs more than three times.](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)** The sample input mixes `ERROR` and `INFO` lines, and the expected output is one `[ALERT]` line per repeated message.
 - **What is a DNS custom resolver?**
-- **Which metrics do you use for monitoring?**
+- **[Which metrics do you use for monitoring?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)**
 
 ### Round set 3 — regional failure and design (7 YOE)
 
-- **A load balancer is created in one region and that region goes down. What happens?**
-- **RDS is hosted in one region with read replicas in others. That primary region goes down — how do you redirect traffic, given that a second writable database is too expensive for the client?**
-- **Which deployment strategy is best if you only have one Pod running?**
-- **If you use blue-green deployment, exactly which configuration do you change to reroute traffic between blue and green?**
-- **A new web deployment went out today. How do you make sure the application is behaving, and find problems before users do?**
-- **What are the practical difficulties of running infrastructure in two different regions?**
-- **What is the failover mechanism in a load balancer?**
+- **[A load balancer is created in one region and that region goes down. What happens?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)**
+- **[RDS is hosted in one region with read replicas in others. That primary region goes down — how do you redirect traffic, given that a second writable database is too expensive for the client?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)**
+- **[Which deployment strategy is best if you only have one Pod running?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
+- **[If you use blue-green deployment, exactly which configuration do you change to reroute traffic between blue and green?](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[A new web deployment went out today. How do you make sure the application is behaving, and find problems before users do?](../core-devops-concepts/what-is-progressive-delivery-and-how-does-it-differ-from-traditional-deployment-strategies.md)**
+- **[What are the practical difficulties of running infrastructure in two different regions?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)**
+- **[What is the failover mechanism in a load balancer?](../scalability-and-high-availability/what-is-load-balancing.md)**
 - **Is it possible to have an auto-scaling group and a load balancer in different regions?**
-- **Write a shell script to delete log files older than 30 days.**
-- **How do you create a non-root user in a Dockerfile, and how do you create custom images?**
-- **How do you enable debug logs in Terraform?**
-- **Create a system design for a three-tier architecture with security and availability in place.**
-- **Write a Python script for: given a string, find the length of the longest substring without duplicate characters.**
+- **[Write a shell script to delete log files older than 30 days.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
+- **[How do you create a non-root user in a Dockerfile, and how do you create custom images?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)**
+- **[How do you enable debug logs in Terraform?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)**
+- **[Create a system design for a three-tier architecture with security and availability in place.](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)**
+- **[Write a Python script for: given a string, find the length of the longest substring without duplicate characters.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
 
 ### Round set 4 — three-round in-person process (4-7 YOE)
 
 **Round 1 — whiteboard architecture**
 
-- **Walk me through the flow from development to production, and the security checks in your CI pipeline.**
-- **What branching strategy does your organisation follow, and why that one over the alternatives?**
-- **Design a three-tier architecture on AWS — frontend, backend, and database — with security best practices, high availability, and low latency. As a DevOps engineer you must choose the optimal option for each component: should the database run as a StatefulSet or as a managed cloud database, should the frontend be a Pod or S3 with CloudFront, and so on.**
-- **How can you tell whether a subnet is public or private — what has to be in place?**
-- **How is an end user able to reach an application running in Pods on private-subnet nodes?**
-- **What is Route 53, and in what order does traffic actually flow when a user requests or submits something from the UI?**
-- **Explain every component involved from the user's request in the UI to the request reaching the backend Pod, and how they connect to ensure inbound and outbound flow — including firewall, NACL, security groups, and route tables.**
-- **If you used a Service of type LoadBalancer and the cluster is in a private subnet, how is it able to create a load balancer in a public subnet? Which control-plane component does that, and how does it get the access?**
-- **Why did you choose EKS over ECS?**
-- **How are you managing the cluster nodes?**
-- **For your specific architecture, how many IP addresses across all components would be sufficient out of the available addresses in both subnets of your VPC?**
-- **There is a DDoS attack on your cluster nodes or services consuming 100% of resources. What steps do you take to recover, and what do you put in place to prevent it in future?**
-- **How are you handling high availability in your cluster, and why did you choose a specific feature over similar alternatives?**
-- **Why does your cluster need a NAT gateway, and where must it be placed to work as intended?**
-- **Write a script that finds a particular name in a file and replaces it with another word — and run it.**
-- **Write a script that finds the first occurrence of a pattern in a file and extracts the full line containing it — and run it.**
-- **Write a script that finds all files in the current directory and subdirectories modified more than 5 hours ago but not before today.**
+- **[Walk me through the flow from development to production, and the security checks in your CI pipeline.](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)**
+- **[What branching strategy does your organisation follow, and why that one over the alternatives?](../version-control/what-is-git-branching-strategy.md)**
+- **[Design a three-tier architecture on AWS — frontend, backend, and database — with security best practices, high availability, and low latency. As a DevOps engineer you must choose the optimal option for each component: should the database run as a StatefulSet or as a managed cloud database, should the frontend be a Pod or S3 with CloudFront, and so on.](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)**
+- **[How can you tell whether a subnet is public or private — what has to be in place?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[How is an end user able to reach an application running in Pods on private-subnet nodes?](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
+- **[What is Route 53, and in what order does traffic actually flow when a user requests or submits something from the UI?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)**
+- **[Explain every component involved from the user's request in the UI to the request reaching the backend Pod, and how they connect to ensure inbound and outbound flow — including firewall, NACL, security groups, and route tables.](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)**
+- **[If you used a Service of type LoadBalancer and the cluster is in a private subnet, how is it able to create a load balancer in a public subnet? Which control-plane component does that, and how does it get the access?](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
+- **[Why did you choose EKS over ECS?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
+- **[How are you managing the cluster nodes?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)**
+- **[For your specific architecture, how many IP addresses across all components would be sufficient out of the available addresses in both subnets of your VPC?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)**
+- **[There is a DDoS attack on your cluster nodes or services consuming 100% of resources. What steps do you take to recover, and what do you put in place to prevent it in future?](../network-security/what-are-ddos-attack-vectors-and-how-do-anycast-routing-scrubbing-centers-and-rate-limiting-mitigate-them.md)**
+- **[How are you handling high availability in your cluster, and why did you choose a specific feature over similar alternatives?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)**
+- **[Why does your cluster need a NAT gateway, and where must it be placed to work as intended?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[Write a script that finds a particular name in a file and replaces it with another word — and run it.](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)**
+- **[Write a script that finds the first occurrence of a pattern in a file and extracts the full line containing it — and run it.](../linux-administration/how-do-you-analyse-logs-and-text-files-with-grep-awk-and-sed.md)**
+- **[Write a script that finds all files in the current directory and subdirectories modified more than 5 hours ago but not before today.](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)**
 
 **Round 2 — cloud DevOps architect**
 
-- **Write a Python script to reverse a string without a loop, without slicing shortcuts, and without built-in functions or libraries.**
-- **Write a Python script that takes an integer of at least two digits and reports whether it is divisible by only 3, only 5, or both — returning only the combined result when both apply. If divisible by neither, check whether it is prime; if it is not prime, return the list of all its divisors excluding 1 and itself.**
-- **Draw and explain your current project's end-to-end architecture, including the measures you took for security and for complying with your SLA.**
-- **How do you handle CI integration across dev, test, QA, staging, and production?**
-- **Which branching strategy do you follow, and how did you wire it into the CI pipeline so pushed code deploys to the right environment cluster? Where exactly in the CI code did you handle deploying to dev, then QA, and so on to production, and how did you handle pull-request checks and approvals?**
-- **What activities happen after deploying to each environment and before it is ready for the next one?**
-- **Did you use AWS accounts, and how did you segregate environments within AWS?**
-- **How is a `data` block different from a `resource` block in Terraform? Give a scenario where both are used together.**
-- **A new integration requires a couple of Terraform-managed resources to be taken completely out of the Terraform lifecycle and handled manually. Propose an approach that leaves them untouched and undestroyed while making them independent.**
-- **What is `taint` in Terraform? Give a scenario where you need it and explain how it works.**
-- **What are Terraform workspaces, and what is the main requirement for using them?**
-- **A configuration change to a Terraform resource caused brief downtime during apply. What might have caused it, how do you handle config changes in future for minimum downtime, and write the Terraform code that handles it.**
-- **Explain the S3 lifecycle, and what the S3 storage classes are.**
-- **Have you worked on CloudFront, and how did you use it to serve the front-end static code for the UI?**
-- **What is the Kubernetes API? Can you connect to it with REST calls directly from an external application, the way `kubectl` connects to the endpoints exposed by the API server?**
-- **If a recent deployment introduced a problem, how do you roll it back? Is it just `kubectl rollout undo`, and how does it know which image to revert to — does it read that from the image repository or somewhere else?**
+- **[Write a Python script to reverse a string without a loop, without slicing shortcuts, and without built-in functions or libraries.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Write a Python script that takes an integer of at least two digits and reports whether it is divisible by only 3, only 5, or both — returning only the combined result when both apply. If divisible by neither, check whether it is prime; if it is not prime, return the list of all its divisors excluding 1 and itself.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Draw and explain your current project's end-to-end architecture, including the measures you took for security and for complying with your SLA.](./how-do-you-explain-your-devops-project-in-an-interview.md)**
+- **[How do you handle CI integration across dev, test, QA, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
+- **[Which branching strategy do you follow, and how did you wire it into the CI pipeline so pushed code deploys to the right environment cluster? Where exactly in the CI code did you handle deploying to dev, then QA, and so on to production, and how did you handle pull-request checks and approvals?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
+- **[What activities happen after deploying to each environment and before it is ready for the next one?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)**
+- **[Did you use AWS accounts, and how did you segregate environments within AWS?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)**
+- **[How is a `data` block different from a `resource` block in Terraform? Give a scenario where both are used together.](../infrastructure-as-code/what-is-the-difference-between-terraform-depends-on-data-sources-and-implicit-resource-references.md)**
+- **[A new integration requires a couple of Terraform-managed resources to be taken completely out of the Terraform lifecycle and handled manually. Propose an approach that leaves them untouched and undestroyed while making them independent.](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[What is `taint` in Terraform? Give a scenario where you need it and explain how it works.](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[What are Terraform workspaces, and what is the main requirement for using them?](../infrastructure-as-code/how-do-you-structure-terraform-code-for-multiple-environments-and-providers.md)**
+- **[A configuration change to a Terraform resource caused brief downtime during apply. What might have caused it, how do you handle config changes in future for minimum downtime, and write the Terraform code that handles it.](../infrastructure-as-code/how-do-you-stop-terraform-from-destroying-or-recreating-a-resource.md)**
+- **[Explain the S3 lifecycle, and what the S3 storage classes are.](../aws-engineering/what-are-the-s3-storage-classes-and-when-do-you-use-each.md)**
+- **[Have you worked on CloudFront, and how did you use it to serve the front-end static code for the UI?](../aws-engineering/how-do-you-secure-and-manage-the-lifecycle-of-an-s3-bucket.md)**
+- **[What is the Kubernetes API? Can you connect to it with REST calls directly from an external application, the way `kubectl` connects to the endpoints exposed by the API server?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)**
+- **[If a recent deployment introduced a problem, how do you roll it back? Is it just `kubectl rollout undo`, and how does it know which image to revert to — does it read that from the image repository or somewhere else?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
 
 **Round 3 — managerial plus technical**
 
-- **Explain the use of these Linux commands: `finger`, `comm`, `netstat`, `jq`, `yq`, `at`, `atq`, `shuf`, `lsblk`, `less`, `last`, `nc`, `mtr`, `iftop`, `lsof`, `blkid`, `mkfs`, `nice`.**
-- **Write a Python script that takes a single capital letter as input — rejecting lowercase and non-alphabetic input — then, from a given CSV-style file, finds the minimum, maximum, and sum of the numbers on the lines matching that letter, prints them, and then deletes those matched lines from the file.**
-- **An application log is updating in real time and contains many IP addresses that attempted to connect. Write a Python script that returns all the unique IP addresses along with the total count of unique addresses.**
-- **Write a three-stage Dockerfile using the pre-built images provided for each stage: stage one sets and copies environment config files, environment variables, and shell profiles such as `.bashrc` that already ship with the image; stage two uses those files, performs prerequisite tasks, and builds the code from the current directory; stage three uses the previous stage's output to build the image.**
-- **Explain how image creation happens — what layers are, how they form, and what the final-stage image actually contains.**
-- **Which steps or commands in a Dockerfile create intermediate images, and once the final image exists are those intermediate images still used?**
-- **What is the difference between `CMD` and `ENTRYPOINT`? Explain with a scenario how and why you use both together.**
-- **If a Dockerfile contains multiple `CMD` and `ENTRYPOINT` lines, will the build error? If not, how does Docker handle them?**
+- **[Explain the use of these Linux commands: `finger`, `comm`, `netstat`, `jq`, `yq`, `at`, `atq`, `shuf`, `lsblk`, `less`, `last`, `nc`, `mtr`, `iftop`, `lsof`, `blkid`, `mkfs`, `nice`.](../linux-administration/what-are-the-basic-linux-commands-every-devops-engineer-should-know.md)**
+- **[Write a Python script that takes a single capital letter as input — rejecting lowercase and non-alphabetic input — then, from a given CSV-style file, finds the minimum, maximum, and sum of the numbers on the lines matching that letter, prints them, and then deletes those matched lines from the file.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[An application log is updating in real time and contains many IP addresses that attempted to connect. Write a Python script that returns all the unique IP addresses along with the total count of unique addresses.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
+- **[Write a three-stage Dockerfile using the pre-built images provided for each stage: stage one sets and copies environment config files, environment variables, and shell profiles such as `.bashrc` that already ship with the image; stage two uses those files, performs prerequisite tasks, and builds the code from the current directory; stage three uses the previous stage's output to build the image.](../docker/how-does-docker-multi-stage-building-optimize-container-security-and-image-size.md)**
+- **[Explain how image creation happens — what layers are, how they form, and what the final-stage image actually contains.](../docker/how-does-docker-layer-caching-work.md)**
+- **[Which steps or commands in a Dockerfile create intermediate images, and once the final image exists are those intermediate images still used?](../docker/how-does-docker-layer-caching-work.md)**
+- **[What is the difference between `CMD` and `ENTRYPOINT`? Explain with a scenario how and why you use both together.](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
+- **[If a Dockerfile contains multiple `CMD` and `ENTRYPOINT` lines, will the build error? If not, how does Docker handle them?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)**
 - **What is a publisher in Jenkins?**
-- **What are executors in Jenkins, and how do they work under the hood?**
-- **How did you set up SonarQube in your Jenkins pipeline, what are quality gates, and how did you set the threshold checks for code coverage using the developers' test reports?**
-- **In an Ansible playbook, how do you pass the output of one task to the next — especially across different blocks, for example from the first block to the second, or from the fourth block to later tasks?**
-- **If Services already route traffic to the right Pod, why do you need extra load-balancing capabilities such as host-based and path-based routing? What can a standalone Service not handle? For example, as a user browses various product details, how does the frontend fetch data from the right backend Pod, and how are the API calls to the backend and to the database handled?**
+- **[What are executors in Jenkins, and how do they work under the hood?](../cicd/how-do-you-run-and-secure-a-jenkins-controller-in-production.md)**
+- **[How did you set up SonarQube in your Jenkins pipeline, what are quality gates, and how did you set the threshold checks for code coverage using the developers' test reports?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
+- **[In an Ansible playbook, how do you pass the output of one task to the next — especially across different blocks, for example from the first block to the second, or from the fourth block to later tasks?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)**
+- **[If Services already route traffic to the right Pod, why do you need extra load-balancing capabilities such as host-based and path-based routing? What can a standalone Service not handle? For example, as a user browses various product details, how does the frontend fetch data from the right backend Pod, and how are the API calls to the backend and to the database handled?](../kubernetes/how-do-you-expose-an-application-running-in-kubernetes-to-the-outside-world.md)**
 - **How does a real-time application such as a multiplayer game or a streaming service handle heavy concurrent user sessions without latency or delay?**
-- **A live production application suddenly develops latency — requests that took 5 ms now take around 5 minutes. How do you troubleshoot, do a deep root cause analysis to find the exact source, and resolve it quickly given the application is critical?**
-- **Write a PromQL expression that alerts if CPU usage is above 80% on any node.**
-- **How would you alert if CPU usage stays above 90% for five minutes, but only when the number of running Pods is below five?**
-- **What is the difference between a custom resource and a CustomResourceDefinition?**
-- **Explain the end-to-end ELK stack setup in your current cluster.**
-- **How does Kibana connect to Elasticsearch? Write the YAML snippet that handles that connectivity.**
-- **What are operators in Kubernetes, and is an Elastic operator involved in how Elasticsearch runs?**
-- **A MySQL operator runs in a Pod on one of your nodes. How is the database it manages different from a plain Pod started from a MySQL image via a Deployment? Beyond handling updates, version changes, lifecycle, vulnerabilities, and security, what further advantages does it give — explain with scenarios.**
+- **[A live production application suddenly develops latency — requests that took 5 ms now take around 5 minutes. How do you troubleshoot, do a deep root cause analysis to find the exact source, and resolve it quickly given the application is critical?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)**
+- **[Write a PromQL expression that alerts if CPU usage is above 80% on any node.](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)**
+- **[How would you alert if CPU usage stays above 90% for five minutes, but only when the number of running Pods is below five?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)**
+- **[What is the difference between a custom resource and a CustomResourceDefinition?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)**
+- **[Explain the end-to-end ELK stack setup in your current cluster.](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)**
+- **[How does Kibana connect to Elasticsearch? Write the YAML snippet that handles that connectivity.](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)**
+- **[What are operators in Kubernetes, and is an Elastic operator involved in how Elasticsearch runs?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)**
+- **[A MySQL operator runs in a Pod on one of your nodes. How is the database it manages different from a plain Pod started from a MySQL image via a Deployment? Beyond handling updates, version changes, lifecycle, vulnerabilities, and security, what further advantages does it give — explain with scenarios.](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)**
 - **If you must run exactly one MySQL database on every node in the cluster, how would you set that up using custom operators?**
 
 ## Example

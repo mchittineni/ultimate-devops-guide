@@ -26,90 +26,90 @@ tags:
 
 **Round 1 — Spring Boot, security, and AWS**
 
-- **Explain the project you are currently working on.**
+- **[Explain the project you are currently working on.](./how-do-you-explain-your-devops-project-in-an-interview.md)**
 - **Which Spring Boot starters have you used?**
 - **How have you implemented transaction management?**
 - **How do you connect to two databases, and how do you guarantee rollback when an exception is thrown?**
-- **How do you manage code coverage in your project?**
-- **How do you load test the application?**
-- **How have you implemented security in your project?**
+- **[How do you manage code coverage in your project?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)**
+- **[How do you load test the application?](../performance-testing/how-do-you-load-test-safely-against-production.md)**
+- **[How have you implemented security in your project?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)**
 - **Explain the Okta integration for identity and access management.**
-- **How do you secure internal communication between microservices?**
-- **How do you implement a retry mechanism for a failed API call?**
-- **How do you implement blue-green deployment in your project?**
-- **How do you deploy an application to AWS?**
-- **What is serverless on AWS, and how are you using it?**
-- **How would you handle the case where the payment succeeds but the order or shipping service fails?**
+- **[How do you secure internal communication between microservices?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)**
+- **[How do you implement a retry mechanism for a failed API call?](../scalability-and-high-availability/what-is-the-thundering-herd-problem-and-how-do-jitter-and-exponential-backoff-prevent-it.md)**
+- **[How do you implement blue-green deployment in your project?](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[How do you deploy an application to AWS?](../aws-engineering/how-do-you-build-a-ci-cd-pipeline-using-aws-codepipeline-codebuild-and-codedeploy.md)**
+- **[What is serverless on AWS, and how are you using it?](../serverless-architecture/what-is-serverless-computing.md)**
+- **[How would you handle the case where the payment succeeds but the order or shipping service fails?](../cloud-native-architecture/how-does-the-saga-pattern-manage-distributed-transactions-across-microservices-without-two-phase-commit-2pc.md)**
 - **Using streams, build a map of duplicate colours and their counts from a list.**
 - **Remove duplicates from that list of colours to produce a unique list.**
 - **You have two candles and need to measure exactly 45 minutes. You may not cut or measure them.**
 
 **Round 2 — cloud provisioning and messaging**
 
-- **How are you provisioning your AWS services?**
-- **How do you provision container-based services for microservice deployment?**
+- **[How are you provisioning your AWS services?](../infrastructure-as-code/what-is-terraform.md)**
+- **[How do you provision container-based services for microservice deployment?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)**
 - **Which database services did you provision alongside the application?**
-- **What is the primary difference between ECS and EKS?**
-- **Where do you define autoscaling parameters?**
-- **What do you know about serverless architecture, and what is serverless deployment on AWS?**
-- **How do you reduce cold starts in Lambda?**
-- **What is an HPA?**
-- **What is a region and what is an availability zone?**
-- **How do you monitor the health of your microservices?**
+- **[What is the primary difference between ECS and EKS?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)**
+- **[Where do you define autoscaling parameters?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)**
+- **[What do you know about serverless architecture, and what is serverless deployment on AWS?](../serverless-architecture/what-is-serverless-computing.md)**
+- **[How do you reduce cold starts in Lambda?](../serverless-architecture/what-are-serverless-cold-starts-and-how-do-runtime-selection-provisioned-concurrency-and-architecture-mitigate-them.md)**
+- **[What is an HPA?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)**
+- **[What is a region and what is an availability zone?](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)**
+- **[How do you monitor the health of your microservices?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)**
 - **How do you enable Spring Boot Actuator, and are its endpoints reachable without authentication?**
 - **Have you worked with Kafka or another messaging service?**
 - **Have you used serialisation or deserialisation frameworks, and where do you register the Avro schema you create?**
 - **Have you used Java concurrency APIs, and how do you combine the responses of three separate API calls?**
-- **What is active-active, and how does active-passive differ from it?**
-- **Find all pairs in an array that sum to a specific number.**
+- **[What is active-active, and how does active-passive differ from it?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)**
+- **[Find all pairs in an array that sum to a specific number.](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)**
 
 **Manager round**
 
-- **Tell me about your previous experience, and any recently challenging tasks in your project.**
+- **[Tell me about your previous experience, and any recently challenging tasks in your project.](./how-do-you-answer-tell-me-about-a-challenge-you-faced-in-a-devops-interview.md)**
 - **How do you deal with high-pressure situations or several critical deadlines at once?**
 - **If your lead or a team member is not technically strong or behaves poorly, how do you handle it and keep working as a team?**
 - **What do you do in your free time or at weekends?**
 
 ### Round set 2 — Senior DevOps Engineer, Azure scenarios
 
-- **You deployed an application to AKS and it fails health checks intermittently. How do you debug that end to end?**
-- **In a canary deployment to production, half the traffic returns 502 and the rest succeeds. Walk me through your troubleshooting.**
-- **The CI/CD pipeline takes 40 minutes to deploy a small change. How would you optimise it?**
-- **One Pod shows high CPU usage but the logs look clean. What do you do next?**
-- **Design a highly available logging system for more than 100 microservices across three regions. Which tools and what architecture?**
-- **A production application works for internal users but returns 403 for external ones. How do you isolate that?**
-- **How do you achieve secure, dynamic secret rotation in Azure DevOps pipelines?**
-- **How would you use Azure Application Gateway with a WAF for a sensitive banking application?**
-- **During an Azure deployment you get intermittent DNS resolution failures. What could cause that?**
-- **A user reports 10-second delays every 15 minutes on an application in AKS, with no code changes. How do you begin root cause analysis?**
+- **[You deployed an application to AKS and it fails health checks intermittently. How do you debug that end to end?](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
+- **[In a canary deployment to production, half the traffic returns 502 and the rest succeeds. Walk me through your troubleshooting.](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)**
+- **[The CI/CD pipeline takes 40 minutes to deploy a small change. How would you optimise it?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)**
+- **[One Pod shows high CPU usage but the logs look clean. What do you do next?](../performance-testing/how-do-you-profile-cpu-memory-and-i-o-bottlenecks-in-production-with-ebpf-and-flame-graphs.md)**
+- **[Design a highly available logging system for more than 100 microservices across three regions. Which tools and what architecture?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)**
+- **[A production application works for internal users but returns 403 for external ones. How do you isolate that?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)**
+- **[How do you achieve secure, dynamic secret rotation in Azure DevOps pipelines?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)**
+- **[How would you use Azure Application Gateway with a WAF for a sensitive banking application?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)**
+- **[During an Azure deployment you get intermittent DNS resolution failures. What could cause that?](../kubernetes/how-do-you-debug-dns-resolution-failures-inside-a-kubernetes-cluster.md)**
+- **[A user reports 10-second delays every 15 minutes on an application in AKS, with no code changes. How do you begin root cause analysis?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)**
 - **Jenkins jobs fail randomly at the artefact upload step. Which layers would you check?**
-- **How would you set up automated rollback in Kubernetes for a failed deployment?**
-- **Design a cost-optimised architecture for an internal reporting application that runs nightly and retains logs for three years.**
-- **How do you handle zero-downtime database migrations in a distributed application?**
-- **What is your approach to disaster recovery for stateful applications running in containers?**
-- **An Azure Function is being throttled. How do you detect that and fix it?**
-- **Define a plan for blue-green deployment with rollback on Azure using Terraform and pipelines.**
-- **How would you monitor end-to-end SLA across the services in a payments pipeline?**
+- **[How would you set up automated rollback in Kubernetes for a failed deployment?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
+- **[Design a cost-optimised architecture for an internal reporting application that runs nightly and retains logs for three years.](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)**
+- **[How do you handle zero-downtime database migrations in a distributed application?](../database-management-in-devops/how-do-you-change-a-production-database-schema-without-downtime.md)**
+- **[What is your approach to disaster recovery for stateful applications running in containers?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)**
+- **[An Azure Function is being throttled. How do you detect that and fix it?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)**
+- **[Define a plan for blue-green deployment with rollback on Azure using Terraform and pipelines.](../advanced-devops-cloud/what-is-blue-green-deployment.md)**
+- **[How would you monitor end-to-end SLA across the services in a payments pipeline?](../sla-management/how-do-you-calculate-composite-availability-across-dependencies.md)**
 - **How do scaling strategies differ for compute-intensive versus I/O-intensive workloads on Azure?**
 - **Your production pipeline is blocked on missing approvals and the stakeholders are unreachable. What do you do?**
 
 ### Round set 3 — DevOps/SRE (5 YOE)
 
 - **What is your strongest area in DevOps and SRE, and which technologies do you want to focus on next?**
-- **Your application runs on EC2 instances in a public subnet. How would you migrate it to a private subnet with no downtime — the complete approach — and how would you roll back if it does not work?**
-- **Two Pods cannot communicate. There are no errors in logs or events and both Pods look healthy. How do you troubleshoot and restore communication?**
-- **A Pod's liveness or readiness probe is failing. How do you troubleshoot it?**
-- **Besides Actuator health-check endpoints, what other checks can Kubernetes probes perform?**
-- **An application has a single replica and you perform a rolling restart. Will there be downtime? Explain the sequence of events during the Pod restart, step by step.**
-- **An application has two replicas. During a rollout the first Pod is replaced successfully, but the second enters `CrashLoopBackOff`. At that moment, does the load balancer route traffic to the new Pod, the old Pod, or both? Explain.**
-- **Just as you gate images on code quality and OWASP checks, what mechanisms in Terraform prevent insecure infrastructure changes — for example someone opening a security group to `0.0.0.0/0`?**
-- **How would you handle Terraform state for a team? Answer all three parts: store the state securely, ensure only one person can modify it at a time, and ensure it cannot be tampered with.**
-- **You join a company where a large production estate was built by hand and the engineers who built it have left. How do you bring it under Terraform management? Walk me through the plan.**
-- **Are you aware of the recent AWS and Azure outages? What were your takeaways?**
-- **If an entire region goes down — and even a multi-cloud setup suffers outages — how do you guarantee your data is not lost? What backup and recovery strategies would you use?**
-- **Which components or agents are typically installed alongside Prometheus, and what does each one do?**
-- **In an EFK or ELK stack, what does each component do, how does the pipeline work overall, and how do filtering and indexing work inside Elasticsearch?**
-- **Do you have any questions for me?**
+- **[Your application runs on EC2 instances in a public subnet. How would you migrate it to a private subnet with no downtime — the complete approach — and how would you roll back if it does not work?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)**
+- **[Two Pods cannot communicate. There are no errors in logs or events and both Pods look healthy. How do you troubleshoot and restore communication?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)**
+- **[A Pod's liveness or readiness probe is failing. How do you troubleshoot it?](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
+- **[Besides Actuator health-check endpoints, what other checks can Kubernetes probes perform?](../kubernetes/how-do-liveness-readiness-and-startup-probes-differ.md)**
+- **[An application has a single replica and you perform a rolling restart. Will there be downtime? Explain the sequence of events during the Pod restart, step by step.](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
+- **[An application has two replicas. During a rollout the first Pod is replaced successfully, but the second enters `CrashLoopBackOff`. At that moment, does the load balancer route traffic to the new Pod, the old Pod, or both? Explain.](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)**
+- **[Just as you gate images on code quality and OWASP checks, what mechanisms in Terraform prevent insecure infrastructure changes — for example someone opening a security group to `0.0.0.0/0`?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)**
+- **[How would you handle Terraform state for a team? Answer all three parts: store the state securely, ensure only one person can modify it at a time, and ensure it cannot be tampered with.](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)**
+- **[You join a company where a large production estate was built by hand and the engineers who built it have left. How do you bring it under Terraform management? Walk me through the plan.](../infrastructure-as-code/how-do-you-import-existing-cloud-infrastructure-into-terraform.md)**
+- **[Are you aware of the recent AWS and Azure outages? What were your takeaways?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)**
+- **[If an entire region goes down — and even a multi-cloud setup suffers outages — how do you guarantee your data is not lost? What backup and recovery strategies would you use?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)**
+- **[Which components or agents are typically installed alongside Prometheus, and what does each one do?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)**
+- **[In an EFK or ELK stack, what does each component do, how does the pipeline work overall, and how do filtering and indexing work inside Elasticsearch?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)**
+- **[Do you have any questions for me?](./what-questions-should-you-ask-your-interviewer.md)**
 
 ## Example
 
