@@ -7,6 +7,15 @@ tags:
   - devops
   - platform-engineering
   - interview-questions
+quiz:
+  stem: "A platform team must remove an input from a shared pipeline template that 60 services use. What is the safest order?"
+  options:
+    - "Copy the template into every service, then delete the original"
+    - "Remove the input, then fix the services whose builds fail"
+    - "Announce a date, then remove the input from the template"
+    - "Ship a new version, migrate the users, then remove the old one"
+  answer: 4
+  explanation: "A shared template is a public API. Running both versions side by side lets teams move at different times, automated pull requests do most of the work, and tracking shows when nobody uses the old version. An announcement on its own still breaks everyone who missed it."
 ---
 
 # How do you roll out breaking platform changes safely?

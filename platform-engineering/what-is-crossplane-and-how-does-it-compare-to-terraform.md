@@ -7,6 +7,15 @@ tags:
   - devops
   - platform-engineering
   - interview-questions
+quiz:
+  stem: "Someone deletes a cloud database by hand in the console. What happens if Crossplane manages it, compared with Terraform?"
+  options:
+    - "Both recreate it as soon as the provider reports the change"
+    - "Crossplane marks it as deleted; Terraform recreates it at once"
+    - "Neither notices until an engineer imports the resource again"
+    - "Crossplane recreates it; Terraform waits for the next run"
+  answer: 4
+  explanation: "Crossplane controllers reconcile continuously, so they see the missing resource and create it again, although the data is not restored. Terraform compares state with reality only when someone or something runs a plan or apply."
 ---
 
 # What is Crossplane and how does it compare to Terraform?

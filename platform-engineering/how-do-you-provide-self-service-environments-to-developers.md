@@ -7,6 +7,15 @@ tags:
   - devops
   - platform-engineering
   - interview-questions
+quiz:
+  stem: "Preview environments are created for every pull request. Which control matters most for keeping their cost under control?"
+  options:
+    - "A hard time-to-live that deletes each environment"
+    - "A manual approval step before each environment starts"
+    - "A weekly report of what each environment has cost"
+    - "A larger shared cluster that all environments run on"
+  answer: 1
+  explanation: "Environments are easy to create and easy to forget, so expiry has to be automatic. A TTL also catches the ones whose pull-request close event was missed. Reports only describe the waste, and approvals remove the self-service that makes previews useful."
 ---
 
 # How do you provide self-service environments to developers?
