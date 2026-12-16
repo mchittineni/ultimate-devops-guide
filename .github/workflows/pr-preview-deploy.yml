@@ -16,7 +16,7 @@ concurrency:
 
 env:
   NODE_VERSION: "24"
-  SURGE: .github/preview/node_modules/.bin/surge
+  SURGE: node_modules/.bin/surge
 
 jobs:
   deploy:
@@ -45,12 +45,15 @@ jobs:
             echo "::notice::SURGE_TOKEN secret is not set - skipping the site preview."
           fi
 
-      - name: Checkout the preview tools from main
+      - name: Checkout package.json from main
         if: steps.token.outputs.present == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-          sparse-checkout: .github/preview
+          sparse-checkout: |
+            /package.json
+            /package-lock.json
+          sparse-checkout-cone-mode: false
           persist-credentials: false
 
       - name: Set up Node.js
@@ -63,7 +66,7 @@ jobs:
       # Installed before the artifact is downloaded, so nothing in it can influence npm.
       - name: Install Surge
         if: steps.token.outputs.present == 'true'
-        run: npm ci --prefix .github/preview --ignore-scripts
+        run: npm ci --ignore-scripts
 
       - name: Download the preview
         if: steps.token.outputs.present == 'true'
