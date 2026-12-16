@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary objective of applying the 'Reverse Conway Maneuver' in software engineering organizations?"
   options:
-    - "To force all engineers to work in the same physical office room"
     - "To restructure organizational teams into cross-functional domain units so the resulting software architecture naturally reflects decoupled microservices"
-    - "To eliminate all version control branches"
+    - "To force all engineers to work in the same physical office room"
     - "To replace human managers with automated algorithms"
-  answer: 2
+    - "To eliminate all version control branches"
+  answer: 1
   explanation: "The Reverse Conway Maneuver deliberately shapes team communication boundaries first, knowing that the software architecture will naturally mirror those team structures into decoupled services."
 ---
 

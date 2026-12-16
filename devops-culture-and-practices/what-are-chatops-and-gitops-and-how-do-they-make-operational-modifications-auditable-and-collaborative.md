@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "How do ChatOps and GitOps enhance organizational compliance and security compared to direct SSH server access?"
   options:
+    - "They allow anyone on the internet to modify servers anonymously"
     - "They eliminate the need for computer firewalls"
     - "They provide public, immutable, and collaborative audit trails for every action, preventing unrecorded or unauthorized changes to production"
     - "They make code run 50% faster in production"
-    - "They allow anyone on the internet to modify servers anonymously"
-  answer: 2
+  answer: 3
   explanation: "Direct SSH access leaves no team-wide audit trail. ChatOps and GitOps ensure every modification is recorded in public chat channels or version-controlled PR reviews."
 ---
 
