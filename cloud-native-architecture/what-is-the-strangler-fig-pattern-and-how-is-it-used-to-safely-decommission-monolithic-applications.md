@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the core strategic principle behind the Strangler Fig architecture pattern for legacy migration?"
   options:
-    - "Halting all feature development for two years to execute a clean-slate rewrite"
     - "Placing an API gateway in front of the monolith to incrementally divert traffic to new microservices one bounded context at a time"
     - "Converting all relational databases into flat CSV files"
     - "Running legacy code inside WebAssembly sandbox modules"
-  answer: 2
+    - "Halting all feature development for two years to execute a clean-slate rewrite"
+  answer: 1
   explanation: "The Strangler Fig pattern uses a facade (API Gateway) to route specific API endpoints to new microservices while the legacy monolith continues handling the remainder, enabling incremental risk-free migration."
 ---
 
