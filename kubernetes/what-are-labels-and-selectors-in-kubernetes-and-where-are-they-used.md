@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "You need to change the `spec.selector` of an existing `apps/v1` Deployment. What happens?"
   options:
-    - "The Deployment updates and adopts matching Pods automatically"
-    - "The API server rejects the change because the selector is immutable, so you create a new Deployment instead"
-    - "The selector changes, but only for Pods created after the update"
-    - "Kubernetes converts the selector into an annotation"
-  answer: 2
+    - "The old Pods are deleted and replaced with matching ones"
+    - "The Deployment adopts any Pods that match the new selector"
+    - "The change applies only to Pods created after the update"
+    - "The API server rejects it, because the selector is immutable"
+  answer: 4
   explanation: "In apps/v1 a Deployment's spec.selector is immutable after creation and must match the Pod template labels. Changing it means creating a new Deployment and moving traffic before deleting the old one."
 ---
 

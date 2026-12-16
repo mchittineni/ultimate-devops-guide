@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is a major trade-off of using a native routed CNI (such as AWS VPC CNI) instead of an overlay CNI (such as VXLAN-based Flannel)?"
   options:
-    - "Routed CNIs cannot enforce NetworkPolicies"
-    - "Routed CNIs assign VPC subnet IP addresses to every pod, which can rapidly exhaust the VPC's available IP address pool"
-    - "Routed CNIs impose a 50-byte packet header overhead on all network traffic"
-    - "Overlay CNIs require external hardware routers on each node"
-  answer: 2
+    - "Every packet carries an extra encapsulation header"
+    - "Pods on different nodes must communicate through NAT"
+    - "Every Pod uses a VPC IP address, so subnets can run out"
+    - "Pods cannot be reached from other VPC resources"
+  answer: 3
   explanation: "Native routed CNIs draw Pod IPs directly from the underlying VPC subnet. While this eliminates encapsulation overhead, large clusters can quickly exhaust the VPC CIDR."
 ---
 

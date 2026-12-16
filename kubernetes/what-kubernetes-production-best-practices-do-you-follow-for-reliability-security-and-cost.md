@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "A team alerts when any node passes 80% CPU. Which change best aligns alerting with production best practice?"
   options:
-    - "Lower the threshold to 60% so alerts fire earlier"
-    - "Alert on user-facing symptoms such as error rate and latency against an SLO, plus Pods stuck Pending, and treat node utilisation as a dashboard signal"
-    - "Remove all alerts and rely on the cluster autoscaler"
-    - "Alert on every container restart in every namespace"
-  answer: 2
+    - "Alert on every container restart in production namespaces"
+    - "Alert at 60% CPU, so that there is more time to react"
+    - "Alert on average CPU across the cluster, not per node"
+    - "Alert on error rate and latency against an SLO"
+  answer: 4
   explanation: "High node utilisation is often healthy and is what bin-packing aims for. Pages should fire on symptoms users feel and on capacity failures such as unschedulable Pods, not on resource percentages alone."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which Kubernetes API primitive is standardly used by controllers and control plane components to coordinate active-passive leader election?"
   options:
-    - "PersistentVolumeClaims with ReadWriteOnce access mode"
-    - "Lease objects in the coordination.k8s.io API group using atomic compare-and-swap renewals"
-    - "Direct UDP broadcast packets between worker nodes"
-    - "A shared Redis cluster hosted outside Kubernetes"
-  answer: 2
+    - "PodDisruptionBudgets with `maxUnavailable: 1`"
+    - "ConfigMaps mounted into each replica"
+    - "PersistentVolumeClaims with ReadWriteOnce access"
+    - "Lease objects in `coordination.k8s.io`"
+  answer: 4
   explanation: "Modern Kubernetes uses `Lease` objects in `coordination.k8s.io`. Standby replicas watch the lease and acquire leadership when the current holder fails to renew its timestamp."
 ---
 

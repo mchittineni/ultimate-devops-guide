@@ -11,13 +11,13 @@ tags:
   - configmap
   - troubleshooting
 quiz:
-  stem: "A Pod is stuck in `CreateContainerConfigError` and its events say `secret \"db-creds\" not found`. Where is the Secret most likely referenced?"
+  stem: "A Pod is stuck in `CreateContainerConfigError` and its events say `secret 'db-creds' not found`. Where is the Secret most likely referenced?"
   options:
-    - "In a `secretKeyRef` or `secretRef` used to build environment variables"
-    - "In an `imagePullSecrets` entry"
     - "In a `secret` volume mounted into the container"
-    - "In the ServiceAccount's token projection"
-  answer: 1
+    - "In an `imagePullSecrets` entry on the Pod"
+    - "In the token projection of the Pod's ServiceAccount"
+    - "In a `secretKeyRef` for an environment variable"
+  answer: 4
   explanation: "Environment variables are resolved when the kubelet builds the container config, so a missing Secret or key there gives CreateContainerConfigError. A missing Secret in a volume leaves the Pod in ContainerCreating with a FailedMount event instead."
 ---
 

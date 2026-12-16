@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which structural limitation of standard Kubernetes Ingress did the Gateway API solve through its role-oriented design?"
   options:
-    - "Ingress resources were incapable of routing TCP traffic to pods"
-    - "Ingress forced cluster infrastructure configuration, TLS management, and application routing into a single un-delegated resource"
-    - "Ingress did not support DNS domain names"
-    - "Ingress controllers could only run as DaemonSets"
-  answer: 2
+    - "It could route by hostname but not by URL path"
+    - "It needed a separate load balancer for every backend Service"
+    - "Infrastructure, TLS and routing shared one resource"
+    - "It could only send traffic to Services in other namespaces"
+  answer: 3
   explanation: "Standard Ingress conflated cluster admin responsibilities (TLS certs, IP bindings) with app team routing, forcing widespread reliance on incompatible controller annotations."
 ---
 

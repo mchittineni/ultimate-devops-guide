@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why do Topology Spread Constraints scale better than hard Pod Anti-Affinity across multi-zone Kubernetes clusters?"
   options:
-    - "Topology Spread Constraints bypass Kubelet health checks"
-    - "Pod Anti-Affinity prevents running more pods than available zones, while Topology Spread allows proportional distribution with a configurable maxSkew"
-    - "Topology Spread Constraints only function on bare-metal clusters"
-    - "Pod Anti-Affinity requires disabling cluster autoscaling"
-  answer: 2
+    - "Anti-affinity works per node only; spread constraints work per zone"
+    - "Anti-affinity evicts running Pods; spread constraints never do"
+    - "Anti-affinity allows one Pod per zone; spread allows more"
+    - "Anti-affinity ignores labels; spread constraints match on them"
+  answer: 3
   explanation: "Hard anti-affinity blocks scheduling once every zone has 1 pod. Topology Spread Constraints allow scaling to arbitrary replica counts while maintaining a balanced distribution across zones (e.g. 4-4-3)."
 ---
 

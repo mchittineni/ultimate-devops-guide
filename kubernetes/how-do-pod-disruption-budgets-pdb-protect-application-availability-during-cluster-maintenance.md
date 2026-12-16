@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What action does Kubernetes take when `kubectl drain` attempts to evict a Pod that would violate a PodDisruptionBudget?"
   options:
-    - "The Kubelet immediately forces a hard reboot of the worker node"
-    - "The Eviction API rejects the eviction request, causing the drain to block and retry until replacement pods become Ready"
-    - "The PDB is automatically deleted and the pod is terminated"
-    - "The cluster autoscaler shuts down all application pods across the cluster"
-  answer: 2
+    - "The eviction is refused, and the drain keeps retrying"
+    - "The budget is suspended until the node has been drained"
+    - "The drain skips that Pod and finishes with a warning"
+    - "The Pod is evicted, and the budget is recorded as violated"
+  answer: 1
   explanation: "Voluntary disruptions rely on the Eviction API. If an eviction violates a PDB, the API returns HTTP 429, forcing the drain process to wait until healthy replicas exist elsewhere."
 ---
 

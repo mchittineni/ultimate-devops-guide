@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which of these resources is cluster-scoped rather than namespaced?"
   options:
-    - "Secret"
     - "PersistentVolumeClaim"
     - "PersistentVolume"
     - "ServiceAccount"
-  answer: 3
+    - "Secret"
+  answer: 2
   explanation: "PersistentVolumes, Nodes, StorageClasses, ClusterRoles and CRDs are cluster-scoped, so a namespace does not contain or isolate them. The PVC that claims a PV is namespaced."
 ---
 

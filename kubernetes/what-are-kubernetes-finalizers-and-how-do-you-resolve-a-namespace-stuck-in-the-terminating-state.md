@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why does a Kubernetes resource remain visible with a deletionTimestamp rather than disappearing immediately after a delete command?"
   options:
-    - "etcd requires 24 hours of disk compaction before releasing keys"
-    - "One or more entries in `metadata.finalizers` have not yet been cleared by their reconciling controllers"
-    - "The Kubelet must reboot the worker node before confirming deletion"
-    - "The resource is waiting for a cluster backup snapshot to complete"
-  answer: 2
+    - "The kubelet has not yet garbage-collected its images"
+    - "etcd has not yet compacted the revision that held it"
+    - "A controller has not yet cleared one of its finalizers"
+    - "The grace period restarts each time the object is read"
+  answer: 3
   explanation: "Finalizers notify controllers to execute cleanup logic (e.g. deleting cloud load balancers or storage volumes). The API server will not remove the object from etcd until the finalizer list is empty."
 ---
 
