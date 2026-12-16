@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Why do autoscaling production fleets use Packer golden machine images instead of running configuration scripts during EC2 user-data startup?"
   options:
-    - "Packer images cost 50% less per hour to run"
-    - "Pre-baking software into golden images allows new autoscaling instances to boot in seconds without depending on external package repositories or slow setup scripts"
     - "Cloud providers prohibit the use of EC2 user-data scripts"
+    - "Packer images cost 50% less per hour to run"
     - "Packer converts virtual machines into container clusters"
-  answer: 2
+    - "Pre-baking software into golden images allows new autoscaling instances to boot in seconds without depending on external package repositories or slow setup scripts"
+  answer: 4
   explanation: "If autoscaling nodes download and configure software on every boot, scaling takes 15-30 minutes and fails if upstream package mirrors are offline. Golden images boot ready to serve traffic in seconds."
 ---
 

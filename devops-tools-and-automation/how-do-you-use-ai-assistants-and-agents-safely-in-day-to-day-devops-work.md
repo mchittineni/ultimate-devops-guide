@@ -16,8 +16,8 @@ quiz:
   options:
     - "Bind the agent's ServiceAccount to cluster-admin so it can fix incidents without waiting for a human"
     - "Give the agent a read-only identity (for example the built-in view ClusterRole, which excludes Secrets) and route any change through a pull request and the normal GitOps review"
-    - "Let the agent run kubectl with an engineer's personal kubeconfig so actions are attributed to a person"
     - "Allow write access but tell the model in its system prompt never to delete anything"
+    - "Let the agent run kubectl with an engineer's personal kubeconfig so actions are attributed to a person"
   answer: 2
   explanation: "Start with least privilege: read-only access the agent can use for diagnosis, and every state change going through the same PR, plan and approval gates as human changes. Prompt instructions are not a security control, and shared personal credentials destroy the audit trail."
 ---

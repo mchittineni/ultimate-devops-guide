@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "What is the primary difference in execution model between Crossplane and traditional Terraform?"
   options:
-    - "Crossplane can only deploy Docker containers, not cloud resources"
     - "Terraform runs on-demand batch workflows in CI/CD, while Crossplane runs continuous active reconciliation loops inside the Kubernetes control plane"
     - "Crossplane does not support AWS or GCP"
     - "Terraform does not support state files"
-  answer: 2
+    - "Crossplane can only deploy Docker containers, not cloud resources"
+  answer: 1
   explanation: "Terraform is a CLI tool that executes when triggered. Crossplane runs inside Kubernetes as an active controller, continuously observing live cloud infrastructure and reconciling drift 24/7."
 ---
 

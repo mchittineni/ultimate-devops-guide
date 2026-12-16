@@ -16,8 +16,8 @@ quiz:
   options:
     - "Vault crashes and restarts"
     - "Vault automatically connects to the database and drops or disables the generated temporary user credentials"
-    - "The database tables are archived to S3"
     - "Vault sends an email to all developers"
+    - "The database tables are archived to S3"
   answer: 2
   explanation: "Dynamic secrets are leased. When the lease expires, Vault automatically executes revocation statements on the target database, dropping the temporary user account."
 ---
