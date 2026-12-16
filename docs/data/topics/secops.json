@@ -400,12 +400,12 @@
       "quiz": {
         "stem": "What is the primary operational distinction between a SIEM and a SOAR platform?",
         "options": [
-          "A SIEM only runs on physical hardware, whereas SOAR runs strictly as a SaaS solution.",
           "A SIEM focuses on aggregating and correlating log data for detection, whereas SOAR focuses on automating investigation workflows and containment actions.",
+          "A SIEM cannot generate security alerts, requiring SOAR to calculate risk scores from scratch.",
           "SOAR replaces firewalls and intrusion prevention systems, whereas SIEM only analyzes host operating system logs.",
-          "A SIEM cannot generate security alerts, requiring SOAR to calculate risk scores from scratch."
+          "A SIEM only runs on physical hardware, whereas SOAR runs strictly as a SaaS solution."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "SIEM aggregates and correlates security event telemetry to trigger detections, while SOAR connects tools via APIs to automate contextual enrichment, playbook execution, and rapid incident containment."
       }
     },
@@ -455,9 +455,9 @@
       "quiz": {
         "stem": "In cloud-native threat modeling, what is the primary risk associated with unrestricted pod access to the cloud instance metadata service (IMDS)?",
         "options": [
-          "The pod can consume all host memory by repeatedly querying CPU telemetry.",
-          "An SSRF vulnerability in the workload could allow an attacker to retrieve node IAM credentials and assume broad cloud privileges.",
           "Access to IMDS forces Kubernetes nodes to automatically reboot without grace periods.",
+          "An SSRF vulnerability in the workload could allow an attacker to retrieve node IAM credentials and assume broad cloud privileges.",
+          "The pod can consume all host memory by repeatedly querying CPU telemetry.",
           "The container runtime will fail its health checks due to packet drops on RFC 1918 subnets."
         ],
         "answerIndex": 1,
@@ -510,12 +510,12 @@
       "quiz": {
         "stem": "Why is simply executing 'git rm' or pushing a new commit with the credential removed insufficient when an API key is committed to a git repository?",
         "options": [
-          "Git commits are cached in browser local storage and cannot be refreshed.",
-          "The secret remains stored permanently in the git commit history and reflog unless the entire history is rewritten or purged.",
           "Git branches require manual approval from repository owners to delete deleted line artifacts.",
-          "Git automatically generates a mirror tag that publishes credentials to public package managers."
+          "Git automatically generates a mirror tag that publishes credentials to public package managers.",
+          "Git commits are cached in browser local storage and cannot be refreshed.",
+          "The secret remains stored permanently in the git commit history and reflog unless the entire history is rewritten or purged."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Git preserves historical snapshots in commits and reflogs; removing a secret in a subsequent commit leaves the credential exposed in previous revisions, necessitating immediate key revocation and rotation."
       }
     },
@@ -565,12 +565,12 @@
       "quiz": {
         "stem": "Which capability distinguishes modern EDR solutions from traditional signature-based antivirus software?",
         "options": [
-          "EDR only scans disk drives once weekly during scheduled maintenance windows.",
           "EDR continuously captures runtime behavioral telemetry, process lineages, and supports remote live host containment.",
-          "EDR requires no software installation or kernel hooks on target machines.",
-          "EDR is designed solely for hardware firewall rule verification."
+          "EDR is designed solely for hardware firewall rule verification.",
+          "EDR only scans disk drives once weekly during scheduled maintenance windows.",
+          "EDR requires no software installation or kernel hooks on target machines."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "EDR continuously monitors real-time process execution, parent-child lineages, and network connections to detect fileless/behavioral attacks, while providing forensic search and immediate network isolation."
       }
     },
@@ -620,12 +620,12 @@
       "quiz": {
         "stem": "What is the default Kubernetes networking behavior regarding inter-pod communication if no NetworkPolicy resources are configured in a cluster?",
         "options": [
-          "Pods can only communicate with other pods running on the same physical worker node.",
-          "All pods can communicate freely with any other pod across all namespaces without restriction.",
           "Inter-pod communication is blocked until an ingress controller establishes a proxy route.",
-          "Only pods belonging to the 'kube-system' namespace can initiate outbound TCP connections."
+          "Pods can only communicate with other pods running on the same physical worker node.",
+          "Only pods belonging to the 'kube-system' namespace can initiate outbound TCP connections.",
+          "All pods can communicate freely with any other pod across all namespaces without restriction."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "By default, Kubernetes uses an open flat network model where any pod can communicate with any other pod in any namespace unless restricted by NetworkPolicy or service mesh authorization policies."
       }
     },
@@ -675,10 +675,10 @@
       "quiz": {
         "stem": "Why do honeytokens and canary credentials produce virtually zero false-positive security alerts?",
         "options": [
-          "They use complex machine learning algorithms to filter out human errors.",
-          "They have no legitimate operational function in the environment, so any access attempt is inherently unauthorized or anomalous.",
           "They are encrypted with quantum-resistant keys that prevent decryption by standard users.",
-          "They can only be triggered by automated vulnerability scanners."
+          "They have no legitimate operational function in the environment, so any access attempt is inherently unauthorized or anomalous.",
+          "They can only be triggered by automated vulnerability scanners.",
+          "They use complex machine learning algorithms to filter out human errors."
         ],
         "answerIndex": 1,
         "explanation": "Because honeytokens and honeypots serve no valid business or system purpose, no legitimate user or service ever touches them. Any access is an immediate indicator of unauthorized probing or compromise."

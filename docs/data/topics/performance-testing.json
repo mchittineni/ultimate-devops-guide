@@ -316,10 +316,10 @@
       "quiz": {
         "stem": "Which type of performance test is specifically engineered to detect slow JVM garbage collection degradation and OS file descriptor leaks that occur over extended periods?",
         "options": [
-          "Spike testing",
+          "Unit testing",
           "Soak (Endurance) testing",
           "Smoke testing",
-          "Unit testing"
+          "Spike testing"
         ],
         "answerIndex": 1,
         "explanation": "Soak testing maintains continuous operational load over 24 to 72 hours, making it the primary method for surfacing slow memory leaks, thread starvation, and storage exhaustion."
@@ -373,12 +373,12 @@
       "quiz": {
         "stem": "Why does an application with an average latency of 50ms still cause widespread user dissatisfaction if its p99 latency is 8 seconds?",
         "options": [
+          "Average latency cannot be calculated in distributed microservices",
           "Browsers refuse to render web pages with average latency under 100ms",
           "The average masks severe tail-end latency outliers affecting the slowest 1% of calls, which is amplified when a single page load makes multiple backend calls",
-          "p99 latency only measures network packet transmission speed",
-          "Average latency cannot be calculated in distributed microservices"
+          "p99 latency only measures network packet transmission speed"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Averages conceal extreme tail latency. When a user action triggers dozens of backend microservice calls, the probability of hitting that 8-second p99 tail skyrockets to over 50%."
       }
     },
@@ -431,11 +431,11 @@
         "stem": "What is the primary consequence of Coordinated Omission in load testing results?",
         "options": [
           "It causes test runners to consume all local CPU cores",
-          "It drastically under-reports tail latency percentiles by omitting the queued requests that would have piled up during server pauses",
+          "It prevents load generators from using HTTPS connections",
           "It generates invalid JSON reports",
-          "It prevents load generators from using HTTPS connections"
+          "It drastically under-reports tail latency percentiles by omitting the queued requests that would have piled up during server pauses"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "If a testing client blocks on a frozen server, it fails to send subsequent requests on schedule. The tool records one slow request instead of hundreds of backed-up requests, artificially deflating measured latency."
       }
     },
@@ -488,12 +488,12 @@
       "quiz": {
         "stem": "Which Linux kernel setting allows a high-throughput reverse proxy (like NGINX or Envoy) to safely reuse outgoing client TCP connections stuck in TIME_WAIT state?",
         "options": [
-          "`net.ipv4.tcp_tw_reuse = 1`",
           "`net.ipv4.icmp_echo_ignore_all = 1`",
-          "`vm.swappiness = 0`",
-          "`fs.file-max = 1000`"
+          "`net.ipv4.tcp_tw_reuse = 1`",
+          "`fs.file-max = 1000`",
+          "`vm.swappiness = 0`"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "`net.ipv4.tcp_tw_reuse = 1` allows the kernel to safely reallocate outgoing TCP sockets residing in TIME_WAIT state if timestamps show the old connection is terminated, preventing ephemeral port exhaustion."
       }
     },
@@ -546,10 +546,10 @@
       "quiz": {
         "stem": "Why does setting an application's database connection pool size to 500 on an 8-core database server frequently cause query latency to skyrocket?",
         "options": [
-          "Database engines shut down when handling more than 50 connections",
-          "The 8 CPU cores become overwhelmed by thread context-switching overhead and disk I/O contention trying to execute 500 tasks simultaneously",
           "Network routers drop TCP connections with pool numbers higher than 100",
-          "Connection poolers only work with single-threaded applications"
+          "The 8 CPU cores become overwhelmed by thread context-switching overhead and disk I/O contention trying to execute 500 tasks simultaneously",
+          "Connection poolers only work with single-threaded applications",
+          "Database engines shut down when handling more than 50 connections"
         ],
         "answerIndex": 1,
         "explanation": "Hardware CPUs can only execute as many threads simultaneously as physical cores exist. Over-allocating connections forces the kernel to spend CPU time thrashing between context switches."
@@ -604,12 +604,12 @@
       "quiz": {
         "stem": "What does a wide horizontal plateau at the very top of a CPU Flame Graph indicate?",
         "options": [
-          "The application has entered a deadlocked state",
-          "A specific function is consuming a large percentage of total CPU time directly on the processor without delegating to child functions",
           "The network socket buffer has overflowed",
-          "The function was compiled without optimization flags"
+          "The function was compiled without optimization flags",
+          "The application has entered a deadlocked state",
+          "A specific function is consuming a large percentage of total CPU time directly on the processor without delegating to child functions"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "On a Flame Graph, width corresponds directly to CPU time. A wide box with nothing on top of it means that specific leaf function is directly burning CPU cycles."
       }
     },
@@ -660,11 +660,11 @@
         "stem": "A service handles 400 requests per second with an average response time of 250 ms. By Little's Law, how many requests are in flight on average?",
         "options": [
           "16",
+          "400",
           "100",
-          "1,600",
-          "400"
+          "1,600"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Little's Law says L = lambda x W: 400 requests per second x 0.25 seconds = 100 concurrent requests. That figure sizes thread pools, connection pools, and the virtual users a closed-model load test needs."
       }
     }

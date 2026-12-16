@@ -581,12 +581,12 @@
       "quiz": {
         "stem": "Why does applying a Kubernetes NetworkPolicy have zero effect if the cluster is using basic Flannel as its CNI plugin?",
         "options": [
-          "NetworkPolicies only work on bare-metal servers",
           "Flannel only handles packet routing and lacks an internal policy enforcement engine (like iptables or eBPF) to drop unauthorized packets",
           "NetworkPolicies must be compiled into Go binaries",
-          "Flannel automatically deletes NetworkPolicy resources"
+          "Flannel automatically deletes NetworkPolicy resources",
+          "NetworkPolicies only work on bare-metal servers"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Flannel provides overlay networking only and does not implement the Kubernetes NetworkPolicy specification. Enforcing policies requires a security-capable CNI like Calico or Cilium."
       }
     },
@@ -639,11 +639,11 @@
         "stem": "Why are traditional Layer 4 network firewalls (like AWS Security Groups) incapable of blocking SQL Injection attacks?",
         "options": [
           "Layer 4 firewalls only operate on UDP traffic",
-          "Layer 4 firewalls inspect only IP addresses and port numbers; they cannot inspect the encrypted Layer 7 HTTP application payload containing the malicious SQL string",
           "SQL Injection attacks do not use the internet",
-          "Layer 4 firewalls are prohibited by PCI-DSS"
+          "Layer 4 firewalls are prohibited by PCI-DSS",
+          "Layer 4 firewalls inspect only IP addresses and port numbers; they cannot inspect the encrypted Layer 7 HTTP application payload containing the malicious SQL string"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "L4 firewalls only evaluate source/destination IPs and TCP ports. Inspecting request bodies and detecting SQL syntax requires a Layer 7 Web Application Firewall (WAF)."
       }
     },
@@ -694,12 +694,12 @@
       "quiz": {
         "stem": "Does DNSSEC encrypt DNS queries to prevent internet service providers from seeing what domains users visit?",
         "options": [
-          "Yes, DNSSEC uses AES-256 to encrypt all DNS traffic",
-          "No, DNSSEC provides authentication and cryptographic integrity to prove records were not forged; it does not provide confidentiality or encryption (which is handled by DoH or DoT)",
           "DNSSEC only encrypts `.gov` and `.mil` domains",
-          "DNSSEC converts DNS to IPv6"
+          "DNSSEC converts DNS to IPv6",
+          "No, DNSSEC provides authentication and cryptographic integrity to prove records were not forged; it does not provide confidentiality or encryption (which is handled by DoH or DoT)",
+          "Yes, DNSSEC uses AES-256 to encrypt all DNS traffic"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "DNSSEC provides authentication and integrity via digital signatures, proving records are genuine. It does not provide privacy; encryption is handled by DNS-over-HTTPS (DoH) or DNS-over-TLS (DoT)."
       }
     },
@@ -751,12 +751,12 @@
       "quiz": {
         "stem": "How does BGP Anycast routing mitigate massive global volumetric DDoS attacks?",
         "options": [
+          "By changing the application's domain name every hour",
           "By blocking all UDP network packets automatically",
           "By advertising the same IP address from hundreds of data centers worldwide, dispersing the attack traffic across global infrastructure rather than concentrating it on a single server",
-          "By encrypting the target server's hard drive",
-          "By changing the application's domain name every hour"
+          "By encrypting the target server's hard drive"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Anycast allows multiple physical edge locations to share one IP. Incoming traffic routes to the nearest physical point of presence, diluting a massive global flood across hundreds of data centers."
       }
     },
@@ -808,12 +808,12 @@
       "quiz": {
         "stem": "Why does TLS 1.3 mandate Ephemeral Diffie-Hellman key exchange and eliminate static RSA key exchange?",
         "options": [
-          "RSA keys can only be generated on Windows machines",
           "To enforce Perfect Forward Secrecy (PFS), guaranteeing that compromising the server's long-term private key in the future cannot decrypt previously recorded traffic",
           "Diffie-Hellman requires less memory on mobile phones",
+          "RSA keys can only be generated on Windows machines",
           "RSA was banned by the W3C"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "With static RSA, an attacker who captures encrypted traffic today can decrypt all historical sessions if they steal the server's private key years later. Ephemeral Diffie-Hellman generates disposable session keys, guaranteeing PFS."
       }
     },
@@ -865,9 +865,9 @@
       "quiz": {
         "stem": "Which routing rule allows an attacker executing a BGP Hijack to divert traffic away from a legitimate cloud provider?",
         "options": [
-          "BGP prefers routes with the lowest alphabetical domain name",
-          "The Longest Prefix Match rule: routers automatically prefer the more specific IP prefix announcement (e.g. `/24` over `/16`)",
           "Routers always route traffic to the newest server on the internet",
+          "The Longest Prefix Match rule: routers automatically prefer the more specific IP prefix announcement (e.g. `/24` over `/16`)",
+          "BGP prefers routes with the lowest alphabetical domain name",
           "BGP routes packets based on server CPU load"
         ],
         "answerIndex": 1,
@@ -922,9 +922,9 @@
       "quiz": {
         "stem": "Why does WireGuard achieve significantly higher network throughput and lower latency than OpenVPN?",
         "options": [
-          "WireGuard does not encrypt network traffic",
-          "WireGuard runs directly inside the Linux kernel using modern stream ciphers (ChaCha20), eliminating the userspace-to-kernel context switching overhead of OpenVPN",
           "OpenVPN only functions on satellite connections",
+          "WireGuard runs directly inside the Linux kernel using modern stream ciphers (ChaCha20), eliminating the userspace-to-kernel context switching overhead of OpenVPN",
+          "WireGuard does not encrypt network traffic",
           "WireGuard compresses all packets with gzip"
         ],
         "answerIndex": 1,
@@ -980,8 +980,8 @@
         "options": [
           "Because post-quantum signatures are already mandatory in all browsers",
           "Because recorded traffic can be decrypted later ('harvest now, decrypt later'), while a forged signature only matters once a quantum computer exists at the moment of the attack",
-          "Because key exchange uses symmetric cryptography only",
-          "Because certificates cannot be changed until 2035"
+          "Because certificates cannot be changed until 2035",
+          "Because key exchange uses symmetric cryptography only"
         ],
         "answerIndex": 1,
         "explanation": "Confidentiality has a long tail: traffic captured today can be broken retroactively. Authentication only needs to resist attackers at connection time, so signature migration can follow once PQ certificates are practical."

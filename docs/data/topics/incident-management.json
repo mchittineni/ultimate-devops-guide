@@ -361,12 +361,12 @@
       "quiz": {
         "stem": "Which operational scenario warrants declaring a Sev-1 incident under standard enterprise incident management frameworks?",
         "options": [
-          "An internal engineering wiki has a broken stylesheet",
-          "A core payment processing API is failing globally, preventing all customers from completing transactions",
           "A daily analytics batch job completed 10 minutes late",
-          "A developer forgot their staging VPN password"
+          "An internal engineering wiki has a broken stylesheet",
+          "A developer forgot their staging VPN password",
+          "A core payment processing API is failing globally, preventing all customers from completing transactions"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Sev-1 is reserved for catastrophic outages affecting core business functionality, causing severe revenue loss or critical customer impact, and requiring immediate all-hands mobilization."
       }
     },
@@ -417,12 +417,12 @@
       "quiz": {
         "stem": "Why must the Incident Commander (IC) refrain from actively debugging code or running terminal commands during a major Sev-1 outage?",
         "options": [
-          "Incident Commanders are not allowed to have terminal access",
           "Direct technical troubleshooting causes tunnel vision, destroying the IC's high-level situational awareness required to coordinate responders, communication, and mitigation",
           "Only external consultants can run commands during outages",
+          "Incident Commanders are not allowed to have terminal access",
           "To prevent git merge conflicts"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "If the IC gets bogged down debugging a technical detail, they lose oversight of the broader incident response, leaving communication neglected and technical teams uncoordinated."
       }
     },
@@ -473,12 +473,12 @@
       "quiz": {
         "stem": "Why should an enterprise public status page (e.g. `status.mycompany.com`) be hosted on infrastructure separate from the main application cloud provider?",
         "options": [
-          "To reduce SSL certificate costs",
           "To guarantee the status page remains accessible to customers even if the primary cloud provider experiences a total regional outage",
-          "Public status pages require Windows server architecture",
-          "To comply with browser cookie policies"
+          "To comply with browser cookie policies",
+          "To reduce SSL certificate costs",
+          "Public status pages require Windows server architecture"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "If your primary cloud account suffers an outage, hosting the status page in that same account guarantees the status page also fails, leaving customers in the dark."
       }
     },
@@ -529,12 +529,12 @@
       "quiz": {
         "stem": "In an effective Five Whys root-cause investigation, why is concluding that 'the operator made a human error' considered a failure of the analysis?",
         "options": [
+          "Software systems never involve human operators",
           "Because human operators are legally immune from blame",
-          "Human error is a symptom of poor system design; the analysis must discover why the system permitted a single human mistake to cause catastrophic failure without guardrails",
           "The Five Whys technique can only be applied to computer hardware",
-          "Software systems never involve human operators"
+          "Human error is a symptom of poor system design; the analysis must discover why the system permitted a single human mistake to cause catastrophic failure without guardrails"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Resilient systems must tolerate human error. An investigation that blames the human fails to address why automated guardrails, permissions, or validation checks were missing."
       }
     },
@@ -586,12 +586,12 @@
       "quiz": {
         "stem": "Why must automated self-healing systems incorporate circuit breakers that halt automated restarts after repeated failures?",
         "options": [
-          "To prevent automated loops from amplifying the outage by repeatedly restarting services, clearing caches, and crashing backend databases",
-          "Because cloud providers charge a penalty for restarting containers",
           "Automated scripts cannot run more than three times per month",
-          "To allow CPU temperatures to cool down"
+          "Because cloud providers charge a penalty for restarting containers",
+          "To allow CPU temperatures to cool down",
+          "To prevent automated loops from amplifying the outage by repeatedly restarting services, clearing caches, and crashing backend databases"
         ],
-        "answerIndex": 0,
+        "answerIndex": 3,
         "explanation": "Uncontrolled automated restarts during an external dependency failure can cause cascading destruction, thrashing connection pools and worsening the outage."
       }
     },
@@ -643,11 +643,11 @@
         "stem": "What policy prevents engineering teams from perpetually delaying post-incident reliability action items in favor of new product features?",
         "options": [
           "Deleting customer tickets after 7 days",
+          "Prohibiting code releases on Mondays",
           "Enforcing error budget policies that halt new feature deployments until overdue high-severity incident action items are completed",
-          "Fining product managers for every unresolved bug",
-          "Prohibiting code releases on Mondays"
+          "Fining product managers for every unresolved bug"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Linking action items to error budget governance creates real business incentives: teams cannot ship new features until outstanding critical reliability vulnerabilities are remediated."
       }
     }

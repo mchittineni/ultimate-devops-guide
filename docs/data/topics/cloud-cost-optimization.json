@@ -405,11 +405,11 @@
         "stem": "Which activity takes place during the 'Inform' phase of the FinOps lifecycle?",
         "options": [
           "Deleting all non-production database clusters",
+          "Migrating all workloads back to an on-premise data center",
           "Establishing tagging taxonomies, attributing cloud spend to engineering teams, and creating visibility dashboards",
-          "Purchasing 3-year upfront Reserved Instances",
-          "Migrating all workloads back to an on-premise data center"
+          "Purchasing 3-year upfront Reserved Instances"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The Inform phase is the foundation of FinOps, focused on transparency, cost allocation via tagging, and visibility so teams understand what they are spending and why."
       }
     },
@@ -462,12 +462,12 @@
       "quiz": {
         "stem": "Why do cloud architects prefer AWS Compute Savings Plans over Standard Reserved Instances when modernizing microservices?",
         "options": [
+          "Reserved Instances only function in European regions",
           "Savings Plans do not require financial commitments",
           "Compute Savings Plans automatically apply discounts across EC2, AWS Fargate, and AWS Lambda, even if teams switch instance families, operating systems, or regions",
-          "Reserved Instances only function in European regions",
           "Savings Plans provide free data egress"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Standard RIs lock teams into specific instance families in specific regions. Compute Savings Plans apply discounts automatically across EC2, Fargate, and Lambda regardless of family or region."
       }
     },
@@ -519,12 +519,12 @@
       "quiz": {
         "stem": "What is the primary risk of configuring an EKS Spot node group to use only a single instance type (e.g. strictly `c5.xlarge`)?",
         "options": [
+          "Spot instances do not support container networking",
           "Kubernetes will crash on boot",
           "If AWS exhausts spare capacity for that specific instance type in that zone, new pods will remain Pending and fail to scale",
-          "Spot instances do not support container networking",
           "The cloud provider will charge full On-Demand prices automatically"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Spot availability fluctuates. If an autoscaling group is locked to one instance type and AWS reclaims that pool, no replacement instances can be provisioned. Instance diversity prevents this."
       }
     },
@@ -576,12 +576,12 @@
       "quiz": {
         "stem": "Why does AWS charge an hourly fee for allocated Elastic IP addresses that are NOT attached to a running EC2 instance?",
         "options": [
+          "Because DNS servers cannot route unattached IPs",
           "Because unattached IPs consume double the network bandwidth",
           "To discourage IPv4 address hoarding and incentivize customers to release scarce public IP addresses back to the global pool",
-          "To cover encryption licensing costs",
-          "Because DNS servers cannot route unattached IPs"
+          "To cover encryption licensing costs"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Public IPv4 addresses are a scarce resource. Cloud providers impose fees on idle, unassociated Elastic IPs to prevent hoarding - and since February 2024 AWS charges for every public IPv4 address, attached or not."
       }
     },
@@ -633,12 +633,12 @@
       "quiz": {
         "stem": "Why does declaring excessively high CPU `requests` in a Pod manifest inflate cloud cluster costs even if the application consumes almost no CPU?",
         "options": [
+          "Overprovisioned pods automatically disable container caching",
           "The Linux kernel throttles CPU speeds on overprovisioned pods",
           "The Kubernetes scheduler reserves node capacity based on `requests`, forcing the cluster autoscaler to provision more physical nodes than needed",
-          "Cloud providers charge penalties for idle CPU cycles",
-          "Overprovisioned pods automatically disable container caching"
+          "Cloud providers charge penalties for idle CPU cycles"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Kube-scheduler uses `requests` for bin-packing. If a pod requests 4 cores, the scheduler reserves those cores regardless of actual usage, forcing the cluster autoscaler to add expensive nodes."
       }
     },
@@ -691,10 +691,10 @@
       "quiz": {
         "stem": "What must engineering teams update in their CI/CD build pipelines to deploy containerized applications onto AWS Graviton instances?",
         "options": [
-          "They must rewrite their entire application in C++",
+          "They must purchase an enterprise license from ARM Holdings",
           "They must build and publish multi-architecture container images targeting `linux/arm64` (e.g. via `docker buildx`)",
           "They must disable all unit tests",
-          "They must purchase an enterprise license from ARM Holdings"
+          "They must rewrite their entire application in C++"
         ],
         "answerIndex": 1,
         "explanation": "Because Graviton uses ARM64 architecture, pipelines must compile binaries and package container images targeting `linux/arm64` using tools like Docker Buildx."

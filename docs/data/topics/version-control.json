@@ -488,11 +488,11 @@
         "stem": "Why does the 'Golden Rule of Rebasing' advise against rebasing commits that have already been pushed to a shared branch?",
         "options": [
           "Rebasing deletes all automated test configurations",
+          "Rebasing requires continuous internet connectivity",
           "Rebasing rewrites commit SHA hashes, causing the branch history to diverge and breaking collaboration for other teammates",
-          "Git repositories cannot store rebased code in remote cloud hosts",
-          "Rebasing requires continuous internet connectivity"
+          "Git repositories cannot store rebased code in remote cloud hosts"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Rebasing creates brand new commits with new cryptographic hashes. If teammates have based their work on the original commits, rewriting shared history creates severe synchronization conflicts."
       }
     },
@@ -545,11 +545,11 @@
         "stem": "In Git's internal object database, which object type is responsible for storing a file's name and POSIX execution permissions?",
         "options": [
           "The Blob object",
-          "The Tree object",
           "The Commit object",
+          "The Tree object",
           "The Reflog object"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Blobs store only raw file content. The Tree object acts as a directory, recording the mapping between filenames, file permissions (modes), and the corresponding Blob or Sub-tree SHAs."
       }
     },
@@ -602,8 +602,8 @@
         "options": [
           "`git remote -v`",
           "`git reflog`",
-          "`git status`",
-          "`git push --force`"
+          "`git push --force`",
+          "`git status`"
         ],
         "answerIndex": 1,
         "explanation": "`git reflog` logs every historical movement of the `HEAD` pointer, allowing recovery of orphaned commits that are no longer reachable from branch tips."
@@ -656,12 +656,12 @@
       "quiz": {
         "stem": "What requirement must an automated test script satisfy to be used with `git bisect run <script>`?",
         "options": [
-          "It must be written exclusively in Python",
-          "It must exit with status code 0 if the commit is good/clean, and non-zero (1-127) if the commit is bad/broken",
+          "It must execute in under 5 milliseconds",
           "It must output a JSON report to `/tmp/results.json`",
-          "It must execute in under 5 milliseconds"
+          "It must be written exclusively in Python",
+          "It must exit with status code 0 if the commit is good/clean, and non-zero (1-127) if the commit is bad/broken"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "`git bisect run` relies on standard Unix process exit codes: exit code 0 marks the commit as 'good', exit codes between 1 and 127 mark it as 'bad'."
       }
     },
@@ -713,11 +713,11 @@
         "stem": "Why do software engineering teams frequently experience CI/CD pipeline failures when first integrating Git submodules?",
         "options": [
           "Git submodules cannot store binary files",
-          "Standard `git clone` does not fetch submodule contents by default unless explicitly configured with `--recursive` or `git submodule update --init`",
+          "CI runners block network traffic to all submodules",
           "Submodules only function on macOS development machines",
-          "CI runners block network traffic to all submodules"
+          "Standard `git clone` does not fetch submodule contents by default unless explicitly configured with `--recursive` or `git submodule update --init`"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "By default, cloning a repository containing submodules only checks out empty directories. Pipelines must run `git submodule update --init --recursive` to fetch submodule contents."
       }
     },
@@ -769,11 +769,11 @@
         "stem": "Why can an organization NOT rely solely on local Git `pre-commit` hooks to enforce mandatory security scanning policies?",
         "options": [
           "Git hooks cannot run security tools",
-          "Developers can easily bypass client-side hooks using the `--no-verify` flag or forget to install them locally",
           "Pre-commit hooks only run on Linux servers",
-          "Git hooks require enterprise licenses"
+          "Git hooks require enterprise licenses",
+          "Developers can easily bypass client-side hooks using the `--no-verify` flag or forget to install them locally"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Client-side hooks are advisory; developers can bypass them using `git commit --no-verify`. Mandatory security controls must always be duplicated in server-side CI pipelines."
       }
     },
@@ -824,12 +824,12 @@
       "quiz": {
         "stem": "What does a valid signature on a Git commit actually prove?",
         "options": [
-          "That the code in the commit has been reviewed and is safe",
-          "That the commit was created by the holder of the signing key and has not been altered since it was signed",
           "That the commit passed CI",
-          "That the author email in the commit is the real author"
+          "That the author email in the commit is the real author",
+          "That the commit was created by the holder of the signing key and has not been altered since it was signed",
+          "That the code in the commit has been reviewed and is safe"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "A commit signature binds the commit object (tree, parents, metadata, message) to a key. It proves possession of that key and integrity of the commit, not code quality or review. The author field itself is unauthenticated text, which is exactly why signing matters: anyone can set user.email to someone else's address."
       }
     },
@@ -880,12 +880,12 @@
       "quiz": {
         "stem": "You pushed tag v2.3.0, the release pipeline published artefacts from it, and then you found a bug. What is the recommended fix?",
         "options": [
-          "Check out the tag, commit the fix on it, and push the tag again",
           "Merge the fix and release it under a new tag such as v2.3.1, leaving v2.3.0 pointing at the original commit",
+          "Delete the remote branch the tag was created from so the tag disappears",
           "Run git tag -f v2.3.0 on the fixed commit and force-push it so everyone gets the fix automatically",
-          "Delete the remote branch the tag was created from so the tag disappears"
+          "Check out the tag, commit the fix on it, and push the tag again"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "A tag is a named pointer to a commit and cannot be edited. It can be moved with git tag -f and a force push, but clones that already fetched it keep the old commit and published artefacts no longer match the tag. Fixing forward with a new patch version keeps every version reproducible."
       }
     }

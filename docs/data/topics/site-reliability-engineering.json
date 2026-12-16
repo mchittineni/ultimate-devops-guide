@@ -505,11 +505,11 @@
         "stem": "Why does Google SRE recommend checking both a long window (e.g. 1 hour) and a short window (e.g. 5 minutes) in Multi-Window Burn Rate alerting?",
         "options": [
           "Because Prometheus cannot compute metrics over a single window",
-          "To ensure that brief, self-resolving error spikes reset the alert quickly and prevent unnecessary on-call pages",
           "To reduce the number of Prometheus servers required",
-          "To guarantee that all alerts result in immediate server reboots"
+          "To guarantee that all alerts result in immediate server reboots",
+          "To ensure that brief, self-resolving error spikes reset the alert quickly and prevent unnecessary on-call pages"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "If a spike lasts only 2 minutes, it burns budget briefly but poses no threat to the monthly SLO. The short window check clears as soon as the spike subsides, preventing noisy on-call wake-ups."
       }
     },
@@ -562,11 +562,11 @@
         "stem": "According to Google SRE guidelines, which of the following activities qualifies as 'Toil'?",
         "options": [
           "Writing a Terraform module to automate VPC creation",
-          "Conducting a blameless post-mortem analysis",
           "Manually executing an SSH script every morning to clean up disk space on servers",
+          "Conducting a blameless post-mortem analysis",
           "Designing a multi-region failover architecture"
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "Toil is manual, repetitive, automatable, and scales with service growth. Manually SSHing into servers to delete logs produces no enduring value and should be automated."
       }
     },
@@ -619,11 +619,11 @@
         "stem": "Which of Google's Four Golden Signals measures the fraction of constrained system resources currently in use (such as thread pool queues or memory headroom)?",
         "options": [
           "Latency",
-          "Traffic",
+          "Saturation",
           "Errors",
-          "Saturation"
+          "Traffic"
         ],
-        "answerIndex": 3,
+        "answerIndex": 1,
         "explanation": "Saturation measures how full the most constrained system resource is, providing early warning before memory exhaustion or thread queue overflows degrade user experience."
       }
     },
@@ -679,12 +679,12 @@
       "quiz": {
         "stem": "What is the primary danger of practicing 'blameful' post-mortems where engineers are punished for operational mistakes?",
         "options": [
-          "It violates cloud provider terms of service",
           "Engineers become fearful and cover up mistakes, delay reporting incidents, and stop innovating or refactoring legacy systems",
-          "Blameful post-mortems consume too much disk storage",
-          "It forces all systems to use relational databases"
+          "It forces all systems to use relational databases",
+          "It violates cloud provider terms of service",
+          "Blameful post-mortems consume too much disk storage"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Blaming individuals creates a culture of fear. Employees conceal failures, avoid taking risks, and delay reporting incidents, leaving underlying systemic vulnerabilities unpatched."
       }
     },
@@ -736,10 +736,10 @@
       "quiz": {
         "stem": "What is the first step in conducting a scientific Chaos Engineering experiment?",
         "options": [
-          "Deleting all production Kubernetes namespaces",
-          "Defining a measurable 'Steady State' metric baseline representing normal, healthy system operation",
           "Submitting a ticket to cancel cloud backups",
-          "Restarting all network routers"
+          "Defining a measurable 'Steady State' metric baseline representing normal, healthy system operation",
+          "Restarting all network routers",
+          "Deleting all production Kubernetes namespaces"
         ],
         "answerIndex": 1,
         "explanation": "Chaos experiments require a measurable 'steady state' baseline (e.g. latency and order completion rate) so engineers can verify whether the system maintains normal function under simulated stress."
@@ -794,12 +794,12 @@
       "quiz": {
         "stem": "Under Google SRE best practices, what should happen if an alert repeatedly pages an on-call engineer for an issue that resolves itself automatically within three minutes?",
         "options": [
+          "The server should be rebooted every three minutes",
           "The engineer should be disciplined for not responding fast enough",
           "The alert should be demoted to a non-paging ticket or adjusted with longer evaluation windows because it is non-actionable toil",
-          "The server should be rebooted every three minutes",
           "The on-call shift duration should be doubled"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "If a condition self-heals without human action, paging a human is pure toil and causes alert fatigue. Alerts must be reserved strictly for events requiring immediate human intervention."
       }
     },
@@ -854,10 +854,10 @@
       "quiz": {
         "stem": "Why must every production PagerDuty alert include a direct link to a verified Runbook?",
         "options": [
-          "To satisfy cloud billing requirements",
-          "To provide stressed on-call engineers with clear diagnostic commands and immediate mitigation steps without relying on tribal memory under pressure",
           "To prevent the alert from triggering SMS messages",
-          "To automatically restart the affected container"
+          "To provide stressed on-call engineers with clear diagnostic commands and immediate mitigation steps without relying on tribal memory under pressure",
+          "To automatically restart the affected container",
+          "To satisfy cloud billing requirements"
         ],
         "answerIndex": 1,
         "explanation": "During high-severity incidents, cognitive stress is extreme. Linking direct runbooks ensures on-call engineers have clear, tested triage and mitigation steps ready immediately."

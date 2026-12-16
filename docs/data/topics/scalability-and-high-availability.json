@@ -451,12 +451,12 @@
       "quiz": {
         "stem": "Why do distributed database engineers state that the CAP theorem is effectively a choice between CP and AP rather than CA?",
         "options": [
-          "Cloud providers charge extra fees for CA databases",
           "Physical network partitions (cables severed, routers hung) are inevitable in distributed systems, making Partition Tolerance mandatory",
+          "Cloud providers charge extra fees for CA databases",
           "CA databases can only run on single-core processors",
           "CAP theorem was superseded by the ACID model in 2020"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "In real-world networks, partitions cannot be prevented. When a partition occurs, a distributed system must choose between returning an error (Consistency) or serving potentially stale data (Availability)."
       }
     },
@@ -510,11 +510,11 @@
         "stem": "How does adding randomized 'Full Jitter' to exponential backoff algorithms protect recovering backend databases?",
         "options": [
           "It compresses TCP packets by 50%",
+          "It redirects failing traffic to an in-memory Redis cache",
           "It randomizes retry timestamps across clients, desynchronizing request spikes into a smooth, manageable stream of traffic",
-          "It forces all clients to disconnect permanently after two retries",
-          "It redirects failing traffic to an in-memory Redis cache"
+          "It forces all clients to disconnect permanently after two retries"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Without jitter, all clients retry at identical mathematical intervals, creating destructive traffic waves. Jitter spreads retries randomly across the time window."
       }
     },
@@ -566,12 +566,12 @@
       "quiz": {
         "stem": "What does a Circuit Breaker do when in the 'Open' state?",
         "options": [
+          "It opens a persistent SSH debugging tunnel",
           "It routes 100% of all production traffic to the database directly",
           "It immediately fails incoming requests without making any downstream network call, returning a fallback response or error instantly",
-          "It restarts the target container pod",
-          "It opens a persistent SSH debugging tunnel"
+          "It restarts the target container pod"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "When Open, the breaker does not attempt downstream network calls, failing fast immediately to prevent resource exhaustion and allow the downstream system to recover."
       }
     },
@@ -623,12 +623,12 @@
       "quiz": {
         "stem": "Why does consistent hashing use 'Virtual Nodes' (vnodes) for each physical server on the hash ring?",
         "options": [
+          "To convert HTTP requests into TCP sockets",
           "To reduce memory usage in the caching client",
           "To distribute keys uniformly across all physical nodes and prevent data hotspots",
-          "To convert HTTP requests into TCP sockets",
           "To allow physical servers to reboot without downtime"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Without virtual nodes, random hash placement can leave large gaps on the ring, causing some physical servers to store significantly more keys than others. Vnodes ensure statistical uniformity."
       }
     },
@@ -680,12 +680,12 @@
       "quiz": {
         "stem": "What is the primary technical challenge when implementing a multi-region Active-Active architecture for transactional databases?",
         "options": [
-          "Linux kernels cannot communicate across international boundaries",
           "Speed-of-light network latency prevents low-latency synchronous writes, forcing complex asynchronous conflict resolution",
+          "Linux kernels cannot communicate across international boundaries",
           "Cloud providers prohibit the use of DNS across multiple regions",
           "Active-Active databases cannot store binary data"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Because physical latency across global regions is tens of milliseconds, synchronous cross-region commits make transactions slow, while asynchronous writes risk data conflicts."
       }
     },
@@ -740,8 +740,8 @@
         "options": [
           "It disables all database caching permanently",
           "It routes read requests from the authoring user's session directly to the Primary database for a brief window after a write, while other users read from replicas",
-          "It forces all database transactions to execute in serializable isolation",
-          "It delays HTTP responses by 10 seconds to allow replicas to catch up"
+          "It delays HTTP responses by 10 seconds to allow replicas to catch up",
+          "It forces all database transactions to execute in serializable isolation"
         ],
         "answerIndex": 1,
         "explanation": "By routing reads back to the Primary database for the specific user who just made an update, that user sees their own changes immediately without forcing all global reads onto the Primary."
@@ -795,10 +795,10 @@
       "quiz": {
         "stem": "What is the primary operational difference between the Token Bucket and Leaky Bucket rate limiting algorithms?",
         "options": [
-          "Token Bucket can only be implemented in Python, while Leaky Bucket is written in C",
+          "Token Bucket requires dedicated hardware appliances",
           "Token Bucket accommodates traffic bursts up to its token capacity, whereas Leaky Bucket forces requests to leave at a strictly uniform rate",
-          "Leaky Bucket does not reject requests when full",
-          "Token Bucket requires dedicated hardware appliances"
+          "Token Bucket can only be implemented in Python, while Leaky Bucket is written in C",
+          "Leaky Bucket does not reject requests when full"
         ],
         "answerIndex": 1,
         "explanation": "Token Bucket permits momentary traffic bursts as long as tokens have accumulated. Leaky Bucket processes requests at a constant, fixed rate, smoothing out all bursts."
