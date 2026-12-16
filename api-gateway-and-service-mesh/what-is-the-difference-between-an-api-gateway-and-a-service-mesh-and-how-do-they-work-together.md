@@ -16,8 +16,8 @@ quiz:
   options:
     - "Public DNS Registrar"
     - "Service Mesh (such as Istio or Linkerd)"
-    - "Edge CDN (Content Delivery Network)"
     - "Network Address Translation (NAT) Gateway"
+    - "Edge CDN (Content Delivery Network)"
   answer: 2
   explanation: "Service Meshes govern East-West (service-to-service) internal traffic within clusters, automatically establishing mutual TLS encryption and enforcing service communication policies."
 ---

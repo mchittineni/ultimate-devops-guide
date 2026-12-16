@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which operational challenge of traditional sidecar service meshes did Istio Ambient Mesh solve by introducing node-level ztunnels?"
   options:
+    - "It banned the use of network encryption"
+    - "It forced all microservices to use gRPC exclusively"
     - "It eliminated the need for Linux operating systems"
     - "It eliminated the requirement to inject sidecar containers and restart every application Pod to enable mTLS"
-    - "It forced all microservices to use gRPC exclusively"
-    - "It banned the use of network encryption"
-  answer: 2
+  answer: 4
   explanation: "Ambient mesh uses node-level proxies, allowing clusters to enable zero-trust mTLS encryption without injecting sidecar containers or restarting application workloads."
 ---
 

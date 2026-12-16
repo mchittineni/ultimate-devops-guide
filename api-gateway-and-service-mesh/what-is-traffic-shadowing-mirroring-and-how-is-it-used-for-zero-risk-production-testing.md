@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What critical precaution must engineering teams take when enabling Traffic Shadowing to a new version of a payment service?"
   options:
-    - "Disabling all database read operations"
     - "Mocking or disabling external payment gateway calls in the candidate service to prevent real customers from being charged twice"
+    - "Disabling all database read operations"
     - "Converting all HTTPS traffic to plain text HTTP"
     - "Ensuring the candidate service runs in the same container as the production service"
-  answer: 2
+  answer: 1
   explanation: "Because traffic shadowing replays real production payloads, if the new service connects to real third-party APIs (like Stripe), it will execute duplicate credit card charges unless external calls are mocked."
 ---
 

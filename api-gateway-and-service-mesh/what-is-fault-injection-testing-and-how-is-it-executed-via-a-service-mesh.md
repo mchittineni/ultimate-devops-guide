@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary benefit of performing Chaos Engineering fault injection at the Service Mesh proxy layer rather than modifying application code?"
   options:
+    - "Service mesh fault injection can only be run on local developer laptops"
     - "Fault injection causes permanent database corruption"
     - "It allows testing resilience against timeouts and 5xx errors across any programming language without polluting production application source code"
-    - "Service mesh fault injection can only be run on local developer laptops"
     - "It guarantees 100% server uptime"
-  answer: 2
+  answer: 3
   explanation: "Because the service mesh sidecar intercepts network traffic, engineers can inject latency and HTTP failures transparently into any service, regardless of language or framework."
 ---
 
