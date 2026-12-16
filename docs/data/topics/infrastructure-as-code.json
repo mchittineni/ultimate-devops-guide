@@ -1261,7 +1261,7 @@
         }
       ],
       "quiz": {
-        "stem": "A Terraform configuration reads a database password with `data \\\"aws_secretsmanager_secret_version\\\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?",
+        "stem": "A Terraform configuration reads a database password with `data \"aws_secretsmanager_secret_version\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?",
         "options": [
           "Nowhere - `sensitive = true` prevents it from being stored",
           "Only in AWS Secrets Manager",

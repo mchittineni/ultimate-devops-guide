@@ -452,7 +452,7 @@
           "To purchase spare physical server hardware"
         ],
         "answerIndex": 1,
-        "explanation": "An error budget ($100\\% - \\text{SLO}$) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
+        "explanation": "An error budget (100% minus the SLO) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
       }
     },
     {

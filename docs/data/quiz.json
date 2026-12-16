@@ -1852,7 +1852,7 @@
       "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md",
       "shortAnswer": "First, know that `sensitive = true` does **not** keep anything out of state - it only redacts CLI output. Anything Terraform reads through a data source or sets as a normal resource argument is written to state (and to saved plan files) in plaintext. To actually keep a secret out: let the **provider or platform generate and hold it** (for example RDS `manage_master_user_password`, which keeps the password in Secrets Manager), use **ephemeral resources** to fetch or generate values that exist only during the run (Terraform 1.10+, OpenTofu 1.11+), and pass them into **write-only arguments** (`password_wo`, `secret_string_wo`, Terraform 1.11+), which the provider uses but never persists. Then protect the state you still have: encrypted, versioned, tightly scoped backend, or OpenTofu's client-side state encryption.",
       "quiz": {
-        "stem": "A Terraform configuration reads a database password with `data \\\"aws_secretsmanager_secret_version\\\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?",
+        "stem": "A Terraform configuration reads a database password with `data \"aws_secretsmanager_secret_version\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?",
         "options": [
           "Nowhere - `sensitive = true` prevents it from being stored",
           "Only in AWS Secrets Manager",
@@ -3573,7 +3573,7 @@
           "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes"
         ],
         "answerIndex": 3,
-        "explanation": "Quorum is $N/2 + 1$. For $N=2$, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. For $N=3$, quorum is 2, allowing 1 node to die safely."
+        "explanation": "Quorum is more than half of the nodes. With two nodes, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. With three nodes, quorum is still 2, so one node can fail safely."
       }
     },
     {
@@ -4900,7 +4900,7 @@
           "To purchase spare physical server hardware"
         ],
         "answerIndex": 1,
-        "explanation": "An error budget ($100\\% - \\text{SLO}$) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
+        "explanation": "An error budget (100% minus the SLO) quantifies acceptable failure, allowing product teams to push features aggressively until the budget is burned, at which point focus pivots to stability."
       }
     },
     {
@@ -7713,7 +7713,7 @@
           "VPC Peering caps network throughput at 10 Mbps per connection."
         ],
         "answerIndex": 1,
-        "explanation": "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting $N$ VPCs requires a full mesh of $N(N-1)/2$ separate peering connections and complex route table updates."
+        "explanation": "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting many VPCs requires a full mesh, for example 45 separate peering connections for 10 VPCs, and complex route table updates."
       }
     },
     {
@@ -8570,7 +8570,7 @@
       "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md",
       "shortAnswer": "**jq** is a small functional language for JSON: a filter such as `.items[] | select(.status.phase != \"Running\") | .metadata.name` walks the structure, filters, and reshapes it, and `-r` prints raw strings for the next command in the pipe. **yq** brings the same idea to YAML (and can convert between YAML, JSON, TOML, and XML), which makes it the safe way to read or edit Kubernetes manifests, Helm values, and CI files in a script instead of `sed`. The habits that matter in automation: parse structure rather than grepping text, pass shell values in with `--arg`/`--argjson` (or `env()` in yq) rather than interpolating them into the filter, use `-e` so a missing value fails the script, and know there are **two different tools called yq** - the Go one (`mikefarah/yq`, the common default) and a Python jq wrapper - with different syntax.",
       "quiz": {
-        "stem": "Why is `jq -r '.items[].metadata.name'` preferred over `grep '\\\"name\\\"' | cut -d'\\\"' -f4` for extracting Kubernetes resource names?",
+        "stem": "Why is `jq -r '.items[].metadata.name'` preferred over `grep '\"name\"' | cut -d'\"' -f4` for extracting Kubernetes resource names?",
         "options": [
           "jq is faster on files under 1 KB",
           "cut only works on CSV",
@@ -8661,10 +8661,10 @@
       "quiz": {
         "stem": "Which answer to 'where do you see yourself in five years' is strongest for a hands-on senior DevOps role?",
         "options": [
-          "\\\"In your job\\\" - it shows ambition",
-          "\\\"I haven't really thought about it\\\" - it shows flexibility",
-          "\\\"Running my own consultancy\\\" - it shows entrepreneurial drive",
-          "\\\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\\"
+          "\"In your job\" - it shows ambition",
+          "\"I haven't really thought about it\" - it shows flexibility",
+          "\"Running my own consultancy\" - it shows entrepreneurial drive",
+          "\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\""
         ],
         "answerIndex": 3,
         "explanation": "A strong answer is honest, fits the role on offer, names a direction with a reason, and shows concrete steps already taken. Architect paths in DevOps stay hands-on, which reassures an interviewer hiring for hands-on work."
