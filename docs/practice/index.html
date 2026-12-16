@@ -179,6 +179,7 @@
       <p id="available" class="muted" role="status"></p>
       <div class="actions"><button id="start" class="primary" type="submit">Start</button></div>
       <p class="muted"><span id="progress"></span> <button id="reset" type="button">Clear my results</button></p>
+      <p id="saved-note" class="muted" hidden>Your results are saved in this browser only, so they won't appear on your other devices.</p>
       <p id="storage-note" class="muted" hidden>Your browser blocks storage for this page, so results are lost when you close or reload it.</p>
     </form>
 
@@ -372,6 +373,7 @@
         : 'You have no saved results yet.';
       $('reset').hidden = !seen.length;
       $('storage-note').hidden = storageWorks;
+      $('saved-note').hidden = !storageWorks;
       updateCount();
       show('setup', focus && 'setup-title');
     }
