@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Why does modern cloud Site Reliability Engineering prioritize reducing MTTR (Mean Time to Recover) over increasing MTBF (Mean Time Between Failures)?"
   options:
-    - "Cloud hardware is completely immune to physical failures"
     - "In massive distributed systems, component failures are continuous and inevitable; designing for fast automated recovery (low MTTR) is more effective than attempting to prevent all failures"
     - "MTTR can be calculated without monitoring software"
+    - "Cloud hardware is completely immune to physical failures"
     - "MTBF can only be measured on Windows machines"
-  answer: 2
+  answer: 1
   explanation: "In large distributed systems, disks fail, nodes reboot, and networks glitch continuously. Designing systems for rapid detection and automated recovery (low MTTR) delivers higher availability than trying to prevent all failures."
 ---
 

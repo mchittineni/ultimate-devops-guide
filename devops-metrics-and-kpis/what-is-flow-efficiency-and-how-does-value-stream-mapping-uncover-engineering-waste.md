@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "If a software feature took 100 hours from initial branch creation to production deployment, but an engineer only spent 10 hours actively writing code and tests, what is the Flow Efficiency?"
   options:
-    - "90%"
     - "10%"
+    - "90%"
     - "100%"
     - "50%"
-  answer: 2
+  answer: 1
   explanation: "Flow Efficiency is Active Work Time (10 hrs) divided by Total Lead Time (100 hrs), resulting in 10%. The remaining 90% was spent waiting idle in queues."
 ---
 

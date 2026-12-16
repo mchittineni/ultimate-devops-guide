@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which event counts toward an organization's DORA Change Failure Rate (CFR)?"
   options:
-    - "A unit test failing on a developer's feature branch pull request"
-    - "A production release that causes a 5xx error spike requiring an emergency rollback or hotfix"
     - "A linter flagging formatting errors during a local pre-commit hook"
     - "A staging environment deployment that fails an end-to-end test"
-  answer: 2
+    - "A unit test failing on a developer's feature branch pull request"
+    - "A production release that causes a 5xx error spike requiring an emergency rollback or hotfix"
+  answer: 4
   explanation: "CFR measures only changes deployed to production that result in degraded service, rollbacks, or hotfixes. Pre-production test failures are healthy gates and are not counted."
 ---
 
