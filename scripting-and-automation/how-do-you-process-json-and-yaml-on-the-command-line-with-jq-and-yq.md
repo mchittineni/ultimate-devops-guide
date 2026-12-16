@@ -11,10 +11,10 @@ quiz:
   stem: "Why is `jq -r '.items[].metadata.name'` preferred over `grep '\"name\"' | cut -d'\"' -f4` for extracting Kubernetes resource names?"
   options:
     - "jq is faster on files under 1 KB"
-    - "jq parses the JSON structure, so it is unaffected by formatting, key order, nesting, or a 'name' key appearing elsewhere"
-    - "grep cannot read JSON files"
     - "cut only works on CSV"
-  answer: 2
+    - "grep cannot read JSON files"
+    - "jq parses the JSON structure, so it is unaffected by formatting, key order, nesting, or a 'name' key appearing elsewhere"
+  answer: 4
   explanation: "Text tools match characters, not structure: a reformatted document, a nested 'name' field, or an escaped quote silently breaks them. jq addresses fields by path, so the extraction is correct by construction."
 ---
 
