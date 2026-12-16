@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does declaring excessively high CPU `requests` in a Pod manifest inflate cloud cluster costs even if the application consumes almost no CPU?"
   options:
+    - "Overprovisioned pods automatically disable container caching"
     - "The Linux kernel throttles CPU speeds on overprovisioned pods"
     - "The Kubernetes scheduler reserves node capacity based on `requests`, forcing the cluster autoscaler to provision more physical nodes than needed"
     - "Cloud providers charge penalties for idle CPU cycles"
-    - "Overprovisioned pods automatically disable container caching"
-  answer: 2
+  answer: 3
   explanation: "Kube-scheduler uses `requests` for bin-packing. If a pod requests 4 cores, the scheduler reserves those cores regardless of actual usage, forcing the cluster autoscaler to add expensive nodes."
 ---
 

@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Why do cloud architects prefer AWS Compute Savings Plans over Standard Reserved Instances when modernizing microservices?"
   options:
+    - "Reserved Instances only function in European regions"
     - "Savings Plans do not require financial commitments"
     - "Compute Savings Plans automatically apply discounts across EC2, AWS Fargate, and AWS Lambda, even if teams switch instance families, operating systems, or regions"
-    - "Reserved Instances only function in European regions"
     - "Savings Plans provide free data egress"
-  answer: 2
+  answer: 3
   explanation: "Standard RIs lock teams into specific instance families in specific regions. Compute Savings Plans apply discounts automatically across EC2, Fargate, and Lambda regardless of family or region."
 ---
 

@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary risk of configuring an EKS Spot node group to use only a single instance type (e.g. strictly `c5.xlarge`)?"
   options:
+    - "Spot instances do not support container networking"
     - "Kubernetes will crash on boot"
     - "If AWS exhausts spare capacity for that specific instance type in that zone, new pods will remain Pending and fail to scale"
-    - "Spot instances do not support container networking"
     - "The cloud provider will charge full On-Demand prices automatically"
-  answer: 2
+  answer: 3
   explanation: "Spot availability fluctuates. If an autoscaling group is locked to one instance type and AWS reclaims that pool, no replacement instances can be provisioned. Instance diversity prevents this."
 ---
 
