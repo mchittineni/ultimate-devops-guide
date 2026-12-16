@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What error status code does the Kubernetes API server return when two clients attempt to update the same resource concurrently with conflicting `resourceVersion` values?"
   options:
+    - "HTTP 502 Bad Gateway"
     - "HTTP 404 Not Found"
     - "HTTP 409 Conflict"
-    - "HTTP 502 Bad Gateway"
     - "HTTP 301 Moved Permanently"
-  answer: 2
+  answer: 3
   explanation: "The API server enforces optimistic concurrency control. Submitting an update with a stale `resourceVersion` is rejected with HTTP 409 Conflict, requiring the client to re-fetch and retry."
 ---
 
