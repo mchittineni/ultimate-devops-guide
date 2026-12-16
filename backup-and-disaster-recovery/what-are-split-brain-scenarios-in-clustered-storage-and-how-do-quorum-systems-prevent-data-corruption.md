@@ -20,7 +20,7 @@ quiz:
     - "2-node clusters use double the memory of 3-node clusters"
     - "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes"
   answer: 4
-  explanation: "Quorum is $N/2 + 1$. For $N=2$, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. For $N=3$, quorum is 2, allowing 1 node to die safely."
+  explanation: "Quorum is more than half of the nodes. With two nodes, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. With three nodes, quorum is still 2, so one node can fail safely."
 ---
 
 # What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?
