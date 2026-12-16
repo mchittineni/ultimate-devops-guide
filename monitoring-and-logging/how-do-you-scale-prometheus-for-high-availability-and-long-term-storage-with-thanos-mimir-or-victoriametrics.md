@@ -14,10 +14,10 @@ tags:
 quiz:
   stem: "Two identical Prometheus replicas scrape the same targets for high availability. What stops dashboards built on Thanos or Mimir from showing every series twice?"
   options:
-    - "Prometheus replicas elect a leader and only the leader stores samples"
-    - "Each replica sets a distinct replica external label, and the query layer (Thanos Querier) or ingest layer (Mimir HA tracker) deduplicates on it"
     - "Alertmanager deletes duplicate series after each scrape"
+    - "Each replica sets a distinct replica external label, and the query layer (Thanos Querier) or ingest layer (Mimir HA tracker) deduplicates on it"
     - "Object storage automatically merges identical blocks on upload"
+    - "Prometheus replicas elect a leader and only the leader stores samples"
   answer: 2
   explanation: "Prometheus has no clustering, so HA pairs produce duplicate data by design. A per-replica external label lets Thanos deduplicate at query time and Mimir's HA tracker accept samples from only one replica per cluster at ingest."
 ---

@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Which filtering practice yields the highest log volume reduction in high-scale Kubernetes clusters without impacting incident debugging?"
   options:
-    - "Deleting all error logs immediately after generation"
     - "Dropping routine HTTP 200 health-check probe logs (`/healthz`) at the node logging agent"
-    - "Converting all JSON logs into XML"
     - "Restricting logging access to senior managers only"
-  answer: 2
+    - "Deleting all error logs immediately after generation"
+    - "Converting all JSON logs into XML"
+  answer: 1
   explanation: "Kubernetes liveness and readiness probes hit every pod every few seconds, so their access-log lines are often a large share of cluster log volume while carrying almost no diagnostic value; dropping them at the node agent saves ingest, indexing, and storage."
 ---
 

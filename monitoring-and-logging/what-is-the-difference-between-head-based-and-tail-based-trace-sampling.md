@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why must tail-based sampling in the OpenTelemetry Collector run behind a trace-ID-aware load balancer when there are several Collector replicas?"
   options:
-    - "Because tail sampling only works over UDP"
-    - "Because the sampling decision needs every span of a trace, so all spans with the same trace ID must reach the same Collector instance"
     - "Because the load balancer encrypts the spans before sampling"
+    - "Because the sampling decision needs every span of a trace, so all spans with the same trace ID must reach the same Collector instance"
     - "Because head-based sampling has already discarded the trace ID"
+    - "Because tail sampling only works over UDP"
   answer: 2
   explanation: "Tail sampling buffers a trace and decides after seeing all of its spans. If spans are spread across replicas, each sees a partial trace and makes an inconsistent decision, so a first tier routes by trace ID (the loadbalancing exporter) to the sampling tier."
 ---

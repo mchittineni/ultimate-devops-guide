@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which component of an OpenTelemetry Collector pipeline is responsible for scrubbing personally identifiable information (PII) before telemetry leaves the cluster?"
   options:
-    - "The Receiver"
     - "The Processor"
-    - "The Exporter"
     - "The DNS resolver"
-  answer: 2
+    - "The Exporter"
+    - "The Receiver"
+  answer: 1
   explanation: "Processors sit between Receivers and Exporters in the OTel pipeline, transforming, filtering, batching, and redacting sensitive PII from telemetry data."
 ---
 

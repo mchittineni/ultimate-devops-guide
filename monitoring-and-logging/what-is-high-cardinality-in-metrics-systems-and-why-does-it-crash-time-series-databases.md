@@ -16,10 +16,10 @@ quiz:
   stem: "Which label assignment in a Prometheus metric will most likely cause a catastrophic high-cardinality memory crash?"
   options:
     - "`http_requests_total{environment="production"}`"
+    - "`http_requests_total{status_code="500"}`"
     - "`http_requests_total{http_method="POST"}`"
     - "`http_requests_total{user_uuid="8f9a2c3d-e4b5-4a6c-9d8e-1f2a3b4c5d6e"}`"
-    - "`http_requests_total{status_code="500"}`"
-  answer: 3
+  answer: 4
   explanation: "UUIDs are unbounded and unique per customer, creating a brand new time-series in the TSDB index for every single user, quickly causing memory exhaustion."
 ---
 

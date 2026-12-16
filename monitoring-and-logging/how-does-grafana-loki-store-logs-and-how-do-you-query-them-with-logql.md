@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why is putting `trace_id` or `user_id` in Loki stream labels a mistake?"
   options:
+    - "LogQL cannot filter on labels, only on line contents"
     - "Loki labels cannot contain hexadecimal characters"
     - "Every unique label combination creates a new stream, so unbounded values explode the stream count, the index, and the number of tiny chunks"
     - "Labels are stored in plain text and expose personal data, while log lines are encrypted"
-    - "LogQL cannot filter on labels, only on line contents"
-  answer: 2
+  answer: 3
   explanation: "Loki indexes only stream labels, and each unique label set is a separate stream with its own chunks. High-cardinality values belong in the log line or in structured metadata, where they can still be filtered at query time."
 ---
 
