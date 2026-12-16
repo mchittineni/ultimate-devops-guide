@@ -7,6 +7,15 @@ tags:
   - devops
   - cloud-engineering
   - interview-questions
+quiz:
+  stem: "You must move traffic away from a failed region in seconds. Why is an anycast global load balancer a better fit than DNS failover?"
+  options:
+    - "Clients keep the same IP address, so cached DNS does not matter"
+    - "Anycast copies session data between the two regions"
+    - "DNS failover works only between zones of a single region"
+    - "Anycast addresses are resolved without using DNS at all"
+  answer: 1
+  explanation: "DNS failover depends on every resolver and client noticing a new record, and many cache answers beyond the TTL. With anycast, the address stays the same and the provider's edge sends new connections to a healthy backend. Neither approach replicates application state for you."
 ---
 
 # How do you manage DNS and global traffic routing?

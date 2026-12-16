@@ -10,6 +10,15 @@ tags:
   - network-security
   - incident-management
   - scalability-and-high-availability
+quiz:
+  stem: "A record was changed an hour ago. `dig @ns1.provider.net app.example.com` shows the new address, but `dig app.example.com` on a client shows the old one. What is the most likely cause?"
+  options:
+    - "The change was saved in the wrong hosted zone"
+    - "A resolver is still serving the cached record"
+    - "The registrar points to the wrong name servers"
+    - "DNSSEC validation is failing for the domain"
+  answer: 2
+  explanation: "The authoritative server already has the right answer, so the zone is correct and the difference comes from caching. Wait for the TTL to expire, and lower it before the next planned change. A DNSSEC failure would return SERVFAIL rather than an old address."
 ---
 
 # How do you troubleshoot a DNS problem in production?

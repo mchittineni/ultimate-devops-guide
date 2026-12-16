@@ -10,6 +10,15 @@ tags:
   - quotas
   - capacity-planning
   - aws
+quiz:
+  stem: "Launching GPU instances fails with `InsufficientInstanceCapacity`, although the account is well below its quota. What helps?"
+  options:
+    - "Try other zones or instance types, or reserve capacity"
+    - "Move the instances to a new account with a fresh quota"
+    - "Add exponential backoff to the control-plane API calls"
+    - "Request a higher quota for that instance family"
+  answer: 1
+  explanation: "A quota is only the most you are allowed to run. This error means the provider has no free hardware of that type in that zone, so a higher quota or a new account changes nothing. Spread across zones and types, and use capacity reservations when you cannot afford to be refused."
 ---
 
 # How do you manage cloud service quotas and capacity limits?

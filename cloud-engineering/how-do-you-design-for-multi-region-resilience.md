@@ -7,6 +7,15 @@ tags:
   - devops
   - cloud-engineering
   - interview-questions
+quiz:
+  stem: "A team's only requirement is to survive the loss of one data centre. Which design is the cheapest that meets it?"
+  options:
+    - "Active-active across two regions"
+    - "Nightly backups copied to a second region"
+    - "Multi-AZ deployment in one region"
+    - "Warm standby in a second region"
+  answer: 3
+  explanation: "Each Availability Zone is one or more separate data centres, so a multi-AZ design survives losing one without the cost and data-replication problems of a second region. Backups alone would mean an outage while everything is restored. Multi-region is for regional failure or strict recovery objectives."
 ---
 
 # How do you design for multi-region resilience?

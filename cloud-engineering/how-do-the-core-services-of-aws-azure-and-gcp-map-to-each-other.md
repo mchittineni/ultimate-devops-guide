@@ -7,6 +7,15 @@ tags:
   - devops
   - cloud-engineering
   - interview-questions
+quiz:
+  stem: "An engineer who knows AWS is designing a network on Google Cloud. Which difference matters most?"
+  options:
+    - "A Google Cloud VPC can hold only one subnet per region"
+    - "A Google Cloud VPC is zonal, so each zone needs its own"
+    - "A Google Cloud VPC has no firewall rules of its own"
+    - "A Google Cloud VPC is global, and its subnets are regional"
+  answer: 4
+  explanation: "In AWS a VPC belongs to one region and a subnet to one Availability Zone. In Google Cloud one VPC spans all regions and each subnet covers a region, so resources in different regions can talk privately without peering VPCs together."
 ---
 
 # How do the core services of AWS, Azure, and GCP map to each other?
