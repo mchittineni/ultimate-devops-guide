@@ -1198,10 +1198,10 @@
       "quiz": {
         "stem": "What is the primary architectural limitation of AWS VPC Peering when attempting to scale connections across dozens of VPCs?",
         "options": [
-          "VPC Peering forces all traffic to route across the public internet.",
+          "VPC Peering can only connect VPCs located in different AWS geographic regions.",
           "VPC Peering does not support transitive routing, requiring a complex point-to-point mesh where every pair of VPCs must have an individual connection.",
-          "VPC Peering caps network throughput at 10 Mbps per connection.",
-          "VPC Peering can only connect VPCs located in different AWS geographic regions."
+          "VPC Peering forces all traffic to route across the public internet.",
+          "VPC Peering caps network throughput at 10 Mbps per connection."
         ],
         "answerIndex": 1,
         "explanation": "VPC Peering does not allow transitive routing (VPC A cannot talk to VPC C via VPC B). Connecting $N$ VPCs requires a full mesh of $N(N-1)/2$ separate peering connections and complex route table updates."
@@ -1255,11 +1255,11 @@
         "stem": "How do Service Control Policies (SCPs) differ from IAM Identity-based policies in AWS Organizations?",
         "options": [
           "SCPs grant permissions directly to users, whereas identity-based policies only apply to EC2 instances.",
-          "SCPs define the maximum allowed permissions for entire accounts or OUs and do not grant permissions on their own, whereas identity-based policies grant specific permissions to principals.",
+          "Identity-based policies override explicit Deny statements in SCPs.",
           "SCPs only apply to billing and invoice generation.",
-          "Identity-based policies override explicit Deny statements in SCPs."
+          "SCPs define the maximum allowed permissions for entire accounts or OUs and do not grant permissions on their own, whereas identity-based policies grant specific permissions to principals."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "SCPs act as organizational guardrails that set the outer limit of allowable permissions across accounts; they never grant permissions on their own and an identity policy is still required to perform actions."
       }
     },
@@ -1312,8 +1312,8 @@
         "options": [
           "It raises an unhandled exception and rolls back both writes in all regions.",
           "It employs a last-writer-wins reconciliation strategy based on internal update timestamps.",
-          "It prompts a system administrator via AWS SNS to resolve the conflict manually.",
-          "It preserves only the record written in the primary us-east-1 region."
+          "It preserves only the record written in the primary us-east-1 region.",
+          "It prompts a system administrator via AWS SNS to resolve the conflict manually."
         ],
         "answerIndex": 1,
         "explanation": "DynamoDB Global Tables resolves concurrent write conflicts using a last-writer-wins reconciliation mechanism, where the update with the latest timestamp prevails across all replica tables."
@@ -1366,10 +1366,10 @@
       "quiz": {
         "stem": "In AWS KMS envelope encryption, where is the encrypted Data Encryption Key (DEK) stored after data has been encrypted?",
         "options": [
-          "It is stored permanently in the AWS KMS hardware security module (HSM) database.",
+          "It must be discarded and cannot be saved anywhere.",
           "It is stored alongside the encrypted data itself (e.g., in S3 metadata or the volume header).",
-          "It is stored in AWS Systems Manager Parameter Store.",
-          "It must be discarded and cannot be saved anywhere."
+          "It is stored permanently in the AWS KMS hardware security module (HSM) database.",
+          "It is stored in AWS Systems Manager Parameter Store."
         ],
         "answerIndex": 1,
         "explanation": "The encrypted DEK is stored alongside the encrypted ciphertext data. Because it is securely encrypted under the KMS Key, it can be safely stored anywhere without risking data exposure."
@@ -1422,10 +1422,10 @@
       "quiz": {
         "stem": "Why can AWS Network Firewall filter outbound HTTPS traffic by domain name (e.g., allow only *.github.com) without breaking TLS encryption?",
         "options": [
-          "It forces all clients to use unencrypted HTTP ports.",
+          "It translates all outbound domain names to private RFC 1918 IP addresses.",
           "It inspects the plaintext Server Name Indication (SNI) field present in the client's initial TLS handshake.",
-          "It installs a private root certificate inside every internet web server.",
-          "It translates all outbound domain names to private RFC 1918 IP addresses."
+          "It forces all clients to use unencrypted HTTP ports.",
+          "It installs a private root certificate inside every internet web server."
         ],
         "answerIndex": 1,
         "explanation": "During the initial TLS handshake, the client sends the Server Name Indication (SNI) in plaintext before encryption is established. AWS Network Firewall inspects this SNI header to enforce domain allowlists."
@@ -1478,12 +1478,12 @@
       "quiz": {
         "stem": "Which major networking problem does AWS PrivateLink resolve that traditional AWS VPC Peering cannot handle?",
         "options": [
-          "PrivateLink eliminates the need for DNS servers across the organization.",
           "PrivateLink connects services across VPCs with overlapping CIDR IP blocks without requiring network re-addressing.",
+          "PrivateLink eliminates the need for DNS servers across the organization.",
           "PrivateLink enables public internet users to bypass web application firewalls.",
           "PrivateLink allows physical on-premises servers to run EC2 AMIs natively."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "VPC Peering strictly prohibits overlapping IP address ranges between VPCs. PrivateLink connects services via an ENI in the consumer VPC, entirely avoiding IP conflicts and routing table peering requirements."
       }
     },
@@ -1535,11 +1535,11 @@
         "stem": "How does AWS Lambda SnapStart drastically reduce cold start times for supported runtimes such as Java?",
         "options": [
           "It permanently keeps physical EC2 instances running 24/7 in every availability zone.",
-          "It initializes the code during deployment and takes an encrypted snapshot of the MicroVM memory and disk, resuming subsequent invocations from this snapshot.",
+          "It bypasses all AWS IAM and VPC network security checks.",
           "It converts all Java bytecode directly into static HTML web pages.",
-          "It bypasses all AWS IAM and VPC network security checks."
+          "It initializes the code during deployment and takes an encrypted snapshot of the MicroVM memory and disk, resuming subsequent invocations from this snapshot."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "SnapStart initializes the execution environment at deployment time and caches a snapshot of the MicroVM memory state. New execution environments are restored directly from this snapshot in under 200ms."
       }
     },
@@ -1590,12 +1590,12 @@
       "quiz": {
         "stem": "Under S3 Object Lock in 'Compliance Mode', who has permission to delete an object or shorten its retention period before the retention duration expires?",
         "options": [
-          "The AWS account root user.",
           "Any IAM administrator with the 'AdministratorAccess' policy.",
           "Nobody, including the AWS account root user and AWS Support.",
+          "The AWS account root user.",
           "Only members of the AWS Organizations billing team."
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "In S3 Object Lock Compliance Mode, a locked object version cannot be overwritten or deleted by any user, including the root user in your AWS account, until the retention period expires."
       }
     },
@@ -1646,12 +1646,12 @@
       "quiz": {
         "stem": "What is the primary advantage of keeping the original 'Blue' ECS tasks running while CodeDeploy shifts traffic to the 'Green' tasks?",
         "options": [
-          "It halves the cost of AWS Fargate compute billing.",
           "It enables near-instantaneous rollback without rebuilding containers if an error occurs during traffic shifting.",
+          "It eliminates the need for an Application Load Balancer.",
           "It allows two different versions of code to write to the same SQLite database file concurrently.",
-          "It eliminates the need for an Application Load Balancer."
+          "It halves the cost of AWS Fargate compute billing."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Because the healthy original tasks remain active and registered during the shift, CodeDeploy can immediately swing the ALB listener back to the original target group in seconds if a CloudWatch alarm triggers."
       }
     },
@@ -1702,10 +1702,10 @@
       "quiz": {
         "stem": "What does a CloudFormation stack status of 'DRIFTED' signify?",
         "options": [
-          "The CloudFormation template contains invalid YAML syntax.",
-          "One or more actual cloud resource configurations differ from the property values declared in the stack template due to manual or out-of-band changes.",
           "The AWS account has reached its maximum EC2 quota limit.",
-          "The stack has been scheduled for permanent deletion."
+          "One or more actual cloud resource configurations differ from the property values declared in the stack template due to manual or out-of-band changes.",
+          "The stack has been scheduled for permanent deletion.",
+          "The CloudFormation template contains invalid YAML syntax."
         ],
         "answerIndex": 1,
         "explanation": "A status of 'DRIFTED' means that someone or something modified, added, or removed properties on live cloud resources directly outside of CloudFormation management."
@@ -1813,12 +1813,12 @@
       "quiz": {
         "stem": "A team wants ECR to delete untagged images after 7 days and keep only the 30 most recent `build-` images. What is the recommended mechanism?",
         "options": [
-          "A scheduled Lambda function that lists images and calls batch-delete-image every night",
           "An ECR lifecycle policy with one rule for untagged images (sinceImagePushed) and one for the build- prefix (imageCountMoreThan)",
+          "A scheduled Lambda function that lists images and calls batch-delete-image every night",
           "An S3 lifecycle rule on the bucket that stores ECR layers",
           "Enabling tag immutability, which removes older images automatically"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "ECR lifecycle policies are the native, free way to expire images by age or count, selected by tag status and tag prefix or pattern. ECR's backing storage is not exposed as an S3 bucket, and tag immutability only prevents tags being overwritten - it deletes nothing."
       }
     },
@@ -1869,10 +1869,10 @@
       "quiz": {
         "stem": "A cost-conscious customer says they cannot afford Shield or WAF. Which statement about their baseline is accurate?",
         "options": [
-          "Without paying for Shield Advanced they have no DDoS protection at all",
+          "CloudTrail must be bought as an add-on before any API activity is recorded",
           "Shield Standard is already applied to every account at no extra cost, and most of the highest-value baseline controls (root MFA, Block Public Access, default EBS encryption, IMDSv2, SCPs) are free settings",
-          "Security groups and network ACLs alone are a sufficient security baseline",
-          "CloudTrail must be bought as an add-on before any API activity is recorded"
+          "Without paying for Shield Advanced they have no DDoS protection at all",
+          "Security groups and network ACLs alone are a sufficient security baseline"
         ],
         "answerIndex": 1,
         "explanation": "Shield Standard protects every AWS customer automatically. The cheapest, highest-return controls are account settings and identity hygiene, not paid services; network rules matter but cover only one of several layers. CloudTrail event history records management events for 90 days at no cost."
@@ -1925,11 +1925,11 @@
         "stem": "Under the AWS shared responsibility model for sustainability, which of these is the customer's responsibility?",
         "options": [
           "The energy efficiency of AWS data-centre cooling systems",
-          "Rightsizing instances, scaling idle non-production resources to zero, and applying data lifecycle policies",
           "Choosing renewable energy contracts for AWS regions",
-          "Nothing - the Sustainability pillar is entirely handled by AWS"
+          "Nothing - the Sustainability pillar is entirely handled by AWS",
+          "Rightsizing instances, scaling idle non-production resources to zero, and applying data lifecycle policies"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "AWS is responsible for sustainability of the cloud (facilities, hardware, power). Customers are responsible for sustainability in the cloud: using only the resources a workload needs, choosing efficient instance types such as Graviton, and deleting or tiering data they no longer need."
       }
     },
@@ -1980,12 +1980,12 @@
       "quiz": {
         "stem": "Which requirement most clearly points to Amazon API Gateway (REST API) rather than an Application Load Balancer?",
         "options": [
-          "TLS termination with an ACM certificate",
           "Attaching AWS WAF managed rules",
           "Per-client API keys with usage plans that enforce throttling and monthly quotas",
+          "TLS termination with an ACM certificate",
           "Routing requests to different target groups by URL path"
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "ALBs also terminate TLS with ACM certificates, integrate with AWS WAF, and route by path and host. Per-client API keys, usage plans, quotas and per-client throttling are API-management features that API Gateway REST APIs provide and ALB does not."
       }
     }

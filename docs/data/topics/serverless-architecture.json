@@ -407,10 +407,10 @@
       "quiz": {
         "stem": "How does AWS Lambda SnapStart dramatically reduce cold start latency for Java applications?",
         "options": [
-          "By rewriting Java bytecode into Python automatically",
-          "By initializing the JVM ahead of time, taking an encrypted memory snapshot, and restoring new environments from that snapshot, typically in well under a second",
           "By disabling TLS encryption on outgoing connections",
-          "By running functions exclusively on bare-metal mainframes"
+          "By initializing the JVM ahead of time, taking an encrypted memory snapshot, and restoring new environments from that snapshot, typically in well under a second",
+          "By running functions exclusively on bare-metal mainframes",
+          "By rewriting Java bytecode into Python automatically"
         ],
         "answerIndex": 1,
         "explanation": "SnapStart initializes the Java execution environment, takes an immutable Firecracker VM memory snapshot, and caches it. New instances resume directly from the snapshot, bypassing JVM initialization."
@@ -464,12 +464,12 @@
       "quiz": {
         "stem": "Which AWS compute option is optimal for a web scraping job that runs for 45 continuous minutes twice a day?",
         "options": [
+          "Amazon S3 Select",
           "AWS Lambda",
-          "AWS Fargate or EC2",
           "AWS API Gateway",
-          "Amazon S3 Select"
+          "AWS Fargate or EC2"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "AWS Lambda enforces a strict maximum execution timeout of 15 minutes. Jobs exceeding 15 minutes must execute on containerized runners like AWS Fargate, ECS, or EC2."
       }
     },
@@ -522,11 +522,11 @@
         "stem": "Why does a sudden traffic surge in an AWS Lambda function connecting directly to a standard PostgreSQL RDS instance frequently crash the database?",
         "options": [
           "PostgreSQL cannot run inside an Amazon VPC",
+          "PostgreSQL does not support JSON data",
           "Each concurrent Lambda microVM opens a separate TCP database connection, quickly exceeding PostgreSQL's `max_connections` limit",
-          "Lambda functions automatically delete SQL tables on startup",
-          "PostgreSQL does not support JSON data"
+          "Lambda functions automatically delete SQL tables on startup"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Because Lambda functions run in independent isolated containers, scaling to 1,000 concurrent invocations attempts to open 1,000 direct database connections, exhausting database memory and connection limits."
       }
     },
@@ -578,12 +578,12 @@
       "quiz": {
         "stem": "Which AWS Step Functions workflow type is designed for processing high-volume event streams (like IoT telemetry) running for under 5 minutes with at-least-once execution?",
         "options": [
+          "Singleton Workflows",
           "Standard Workflows",
           "Express Workflows",
-          "Batch Workflows",
-          "Singleton Workflows"
+          "Batch Workflows"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Express Workflows are built for high-throughput, short-duration event processing workloads up to 5 minutes, offering significant cost savings over Standard Workflows."
       }
     },
@@ -637,8 +637,8 @@
         "options": [
           "Amazon SQS Standard",
           "Amazon EventBridge",
-          "Amazon DynamoDB Streams",
-          "AWS Direct Connect"
+          "AWS Direct Connect",
+          "Amazon DynamoDB Streams"
         ],
         "answerIndex": 1,
         "explanation": "Amazon EventBridge is an enterprise event bus featuring advanced JSON content-based filtering rules, schema registries, and native integrations with third-party SaaS providers."
@@ -693,11 +693,11 @@
         "stem": "What is the primary architectural value of using LocalStack in CI/CD pipeline integration tests?",
         "options": [
           "It automatically converts serverless code into Kubernetes pods",
-          "It emulates AWS cloud APIs locally in Docker, allowing integration tests to execute offline without cloud costs or IAM credential exposure",
+          "It replaces the need for Linux operating systems",
           "It speeds up physical internet connections",
-          "It replaces the need for Linux operating systems"
+          "It emulates AWS cloud APIs locally in Docker, allowing integration tests to execute offline without cloud costs or IAM credential exposure"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "LocalStack mocks AWS services in a local container, allowing test suites to validate S3, DynamoDB, SQS, and Lambda integrations rapidly without cloud expenditure or live AWS credentials."
       }
     },

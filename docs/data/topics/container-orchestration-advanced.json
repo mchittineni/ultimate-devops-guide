@@ -679,12 +679,12 @@
       "quiz": {
         "stem": "Why did Kubernetes architect its controllers to be level-triggered rather than edge-triggered?",
         "options": [
-          "Level-triggered systems consume zero network bandwidth",
           "Level-triggered controllers inspect current state against desired state on every pass, ensuring self-healing even if intermediate event notifications were missed during network drops",
           "Edge-triggered controllers cannot run on multi-core processors",
+          "Level-triggered systems consume zero network bandwidth",
           "Level-triggered systems do not require etcd storage"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "If a controller relies purely on edge-triggered notifications, a missed network event causes permanent desynchronization. Level-triggered loops inspect current reality vs desired state repeatedly."
       }
     },
@@ -735,12 +735,12 @@
       "quiz": {
         "stem": "What is the primary role of a Custom Operator in a Kubernetes cluster?",
         "options": [
-          "To replace the Linux kernel on worker nodes",
           "To encode human operational expertise into automated software that manages complex, stateful applications (like databases and message queues)",
+          "To replace the Linux kernel on worker nodes",
           "To provide an alternative to Docker desktop",
           "To automatically generate HTML user interfaces"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The Operator pattern pairs a custom resource with automated controller logic to manage stateful application lifecycles (automated backups, failover, scaling) without human operator toil."
       }
     },
@@ -791,12 +791,12 @@
       "quiz": {
         "stem": "What error status code does the Kubernetes API server return when two clients attempt to update the same resource concurrently with conflicting `resourceVersion` values?",
         "options": [
+          "HTTP 502 Bad Gateway",
           "HTTP 404 Not Found",
           "HTTP 409 Conflict",
-          "HTTP 502 Bad Gateway",
           "HTTP 301 Moved Permanently"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The API server enforces optimistic concurrency control. Submitting an update with a stale `resourceVersion` is rejected with HTTP 409 Conflict, requiring the client to re-fetch and retry."
       }
     },
@@ -847,12 +847,12 @@
       "quiz": {
         "stem": "Why do Kubernetes controllers query objects using client-go Listers rather than making direct GET requests to the Kubernetes API server?",
         "options": [
-          "Listers bypass Kubernetes RBAC authentication",
-          "Listers read directly from a local in-memory cache synchronized via watches, avoiding API server network roundtrips and protecting etcd from read saturation",
+          "API servers do not support GET requests",
           "Listers can only run inside the master control plane nodes",
-          "API servers do not support GET requests"
+          "Listers read directly from a local in-memory cache synchronized via watches, avoiding API server network roundtrips and protecting etcd from read saturation",
+          "Listers bypass Kubernetes RBAC authentication"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Direct API server queries would saturate etcd. Listers query a synchronized local in-memory cache maintained by Informers, providing instantaneous lookups with zero cluster load."
       }
     },
@@ -905,11 +905,11 @@
         "stem": "What key limitation of traditional Kubernetes Device Plugins does Dynamic Resource Allocation (DRA) address for AI/ML workloads?",
         "options": [
           "Device Plugins were unable to run on Linux servers",
-          "Device Plugins only supported coarse integer allocations of whole devices, whereas DRA enables fine-grained claims, fractional partitioning, and dynamic parameter configuration",
           "Device Plugins required disabling all container security contexts",
+          "Device Plugins only supported coarse integer allocations of whole devices, whereas DRA enables fine-grained claims, fractional partitioning, and dynamic parameter configuration",
           "Device Plugins do not support NVIDIA GPUs"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Device Plugins only permitted requesting whole integer devices (`nvidia.com/gpu: 1`). DRA provides a flexible claim architecture supporting fractional slices, custom configs, and topology awareness."
       }
     },
@@ -961,10 +961,10 @@
       "quiz": {
         "stem": "Which CSI component formats a newly attached volume and bind-mounts it into a Pod's directory on the node?",
         "options": [
-          "The central `csi-provisioner` controller",
+          "The kube-scheduler",
           "The node-level CSI plugin executing `NodeStageVolume` and `NodePublishVolume`",
           "The CoreDNS daemon",
-          "The kube-scheduler"
+          "The central `csi-provisioner` controller"
         ],
         "answerIndex": 1,
         "explanation": "While control-plane sidecars handle API provisioning and attachment, the node-level CSI daemon (running on the target worker) executes `NodeStageVolume` (formatting) and `NodePublishVolume` (mounting into the pod)."
@@ -1018,12 +1018,12 @@
       "quiz": {
         "stem": "How can an engineering team prevent a failing Validating Admission Webhook from blocking its own controller pod from starting after a cluster reboot?",
         "options": [
-          "By disabling the Linux kernel on the API server",
           "By configuring `namespaceSelector` to exempt `kube-system` and the webhook's own namespace from webhook evaluation",
+          "By deleting etcd snapshots every hour",
           "By running the API server inside Docker Desktop",
-          "By deleting etcd snapshots every hour"
+          "By disabling the Linux kernel on the API server"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Exempting system and webhook namespaces ensures the API server allows the webhook's own pods to boot up without being intercepted by a dead validation endpoint."
       }
     }

@@ -1245,12 +1245,12 @@
       "quiz": {
         "stem": "Which structural limitation of standard Kubernetes Ingress did the Gateway API solve through its role-oriented design?",
         "options": [
-          "Ingress resources were incapable of routing TCP traffic to pods",
-          "Ingress forced cluster infrastructure configuration, TLS management, and application routing into a single un-delegated resource",
-          "Ingress did not support DNS domain names",
-          "Ingress controllers could only run as DaemonSets"
+          "It could route by hostname but not by URL path",
+          "It needed a separate load balancer for every backend Service",
+          "Infrastructure, TLS and routing shared one resource",
+          "It could only send traffic to Services in other namespaces"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Standard Ingress conflated cluster admin responsibilities (TLS certs, IP bindings) with app team routing, forcing widespread reliance on incompatible controller annotations."
       }
     },
@@ -1301,10 +1301,10 @@
       "quiz": {
         "stem": "Why is it generally discouraged to configure both HPA and VPA to act concurrently on CPU utilization for the same workload?",
         "options": [
-          "The Kubernetes API server will reject the manifest with a validation error",
-          "Both controllers enter a conflicting race loop: VPA enlarges the pod while HPA simultaneously adds more replicas",
-          "VPA does not support CPU metrics, only memory metrics",
-          "HPA can only scale DaemonSets while VPA can only scale Deployments"
+          "VPA recommends memory only, so its CPU values are ignored",
+          "Both react to the same signal and over-scale together",
+          "HPA pauses whenever VPA has changed a Pod in the last hour",
+          "The API server rejects an HPA and a VPA with the same target"
         ],
         "answerIndex": 1,
         "explanation": "If both target the same metric, high load triggers both horizontal scaling (more replicas) and vertical resizing (larger pods) simultaneously, wasting resources and destabilizing metrics."
@@ -1357,10 +1357,10 @@
       "quiz": {
         "stem": "What is the key operational advantage of Kubernetes In-Place Pod Resource Resizing?",
         "options": [
-          "It allows pods to consume more CPU than the physical node actually possesses",
-          "It mutates CPU and memory limits directly in the container cgroups without restarting the container process",
-          "It bypasses the need for Kubernetes worker nodes entirely",
-          "It automatically rewrites application code to be multithreaded"
+          "Pods move to a larger node without losing their connections",
+          "CPU and memory can change without recreating the Pod",
+          "Replicas are added before the existing Pods reach their limits",
+          "Pods can request more CPU than the node has allocatable"
         ],
         "answerIndex": 1,
         "explanation": "In-place resizing allows the Kubelet to adjust underlying cgroup boundaries on the fly, avoiding pod eviction, container restarts, and cache invalidation."
@@ -1413,12 +1413,12 @@
       "quiz": {
         "stem": "Why are Ephemeral Containers essential when troubleshooting production workloads running in distroless containers?",
         "options": [
-          "Distroless images run in read-only RAM disks that cannot receive HTTP traffic",
-          "Distroless images lack shells and diagnostic binaries, preventing conventional `kubectl exec` access",
-          "Kubernetes requires an ephemeral container to capture pod stdout logs",
-          "Ephemeral containers are the only way to restart a failed Pod"
+          "The image has no shell for `kubectl exec` to run",
+          "The image cannot be pulled again once the Pod is running",
+          "The image blocks `kubectl port-forward` to its ports",
+          "The image writes no logs, so `kubectl logs` returns nothing"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Because distroless images contain no shell or debug binaries, `kubectl exec` fails. Ephemeral containers bring a full debugging toolchain into the pod's namespaces without restarting it."
       }
     },
@@ -1469,10 +1469,10 @@
       "quiz": {
         "stem": "In the Kubernetes API request lifecycle, what happens if a Mutating Webhook modifies a Pod manifest?",
         "options": [
-          "The Pod is instantly written to etcd, skipping Validating webhooks",
-          "The modified Pod manifest must then pass schema validation and all Validating Admission Webhooks before persistence",
-          "The client receives an HTTP 301 redirect to resubmit the request",
-          "The Mutating Webhook terminates the API server process"
+          "It is returned to the client, which must submit it again",
+          "It still has to pass schema validation and the validating webhooks",
+          "It goes back through authentication as a new request",
+          "It is written to etcd at once, because mutation is the last step"
         ],
         "answerIndex": 1,
         "explanation": "Mutating webhooks execute before validating webhooks. Any modifications made by mutating controllers must pass subsequent schema checks and validating controllers."
@@ -1525,12 +1525,12 @@
       "quiz": {
         "stem": "Which Kubernetes API primitive is standardly used by controllers and control plane components to coordinate active-passive leader election?",
         "options": [
-          "PersistentVolumeClaims with ReadWriteOnce access mode",
-          "Lease objects in the coordination.k8s.io API group using atomic compare-and-swap renewals",
-          "Direct UDP broadcast packets between worker nodes",
-          "A shared Redis cluster hosted outside Kubernetes"
+          "PodDisruptionBudgets with `maxUnavailable: 1`",
+          "ConfigMaps mounted into each replica",
+          "PersistentVolumeClaims with ReadWriteOnce access",
+          "Lease objects in `coordination.k8s.io`"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Modern Kubernetes uses `Lease` objects in `coordination.k8s.io`. Standby replicas watch the lease and acquire leadership when the current holder fails to renew its timestamp."
       }
     },
@@ -1581,12 +1581,12 @@
       "quiz": {
         "stem": "Why do Topology Spread Constraints scale better than hard Pod Anti-Affinity across multi-zone Kubernetes clusters?",
         "options": [
-          "Topology Spread Constraints bypass Kubelet health checks",
-          "Pod Anti-Affinity prevents running more pods than available zones, while Topology Spread allows proportional distribution with a configurable maxSkew",
-          "Topology Spread Constraints only function on bare-metal clusters",
-          "Pod Anti-Affinity requires disabling cluster autoscaling"
+          "Anti-affinity works per node only; spread constraints work per zone",
+          "Anti-affinity evicts running Pods; spread constraints never do",
+          "Anti-affinity allows one Pod per zone; spread allows more",
+          "Anti-affinity ignores labels; spread constraints match on them"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Hard anti-affinity blocks scheduling once every zone has 1 pod. Topology Spread Constraints allow scaling to arbitrary replica counts while maintaining a balanced distribution across zones (e.g. 4-4-3)."
       }
     },
@@ -1637,12 +1637,12 @@
       "quiz": {
         "stem": "Why does querying an external domain like `api.github.com` from inside a standard Kubernetes Pod generate multiple DNS queries to CoreDNS?",
         "options": [
-          "CoreDNS encrypts requests with four distinct TLS certificates",
-          "The default `ndots:5` setting forces the resolver to test all cluster search domains before querying the root domain",
-          "Kubernetes requires DNS lookups to query all worker nodes sequentially",
-          "CoreDNS does not support IPv4 addresses"
+          "The resolver checks every namespace for a Service with that name",
+          "CoreDNS sends each query to every upstream resolver in parallel",
+          "The kubelet repeats the lookup once for each container in the Pod",
+          "`ndots:5` makes the resolver try search domains first"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Because `api.github.com` has only 2 dots (less than `ndots:5`), the resolver appends `.default.svc.cluster.local`, `.svc.cluster.local`, etc., generating several NXDOMAIN queries before querying external upstream DNS."
       }
     },
@@ -1693,12 +1693,12 @@
       "quiz": {
         "stem": "What is a major trade-off of using a native routed CNI (such as AWS VPC CNI) instead of an overlay CNI (such as VXLAN-based Flannel)?",
         "options": [
-          "Routed CNIs cannot enforce NetworkPolicies",
-          "Routed CNIs assign VPC subnet IP addresses to every pod, which can rapidly exhaust the VPC's available IP address pool",
-          "Routed CNIs impose a 50-byte packet header overhead on all network traffic",
-          "Overlay CNIs require external hardware routers on each node"
+          "Every packet carries an extra encapsulation header",
+          "Pods on different nodes must communicate through NAT",
+          "Every Pod uses a VPC IP address, so subnets can run out",
+          "Pods cannot be reached from other VPC resources"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Native routed CNIs draw Pod IPs directly from the underlying VPC subnet. While this eliminates encapsulation overhead, large clusters can quickly exhaust the VPC CIDR."
       }
     },
@@ -1749,12 +1749,12 @@
       "quiz": {
         "stem": "Why does a Kubernetes resource remain visible with a deletionTimestamp rather than disappearing immediately after a delete command?",
         "options": [
-          "etcd requires 24 hours of disk compaction before releasing keys",
-          "One or more entries in `metadata.finalizers` have not yet been cleared by their reconciling controllers",
-          "The Kubelet must reboot the worker node before confirming deletion",
-          "The resource is waiting for a cluster backup snapshot to complete"
+          "The kubelet has not yet garbage-collected its images",
+          "etcd has not yet compacted the revision that held it",
+          "A controller has not yet cleared one of its finalizers",
+          "The grace period restarts each time the object is read"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Finalizers notify controllers to execute cleanup logic (e.g. deleting cloud load balancers or storage volumes). The API server will not remove the object from etcd until the finalizer list is empty."
       }
     },
@@ -1805,12 +1805,12 @@
       "quiz": {
         "stem": "What action does Kubernetes take when `kubectl drain` attempts to evict a Pod that would violate a PodDisruptionBudget?",
         "options": [
-          "The Kubelet immediately forces a hard reboot of the worker node",
-          "The Eviction API rejects the eviction request, causing the drain to block and retry until replacement pods become Ready",
-          "The PDB is automatically deleted and the pod is terminated",
-          "The cluster autoscaler shuts down all application pods across the cluster"
+          "The eviction is refused, and the drain keeps retrying",
+          "The budget is suspended until the node has been drained",
+          "The drain skips that Pod and finishes with a warning",
+          "The Pod is evicted, and the budget is recorded as violated"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Voluntary disruptions rely on the Eviction API. If an eviction violates a PDB, the API returns HTTP 429, forcing the drain process to wait until healthy replicas exist elsewhere."
       }
     },
@@ -1861,10 +1861,10 @@
       "quiz": {
         "stem": "How does an `ExternalName` Kubernetes Service direct traffic to an external database endpoint?",
         "options": [
-          "kube-proxy translates the database TCP packets through a stateful NAT proxy",
-          "CoreDNS returns a DNS CNAME record pointing to the external hostname, with no packet proxying",
-          "The cloud provider automatically provisions an external Network Load Balancer",
-          "Worker nodes establish a persistent IPSec tunnel to the database host"
+          "The cloud provider creates a load balancer in front of it",
+          "Cluster DNS returns a CNAME record for the external hostname",
+          "kube-proxy forwards the connection to the external IP address",
+          "An EndpointSlice lists the external database's IP address"
         ],
         "answerIndex": 1,
         "explanation": "ExternalName services have no selector or endpoints; CoreDNS simply returns a CNAME record redirecting client DNS resolution directly to the external hostname."
@@ -1915,12 +1915,12 @@
       "quiz": {
         "stem": "A Pod shows `ImagePullBackOff` and its events contain `pull access denied ... repository does not exist or may require authorization`. What is the most likely cause?",
         "options": [
-          "The node has run out of memory",
-          "The image name or tag is wrong, or the kubelet has no valid credentials for a private registry",
-          "The readiness probe is failing",
-          "The container's entrypoint is not executable"
+          "The image name or registry credentials are wrong",
+          "The container starts, but its entrypoint exits with an error",
+          "The image was built for a different CPU architecture",
+          "The node's disk is full, so the layers cannot be unpacked"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Registries return the same 'not found or unauthorized' response for a missing repository and for missing credentials, so check the exact image reference first, then the imagePullSecrets or node IAM role."
       }
     },
@@ -1968,12 +1968,12 @@
       "quiz": {
         "stem": "You change the container image in a Deployment's Pod template. What does the Deployment controller do?",
         "options": [
-          "It edits the existing ReplicaSet's template, which restarts all Pods at once",
-          "It creates a new ReplicaSet for the new template and scales it up while scaling the old one down",
-          "It deletes the Deployment and recreates it",
-          "It patches the running containers in place without creating Pods"
+          "It creates a new ReplicaSet and scales the old one down",
+          "It patches the running Pods in place, one at a time",
+          "It edits the existing ReplicaSet, which restarts all its Pods",
+          "It deletes the old ReplicaSet, then creates a new one"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Each distinct Pod template gets its own ReplicaSet (named with the pod-template-hash). A rollout shifts replicas from the old ReplicaSet to the new one within maxSurge and maxUnavailable, and keeps old ReplicaSets for rollback."
       }
     },
@@ -2022,12 +2022,12 @@
       "quiz": {
         "stem": "A namespace is labelled `pod-security.kubernetes.io/enforce: restricted`. What happens to an existing Deployment whose Pods run as root?",
         "options": [
-          "Its running Pods are evicted immediately",
-          "Running Pods keep running, but new Pods it tries to create are rejected at admission",
-          "The Deployment object itself is deleted",
-          "Nothing, because Pod Security Admission only audits"
+          "Running Pods continue, but new ones are rejected",
+          "Running Pods are evicted at the next kubelet sync",
+          "Running Pods are restarted as a non-root user",
+          "Nothing changes, because `enforce` only logs warnings"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Pod Security Admission evaluates Pods when they are created or updated. Existing Pods are not touched, but the ReplicaSet's next Pod creation (scale-up, rollout, node drain) is denied - which is why you roll out with warn and audit modes first."
       }
     },
@@ -2076,14 +2076,14 @@
         }
       ],
       "quiz": {
-        "stem": "A Pod is stuck in `CreateContainerConfigError` and its events say `secret \\\"db-creds\\\" not found`. Where is the Secret most likely referenced?",
+        "stem": "A Pod is stuck in `CreateContainerConfigError` and its events say `secret 'db-creds' not found`. Where is the Secret most likely referenced?",
         "options": [
-          "In a `secretKeyRef` or `secretRef` used to build environment variables",
-          "In an `imagePullSecrets` entry",
           "In a `secret` volume mounted into the container",
-          "In the ServiceAccount's token projection"
+          "In an `imagePullSecrets` entry on the Pod",
+          "In the token projection of the Pod's ServiceAccount",
+          "In a `secretKeyRef` for an environment variable"
         ],
-        "answerIndex": 0,
+        "answerIndex": 3,
         "explanation": "Environment variables are resolved when the kubelet builds the container config, so a missing Secret or key there gives CreateContainerConfigError. A missing Secret in a volume leaves the Pod in ContainerCreating with a FailedMount event instead."
       }
     },
@@ -2134,12 +2134,12 @@
       "quiz": {
         "stem": "Which of these resources is cluster-scoped rather than namespaced?",
         "options": [
-          "Secret",
           "PersistentVolumeClaim",
           "PersistentVolume",
-          "ServiceAccount"
+          "ServiceAccount",
+          "Secret"
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "PersistentVolumes, Nodes, StorageClasses, ClusterRoles and CRDs are cluster-scoped, so a namespace does not contain or isolate them. The PVC that claims a PV is namespaced."
       }
     },
@@ -2190,12 +2190,12 @@
       "quiz": {
         "stem": "A team alerts when any node passes 80% CPU. Which change best aligns alerting with production best practice?",
         "options": [
-          "Lower the threshold to 60% so alerts fire earlier",
-          "Alert on user-facing symptoms such as error rate and latency against an SLO, plus Pods stuck Pending, and treat node utilisation as a dashboard signal",
-          "Remove all alerts and rely on the cluster autoscaler",
-          "Alert on every container restart in every namespace"
+          "Alert on every container restart in production namespaces",
+          "Alert at 60% CPU, so that there is more time to react",
+          "Alert on average CPU across the cluster, not per node",
+          "Alert on error rate and latency against an SLO"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "High node utilisation is often healthy and is what bin-packing aims for. Pages should fire on symptoms users feel and on capacity failures such as unschedulable Pods, not on resource percentages alone."
       }
     },
@@ -2246,12 +2246,12 @@
       "quiz": {
         "stem": "You need to change the `spec.selector` of an existing `apps/v1` Deployment. What happens?",
         "options": [
-          "The Deployment updates and adopts matching Pods automatically",
-          "The API server rejects the change because the selector is immutable, so you create a new Deployment instead",
-          "The selector changes, but only for Pods created after the update",
-          "Kubernetes converts the selector into an annotation"
+          "The old Pods are deleted and replaced with matching ones",
+          "The Deployment adopts any Pods that match the new selector",
+          "The change applies only to Pods created after the update",
+          "The API server rejects it, because the selector is immutable"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "In apps/v1 a Deployment's spec.selector is immutable after creation and must match the Pod template labels. Changing it means creating a new Deployment and moving traffic before deleting the old one."
       }
     }

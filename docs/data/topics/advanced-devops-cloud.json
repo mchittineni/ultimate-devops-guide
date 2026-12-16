@@ -981,12 +981,12 @@
       "quiz": {
         "stem": "Which security state does Confidential Computing specifically protect that standard disk and network encryption cannot?",
         "options": [
-          "Data at rest stored on SSDs",
-          "Data in transit across fiber optic cables",
           "Data in use actively executing inside computer RAM and CPU caches",
-          "Data stored in offline tape archives"
+          "Data at rest stored on SSDs",
+          "Data stored in offline tape archives",
+          "Data in transit across fiber optic cables"
         ],
-        "answerIndex": 2,
+        "answerIndex": 0,
         "explanation": "Disk encryption protects data at rest; TLS protects data in transit. Confidential Computing encrypts memory at the hardware level, protecting 'data in use' while being processed by the CPU."
       }
     },
@@ -1038,12 +1038,12 @@
       "quiz": {
         "stem": "What is the primary architectural justification for deploying multiple smaller Kubernetes clusters rather than one massive 5,000-node global cluster?",
         "options": [
-          "Smaller clusters use less electrical power",
-          "Blast radius containment: a control plane failure, bad webhook, or upgrade bug in one cluster cannot take down the entire global business",
           "Kubernetes limits clusters to 10 nodes maximum",
-          "Multi-cluster architectures do not require container runtimes"
+          "Multi-cluster architectures do not require container runtimes",
+          "Blast radius containment: a control plane failure, bad webhook, or upgrade bug in one cluster cannot take down the entire global business",
+          "Smaller clusters use less electrical power"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "A single giant cluster is a catastrophic single point of failure. Multi-cluster architectures isolate failure domains so incidents remain localized to a single cluster or region."
       }
     },
@@ -1095,12 +1095,12 @@
       "quiz": {
         "stem": "What is the primary function of 'Shadow Reads' when migrating from an old database to a new database?",
         "options": [
-          "To reduce the size of database index files",
-          "To execute queries against the new database asynchronously and compare results against the old database, verifying correctness and performance before cutover",
+          "To bypass SQL syntax parsing",
           "To encrypt all database tables with AES-256",
-          "To bypass SQL syntax parsing"
+          "To reduce the size of database index files",
+          "To execute queries against the new database asynchronously and compare results against the old database, verifying correctness and performance before cutover"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Shadow reads query the new database in parallel and compare returned rows and performance against the authoritative old database without impacting users, proving correctness before switching."
       }
     },
@@ -1152,12 +1152,12 @@
       "quiz": {
         "stem": "Why does failing to close an OpenTelemetry `Scope` in a Java thread pool application cause distributed traces to display corrupted, cross-tenant data?",
         "options": [
+          "The Java Virtual Machine deletes the application bytecode",
           "The OpenTelemetry Collector crashes on memory overflow",
           "The thread returns to the pool with the old Span still attached to ThreadLocal storage, causing the next unrelated request on that thread to inherit the old TraceID",
-          "Prometheus metrics stop collecting CPU counters",
-          "The Java Virtual Machine deletes the application bytecode"
+          "Prometheus metrics stop collecting CPU counters"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "If a ThreadLocal span scope is not closed in a `finally` block, reused worker threads retain the old context, contaminating subsequent requests with stale TraceIDs."
       }
     },
@@ -1209,12 +1209,12 @@
       "quiz": {
         "stem": "What is the primary governance mechanism triggered by an SRE Error Budget Policy when a service burns 100% of its monthly error budget?",
         "options": [
-          "Terminating the lead engineer's contract",
           "Halting non-critical feature releases and redirecting sprint capacity to reliability fixes, bug remediation, and resilience engineering",
           "Deleting the service's monitoring dashboard",
-          "Lowering the SLO target so the budget appears green again"
+          "Lowering the SLO target so the budget appears green again",
+          "Terminating the lead engineer's contract"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "An Error Budget Policy creates a contractual governor: when the budget is spent, feature releases pause, forcing teams to invest engineering effort into fixing stability issues."
       }
     },
@@ -1267,11 +1267,11 @@
         "stem": "In what environment is HashiCorp Consul strongly preferred over native Kubernetes CoreDNS for service discovery?",
         "options": [
           "In a standalone single-node minikube development setup",
-          "In heterogeneous hybrid environments where services running on legacy on-premise VMs must discover and communicate with microservices running in cloud Kubernetes clusters",
           "Consul can only be used with Windows 95",
+          "In heterogeneous hybrid environments where services running on legacy on-premise VMs must discover and communicate with microservices running in cloud Kubernetes clusters",
           "Consul only supports static IP addresses"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Kubernetes DNS only knows about pods inside its own cluster. Consul operates across heterogeneous infrastructure, unifying VMs, bare metal, and multiple cloud clusters into a single catalog."
       }
     }

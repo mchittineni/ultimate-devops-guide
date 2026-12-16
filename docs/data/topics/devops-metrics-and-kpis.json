@@ -315,12 +315,12 @@
       "quiz": {
         "stem": "What is the primary counter-intuitive finding of DORA research regarding high deployment frequency?",
         "options": [
+          "Frequent deployments make software development more expensive",
           "Teams that deploy multiple times per day have lower change failure rates than teams deploying once a month",
-          "High deployment frequency requires quadrupling the QA testing team",
           "Deploying frequently is only possible for static websites",
-          "Frequent deployments make software development more expensive"
+          "High deployment frequency requires quadrupling the QA testing team"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "DORA survey research has repeatedly found that the highest-performing teams achieve both higher deployment frequency AND lower change failure rates simultaneously, because small batches are easier to review, test, and debug."
       }
     },
@@ -372,12 +372,12 @@
       "quiz": {
         "stem": "According to DORA research, what impact do manual Change Advisory Boards (CABs) have on software delivery performance?",
         "options": [
-          "They decrease change failure rates by 50%",
           "They significantly worsen lead time for changes without providing any measurable improvement to production stability",
+          "They speed up continuous integration build times",
           "They are legally required by all cloud providers",
-          "They speed up continuous integration build times"
+          "They decrease change failure rates by 50%"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "DORA's survey research (2019 onwards) found heavyweight external change approval was associated with worse lead time and deployment frequency and no evidence of a lower change failure rate. It is a correlation from survey data, but a consistent one."
       }
     },
@@ -428,12 +428,12 @@
       "quiz": {
         "stem": "Which event counts toward an organization's DORA Change Failure Rate (CFR)?",
         "options": [
-          "A unit test failing on a developer's feature branch pull request",
-          "A production release that causes a 5xx error spike requiring an emergency rollback or hotfix",
           "A linter flagging formatting errors during a local pre-commit hook",
-          "A staging environment deployment that fails an end-to-end test"
+          "A staging environment deployment that fails an end-to-end test",
+          "A unit test failing on a developer's feature branch pull request",
+          "A production release that causes a 5xx error spike requiring an emergency rollback or hotfix"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "CFR measures only changes deployed to production that result in degraded service, rollbacks, or hotfixes. Pre-production test failures are healthy gates and are not counted."
       }
     },
@@ -486,12 +486,12 @@
       "quiz": {
         "stem": "Why does modern cloud Site Reliability Engineering prioritize reducing MTTR (Mean Time to Recover) over increasing MTBF (Mean Time Between Failures)?",
         "options": [
-          "Cloud hardware is completely immune to physical failures",
           "In massive distributed systems, component failures are continuous and inevitable; designing for fast automated recovery (low MTTR) is more effective than attempting to prevent all failures",
           "MTTR can be calculated without monitoring software",
+          "Cloud hardware is completely immune to physical failures",
           "MTBF can only be measured on Windows machines"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "In large distributed systems, disks fail, nodes reboot, and networks glitch continuously. Designing systems for rapid detection and automated recovery (low MTTR) delivers higher availability than trying to prevent all failures."
       }
     },
@@ -543,12 +543,12 @@
       "quiz": {
         "stem": "If a software feature took 100 hours from initial branch creation to production deployment, but an engineer only spent 10 hours actively writing code and tests, what is the Flow Efficiency?",
         "options": [
-          "90%",
           "10%",
+          "90%",
           "100%",
           "50%"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Flow Efficiency is Active Work Time (10 hrs) divided by Total Lead Time (100 hrs), resulting in 10%. The remaining 90% was spent waiting idle in queues."
       }
     },
@@ -600,8 +600,8 @@
       "quiz": {
         "stem": "Under the Team Topologies framework, which type of cognitive load is considered waste that platform engineering teams should minimize?",
         "options": [
-          "Germane cognitive load (understanding business logic)",
           "Intrinsic cognitive load (fundamental programming language syntax)",
+          "Germane cognitive load (understanding business logic)",
           "Extraneous cognitive load (wrestling with complex deployment scripts and infrastructure configuration)",
           "User interface design load"
         ],
@@ -657,12 +657,12 @@
       "quiz": {
         "stem": "Which statement best describes how the SPACE framework should be applied?",
         "options": [
-          "Pick the single SPACE dimension that is easiest to automate and use it to rank engineers",
-          "Measure several dimensions at once, mixing system data with survey data, and never rely on activity counts alone",
           "Replace DORA metrics entirely with lines of code and commit counts",
-          "Use it only for individual performance reviews"
+          "Pick the single SPACE dimension that is easiest to automate and use it to rank engineers",
+          "Use it only for individual performance reviews",
+          "Measure several dimensions at once, mixing system data with survey data, and never rely on activity counts alone"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "SPACE's core guidance is to use metrics from at least three of its five dimensions together, combine perceptual (survey) and system data, and avoid treating activity metrics such as commits or PR counts as productivity on their own."
       }
     },

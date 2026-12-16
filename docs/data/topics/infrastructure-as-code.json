@@ -757,12 +757,12 @@
       "quiz": {
         "stem": "Why must Terraform remote state buckets be protected with strict IAM access and encryption?",
         "options": [
-          "Terraform state files cannot exceed 100KB in size",
-          "State files store plain-text attribute values, including database passwords, TLS private keys, and API tokens created by providers",
           "Cloud providers charge double for unencrypted storage buckets",
-          "The state file contains compiled machine code that executes directly on AWS hardware"
+          "The state file contains compiled machine code that executes directly on AWS hardware",
+          "Terraform state files cannot exceed 100KB in size",
+          "State files store plain-text attribute values, including database passwords, TLS private keys, and API tokens created by providers"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Terraform state stores the full output of every provisioned resource, including initial passwords, private keys, and connection strings in plain text."
       }
     },
@@ -813,12 +813,12 @@
       "quiz": {
         "stem": "When is using an explicit `depends_on` argument necessary in a Terraform configuration?",
         "options": [
-          "Whenever creating more than two resources in the same file",
           "When a resource has a behavioral dependency on another resource (such as an IAM policy attachment) that is not referenced via an attribute",
           "When referencing an output from a data source",
-          "To force Terraform to execute in reverse alphabetical order"
+          "To force Terraform to execute in reverse alphabetical order",
+          "Whenever creating more than two resources in the same file"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Terraform's graph automatically orders resources linked by attribute references (`aws_vpc.main.id`). `depends_on` is only required when a hidden dependency exists (e.g., an IAM role attachment must finish before a VM starts)."
       }
     },
@@ -870,11 +870,11 @@
         "stem": "What is the primary benefit of using a Terraform `moved` block when refactoring resource names in code?",
         "options": [
           "It automatically migrates virtual machines across physical cloud data centers",
-          "It updates the internal state address mapping without destroying and recreating the live cloud resource",
+          "It bypasses the need to run `terraform plan`",
           "It encrypts the Terraform code using AES-GCM",
-          "It bypasses the need to run `terraform plan`"
+          "It updates the internal state address mapping without destroying and recreating the live cloud resource"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Without `moved`, renaming a resource looks like a deletion of the old name and creation of a new one. `moved` blocks inform Terraform of the address change, avoiding recreation."
       }
     },
@@ -925,12 +925,12 @@
       "quiz": {
         "stem": "Why is using `for_each` with a map or set preferred over `count` with a list when creating multiple cloud resources in Terraform?",
         "options": [
-          "Terraform prohibits the use of `count` in production code",
           "Removing an item from the middle of a `count` list shifts all subsequent array indices, forcing unnecessary resource destruction and recreation",
           "`count` can only create up to three resources simultaneously",
-          "`for_each` compiles faster than `count`"
+          "`for_each` compiles faster than `count`",
+          "Terraform prohibits the use of `count` in production code"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "`count` identifies resources by numeric index (`aws_instance.web[1]`). Removing item 0 shifts item 1 into index 0, forcing Terraform to modify or recreate all subsequent resources. `for_each` binds by static key."
       }
     },
@@ -982,12 +982,12 @@
       "quiz": {
         "stem": "Which tool in the IaC testing workflow validates organizational policy compliance (such as requiring cost center tags and restricting cloud regions) before deployment?",
         "options": [
-          "Terraform fmt",
-          "Open Policy Agent (OPA) / Conftest",
           "Docker Compose",
-          "Prometheus Alertmanager"
+          "Terraform fmt",
+          "Prometheus Alertmanager",
+          "Open Policy Agent (OPA) / Conftest"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Open Policy Agent (OPA) and Conftest allow security and platform teams to author Policy as Code assertions over Terraform JSON plans before infrastructure is provisioned."
       }
     },
@@ -1039,12 +1039,12 @@
       "quiz": {
         "stem": "What is the primary benefit of declarative IaC over imperative bash scripts when applying changes repeatedly?",
         "options": [
-          "Declarative code compiles directly to C libraries",
-          "Declarative tools are inherently idempotent: they inspect the existing state and execute only the delta needed to match desired state",
           "Declarative code cannot be stored in Git repositories",
-          "Declarative scripts execute without network connectivity"
+          "Declarative scripts execute without network connectivity",
+          "Declarative tools are inherently idempotent: they inspect the existing state and execute only the delta needed to match desired state",
+          "Declarative code compiles directly to C libraries"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Declarative tools compute the diff between desired state and reality. If the resource already exists in the desired configuration, running the tool makes zero changes (idempotency)."
       }
     },
@@ -1095,12 +1095,12 @@
       "quiz": {
         "stem": "Why should reusable child Terraform modules avoid declaring hard-coded provider configuration blocks?",
         "options": [
-          "Child modules cannot communicate with cloud provider APIs",
           "Child module provider blocks complicate multi-region deployments, create inheritance conflicts, and make the module non-portable",
           "Terraform Enterprise charges additional license fees per child provider block",
-          "Declaring providers in child modules disables state locking"
+          "Declaring providers in child modules disables state locking",
+          "Child modules cannot communicate with cloud provider APIs"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Provider configurations (regions, credentials, aliases) belong exclusively in the root module. Child modules should only declare required provider constraints to remain reusable and portable."
       }
     },
@@ -1153,11 +1153,11 @@
         "stem": "What does an exit code of `2` indicate when running `terraform plan -detailed-exitcode` in an automated drift detection pipeline?",
         "options": [
           "Terraform crashed due to a syntax error",
-          "The configuration matches reality exactly with no changes needed",
           "Drift was detected between the Terraform code and the live infrastructure",
+          "The configuration matches reality exactly with no changes needed",
           "The state file backend is locked by another operator"
         ],
-        "answerIndex": 2,
+        "answerIndex": 1,
         "explanation": "When invoked with `-detailed-exitcode`, 0 means clean with no changes, 1 indicates an error, and 2 indicates that a diff exists (drift detected)."
       }
     },
@@ -1207,10 +1207,10 @@
       "quiz": {
         "stem": "Why did the OpenTofu project fork Terraform in 2023?",
         "options": [
-          "Terraform stopped supporting the AWS provider",
+          "OpenTofu wanted to replace HCL with YAML",
           "HashiCorp relicensed Terraform from the open-source MPL 2.0 to the source-available Business Source License (BSL) starting with 1.6",
-          "Terraform removed support for remote state backends",
-          "OpenTofu wanted to replace HCL with YAML"
+          "Terraform stopped supporting the AWS provider",
+          "Terraform removed support for remote state backends"
         ],
         "answerIndex": 1,
         "explanation": "In August 2023 HashiCorp moved Terraform to the BSL 1.1. OpenTofu forked the last MPL-licensed code (Terraform 1.5.x) and is now maintained under the Linux Foundation and CNCF with an open governance model, staying largely compatible with Terraform configurations, providers, and state."
@@ -1264,9 +1264,9 @@
         "stem": "A Terraform configuration reads a database password with `data \\\"aws_secretsmanager_secret_version\\\"` and passes it to `aws_db_instance.password`, marking the variable `sensitive = true`. Where does the password end up?",
         "options": [
           "Nowhere - `sensitive = true` prevents it from being stored",
-          "Only in the CLI output, which is redacted",
+          "Only in AWS Secrets Manager",
           "In plaintext in the state file (and in any saved plan), because both the data source result and the resource attribute are persisted; `sensitive` only redacts display",
-          "Only in AWS Secrets Manager"
+          "Only in the CLI output, which is redacted"
         ],
         "answerIndex": 2,
         "explanation": "`sensitive` hides values in plan and apply output but does not change what is written to state. Data source results and regular resource arguments are persisted. Ephemeral resources and write-only arguments (Terraform 1.10/1.11+, OpenTofu 1.11+) or provider-managed secrets avoid persisting the value."
@@ -1318,9 +1318,9 @@
       "quiz": {
         "stem": "How does Pulumi behave at deployment time even though programs are written in TypeScript, Python, or Go?",
         "options": [
-          "It runs the program imperatively, calling cloud APIs line by line",
-          "The program registers resources to build a desired-state graph, and the Pulumi engine diffs that graph against state and applies only the differences",
           "It converts the program to CloudFormation and submits it",
+          "The program registers resources to build a desired-state graph, and the Pulumi engine diffs that graph against state and applies only the differences",
+          "It runs the program imperatively, calling cloud APIs line by line",
           "It has no state, so every run recreates all resources"
         ],
         "answerIndex": 1,

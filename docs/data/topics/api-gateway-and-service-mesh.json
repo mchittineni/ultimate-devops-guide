@@ -409,8 +409,8 @@
         "options": [
           "Public DNS Registrar",
           "Service Mesh (such as Istio or Linkerd)",
-          "Edge CDN (Content Delivery Network)",
-          "Network Address Translation (NAT) Gateway"
+          "Network Address Translation (NAT) Gateway",
+          "Edge CDN (Content Delivery Network)"
         ],
         "answerIndex": 1,
         "explanation": "Service Meshes govern East-West (service-to-service) internal traffic within clusters, automatically establishing mutual TLS encryption and enforcing service communication policies."
@@ -464,11 +464,11 @@
         "stem": "What capability of Envoy's Endpoint Discovery Service (EDS) made it superior to traditional reverse proxies in dynamic Kubernetes environments?",
         "options": [
           "It eliminates the need for Linux network interfaces",
+          "It allows containers to run without IP addresses",
           "It dynamically updates target Pod IP addresses in memory via gRPC streams without requiring process restarts or dropped connections",
-          "It compiles PHP scripts into C++ automatically",
-          "It allows containers to run without IP addresses"
+          "It compiles PHP scripts into C++ automatically"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "In rapidly auto-scaling Kubernetes clusters, pod IPs change continuously. Envoy's EDS updates internal routing tables on the fly over gRPC without reloading the proxy process."
       }
     },
@@ -520,12 +520,12 @@
       "quiz": {
         "stem": "What is the primary operational advantage of delegating mTLS encryption to a Service Mesh sidecar rather than implementing it in application code?",
         "options": [
+          "Service mesh mTLS requires no CPU compute power",
           "Sidecars allow applications to bypass certificate expiration dates",
           "Developers can write simple HTTP application code while sidecars handle certificate generation, rotation, and encryption transparently without code changes",
-          "Service mesh mTLS requires no CPU compute power",
           "Sidecars eliminate the need for Kubernetes ServiceAccounts"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Offloading mTLS to sidecar proxies frees application teams from managing TLS libraries, private keys, and rotation logic across different programming languages."
       }
     },
@@ -577,12 +577,12 @@
       "quiz": {
         "stem": "Which operational challenge of traditional sidecar service meshes did Istio Ambient Mesh solve by introducing node-level ztunnels?",
         "options": [
-          "It eliminated the need for Linux operating systems",
-          "It eliminated the requirement to inject sidecar containers and restart every application Pod to enable mTLS",
+          "It banned the use of network encryption",
           "It forced all microservices to use gRPC exclusively",
-          "It banned the use of network encryption"
+          "It eliminated the need for Linux operating systems",
+          "It eliminated the requirement to inject sidecar containers and restart every application Pod to enable mTLS"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Ambient mesh uses node-level proxies, allowing clusters to enable zero-trust mTLS encryption without injecting sidecar containers or restarting application workloads."
       }
     },
@@ -634,12 +634,12 @@
       "quiz": {
         "stem": "What critical precaution must engineering teams take when enabling Traffic Shadowing to a new version of a payment service?",
         "options": [
-          "Disabling all database read operations",
           "Mocking or disabling external payment gateway calls in the candidate service to prevent real customers from being charged twice",
+          "Disabling all database read operations",
           "Converting all HTTPS traffic to plain text HTTP",
           "Ensuring the candidate service runs in the same container as the production service"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Because traffic shadowing replays real production payloads, if the new service connects to real third-party APIs (like Stripe), it will execute duplicate credit card charges unless external calls are mocked."
       }
     },
@@ -691,11 +691,11 @@
         "stem": "Why is L7 API Gateway traffic shifting superior to native Kubernetes RollingUpdate deployments for canary testing?",
         "options": [
           "Kubernetes rolling updates cannot run in the cloud",
+          "L7 gateways automatically rewrite application code",
           "L7 gateways allow routing precise percentages of traffic (e.g. 1%) regardless of how many pod replicas exist, while rolling updates couple traffic to replica count",
-          "Rolling updates require purchasing third-party enterprise licenses",
-          "L7 gateways automatically rewrite application code"
+          "Rolling updates require purchasing third-party enterprise licenses"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "In standard Kubernetes, achieving 1% traffic to a canary requires running 99 stable pods and 1 canary pod. L7 gateways route fractional traffic weights across arbitrary replica sizes."
       }
     },
@@ -746,12 +746,12 @@
       "quiz": {
         "stem": "What is the primary benefit of performing Chaos Engineering fault injection at the Service Mesh proxy layer rather than modifying application code?",
         "options": [
+          "Service mesh fault injection can only be run on local developer laptops",
           "Fault injection causes permanent database corruption",
           "It allows testing resilience against timeouts and 5xx errors across any programming language without polluting production application source code",
-          "Service mesh fault injection can only be run on local developer laptops",
           "It guarantees 100% server uptime"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Because the service mesh sidecar intercepts network traffic, engineers can inject latency and HTTP failures transparently into any service, regardless of language or framework."
       }
     },
@@ -802,12 +802,12 @@
       "quiz": {
         "stem": "A gateway validates a JWT access token's signature and expiry. Which additional check prevents a token issued for a different API by the same identity provider from being accepted?",
         "options": [
-          "Checking that the token is base64-encoded",
           "Validating the audience (`aud`) claim against this API's identifier, along with the issuer (`iss`)",
-          "Checking the token length",
-          "Requiring the token in a query parameter"
+          "Checking that the token is base64-encoded",
+          "Requiring the token in a query parameter",
+          "Checking the token length"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Signature and expiry prove the token is genuine and current, not that it was meant for you. Without an audience check, any valid token from the same issuer - for any API - is accepted."
       }
     }

@@ -621,12 +621,12 @@
       "quiz": {
         "stem": "Which Linux namespace allows a container process to appear as PID 1 inside the container while running as a high PID number on the underlying host?",
         "options": [
-          "Network (NET) namespace",
           "Process ID (PID) namespace",
-          "Mount (MNT) namespace",
-          "User (USER) namespace"
+          "Network (NET) namespace",
+          "User (USER) namespace",
+          "Mount (MNT) namespace"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The PID namespace isolates process ID numbering, allowing the initial container process to be assigned PID 1 while appearing as a regular process on the host."
       }
     },
@@ -677,10 +677,10 @@
       "quiz": {
         "stem": "Why can an application fail with 'No space left on device' when `df -h` reports 200 GB of free disk space?",
         "options": [
-          "The Linux kernel limits files to 10MB in size",
+          "The hard disk sector size was changed while the machine was running",
           "The filesystem has exhausted its allocated inode table (`df -i`), typically caused by millions of tiny files",
           "The CPU is overheating and throttling write operations",
-          "The hard disk sector size was changed while the machine was running"
+          "The Linux kernel limits files to 10MB in size"
         ],
         "answerIndex": 1,
         "explanation": "Filesystems pre-allocate a fixed number of inodes. Creating millions of tiny files can consume all available inodes before raw disk capacity is exhausted, preventing new file creation."
@@ -734,11 +734,11 @@
         "stem": "What happens to the target data if the original file is deleted after creating a hard link to it in Linux?",
         "options": [
           "The hard link breaks and the data is lost",
-          "The data remains intact and fully readable via the hard link because the inode link count is still greater than zero",
           "The Linux kernel reboots to repair filesystem integrity",
+          "The data remains intact and fully readable via the hard link because the inode link count is still greater than zero",
           "The hard link automatically converts into a symbolic link"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Deleting a file decrements the inode's reference count. Since the hard link points directly to the inode, the data is preserved on disk until all hard links are unlinked."
       }
     },
@@ -790,12 +790,12 @@
       "quiz": {
         "stem": "Which metric reported by `free -m` represents the actual amount of memory that can be allocated to a new application without forcing the system to swap?",
         "options": [
-          "`free`",
-          "`available`",
+          "`total`",
           "`shared`",
-          "`total`"
+          "`available`",
+          "`free`"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "`available` estimates how much memory is available for starting new applications without swapping, combining unused memory with reclaimable page caches."
       }
     },
@@ -847,12 +847,12 @@
       "quiz": {
         "stem": "Why does executing `kill -9 <PID>` on a zombie process fail to remove it from the output of `ps`?",
         "options": [
-          "Zombie processes are protected by immutable SELinux policies",
-          "The process is already dead and has released its memory; it only exists as an entry in the kernel process table until its parent calls `wait()`",
           "Only the root user can issue signals to zombies",
-          "Zombie processes execute exclusively inside the kernel space"
+          "Zombie processes are protected by immutable SELinux policies",
+          "Zombie processes execute exclusively inside the kernel space",
+          "The process is already dead and has released its memory; it only exists as an entry in the kernel process table until its parent calls `wait()`"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "A zombie has already terminated; no executable code remains to receive signals. It persists only as an entry in the process table until its parent reaps its exit code via `wait()`."
       }
     },
@@ -959,12 +959,12 @@
       "quiz": {
         "stem": "How does systemd guarantee that stopping a service also terminates all background child worker processes spawned by that daemon?",
         "options": [
-          "By parsing process names using regular expressions",
-          "By tracking all processes spawned by the unit inside a dedicated Linux cgroup and terminating the entire cgroup",
           "By restarting the entire operating system",
-          "By blocking fork() system calls across the host"
+          "By parsing process names using regular expressions",
+          "By blocking fork() system calls across the host",
+          "By tracking all processes spawned by the unit inside a dedicated Linux cgroup and terminating the entire cgroup"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "systemd places each service in its own distinct cgroup. When `systemctl stop` is issued, systemd signals all processes residing in that cgroup, preventing orphaned background processes."
       }
     },
@@ -1016,12 +1016,12 @@
       "quiz": {
         "stem": "When inspecting a listening TCP port with `ss -lnt`, what does a high non-zero value in the `Recv-Q` column indicate?",
         "options": [
-          "The network cable has been physically disconnected",
           "The application has failed to call `accept()` quickly enough, and the TCP backlog queue is filling up",
+          "The network cable has been physically disconnected",
           "The remote client has disconnected cleanly",
           "The server has run out of available hard drive storage"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "For listening sockets, `Recv-Q` represents the number of established TCP connections waiting in the socket backlog queue to be accepted by the application process."
       }
     },
@@ -1069,12 +1069,12 @@
       "quiz": {
         "stem": "A directory is mode `drwxrwxrwt` (1777). What does the trailing `t` change compared with plain 777?",
         "options": [
-          "Files in it are deleted automatically at reboot",
           "Any user can create files, but only a file's owner, the directory's owner, or root can delete or rename it",
-          "Programs in it run with the directory owner's privileges",
-          "New files inherit the directory's group"
+          "Files in it are deleted automatically at reboot",
+          "New files inherit the directory's group",
+          "Programs in it run with the directory owner's privileges"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The sticky bit on a directory restricts unlink and rename to the file owner, the directory owner, or root - which is why /tmp is world-writable without letting users delete each other's files. Inheriting the group is setgid, not sticky."
       }
     },
@@ -1123,12 +1123,12 @@
       "quiz": {
         "stem": "On a current RHEL, Debian, or Ubuntu host, what usually happens when you run an `iptables` command?",
         "options": [
-          "It programs the legacy x_tables kernel backend directly, bypassing nftables",
           "It is the iptables-nft compatibility layer, which translates the rule into nftables objects in the kernel",
           "It fails, because iptables has been removed from the kernel",
-          "It edits firewalld's XML zone files"
+          "It edits firewalld's XML zone files",
+          "It programs the legacy x_tables kernel backend directly, bypassing nftables"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Modern distributions ship iptables-nft: the familiar iptables syntax, translated into nftables rules. Mixing it with iptables-legacy, or hand-written nft tables, is what produces rules that seem to be ignored."
       }
     }

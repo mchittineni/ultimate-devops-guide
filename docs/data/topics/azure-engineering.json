@@ -623,10 +623,10 @@
       "quiz": {
         "stem": "In an Azure Kubernetes Service (AKS) Private Cluster, how is the Kubernetes API server exposed to administrators?",
         "options": [
-          "Through a public IPv4 address with an open internet firewall rule.",
+          "Via a public AWS Route 53 global nameserver.",
           "Through an Azure Private Endpoint with an internal private IP accessible only via connected VNets, Bastion, or ExpressRoute.",
-          "Through an unauthenticated HTTP proxy hosted on GitHub.",
-          "Via a public AWS Route 53 global nameserver."
+          "Through a public IPv4 address with an open internet firewall rule.",
+          "Through an unauthenticated HTTP proxy hosted on GitHub."
         ],
         "answerIndex": 1,
         "explanation": "In an AKS Private Cluster, the API server has no public IP; it uses an Azure Private Endpoint backed by Private Link, making it reachable only within private virtual networks or via ExpressRoute/VPN."
@@ -679,10 +679,10 @@
       "quiz": {
         "stem": "Why does an Azure VNet NAT Gateway prevent SNAT port exhaustion more effectively than default Azure Load Balancer outbound rules?",
         "options": [
-          "It disables all outbound TCP handshakes.",
+          "It converts all outbound traffic into internal ExpressRoute circuits.",
           "It maintains a unified, dynamic pool of up to 64,512 SNAT ports per public IP allocated on-demand, rather than statically pre-allocating fixed port slices per VM.",
-          "It forces all external web traffic to use UDP instead of TCP.",
-          "It converts all outbound traffic into internal ExpressRoute circuits."
+          "It disables all outbound TCP handshakes.",
+          "It forces all external web traffic to use UDP instead of TCP."
         ],
         "answerIndex": 1,
         "explanation": "Standard Load Balancers statically divide ports among VMs, causing busy nodes to run out quickly. NAT Gateway dynamically assigns ports on demand from a shared pool across all subnet instances."
@@ -735,10 +735,10 @@
       "quiz": {
         "stem": "In the Azure resource hierarchy, what is the primary operational role of Management Groups?",
         "options": [
-          "They replace individual virtual machine operating system kernels.",
+          "They are used exclusively for paying invoices via credit card.",
           "They provide a hierarchical governance scope above subscriptions to apply Azure Policy and RBAC permissions that inherit downward across all child subscriptions.",
-          "They act as physical data centers within an Azure geographic region.",
-          "They are used exclusively for paying invoices via credit card."
+          "They replace individual virtual machine operating system kernels.",
+          "They act as physical data centers within an Azure geographic region."
         ],
         "answerIndex": 1,
         "explanation": "Management Groups organize subscriptions in a container tree, enabling centralized governance, compliance enforcement via Azure Policy, and access control via Azure RBAC that automatically inherit to all nested resources."
@@ -792,11 +792,11 @@
         "stem": "What is a major security distinction regarding data-plane access control in Azure Key Vault Managed HSM compared to Standard Key Vault?",
         "options": [
           "Managed HSM keys are completely unencrypted in memory.",
-          "Managed HSM uses its own local RBAC system, preventing even Azure Subscription Owners or Global Admins from accessing keys without explicit local role assignment.",
+          "Standard Key Vault does not support TLS encryption during transit.",
           "Managed HSM cannot be accessed via Azure Private Endpoints.",
-          "Standard Key Vault does not support TLS encryption during transit."
+          "Managed HSM uses its own local RBAC system, preventing even Azure Subscription Owners or Global Admins from accessing keys without explicit local role assignment."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Managed HSM features an independent, local data-plane RBAC model. Subscription administrators and Entra ID Global Admins have no implicit access to cryptographic keys unless granted a specific Managed HSM local role."
       }
     },
@@ -847,10 +847,10 @@
       "quiz": {
         "stem": "Why does Azure Front Door achieve significantly faster regional failover than Azure Traffic Manager for web applications?",
         "options": [
-          "Front Door does not use Microsoft network infrastructure.",
+          "Front Door requires no health probe configurations.",
           "Front Door acts as a Layer 7 anycast reverse proxy terminating connections at edge POPs, bypassing DNS caching delays that limit Traffic Manager.",
-          "Traffic Manager only supports FTP and SMTP protocols.",
-          "Front Door requires no health probe configurations."
+          "Front Door does not use Microsoft network infrastructure.",
+          "Traffic Manager only supports FTP and SMTP protocols."
         ],
         "answerIndex": 1,
         "explanation": "Traffic Manager relies on DNS responses, which are subject to client and ISP caching (TTL). Front Door terminates connections at anycast edge nodes and dynamically routes traffic over Microsoft's backbone, shifting traffic as soon as edge health probes mark an origin unhealthy."
@@ -903,12 +903,12 @@
       "quiz": {
         "stem": "What is the primary operational advantage of using Azure Monitor Alert Processing Rules to manage maintenance windows?",
         "options": [
+          "They convert Azure alerts into AWS CloudWatch events automatically.",
           "They permanently delete the underlying virtual machines during downtime.",
           "They suppress notifications and action group triggers during scheduled intervals without requiring engineers to disable or reconfigure the underlying alert rules.",
-          "They convert Azure alerts into AWS CloudWatch events automatically.",
           "They prevent virtual machines from consuming electricity during off-peak hours."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Alert Processing Rules intercept fired alerts and suppress notification delivery during scheduled maintenance windows, eliminating alert fatigue while keeping the underlying alert rules intact."
       }
     },
@@ -958,12 +958,12 @@
       "quiz": {
         "stem": "A storage account must survive the loss of an availability zone with no data loss, and also keep a copy in another region for a regional disaster. Which redundancy option fits?",
         "options": [
-          "LRS",
           "GRS",
-          "GZRS",
-          "ZRS"
+          "LRS",
+          "ZRS",
+          "GZRS"
         ],
-        "answerIndex": 2,
+        "answerIndex": 3,
         "explanation": "GZRS replicates synchronously across three zones in the primary region (so a zone loss loses no data) and asynchronously to the paired region. GRS also copies to the paired region, but within the primary region it is only LRS - three copies in a single datacenter - so a zone outage takes the primary down. ZRS survives a zone loss but has no second region."
       }
     }

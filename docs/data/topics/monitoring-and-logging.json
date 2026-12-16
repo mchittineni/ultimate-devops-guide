@@ -450,10 +450,10 @@
       "quiz": {
         "stem": "How does modern OpenTelemetry correlate distributed traces with application logs?",
         "options": [
-          "By sorting both logs and traces in alphabetical order",
+          "By converting all log messages into Prometheus histograms",
           "By injecting active `TraceID` and `SpanID` metadata into structured log messages",
           "By storing all application logs inside etcd",
-          "By converting all log messages into Prometheus histograms"
+          "By sorting both logs and traces in alphabetical order"
         ],
         "answerIndex": 1,
         "explanation": "Injecting the current TraceID and SpanID into structured application logs allows operators to jump directly from a failing trace span to the exact corresponding log entries."
@@ -507,12 +507,12 @@
       "quiz": {
         "stem": "What critical operational hazard occurs if Prometheus Pushgateway is used to ingest metrics from continuously running services?",
         "options": [
+          "Metrics sent to Pushgateway cannot be queried using PromQL",
           "Prometheus automatically shuts down after 100 pushes",
           "Pushgateway retains and serves the last reported metric indefinitely, masking service outages because metrics never disappear",
-          "Pushgateway only supports UDP packets",
-          "Metrics sent to Pushgateway cannot be queried using PromQL"
+          "Pushgateway only supports UDP packets"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Pushgateway does not age out or expire metrics. If an instance dies, Pushgateway continues returning its last pushed values to Prometheus forever, masking failures."
       }
     },
@@ -564,12 +564,12 @@
       "quiz": {
         "stem": "Which component of an OpenTelemetry Collector pipeline is responsible for scrubbing personally identifiable information (PII) before telemetry leaves the cluster?",
         "options": [
-          "The Receiver",
           "The Processor",
+          "The DNS resolver",
           "The Exporter",
-          "The DNS resolver"
+          "The Receiver"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Processors sit between Receivers and Exporters in the OTel pipeline, transforming, filtering, batching, and redacting sensitive PII from telemetry data."
       }
     },
@@ -623,11 +623,11 @@
         "stem": "Which label assignment in a Prometheus metric will most likely cause a catastrophic high-cardinality memory crash?",
         "options": [
           "`http_requests_total{environment=\"production\"}`",
+          "`http_requests_total{status_code=\"500\"}`",
           "`http_requests_total{http_method=\"POST\"}`",
-          "`http_requests_total{user_uuid=\"8f9a2c3d-e4b5-4a6c-9d8e-1f2a3b4c5d6e\"}`",
-          "`http_requests_total{status_code=\"500\"}`"
+          "`http_requests_total{user_uuid=\"8f9a2c3d-e4b5-4a6c-9d8e-1f2a3b4c5d6e\"}`"
         ],
-        "answerIndex": 2,
+        "answerIndex": 3,
         "explanation": "UUIDs are unbounded and unique per customer, creating a brand new time-series in the TSDB index for every single user, quickly causing memory exhaustion."
       }
     },
@@ -680,11 +680,11 @@
         "stem": "Why do site reliability engineers prefer Prometheus Histograms over Summaries when calculating cluster-wide p99 latency SLOs?",
         "options": [
           "Summaries use twice as much network bandwidth as Histograms",
-          "Histograms store bucket counters that can be mathematically aggregated across hundreds of distributed pods, whereas quantiles calculated by Summaries cannot be combined",
+          "Histograms automatically fix slow database queries",
           "Summaries cannot measure latency values greater than one second",
-          "Histograms automatically fix slow database queries"
+          "Histograms store bucket counters that can be mathematically aggregated across hundreds of distributed pods, whereas quantiles calculated by Summaries cannot be combined"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Summaries calculate quantiles on the client machine; statistically, you cannot average percentiles across multiple nodes. Histograms expose raw bucket counts that PromQL can aggregate across the entire cluster."
       }
     },
@@ -737,12 +737,12 @@
       "quiz": {
         "stem": "Which filtering practice yields the highest log volume reduction in high-scale Kubernetes clusters without impacting incident debugging?",
         "options": [
-          "Deleting all error logs immediately after generation",
           "Dropping routine HTTP 200 health-check probe logs (`/healthz`) at the node logging agent",
-          "Converting all JSON logs into XML",
-          "Restricting logging access to senior managers only"
+          "Restricting logging access to senior managers only",
+          "Deleting all error logs immediately after generation",
+          "Converting all JSON logs into XML"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Kubernetes liveness and readiness probes hit every pod every few seconds, so their access-log lines are often a large share of cluster log volume while carrying almost no diagnostic value; dropping them at the node agent saves ingest, indexing, and storage."
       }
     },
@@ -794,12 +794,12 @@
       "quiz": {
         "stem": "Where does distributed tracing embed correlation metadata when passing messages through an asynchronous message broker like Apache Kafka?",
         "options": [
-          "By renaming the Kafka topic dynamically for each message",
-          "Inside the Kafka record's metadata headers as a standardized W3C `traceparent` field",
           "By writing the trace ID to an external centralized MySQL database before producing",
-          "Inside the broker's underlying operating system kernel socket buffers"
+          "Inside the broker's underlying operating system kernel socket buffers",
+          "By renaming the Kafka topic dynamically for each message",
+          "Inside the Kafka record's metadata headers as a standardized W3C `traceparent` field"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Trace context is injected directly into Kafka record headers, allowing consumers to extract the TraceID and continue the distributed trace without modifying the application payload."
       }
     },
@@ -851,10 +851,10 @@
       "quiz": {
         "stem": "Two identical Prometheus replicas scrape the same targets for high availability. What stops dashboards built on Thanos or Mimir from showing every series twice?",
         "options": [
-          "Prometheus replicas elect a leader and only the leader stores samples",
-          "Each replica sets a distinct replica external label, and the query layer (Thanos Querier) or ingest layer (Mimir HA tracker) deduplicates on it",
           "Alertmanager deletes duplicate series after each scrape",
-          "Object storage automatically merges identical blocks on upload"
+          "Each replica sets a distinct replica external label, and the query layer (Thanos Querier) or ingest layer (Mimir HA tracker) deduplicates on it",
+          "Object storage automatically merges identical blocks on upload",
+          "Prometheus replicas elect a leader and only the leader stores samples"
         ],
         "answerIndex": 1,
         "explanation": "Prometheus has no clustering, so HA pairs produce duplicate data by design. A per-replica external label lets Thanos deduplicate at query time and Mimir's HA tracker accept samples from only one replica per cluster at ingest."
@@ -907,12 +907,12 @@
       "quiz": {
         "stem": "Why is putting `trace_id` or `user_id` in Loki stream labels a mistake?",
         "options": [
+          "LogQL cannot filter on labels, only on line contents",
           "Loki labels cannot contain hexadecimal characters",
           "Every unique label combination creates a new stream, so unbounded values explode the stream count, the index, and the number of tiny chunks",
-          "Labels are stored in plain text and expose personal data, while log lines are encrypted",
-          "LogQL cannot filter on labels, only on line contents"
+          "Labels are stored in plain text and expose personal data, while log lines are encrypted"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Loki indexes only stream labels, and each unique label set is a separate stream with its own chunks. High-cardinality values belong in the log line or in structured metadata, where they can still be filtered at query time."
       }
     },
@@ -963,10 +963,10 @@
       "quiz": {
         "stem": "Why must tail-based sampling in the OpenTelemetry Collector run behind a trace-ID-aware load balancer when there are several Collector replicas?",
         "options": [
-          "Because tail sampling only works over UDP",
-          "Because the sampling decision needs every span of a trace, so all spans with the same trace ID must reach the same Collector instance",
           "Because the load balancer encrypts the spans before sampling",
-          "Because head-based sampling has already discarded the trace ID"
+          "Because the sampling decision needs every span of a trace, so all spans with the same trace ID must reach the same Collector instance",
+          "Because head-based sampling has already discarded the trace ID",
+          "Because tail sampling only works over UDP"
         ],
         "answerIndex": 1,
         "explanation": "Tail sampling buffers a trace and decides after seeing all of its spans. If spans are spread across replicas, each sees a partial trace and makes an inconsistent decision, so a first tier routes by trace ID (the loadbalancing exporter) to the sampling tier."

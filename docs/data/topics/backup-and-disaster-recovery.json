@@ -363,12 +363,12 @@
       "quiz": {
         "stem": "If an organization has an RPO of 15 minutes and an RTO of 1 hour, what is the impact if a failure occurs at 12:00 PM?",
         "options": [
-          "The system must be restored by 12:15 PM and can lose up to 1 hour of data",
           "Service must be restored by 1:00 PM (1 hour RTO) and data loss cannot exceed records created after 11:45 AM (15 min RPO)",
-          "All user passwords must be reset within 15 minutes",
-          "The primary database must take snapshots every 1 hour"
+          "The primary database must take snapshots every 1 hour",
+          "The system must be restored by 12:15 PM and can lose up to 1 hour of data",
+          "All user passwords must be reset within 15 minutes"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "RTO dictates that the system must be operational within 1 hour (1:00 PM). RPO dictates that data can only be lost back to 11:45 AM (15 minutes prior to the disaster)."
       }
     },
@@ -420,9 +420,9 @@
       "quiz": {
         "stem": "Why should critical cloud backups be stored in S3 buckets with Object Lock in Compliance Mode?",
         "options": [
-          "Compliance Mode compresses backups by 80%",
-          "It makes objects immutable (WORM), preventing any user—including the AWS root account—from deleting backups during a ransomware attack",
           "It allows backups to be restored directly without a network connection",
+          "It makes objects immutable (WORM), preventing any user—including the AWS root account—from deleting backups during a ransomware attack",
+          "Compliance Mode compresses backups by 80%",
           "It bypasses AWS billing charges for object storage"
         ],
         "answerIndex": 1,
@@ -478,12 +478,12 @@
       "quiz": {
         "stem": "How does Point-in-Time Recovery (PITR) achieve restoration to an exact second before a data corruption incident occurred?",
         "options": [
+          "By querying the Git commit history of the database application",
           "By taking a full multi-terabyte disk snapshot every single second",
-          "By restoring the latest base snapshot and replaying continuous Write-Ahead Logs (WAL) up to the target timestamp",
           "By reversing the system clock on the database operating system",
-          "By querying the Git commit history of the database application"
+          "By restoring the latest base snapshot and replaying continuous Write-Ahead Logs (WAL) up to the target timestamp"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "PITR restores the closest preceding base snapshot and rolls forward by replaying transaction logs (WAL) entry by entry until reaching the exact millisecond requested."
       }
     },
@@ -535,10 +535,10 @@
       "quiz": {
         "stem": "Why do mature engineering teams run automated daily restore pipelines into sandbox environments instead of relying on backup success logs?",
         "options": [
-          "Cloud providers require daily restores to maintain snapshot licenses",
-          "To prove that backup images can actually boot, decrypt, and serve application queries without discovering silent corruption during a real disaster",
           "Because snapshots are deleted automatically if not restored within 24 hours",
-          "To accelerate database write throughput"
+          "To prove that backup images can actually boot, decrypt, and serve application queries without discovering silent corruption during a real disaster",
+          "To accelerate database write throughput",
+          "Cloud providers require daily restores to maintain snapshot licenses"
         ],
         "answerIndex": 1,
         "explanation": "A successful backup log only proves data was written to disk. Automated restore testing guarantees that snapshots can be decrypted, mounted, and queried successfully."
@@ -593,12 +593,12 @@
       "quiz": {
         "stem": "Which tool is the industry standard for backing up both Kubernetes cluster resource manifests and persistent storage volume snapshots in managed cloud environments (like EKS and GKE)?",
         "options": [
-          "Velero",
-          "Fluentd",
           "Prometheus Alertmanager",
-          "CoreDNS"
+          "CoreDNS",
+          "Velero",
+          "Fluentd"
         ],
-        "answerIndex": 0,
+        "answerIndex": 2,
         "explanation": "Velero is the CNCF standard tool for backing up, restoring, and migrating Kubernetes manifests and persistent storage volumes via cloud CSI snapshot integration."
       }
     },
@@ -651,12 +651,12 @@
       "quiz": {
         "stem": "Why does a 2-node database cluster have worse fault tolerance than a 3-node cluster when enforcing quorum to prevent split-brain?",
         "options": [
-          "2-node clusters use double the memory of 3-node clusters",
-          "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes",
           "2-node clusters cannot run on Linux servers",
-          "Raft algorithms require an even number of nodes to operate"
+          "Raft algorithms require an even number of nodes to operate",
+          "2-node clusters use double the memory of 3-node clusters",
+          "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Quorum is $N/2 + 1$. For $N=2$, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. For $N=3$, quorum is 2, allowing 1 node to die safely."
       }
     }

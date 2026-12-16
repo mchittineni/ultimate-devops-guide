@@ -4873,12 +4873,12 @@
       "quiz": {
         "stem": "Which opening best answers 'tell me about yourself' in a DevOps interview?",
         "options": [
-          "A chronological recital of every job since graduation, followed by a list of every tool you have touched",
-          "A 60-90 second story: your current role and scope, one result with a number, how you got here, and why this role is the next step",
+          "A description of a course project presented as if it ran at your current employer, because interviewers prefer production work",
           "A short personal biography covering hometown, hobbies, and family, leaving technical topics for later rounds",
-          "A description of a course project presented as if it ran at your current employer, because interviewers prefer production work"
+          "A 60-90 second story: your current role and scope, one result with a number, how you got here, and why this role is the next step",
+          "A chronological recital of every job since graduation, followed by a list of every tool you have touched"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The opener sets the agenda for the rest of the interview. A short present-past-future story with one measurable result gives the interviewer threads to pull, while a tool list or an inflated project invites probing you cannot survive."
       }
     },
@@ -4929,12 +4929,12 @@
       "quiz": {
         "stem": "In a 'challenge you faced' answer about upgrading EKS clusters three minor versions behind, which detail is technically correct?",
         "options": [
-          "The control plane can jump straight to the target version, and nodes must always match it exactly",
           "Since Kubernetes 1.28 the kubelet may be up to three minor versions older than the API server, so nodes need not be upgraded at every control-plane hop",
           "The kubelet may be newer than the API server, so upgrading nodes first is the safest order",
-          "Tainting old nodes is enough to move workloads safely, so PodDisruptionBudgets are unnecessary"
+          "Tainting old nodes is enough to move workloads safely, so PodDisruptionBudgets are unnecessary",
+          "The control plane can jump straight to the target version, and nodes must always match it exactly"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The control plane moves one minor version at a time. From 1.28 the supported skew lets kubelets lag the API server by up to three minor versions (never lead it), and workloads move with cordon and drain, which respects PodDisruptionBudgets."
       }
     },
@@ -4986,10 +4986,10 @@
         "options": [
           "\\\"In your job\\\" - it shows ambition",
           "\\\"I haven't really thought about it\\\" - it shows flexibility",
-          "\\\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\\",
-          "\\\"Running my own consultancy\\\" - it shows entrepreneurial drive"
+          "\\\"Running my own consultancy\\\" - it shows entrepreneurial drive",
+          "\\\"Hands-on for the next few years deepening platform skills, then a platform or solutions architect who still builds prototypes - and I'm already writing design docs and running reviews\\"
         ],
-        "answerIndex": 2,
+        "answerIndex": 3,
         "explanation": "A strong answer is honest, fits the role on offer, names a direction with a reason, and shows concrete steps already taken. Architect paths in DevOps stay hands-on, which reassures an interviewer hiring for hands-on work."
       }
     },
@@ -5040,9 +5040,9 @@
       "quiz": {
         "stem": "What makes a description of your day-to-day DevOps work most convincing to an interviewer?",
         "options": [
-          "Listing every tool on the job description, whether or not you have used it in production",
-          "Explaining how work reaches you, the three or four areas you own, one improvement with a measured result, and how you handle interruptions",
           "Saying the job is mostly firefighting, so there is no typical day to describe",
+          "Explaining how work reaches you, the three or four areas you own, one improvement with a measured result, and how you handle interruptions",
+          "Listing every tool on the job description, whether or not you have used it in production",
           "Describing tutorial projects as work done for your current client so the list looks complete"
         ],
         "answerIndex": 1,

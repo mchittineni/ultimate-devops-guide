@@ -451,12 +451,12 @@
       "quiz": {
         "stem": "Where does modern Helm (v3+) store release metadata and revision history inside a Kubernetes cluster?",
         "options": [
-          "Inside a dedicated MySQL database",
-          "As Kubernetes Secrets (gzipped, base64-encoded release records) located in the target release namespace",
+          "On the local developer's laptop hard drive",
           "In a centralized Tiller pod running in kube-system",
-          "On the local developer's laptop hard drive"
+          "As Kubernetes Secrets (gzipped, base64-encoded release records) located in the target release namespace",
+          "Inside a dedicated MySQL database"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Helm v3 eliminated the insecure Tiller daemon and stores release history directly as Kubernetes Secrets in the target application namespace - encoded, not encrypted, so protect read access to them."
       }
     },
@@ -508,12 +508,12 @@
       "quiz": {
         "stem": "What is the primary difference in philosophy between Helm and Kustomize?",
         "options": [
+          "Helm cannot deploy deployments",
           "Helm only works on AWS, while Kustomize only works on GCP",
-          "Helm uses parameterizable Go text templates, while Kustomize customizes plain valid YAML manifests using declarative patches and overlays",
           "Kustomize requires an external agent daemon running in the cluster",
-          "Helm cannot deploy deployments"
+          "Helm uses parameterizable Go text templates, while Kustomize customizes plain valid YAML manifests using declarative patches and overlays"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Helm turns manifests into Go text templates with variable substitution. Kustomize avoids templating completely, modifying valid base YAML files using declarative overlay patches."
       }
     },
@@ -567,8 +567,8 @@
         "options": [
           "Vault crashes and restarts",
           "Vault automatically connects to the database and drops or disables the generated temporary user credentials",
-          "The database tables are archived to S3",
-          "Vault sends an email to all developers"
+          "Vault sends an email to all developers",
+          "The database tables are archived to S3"
         ],
         "answerIndex": 1,
         "explanation": "Dynamic secrets are leased. When the lease expires, Vault automatically executes revocation statements on the target database, dropping the temporary user account."
@@ -623,12 +623,12 @@
       "quiz": {
         "stem": "Why do autoscaling production fleets use Packer golden machine images instead of running configuration scripts during EC2 user-data startup?",
         "options": [
-          "Packer images cost 50% less per hour to run",
-          "Pre-baking software into golden images allows new autoscaling instances to boot in seconds without depending on external package repositories or slow setup scripts",
           "Cloud providers prohibit the use of EC2 user-data scripts",
-          "Packer converts virtual machines into container clusters"
+          "Packer images cost 50% less per hour to run",
+          "Packer converts virtual machines into container clusters",
+          "Pre-baking software into golden images allows new autoscaling instances to boot in seconds without depending on external package repositories or slow setup scripts"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "If autoscaling nodes download and configure software on every boot, scaling takes 15-30 minutes and fails if upstream package mirrors are offline. Golden images boot ready to serve traffic in seconds."
       }
     },
@@ -681,12 +681,12 @@
       "quiz": {
         "stem": "What is the primary difference in execution model between Crossplane and traditional Terraform?",
         "options": [
-          "Crossplane can only deploy Docker containers, not cloud resources",
           "Terraform runs on-demand batch workflows in CI/CD, while Crossplane runs continuous active reconciliation loops inside the Kubernetes control plane",
           "Crossplane does not support AWS or GCP",
-          "Terraform does not support state files"
+          "Terraform does not support state files",
+          "Crossplane can only deploy Docker containers, not cloud resources"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Terraform is a CLI tool that executes when triggered. Crossplane runs inside Kubernetes as an active controller, continuously observing live cloud infrastructure and reconciling drift 24/7."
       }
     },
@@ -797,8 +797,8 @@
         "options": [
           "Bind the agent's ServiceAccount to cluster-admin so it can fix incidents without waiting for a human",
           "Give the agent a read-only identity (for example the built-in view ClusterRole, which excludes Secrets) and route any change through a pull request and the normal GitOps review",
-          "Let the agent run kubectl with an engineer's personal kubeconfig so actions are attributed to a person",
-          "Allow write access but tell the model in its system prompt never to delete anything"
+          "Allow write access but tell the model in its system prompt never to delete anything",
+          "Let the agent run kubectl with an engineer's personal kubeconfig so actions are attributed to a person"
         ],
         "answerIndex": 1,
         "explanation": "Start with least privilege: read-only access the agent can use for diagnosis, and every state change going through the same PR, plan and approval gates as human changes. Prompt instructions are not a security control, and shared personal credentials destroy the audit trail."

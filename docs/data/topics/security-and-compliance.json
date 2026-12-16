@@ -318,13 +318,13 @@
       "quiz": {
         "stem": "Which IAM policy statement demonstrates proper enforcement of the Principle of Least Privilege for an app reading objects from a single S3 bucket?",
         "options": [
-          "`Action: s3:*, Resource: *`",
           "`Action: s3:GetObject, Resource: arn:aws:s3:::app-data-prod/*`",
           "`Action: *, Resource: arn:aws:s3:::app-data-prod/*`",
-          "`Action: s3:GetObject, Resource: *`"
+          "`Action: s3:GetObject, Resource: *`",
+          "`Action: s3:*, Resource: *`"
         ],
-        "answerIndex": 1,
-        "explanation": "Option 2 restricts the action to the single read operation (`s3:GetObject`) and scopes the target resource strictly to the specific bucket ARN."
+        "answerIndex": 0,
+        "explanation": "Allowing only `s3:GetObject` on `app-data-prod/*` restricts the action to the single read operation (`s3:GetObject`) and scopes the target resource strictly to the specific bucket ARN."
       }
     },
     {
@@ -375,12 +375,12 @@
       "quiz": {
         "stem": "Why does maintaining an automated SBOM catalog accelerate an organization's response to zero-day vulnerability disclosures (like Log4Shell)?",
         "options": [
-          "SBOM files automatically patch vulnerable code in production without downtime",
-          "Security teams can query the central component inventory to identify affected services instantly without rebuilding or rescanning every repository",
+          "SBOMs eliminate the need to use open-source libraries",
           "SBOMs encrypt all network connections between microservices",
-          "SBOMs eliminate the need to use open-source libraries"
+          "SBOM files automatically patch vulnerable code in production without downtime",
+          "Security teams can query the central component inventory to identify affected services instantly without rebuilding or rescanning every repository"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Because an SBOM provides a machine-readable manifest of all dependencies, teams can immediately search their global catalog for the vulnerable package version within minutes of a CVE announcement."
       }
     },
@@ -432,12 +432,12 @@
       "quiz": {
         "stem": "Which security testing tool scans third-party open-source libraries and package lockfiles (like `package-lock.json`) for known public CVEs?",
         "options": [
+          "Web Application Firewall (WAF)",
           "Static Application Security Testing (SAST)",
-          "Software Composition Analysis (SCA)",
           "Dynamic Application Security Testing (DAST)",
-          "Web Application Firewall (WAF)"
+          "Software Composition Analysis (SCA)"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "SCA tools (like Snyk and Trivy) specifically inventory open-source dependencies and match them against vulnerability databases (like the NVD) to flag known CVEs and license risks."
       }
     },
@@ -488,12 +488,12 @@
       "quiz": {
         "stem": "What is the primary performance and security benefit of envelope encryption over encrypting data directly via KMS API calls?",
         "options": [
-          "It eliminates the need for mathematical encryption algorithms",
           "It avoids sending large payloads over the network to KMS and protects the root key inside an HSM, using ephemeral data keys for local bulk encryption",
+          "It allows encryption without managing access permissions",
           "Envelope encryption can only be cracked by quantum computers",
-          "It allows encryption without managing access permissions"
+          "It eliminates the need for mathematical encryption algorithms"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Envelope encryption uses fast local symmetric encryption with a unique DEK, avoiding network payload limits while keeping the master root key securely anchored inside the HSM."
       }
     },
@@ -545,11 +545,11 @@
         "stem": "What foundational assumption of the traditional 'castle-and-moat' perimeter security model does Zero Trust reject?",
         "options": [
           "That web applications require transport layer encryption (TLS)",
-          "That any device, user, or workload located inside the internal network perimeter is inherently trustworthy",
           "That passwords should exceed eight characters",
-          "That databases should be backed up regularly"
+          "That databases should be backed up regularly",
+          "That any device, user, or workload located inside the internal network perimeter is inherently trustworthy"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Zero Trust assumes threats exist both outside and inside the network, rejecting the assumption that internal network location implies trustworthiness."
       }
     },
@@ -600,12 +600,12 @@
       "quiz": {
         "stem": "How does Compliance as Code fundamentally improve an organization's audit readiness compared to traditional annual audits?",
         "options": [
+          "It eliminates all data retention requirements under GDPR",
           "It exempts companies from hiring accredited third-party auditing firms",
           "It continuously verifies security and regulatory controls in real-time pipelines rather than relying on point-in-time annual manual checks",
-          "It eliminates all data retention requirements under GDPR",
           "It automatically encrypts all code repositories"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Compliance as Code turns static compliance rules into continuous automated tests in CI/CD and runtime, preventing drift and ensuring continuous compliance."
       }
     },
@@ -656,9 +656,9 @@
       "quiz": {
         "stem": "A CSPM reports 4,000 findings. Which prioritisation approach best reflects how modern CNAPP tools rank risk?",
         "options": [
-          "Fix findings alphabetically by resource name",
-          "Rank by attack path: combine misconfiguration, exposure to the internet, exploitable vulnerabilities, and privileged identities on the same resource, and fix the combinations that lead to sensitive data first",
           "Fix only findings older than one year",
+          "Rank by attack path: combine misconfiguration, exposure to the internet, exploitable vulnerabilities, and privileged identities on the same resource, and fix the combinations that lead to sensitive data first",
+          "Fix findings alphabetically by resource name",
           "Disable all rules that produce more than ten findings"
         ],
         "answerIndex": 1,
@@ -712,12 +712,12 @@
       "quiz": {
         "stem": "Which function did NIST CSF 2.0 add to the five functions of CSF 1.1?",
         "options": [
-          "Deploy",
           "Govern - covering risk strategy, roles and responsibilities, policy, oversight, and cybersecurity supply chain risk management",
+          "Deploy",
           "Encrypt",
           "Audit"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "CSF 2.0 (February 2024) added Govern to Identify, Protect, Detect, Respond, and Recover, making governance and supply-chain risk explicit and placing it at the centre of the framework."
       }
     }

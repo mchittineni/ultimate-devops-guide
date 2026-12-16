@@ -358,10 +358,10 @@
       "quiz": {
         "stem": "Why should an organization's internal Service Level Objective (SLO) always be stricter than its customer-facing Service Level Agreement (SLA)?",
         "options": [
-          "Because internal monitoring tools calculate time zones differently than customer clocks.",
-          "To provide an operational safety margin that allows engineering teams to detect and remediate failures before legally binding financial penalties are triggered.",
           "To prevent developers from using version control systems during deployments.",
-          "Because cloud providers prohibit aligning SLOs with SLAs."
+          "To provide an operational safety margin that allows engineering teams to detect and remediate failures before legally binding financial penalties are triggered.",
+          "Because cloud providers prohibit aligning SLOs with SLAs.",
+          "Because internal monitoring tools calculate time zones differently than customer clocks."
         ],
         "answerIndex": 1,
         "explanation": "If your SLO is 99.9% and your SLA is 99.9%, the moment your internal budget is exhausted you are already incurring contractual liabilities and customer penalties. Stricter SLOs provide a critical buffer."
@@ -413,12 +413,12 @@
       "quiz": {
         "stem": "In enterprise cloud agreements, what does the 'sole and exclusive remedy' clause typically mean regarding SLA breaches?",
         "options": [
-          "The customer can unilaterally terminate the vendor's cloud data centers.",
-          "Service credits on future bills represent the only compensation available to the customer for downtime, preventing claims for indirect business loss or lost revenue.",
           "The vendor must replace all customer physical servers free of charge.",
-          "The cloud provider automatically pays the customer double their monthly contract value in cash."
+          "The cloud provider automatically pays the customer double their monthly contract value in cash.",
+          "The customer can unilaterally terminate the vendor's cloud data centers.",
+          "Service credits on future bills represent the only compensation available to the customer for downtime, preventing claims for indirect business loss or lost revenue."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "The 'sole and exclusive remedy' clause stipulates that service credits are the only financial redress for outages, shielding providers from liability for consequential damages such as lost customer revenue or reputation harm."
       }
     },
@@ -468,12 +468,12 @@
       "quiz": {
         "stem": "Why are standard cloud provider regional outages (e.g., AWS us-east-1 failing) typically NOT eligible for Force Majeure relief in enterprise contracts?",
         "options": [
-          "Because cloud providers do not use physical data centers.",
-          "Because regional cloud outages are foreseeable operational risks that can be mitigated through multi-region or resilient architectural design.",
+          "Because cloud contracts require judicial approval before any outage occurs.",
           "Because Force Majeure only applies to open-source software licenses.",
-          "Because cloud contracts require judicial approval before any outage occurs."
+          "Because cloud providers do not use physical data centers.",
+          "Because regional cloud outages are foreseeable operational risks that can be mitigated through multi-region or resilient architectural design."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Force Majeure applies only to unforeseeable, unavoidable events like natural catastrophes or war. Cloud infrastructure disruptions are foreseeable operational risks that enterprises expect vendors to engineer around."
       }
     },
@@ -523,10 +523,10 @@
       "quiz": {
         "stem": "Why can an application deployed across two 99.9% cloud regions still fail to achieve a 99.99% overall SLA?",
         "options": [
-          "Because multi-region deployments require twice the number of developer commits.",
-          "Because global shared serial dependencies (such as DNS, IAM, or centralized databases) limit total composite availability to their individual lower SLAs.",
           "Because cloud providers automatically void SLAs when traffic crosses regional boundaries.",
-          "Because TCP connections cannot route between geographic regions."
+          "Because global shared serial dependencies (such as DNS, IAM, or centralized databases) limit total composite availability to their individual lower SLAs.",
+          "Because TCP connections cannot route between geographic regions.",
+          "Because multi-region deployments require twice the number of developer commits."
         ],
         "answerIndex": 1,
         "explanation": "Even if regional compute is redundant in parallel, any shared global component (such as Route 53, an identity provider, or a global database) acts as a serial bottleneck that bounds the overall composite availability."
@@ -578,12 +578,12 @@
       "quiz": {
         "stem": "What is the most critical architectural requirement when deploying a customer-facing incident status page?",
         "options": [
+          "It must update only once every 24 hours to prevent customer concern.",
           "It must run inside the exact same Kubernetes cluster as the production application.",
           "It must be hosted completely out-of-band on independent external infrastructure and DNS so it remains operational during core platform outages.",
-          "It must display unredacted database connection logs directly to the public.",
-          "It must update only once every 24 hours to prevent customer concern."
+          "It must display unredacted database connection logs directly to the public."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "If your status page is hosted on the same infrastructure or relies on the same DNS as your production app, a major outage will bring down the status page as well, leaving customers with zero communication."
       }
     }

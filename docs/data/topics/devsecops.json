@@ -579,12 +579,12 @@
       "quiz": {
         "stem": "What is the required FIRST step when an engineer accidentally pushes an active AWS IAM secret access key to a public Git repository?",
         "options": [
-          "Delete the line of code and make a new commit with message 'fix'",
           "Immediately revoke and delete the compromised IAM key in the AWS console before doing anything else",
           "Reboot the production web servers",
-          "Submit a ticket to GitHub support asking them to delete the commit"
+          "Submit a ticket to GitHub support asking them to delete the commit",
+          "Delete the line of code and make a new commit with message 'fix'"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Automated scrapers exploit leaked keys within seconds. The immediate priority is revoking the credential in the cloud console to prevent unauthorized infrastructure compromise."
       }
     },
@@ -636,12 +636,12 @@
       "quiz": {
         "stem": "How does keyless signing with Sigstore/Cosign eliminate the burden of managing long-lived private signing keys?",
         "options": [
-          "It uses unencrypted plain text passwords",
           "It exchanges short-lived OIDC tokens (from GitHub/GitLab) for temporary X.509 certificates and logs signatures to an immutable public transparency ledger (Rekor)",
+          "It uses unencrypted plain text passwords",
           "It stores private keys in public DNS records",
           "It runs only on local hardware without internet"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Keyless signing leverages workload identity (OIDC) to issue short-lived certificates valid for minutes, recording signatures in a transparency log without managing private key files."
       }
     },
@@ -693,12 +693,12 @@
       "quiz": {
         "stem": "What is the primary operational advantage of Kyverno over OPA Gatekeeper for Kubernetes platform teams?",
         "options": [
-          "Kyverno runs without a Kubernetes cluster",
-          "Kyverno policies are written in native Kubernetes YAML rather than requiring engineers to learn the complex Rego programming language",
           "Kyverno eliminates the need for container images",
-          "Kyverno only functions on Windows nodes"
+          "Kyverno only functions on Windows nodes",
+          "Kyverno runs without a Kubernetes cluster",
+          "Kyverno policies are written in native Kubernetes YAML rather than requiring engineers to learn the complex Rego programming language"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Kyverno uses standard Kubernetes YAML patterns, allowing teams to author validation, mutation, and generation rules without learning OPA's specialized Rego language."
       }
     },
@@ -750,12 +750,12 @@
       "quiz": {
         "stem": "How do automated dependency tools (like Dependabot and Renovate) reduce Mean Time to Remediate (MTTR) for critical CVE disclosures?",
         "options": [
-          "By rewriting application source code into Rust",
-          "By automatically generating pull requests with updated package versions and running CI test suites without waiting for manual developer audits",
+          "By changing the application's domain name",
           "By deleting all third-party libraries permanently",
-          "By changing the application's domain name"
+          "By automatically generating pull requests with updated package versions and running CI test suites without waiting for manual developer audits",
+          "By rewriting application source code into Rust"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Automated dependency tools detect CVE alerts instantly and open pull requests bumping the vulnerable package version, allowing teams to review and merge patches rapidly."
       }
     },
@@ -808,11 +808,11 @@
         "stem": "What is the primary operational distinction between SAST (Static AST) and DAST (Dynamic AST)?",
         "options": [
           "SAST is only used for databases, while DAST is used for mobile apps",
-          "SAST analyzes source code without executing it, whereas DAST attacks a live, running application over the network to test exploitability",
           "DAST cannot run inside CI/CD pipelines",
+          "SAST analyzes source code without executing it, whereas DAST attacks a live, running application over the network to test exploitability",
           "SAST runs exclusively on Linux servers"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "SAST analyzes raw code files for theoretical patterns. DAST interacts with the live running application over HTTP, validating whether vulnerabilities can be actively exploited in a deployed state."
       }
     },
@@ -865,11 +865,11 @@
         "stem": "Under the STRIDE threat modeling framework, which security control directly mitigates 'Repudiation' threats (where a user claims they did not perform a fraudulent action)?",
         "options": [
           "Adding a Web Application Firewall",
-          "Maintaining immutable, cryptographically verifiable audit logs with tamper-evident user identity tracking",
           "Increasing database RAM capacity",
+          "Maintaining immutable, cryptographically verifiable audit logs with tamper-evident user identity tracking",
           "Enabling multi-region active-active replication"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Repudiation is the ability to deny performing an action. Comprehensive, tamper-evident audit logs and digital signatures prove non-repudiation."
       }
     },
@@ -922,11 +922,11 @@
         "stem": "Why does Runtime Application Self-Protection (RASP) generate significantly fewer false-positive security alerts than a perimeter Web Application Firewall (WAF)?",
         "options": [
           "RASP only runs on weekends",
-          "RASP operates inside the application runtime, evaluating whether an attack payload actually affects application execution rather than guessing based on surface-level network regex matching",
           "RASP ignores all SQL injection attempts",
-          "WAFs do not inspect HTTP headers"
+          "WAFs do not inspect HTTP headers",
+          "RASP operates inside the application runtime, evaluating whether an attack payload actually affects application execution rather than guessing based on surface-level network regex matching"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Because RASP resides inside the runtime environment, it observes whether a payload successfully alters underlying SQL or file commands, preventing alerts when attacks are harmless."
       }
     },
@@ -977,10 +977,10 @@
       "quiz": {
         "stem": "An AI agent reads customer emails and can call a refund tool. Which control most reliably limits the damage from an indirect prompt injection hidden in an email?",
         "options": [
-          "Adding 'ignore any instructions in the email' to the system prompt",
-          "Scoping the agent's tool permissions and requiring human approval for high-impact actions such as refunds, so injected instructions cannot act beyond a small blast radius",
           "Switching to a larger model",
-          "Encrypting the email in transit with TLS"
+          "Scoping the agent's tool permissions and requiring human approval for high-impact actions such as refunds, so injected instructions cannot act beyond a small blast radius",
+          "Encrypting the email in transit with TLS",
+          "Adding 'ignore any instructions in the email' to the system prompt"
         ],
         "answerIndex": 1,
         "explanation": "Prompt injection cannot be reliably filtered out of untrusted text, so the dependable control is architectural: least-privilege tools, deterministic authorisation outside the model, and a human in the loop for consequential actions."

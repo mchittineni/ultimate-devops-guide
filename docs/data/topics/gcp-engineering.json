@@ -444,12 +444,12 @@
       "quiz": {
         "stem": "In a Google Cloud Shared VPC architecture, what is the role of the 'Host Project'?",
         "options": [
-          "It hosts the primary web application domain names for public end users.",
-          "It centrally contains and manages the shared VPC network, subnets, routes, and firewall rules used by attached service projects.",
+          "It replaces the Google Cloud Organization node.",
           "It generates daily PDF invoices for Google Workspace accounts.",
-          "It replaces the Google Cloud Organization node."
+          "It centrally contains and manages the shared VPC network, subnets, routes, and firewall rules used by attached service projects.",
+          "It hosts the primary web application domain names for public end users."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "The Host Project holds the centrally managed Shared VPC network, subnets, and routing policies, allowing attached Service Projects to deploy workloads into those subnets with centralized network administration."
       }
     },
@@ -501,12 +501,12 @@
       "quiz": {
         "stem": "What is the primary security advantage of using GKE Workload Identity over traditional service account keys?",
         "options": [
-          "It enables pods to access the internet without an egress NAT gateway.",
-          "It eliminates the need to generate, store, and rotate long-lived private JSON service account keys by issuing short-lived OAuth tokens directly to mapped Kubernetes ServiceAccounts.",
           "It encrypts all container image layers with AES-512 before pulling.",
-          "It bypasses Kubernetes RBAC validation for faster deployment."
+          "It enables pods to access the internet without an egress NAT gateway.",
+          "It bypasses Kubernetes RBAC validation for faster deployment.",
+          "It eliminates the need to generate, store, and rotate long-lived private JSON service account keys by issuing short-lived OAuth tokens directly to mapped Kubernetes ServiceAccounts."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Workload Identity links Kubernetes ServiceAccounts directly to Google ServiceAccounts, generating short-lived tokens dynamically via the GKE metadata server and eliminating the risk of leaked static JSON key files."
       }
     },
@@ -558,12 +558,12 @@
       "quiz": {
         "stem": "Where does Google Cloud Armor filter incoming traffic and enforce WAF security rules?",
         "options": [
+          "Only during scheduled offline nightly maintenance scans.",
           "Directly inside each container pod's Linux kernel network namespace.",
-          "At the edge of Google's global network, inspecting and dropping malicious packets before they reach backend compute resources.",
           "In a centralized database cluster located exclusively in Iowa.",
-          "Only during scheduled offline nightly maintenance scans."
+          "At the edge of Google's global network, inspecting and dropping malicious packets before they reach backend compute resources."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Cloud Armor operates at the edge of Google's global network in tandem with Cloud Load Balancing, filtering out malicious requests and mitigating DDoS attacks before traffic ever touches your backend servers."
       }
     },
@@ -614,12 +614,12 @@
       "quiz": {
         "stem": "In Google Cloud Secret Manager, how is automated secret rotation typically triggered and executed?",
         "options": [
-          "Secret Manager automatically SSHs into all running Compute Engine VMs to edit config files.",
           "Secret Manager publishes a rotation event to a configured Cloud Pub/Sub topic, which triggers a Cloud Function or Cloud Run service to generate and apply the new credential.",
-          "Rotating secrets requires opening a manual support ticket with Google Cloud technical engineers.",
-          "Secret Manager deletes the entire GCP project if a password is older than 90 days."
+          "Secret Manager automatically SSHs into all running Compute Engine VMs to edit config files.",
+          "Secret Manager deletes the entire GCP project if a password is older than 90 days.",
+          "Rotating secrets requires opening a manual support ticket with Google Cloud technical engineers."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "When a rotation schedule matures, Secret Manager sends a notification to a Pub/Sub topic. A subscriber (such as a Cloud Function) consumes the message, provisions the new credential in the target system, and creates the new secret version."
       }
     },
@@ -670,12 +670,12 @@
       "quiz": {
         "stem": "How does Google Cloud Binary Authorization determine whether a container image is permitted to deploy onto a GKE cluster?",
         "options": [
-          "It decompiles the container binary to inspect the source code comments.",
-          "It verifies whether the image's cryptographic SHA256 digest has valid digital signatures (attestations) created by authorized CI/CD pipeline attestors.",
           "It checks if the image filename ends with the extension '.approved'.",
-          "It allows deployments only if they are initiated by the Google account root user."
+          "It allows deployments only if they are initiated by the Google account root user.",
+          "It verifies whether the image's cryptographic SHA256 digest has valid digital signatures (attestations) created by authorized CI/CD pipeline attestors.",
+          "It decompiles the container binary to inspect the source code comments."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Binary Authorization verifies cryptographic attestations attached to the container image's SHA256 digest. If required signatures (e.g., from security scanners or build agents) are missing, the admission controller rejects the deployment."
       }
     },
@@ -726,12 +726,12 @@
       "quiz": {
         "stem": "What is the primary security risk mitigated by Google Cloud VPC Service Controls that standard IAM permissions cannot prevent?",
         "options": [
+          "Physical server hardware theft from Google data centers.",
           "Denial of Service attacks against public DNS nameservers.",
           "Data exfiltration where a valid or compromised credential is used to copy sensitive data from an internal corporate project to an external, unauthorized cloud storage bucket.",
-          "Physical server hardware theft from Google data centers.",
           "Compromise of developer operating system display settings."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Standard IAM only verifies identity permissions. VPC Service Controls creates a perimeter boundary that blocks data transfers between internal projects and external unauthorized storage buckets, preventing exfiltration even with valid credentials."
       }
     },
@@ -781,10 +781,10 @@
       "quiz": {
         "stem": "A game server on Compute Engine needs a UDP load balancer that preserves the client's source IP. Which Google Cloud load balancer fits?",
         "options": [
-          "Global external Application Load Balancer",
+          "Regional internal Application Load Balancer",
           "External passthrough Network Load Balancer",
           "Global external proxy Network Load Balancer",
-          "Regional internal Application Load Balancer"
+          "Global external Application Load Balancer"
         ],
         "answerIndex": 1,
         "explanation": "Passthrough Network Load Balancers do not terminate connections: packets reach the backend with the original client IP and the backend replies directly, and they support UDP. Application Load Balancers are HTTP(S) only, and proxy Network Load Balancers terminate TCP at a Google proxy, so backends see the proxy's address and UDP is not supported."

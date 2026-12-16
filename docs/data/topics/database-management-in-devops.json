@@ -410,11 +410,11 @@
         "stem": "What action does Flyway take if a developer modifies the contents of an old migration file (e.g. `V1__init.sql`) that has already been applied to the production database?",
         "options": [
           "It drops all database tables automatically",
+          "It converts the database into SQLite",
           "It fails the deployment immediately due to a checksum mismatch in `flyway_schema_history`",
-          "It silently ignores the modification and continues",
-          "It converts the database into SQLite"
+          "It silently ignores the modification and continues"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Flyway stores a checksum of every applied migration script. If a historical script is altered, Flyway detects a checksum mismatch and halts to prevent schema corruption."
       }
     },
@@ -466,12 +466,12 @@
       "quiz": {
         "stem": "Why must breaking database schema changes (like renaming a column) follow the Expand and Contract pattern during rolling updates?",
         "options": [
-          "Because SQL syntax prohibits renaming columns",
           "Because during rolling updates, old and new application versions run concurrently; direct column renames break running older instances instantly",
           "To reduce database licensing fees",
+          "Because SQL syntax prohibits renaming columns",
           "Because Kubernetes does not support relational databases"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "During rolling updates, older pods expecting the old column name run alongside newer pods expecting the new column name. The Expand and Contract pattern maintains backward compatibility."
       }
     },
@@ -524,12 +524,12 @@
       "quiz": {
         "stem": "What does the 'Eventual Consistency' property of the BASE model guarantee?",
         "options": [
-          "Data will be written to disk within exactly 10 milliseconds",
-          "If no further updates are made to a record, all distributed replicas will eventually synchronize and return identical data",
+          "The database will automatically delete stale data every 24 hours",
           "Transactions are guaranteed to never fail",
-          "The database will automatically delete stale data every 24 hours"
+          "If no further updates are made to a record, all distributed replicas will eventually synchronize and return identical data",
+          "Data will be written to disk within exactly 10 milliseconds"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Eventual consistency concedes that replicas may temporarily serve out-of-sync data during updates, but guarantees that all nodes will converge to identical state once replication catches up."
       }
     },
@@ -582,12 +582,12 @@
       "quiz": {
         "stem": "Which PostgreSQL index type is specifically optimized for querying inside semi-structured JSONB documents and array columns?",
         "options": [
-          "B-Tree index",
-          "Hash index",
           "Generalized Inverted Index (GIN)",
+          "Hash index",
+          "B-Tree index",
           "BRIN index"
         ],
-        "answerIndex": 2,
+        "answerIndex": 0,
         "explanation": "GIN (Generalized Inverted Index) indexes decompose composite types (arrays, full-text documents, and JSONB keys), making it the optimal choice for JSONB containment operators (`@>`)."
       }
     },
@@ -639,12 +639,12 @@
       "quiz": {
         "stem": "What is a major limitation of Hash-Based database sharding when executing queries that span numeric ranges (e.g. `WHERE id BETWEEN 50 AND 100`)?",
         "options": [
-          "The database engine refuses to execute the query",
-          "The query cannot be localized to a single shard and must scatter-gather query every database shard in the cluster",
           "Hash sharding permanently corrupts primary keys",
-          "Hash sharding only supports string data types"
+          "Hash sharding only supports string data types",
+          "The database engine refuses to execute the query",
+          "The query cannot be localized to a single shard and must scatter-gather query every database shard in the cluster"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Because hash functions scatter consecutive numbers across random shards, range queries cannot target one server and must broadcast across all shards, increasing latency."
       }
     },
@@ -697,12 +697,12 @@
       "quiz": {
         "stem": "Why is Change Data Capture (CDC via Debezium) superior to periodic polling queries (`SELECT ... WHERE updated_at > ...`) for syncing databases to Elasticsearch?",
         "options": [
-          "Polling queries can only run on weekends",
           "CDC reads transaction logs directly, capturing hard row deletions and intermediate state transitions in real time with near-zero database load",
+          "Polling queries can only run on weekends",
           "CDC eliminates the need for Apache Kafka",
           "Polling queries automatically lock the entire database"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Polling cannot detect rows that were deleted (since they no longer exist to be queried) and misses rapid intermediate state updates. CDC reads the commit log directly."
       }
     },
@@ -755,12 +755,12 @@
       "quiz": {
         "stem": "What is the most effective application design pattern for preventing database deadlocks when transactions must update multiple rows?",
         "options": [
-          "Increasing the database CPU core count to 64",
           "Ensuring that all transactions acquire locks on rows in the exact same deterministic order (e.g. sorted by Primary Key)",
+          "Converting all tables into unindexed heap tables",
           "Disabling transactions across all application services",
-          "Converting all tables into unindexed heap tables"
+          "Increasing the database CPU core count to 64"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "If every transaction locks rows in the exact same sorted order (e.g. always lock ID 1 before ID 2), circular wait dependencies are mathematically impossible, preventing deadlocks."
       }
     },

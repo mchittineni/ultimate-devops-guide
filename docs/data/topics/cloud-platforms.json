@@ -358,9 +358,9 @@
       "quiz": {
         "stem": "What is the primary hidden architectural and cost challenge when running active-active microservices across multiple cloud providers?",
         "options": [
-          "Linux containers cannot run on more than one cloud platform",
-          "Substantial inter-cloud network latency and exorbitant cross-cloud data egress transfer costs",
           "Multi-cloud architectures do not support DNS routing",
+          "Substantial inter-cloud network latency and exorbitant cross-cloud data egress transfer costs",
+          "Linux containers cannot run on more than one cloud platform",
           "Cloud providers automatically cancel subscriptions when detecting competing providers"
         ],
         "answerIndex": 1,
@@ -414,12 +414,12 @@
       "quiz": {
         "stem": "Under the cloud Shared Responsibility Model, which component is ALWAYS the customer's responsibility across IaaS, PaaS, and SaaS?",
         "options": [
-          "Physical server hardware maintenance",
-          "Hypervisor kernel vulnerability patching",
           "Customer data classification, access control, and identity management",
-          "Facility physical security guards"
+          "Hypervisor kernel vulnerability patching",
+          "Facility physical security guards",
+          "Physical server hardware maintenance"
         ],
-        "answerIndex": 2,
+        "answerIndex": 0,
         "explanation": "Across all service models, the customer retains sole responsibility for securing their data, managing user identities, and granting least-privilege IAM permissions."
       }
     },
@@ -470,10 +470,10 @@
       "quiz": {
         "stem": "Why do cloud providers engineer Availability Zones within a region to be separated by several miles while remaining within the same metropolitan area?",
         "options": [
-          "To reduce the real estate tax burden of server racks",
+          "Because fiber optic cables cannot transmit signals beyond 5 miles",
           "To balance physical disaster isolation (flood/fire) with sub-millisecond network latency required for synchronous replication",
-          "To comply with international maritime data transfer laws",
-          "Because fiber optic cables cannot transmit signals beyond 5 miles"
+          "To reduce the real estate tax burden of server racks",
+          "To comply with international maritime data transfer laws"
         ],
         "answerIndex": 1,
         "explanation": "Separation prevents a single physical event (e.g. utility outage or flooding) from taking down multiple zones, while proximity keeps latency low enough for synchronous database replication."
@@ -527,12 +527,12 @@
       "quiz": {
         "stem": "Which cloud storage type is optimal for training distributed machine learning models where hundreds of compute nodes must read and write concurrently to a shared POSIX file hierarchy?",
         "options": [
-          "Single-attach Block Storage (e.g. AWS EBS gp3)",
-          "Managed Shared File Storage (e.g. AWS EFS or FSx for Lustre)",
           "Instance Store Ephemeral Swap Disks",
-          "Tape Archive Cold Storage"
+          "Single-attach Block Storage (e.g. AWS EBS gp3)",
+          "Tape Archive Cold Storage",
+          "Managed Shared File Storage (e.g. AWS EFS or FSx for Lustre)"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Managed file storage (NFS/POSIX) supports concurrent ReadWriteMany access across hundreds of instances simultaneously, allowing distributed workers to share directory trees."
       }
     },
@@ -583,12 +583,12 @@
       "quiz": {
         "stem": "What is the primary operational and security advantage of using Workload Identity Federation instead of downloading a service account JSON private key?",
         "options": [
-          "Federation makes API requests run twice as fast",
-          "Federation issues short-lived temporary credentials, eliminating static secrets that can be leaked in source code or CI systems",
           "Federation allows unauthenticated anonymous access to cloud resources",
-          "Static keys can only be used on Windows operating systems"
+          "Federation makes API requests run twice as fast",
+          "Static keys can only be used on Windows operating systems",
+          "Federation issues short-lived temporary credentials, eliminating static secrets that can be leaked in source code or CI systems"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Workload Identity Federation eliminates permanent private key files entirely, exchanging ephemeral identity tokens for short-lived credentials that auto-expire."
       }
     },
@@ -639,12 +639,12 @@
       "quiz": {
         "stem": "Why does routing traffic to Amazon S3 through a VPC Gateway Endpoint reduce cloud expenditure compared to using a NAT Gateway?",
         "options": [
-          "S3 charges a monthly fee for every bucket accessed over the internet",
           "Gateway Endpoints are free and route traffic over the internal AWS network, avoiding NAT Gateway hourly and per-GB processing charges",
-          "NAT Gateways automatically compress files to half their size",
-          "VPC Endpoints reduce S3 storage tier prices automatically"
+          "S3 charges a monthly fee for every bucket accessed over the internet",
+          "VPC Endpoints reduce S3 storage tier prices automatically",
+          "NAT Gateways automatically compress files to half their size"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Traffic destined for S3 through a NAT Gateway incurs both NAT per-GB processing fees and public network traversal costs. VPC Gateway Endpoints are free and route privately."
       }
     }

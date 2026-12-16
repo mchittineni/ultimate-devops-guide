@@ -408,11 +408,11 @@
         "stem": "How does Kubernetes implement the 12-Factor App principle of 'Disposability' (Factor IX: fast startup and graceful shutdown)?",
         "options": [
           "By keeping pods running in memory for 30 days after deletion",
+          "By requiring all pods to run as singletons",
           "By sending a SIGTERM signal to container PID 1 and granting a `terminationGracePeriodSeconds` window to drain connections before issuing SIGKILL",
-          "By compiling source code directly into Linux kernel space",
-          "By requiring all pods to run as singletons"
+          "By compiling source code directly into Linux kernel space"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Disposability requires apps to stop cleanly on short notice. Kubernetes sends SIGTERM, waits for termination grace period for graceful drain, and issues SIGKILL only if the app fails to stop."
       }
     },
@@ -464,12 +464,12 @@
       "quiz": {
         "stem": "Which business scenario is better suited to centralized Orchestration (e.g. AWS Step Functions) rather than decentralized Choreography?",
         "options": [
-          "Sending real-time telemetry metrics to five independent dashboards",
           "A multi-step financial checkout transaction requiring strict compensation rollbacks (Saga) if any intermediate step fails",
           "Broadcasting weather updates to millions of mobile phones",
-          "Stateless image thumbnail generation"
+          "Stateless image thumbnail generation",
+          "Sending real-time telemetry metrics to five independent dashboards"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Multi-step transactional workflows with compensation logic (like payment and inventory sagas) benefit heavily from orchestration, where the central state machine can coordinate rollbacks reliably."
       }
     },
@@ -520,12 +520,12 @@
       "quiz": {
         "stem": "What is the role of a 'Compensating Transaction' in the distributed Saga pattern?",
         "options": [
-          "To calculate employee annual financial bonuses",
-          "To explicitly undo the business effects of previously committed local transactions when a downstream step in the saga fails",
           "To encrypt all database tables during transmission",
-          "To convert SQL queries into NoSQL JSON documents"
+          "To calculate employee annual financial bonuses",
+          "To convert SQL queries into NoSQL JSON documents",
+          "To explicitly undo the business effects of previously committed local transactions when a downstream step in the saga fails"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Since Sagas do not use distributed locks and commit each local step immediately, failure at step 4 requires executing compensating transactions to undo the business changes of steps 1, 2, and 3."
       }
     },
@@ -577,10 +577,10 @@
       "quiz": {
         "stem": "Which multi-container Pod design pattern is used when a secondary container intercepts outgoing database connections to `localhost:5432` and handles read/write splitting across cloud replicas?",
         "options": [
-          "The Adapter pattern",
+          "The Singleton pattern",
           "The Ambassador pattern",
-          "The Init container pattern",
-          "The Singleton pattern"
+          "The Adapter pattern",
+          "The Init container pattern"
         ],
         "answerIndex": 1,
         "explanation": "The Ambassador pattern acts as an outbound proxy representing the outside network to the main container, handling complex connection routing and retries transparently."
@@ -633,12 +633,12 @@
       "quiz": {
         "stem": "What is the core strategic principle behind the Strangler Fig architecture pattern for legacy migration?",
         "options": [
-          "Halting all feature development for two years to execute a clean-slate rewrite",
           "Placing an API gateway in front of the monolith to incrementally divert traffic to new microservices one bounded context at a time",
           "Converting all relational databases into flat CSV files",
-          "Running legacy code inside WebAssembly sandbox modules"
+          "Running legacy code inside WebAssembly sandbox modules",
+          "Halting all feature development for two years to execute a clean-slate rewrite"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The Strangler Fig pattern uses a facade (API Gateway) to route specific API endpoints to new microservices while the legacy monolith continues handling the remainder, enabling incremental risk-free migration."
       }
     },
@@ -690,12 +690,12 @@
       "quiz": {
         "stem": "In an Event Sourced banking architecture, how is a customer's current account balance determined?",
         "options": [
+          "By reading the browser's local storage cache",
           "By querying a single mutable `balance` column in a SQL table",
-          "By replaying the immutable historical sequence of deposit and withdrawal events from the event store",
           "By guessing based on the customer's average monthly income",
-          "By reading the browser's local storage cache"
+          "By replaying the immutable historical sequence of deposit and withdrawal events from the event store"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Event sourcing stores all state modifications as an append-only stream of facts. Current state is reconstructed by replaying the historical sequence of events from genesis or a snapshot."
       }
     },

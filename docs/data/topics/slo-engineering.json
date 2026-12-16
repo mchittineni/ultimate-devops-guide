@@ -400,12 +400,12 @@
       "quiz": {
         "stem": "Why are window-based (time-slice) SLIs frequently preferred over request-based SLIs for low-throughput enterprise services?",
         "options": [
-          "Window-based SLIs eliminate the need to collect monitoring metrics.",
           "In low-traffic services, a single failed request can dramatically drop a request-based percentage and cause false alarms, whereas window-based SLIs measure whether the service was healthy during each time bucket.",
-          "Window-based SLIs are required by cloud providers to issue service credits.",
-          "Request-based SLIs cannot measure HTTP 500 error responses."
+          "Request-based SLIs cannot measure HTTP 500 error responses.",
+          "Window-based SLIs eliminate the need to collect monitoring metrics.",
+          "Window-based SLIs are required by cloud providers to issue service credits."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "In low-throughput services, small request counts distort request-based percentages (e.g., 1 failure in 5 requests = 80% availability). Window-based SLIs evaluate whether each discrete time interval satisfied health criteria, avoiding low-volume distortion."
       }
     },
@@ -510,12 +510,12 @@
       "quiz": {
         "stem": "From a modern Site Reliability Engineering (SRE) perspective, why do teams often choose to count planned maintenance downtime against their internal error budgets?",
         "options": [
-          "To ensure that cloud providers refund the cost of running compute nodes.",
           "Because users experience unavailability regardless of whether downtime was scheduled, which incentivizes engineering zero-downtime architectures.",
-          "Because Kubernetes does not support rolling updates or blue-green deployments.",
-          "To automatically cancel customer subscription agreements without penalties."
+          "To ensure that cloud providers refund the cost of running compute nodes.",
+          "To automatically cancel customer subscription agreements without penalties.",
+          "Because Kubernetes does not support rolling updates or blue-green deployments."
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Users are impacted by unavailability whether planned or unplanned. Counting planned downtime against internal error budgets incentivizes teams to engineer zero-downtime deployment and migration patterns."
       }
     },
@@ -566,11 +566,11 @@
         "stem": "In Google SRE multi-window burn-rate alerting, what is the primary purpose of requiring the short window (e.g., 5 minutes) to exceed the burn threshold alongside the long window (e.g., 1 hour)?",
         "options": [
           "To reduce the number of metrics collected by Prometheus.",
-          "To ensure the alert only fires if the failure is still actively ongoing, preventing pages for brief transient spikes that have already resolved.",
           "To ensure that database queries are executed in parallel across all worker nodes.",
-          "To calculate legal service credit percentages automatically."
+          "To calculate legal service credit percentages automatically.",
+          "To ensure the alert only fires if the failure is still actively ongoing, preventing pages for brief transient spikes that have already resolved."
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "If a massive burst of errors lasts only 2 minutes and ends, the 1-hour average may remain elevated, but the short 5-minute window will have recovered. Requiring both ensures the system does not page on-call engineers for incidents that are already over."
       }
     },
@@ -620,12 +620,12 @@
       "quiz": {
         "stem": "What is the primary objective of an agreed-upon Error Budget Policy between product management and engineering?",
         "options": [
+          "To eliminate all testing requirements when error budgets are positive.",
           "To automatically deduct salary bonuses from software engineers when bugs are found.",
           "To provide an agreed mechanism that balances feature delivery with reliability by shifting focus to technical debt and stability when the budget is spent.",
-          "To eliminate all testing requirements when error budgets are positive.",
           "To allow security teams to bypass all infrastructure change review boards."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "An error budget policy creates an objective balance between velocity and reliability: when the budget is healthy, teams ship rapidly; when exhausted, teams shift focus to fixing stability and technical debt."
       }
     },
@@ -677,11 +677,11 @@
         "stem": "Why are synthetic canary events frequently injected into streaming and event-driven data pipelines for SLI monitoring?",
         "options": [
           "To clean up old data records from disk partitions.",
-          "To measure end-to-end delivery freshness and detect pipeline stalls even when genuine user event volume is low or intermittent.",
           "To force Kafka consumer groups to rebalance every minute.",
+          "To measure end-to-end delivery freshness and detect pipeline stalls even when genuine user event volume is low or intermittent.",
           "To bypass TLS encryption checks across internal broker clusters."
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "If user traffic drops, passive metrics might show zero errors despite a broken or deadlocked pipeline. Synthetic canary events ensure continuous, proactive measurement of end-to-end propagation latency regardless of user volume."
       }
     }

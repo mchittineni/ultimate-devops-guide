@@ -710,10 +710,10 @@
       "quiz": {
         "stem": "Why does copying an executable into a distroless runtime stage in a multi-stage Dockerfile enhance security?",
         "options": [
-          "Distroless images automatically encrypt outgoing network packets",
-          "It eliminates shells, package managers, and compilers that attackers exploit during remote code execution",
-          "It prevents the container from ever consuming more than 512MB of RAM",
-          "Distroless images bypass kernel namespace isolation"
+          "It scans the copied binary for known CVEs at start-up",
+          "It leaves attackers no shell or package manager",
+          "Its filesystem is mounted read-only, so nothing can be written",
+          "It runs the process in a separate kernel from the host"
         ],
         "answerIndex": 1,
         "explanation": "Excluding shells (`/bin/sh`), package managers, and compilers strips away the utilities attackers rely upon to download payloads and establish reverse shells."
@@ -766,12 +766,12 @@
       "quiz": {
         "stem": "Which problem with container I/O throttling did Linux cgroups v2 resolve that existed in cgroups v1?",
         "options": [
-          "cgroups v1 could only throttle network packets, not disk writes",
-          "In v1, buffered page cache writes were not attributed to the container, allowing write starvation of the host",
-          "cgroups v1 prohibited the use of NVMe solid-state storage",
-          "cgroups v2 requires containers to run with root privileges to throttle disk reads"
+          "Buffered writes were not charged to the container",
+          "Write limits were enforced, but read limits were ignored",
+          "Limits applied per image, so replicas shared one quota",
+          "Disk limits applied only to containers running as root"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "In cgroups v1, asynchronous buffered writes through the page cache lost their cgroup association, preventing effective I/O limits. v2 unified memory and I/O tracking."
       }
     },
@@ -822,12 +822,12 @@
       "quiz": {
         "stem": "What is the primary security advantage of using BuildKit secret mounts (`--mount=type=secret`) over build arguments (`ARG`)?",
         "options": [
-          "BuildKit compiles secrets into machine code before sending to the daemon",
-          "Secret mounts provide credentials only during command execution without persisting them in image layers or history",
-          "BuildKit transmits secrets directly over unencrypted DNS records",
-          "ARG variables are accessible only by the root user in the running container"
+          "The secret never ends up in an image layer or the build history",
+          "The secret is encrypted in the image and decrypted at run time",
+          "The secret is available to every later build stage automatically",
+          "The secret is stored in the final layer with root-only permissions"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "Values passed via ARG are permanently inspectable via `docker history`. BuildKit secret mounts mount temporary in-memory files that disappear once the instruction finishes."
       }
     },
@@ -878,10 +878,10 @@
       "quiz": {
         "stem": "Why does a container process killed by the OOM killer typically exit with exit code 137?",
         "options": [
-          "137 is the standard HTTP error code for memory overload",
-          "Unix processes killed by a signal exit with 128 + signal number; SIGKILL is signal 9 (128 + 9 = 137)",
-          "The Docker daemon reserves exit code 137 for configuration syntax errors",
-          "The kernel sends SIGTERM (signal 15) which maps to code 137"
+          "It is the code an application returns when a memory allocation fails",
+          "It is 128 plus 9, the number of the SIGKILL signal",
+          "It is a Docker-specific code reserved for memory errors",
+          "It is 128 plus 15, the number of the SIGTERM signal"
         ],
         "answerIndex": 1,
         "explanation": "Standard Linux shells and container runtimes report process termination due to a signal as 128 + signal_number. SIGKILL is signal 9, resulting in exit code 137."
@@ -934,12 +934,12 @@
       "quiz": {
         "stem": "When running a container with `--network host`, what happens if the containerized app attempts to bind to port 80?",
         "options": [
-          "Docker automatically remaps port 80 to port 8080 on the host",
-          "The container binds directly to port 80 on the host's network interface and will fail if another host process is using port 80",
-          "Traffic is routed through the default `docker0` bridge via NAT",
-          "The container fails to start because host mode only supports UDP traffic"
+          "It is reachable only through the `docker0` bridge address",
+          "Docker maps it to a free high port on the host",
+          "It binds port 80 on the host and fails if the port is taken",
+          "It binds port 80 inside its own network namespace only"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Host networking shares the host network namespace. There is no port translation or isolation; conflicts with host ports will cause port binding errors."
       }
     },
@@ -990,12 +990,12 @@
       "quiz": {
         "stem": "What is the primary security consequence of running a container process as root without user namespace remapping?",
         "options": [
-          "The container cannot write files to ephemeral storage",
-          "If the process breaks out of the container via a kernel exploit, it possesses root privileges on the underlying host",
-          "The container will fail Docker health checks automatically",
-          "Network throughput is throttled to prevent DDoS attacks"
+          "The process can change the image stored in the registry",
+          "The container ignores its CPU and memory limits",
+          "A container escape gives the attacker root on the host",
+          "Other containers can read its environment variables"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Because containers share the host kernel, UID 0 in a container is UID 0 on the host. An escape leaves the attacker with full host administrative control."
       }
     },
@@ -1046,12 +1046,12 @@
       "quiz": {
         "stem": "Why does using the shell form (`ENTRYPOINT my-app`) instead of exec form (`ENTRYPOINT [\"my-app\"]`) frequently cause slow container shutdowns?",
         "options": [
-          "Shell form forces the container to compile the binary on startup",
-          "The application runs as a child of `/bin/sh`, which does not forward `SIGTERM` signals, forcing Docker to wait for timeout and issue `SIGKILL`",
-          "The shell form disables DNS resolution inside the container",
-          "Docker requires an extra license to stop shell-based containers gracefully"
+          "Docker sends `SIGHUP` instead of `SIGTERM` to shell-form containers",
+          "The app is PID 1 and ignores signals it has no handler for",
+          "`/bin/sh` is PID 1 and does not forward `SIGTERM`",
+          "The shell waits for open connections to drain before exiting"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "In shell form, `/bin/sh` is PID 1. Standard shells do not forward signals like SIGTERM to child processes, causing `docker stop` to hang for 10 seconds before forcibly killing the container with SIGKILL."
       }
     },
@@ -1099,12 +1099,12 @@
       "quiz": {
         "stem": "What is the main architectural difference between Docker and Podman?",
         "options": [
-          "Podman cannot run OCI images built by Docker",
-          "Docker routes commands through a long-running daemon, while Podman forks containers directly from the CLI with no central daemon",
-          "Podman only runs on Windows",
-          "Docker does not use namespaces or cgroups"
+          "Docker shares the host kernel; Podman boots a VM per container",
+          "Docker uses OCI images; Podman uses its own image format",
+          "Docker supports rootless mode; Podman always needs root",
+          "Docker uses a central daemon; Podman does not"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Docker's CLI talks to dockerd, which supervises containers. Podman's CLI starts each container itself (via conmon and an OCI runtime), so there is no root daemon to compromise, and rootless operation is the default."
       }
     },
@@ -1154,12 +1154,12 @@
       "quiz": {
         "stem": "You run `docker rmi -f myapp:1.4` while a running container was created from that image. What happens?",
         "options": [
+          "Docker refuses, because the image is used by a running container",
+          "The layers are deleted and the container crashes on its next disk read",
           "The container is stopped and deleted along with the image",
-          "The tag is removed, the image shows as `<none>`, and its layers stay because the container still needs them",
-          "The image layers are deleted and the container crashes on its next disk read",
-          "Docker refuses the command because `-f` cannot be used on tagged images"
+          "The tag is removed, but the layers stay on disk"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "A container references its image by ID, not by tag. Force-removing the tag only untags the image; Docker keeps the layers while any container depends on them, so no space is freed and the container keeps running."
       }
     },
@@ -1210,12 +1210,12 @@
       "quiz": {
         "stem": "An image built on an Apple Silicon laptop runs locally but every Pod on the cluster's x86 nodes exits immediately with `exec format error`. What is the cause?",
         "options": [
-          "The image was built for arm64 only and the nodes run amd64",
-          "The container is running out of memory",
-          "The security group blocks the container port",
-          "The Deployment is missing a readiness probe"
+          "The binary was removed by a multi-stage build",
+          "The image is arm64 only, and the nodes are amd64",
+          "The nodes run an older container runtime than the laptop",
+          "The entrypoint script is missing its execute permission"
         ],
-        "answerIndex": 0,
+        "answerIndex": 1,
         "explanation": "exec format error means the kernel cannot execute the binary's architecture. Build multi-platform images in CI with docker buildx --platform linux/amd64,linux/arm64, or match the node architecture."
       }
     },
@@ -1266,10 +1266,10 @@
       "quiz": {
         "stem": "In a Compose file for a React frontend, a Node.js API, and MySQL, how should the database be exposed?",
         "options": [
-          "Publish 3306 on the host so the frontend can query it directly",
-          "Put it on a backend network shared only with the API and publish no ports for it",
-          "Put all three services on the default network and publish every port",
-          "Run MySQL inside the API container to avoid networking"
+          "On the host network, so that the API can reach it on localhost",
+          "On a backend network shared only with the API, with no published ports",
+          "On a network shared with the API and the frontend, with no published ports",
+          "On the default network with port 3306 published to `127.0.0.1`"
         ],
         "answerIndex": 1,
         "explanation": "Only the API needs the database. A separate backend network keeps the frontend from reaching it, and not publishing 3306 means nothing outside the Docker host can connect to it."

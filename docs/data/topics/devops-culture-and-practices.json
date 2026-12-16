@@ -323,9 +323,9 @@
       "quiz": {
         "stem": "What does the 'L' in the CALMS DevOps framework represent?",
         "options": [
-          "Logging",
-          "Lean (minimizing work-in-progress, small batches, and eliminating waste)",
           "Licensing",
+          "Lean (minimizing work-in-progress, small batches, and eliminating waste)",
+          "Logging",
           "Linux"
         ],
         "answerIndex": 1,
@@ -380,12 +380,12 @@
       "quiz": {
         "stem": "What was the primary conclusion of Google's multi-year Project Aristotle study on high-performing teams?",
         "options": [
-          "Teams with the highest average individual IQ scores consistently outperformed other teams",
-          "Psychological safety—the feeling that team members can take risks and make mistakes without fear of punishment—was the single most important predictor of success",
           "Remote teams are incapable of delivering enterprise software",
-          "Teams must use identical programming languages to collaborate"
+          "Teams with the highest average individual IQ scores consistently outperformed other teams",
+          "Teams must use identical programming languages to collaborate",
+          "Psychological safety—the feeling that team members can take risks and make mistakes without fear of punishment—was the single most important predictor of success"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Project Aristotle found psychological safety to be the most important of the five team dynamics it identified, ahead of dependability, structure and clarity, meaning, and impact; who was on the team mattered less than how the team worked together."
       }
     },
@@ -437,12 +437,12 @@
       "quiz": {
         "stem": "In the Team Topologies framework, what is the primary relationship between a Stream-Aligned team and a Platform team?",
         "options": [
-          "Stream-Aligned teams submit JIRA tickets for the Platform team to deploy their code manually",
-          "The Platform team provides an internal product of self-service tools and APIs that enables Stream-Aligned teams to deliver features autonomously",
           "The Platform team writes all application business logic",
-          "Stream-Aligned teams report directly to Platform managers"
+          "Stream-Aligned teams submit JIRA tickets for the Platform team to deploy their code manually",
+          "Stream-Aligned teams report directly to Platform managers",
+          "The Platform team provides an internal product of self-service tools and APIs that enables Stream-Aligned teams to deliver features autonomously"
         ],
-        "answerIndex": 1,
+        "answerIndex": 3,
         "explanation": "Platform teams build and treat their developer platform as an internal product, empowering Stream-Aligned teams to provision infrastructure and ship code autonomously via self-service."
       }
     },
@@ -494,12 +494,12 @@
       "quiz": {
         "stem": "What is the primary objective of applying the 'Reverse Conway Maneuver' in software engineering organizations?",
         "options": [
-          "To force all engineers to work in the same physical office room",
           "To restructure organizational teams into cross-functional domain units so the resulting software architecture naturally reflects decoupled microservices",
-          "To eliminate all version control branches",
-          "To replace human managers with automated algorithms"
+          "To force all engineers to work in the same physical office room",
+          "To replace human managers with automated algorithms",
+          "To eliminate all version control branches"
         ],
-        "answerIndex": 1,
+        "answerIndex": 0,
         "explanation": "The Reverse Conway Maneuver deliberately shapes team communication boundaries first, knowing that the software architecture will naturally mirror those team structures into decoupled services."
       }
     },
@@ -552,12 +552,12 @@
       "quiz": {
         "stem": "How do ChatOps and GitOps enhance organizational compliance and security compared to direct SSH server access?",
         "options": [
+          "They allow anyone on the internet to modify servers anonymously",
           "They eliminate the need for computer firewalls",
           "They provide public, immutable, and collaborative audit trails for every action, preventing unrecorded or unauthorized changes to production",
-          "They make code run 50% faster in production",
-          "They allow anyone on the internet to modify servers anonymously"
+          "They make code run 50% faster in production"
         ],
-        "answerIndex": 1,
+        "answerIndex": 2,
         "explanation": "Direct SSH access leaves no team-wide audit trail. ChatOps and GitOps ensure every modification is recorded in public chat channels or version-controlled PR reviews."
       }
     },
