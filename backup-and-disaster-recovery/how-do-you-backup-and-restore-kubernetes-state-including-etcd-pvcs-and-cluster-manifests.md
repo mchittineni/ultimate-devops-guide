@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Which tool is the industry standard for backing up both Kubernetes cluster resource manifests and persistent storage volume snapshots in managed cloud environments (like EKS and GKE)?"
   options:
-    - "Velero"
-    - "Fluentd"
     - "Prometheus Alertmanager"
     - "CoreDNS"
-  answer: 1
+    - "Velero"
+    - "Fluentd"
+  answer: 3
   explanation: "Velero is the CNCF standard tool for backing up, restoring, and migrating Kubernetes manifests and persistent storage volumes via cloud CSI snapshot integration."
 ---
 

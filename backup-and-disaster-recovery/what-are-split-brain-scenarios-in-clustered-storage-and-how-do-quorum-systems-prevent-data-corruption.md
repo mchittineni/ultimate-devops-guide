@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "Why does a 2-node database cluster have worse fault tolerance than a 3-node cluster when enforcing quorum to prevent split-brain?"
   options:
-    - "2-node clusters use double the memory of 3-node clusters"
-    - "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes"
     - "2-node clusters cannot run on Linux servers"
     - "Raft algorithms require an even number of nodes to operate"
-  answer: 2
+    - "2-node clusters use double the memory of 3-node clusters"
+    - "In a 2-node cluster, quorum requires both nodes (2 of 2); if a single node fails, the cluster loses quorum and cannot accept writes"
+  answer: 4
   explanation: "Quorum is $N/2 + 1$. For $N=2$, quorum is 2. The loss of either node drops active members below quorum, preventing any writes. For $N=3$, quorum is 2, allowing 1 node to die safely."
 ---
 

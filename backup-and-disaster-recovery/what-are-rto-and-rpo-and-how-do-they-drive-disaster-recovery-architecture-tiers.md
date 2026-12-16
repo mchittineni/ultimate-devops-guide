@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "If an organization has an RPO of 15 minutes and an RTO of 1 hour, what is the impact if a failure occurs at 12:00 PM?"
   options:
-    - "The system must be restored by 12:15 PM and can lose up to 1 hour of data"
     - "Service must be restored by 1:00 PM (1 hour RTO) and data loss cannot exceed records created after 11:45 AM (15 min RPO)"
-    - "All user passwords must be reset within 15 minutes"
     - "The primary database must take snapshots every 1 hour"
-  answer: 2
+    - "The system must be restored by 12:15 PM and can lose up to 1 hour of data"
+    - "All user passwords must be reset within 15 minutes"
+  answer: 1
   explanation: "RTO dictates that the system must be operational within 1 hour (1:00 PM). RPO dictates that data can only be lost back to 11:45 AM (15 minutes prior to the disaster)."
 ---
 
