@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "In a Google Cloud Shared VPC architecture, what is the role of the 'Host Project'?"
   options:
-    - "It hosts the primary web application domain names for public end users."
-    - "It centrally contains and manages the shared VPC network, subnets, routes, and firewall rules used by attached service projects."
-    - "It generates daily PDF invoices for Google Workspace accounts."
     - "It replaces the Google Cloud Organization node."
-  answer: 2
+    - "It generates daily PDF invoices for Google Workspace accounts."
+    - "It centrally contains and manages the shared VPC network, subnets, routes, and firewall rules used by attached service projects."
+    - "It hosts the primary web application domain names for public end users."
+  answer: 3
   explanation: "The Host Project holds the centrally managed Shared VPC network, subnets, and routing policies, allowing attached Service Projects to deploy workloads into those subnets with centralized network administration."
 ---
 

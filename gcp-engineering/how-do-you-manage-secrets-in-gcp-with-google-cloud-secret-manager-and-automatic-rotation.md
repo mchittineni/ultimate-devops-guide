@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "In Google Cloud Secret Manager, how is automated secret rotation typically triggered and executed?"
   options:
-    - "Secret Manager automatically SSHs into all running Compute Engine VMs to edit config files."
     - "Secret Manager publishes a rotation event to a configured Cloud Pub/Sub topic, which triggers a Cloud Function or Cloud Run service to generate and apply the new credential."
-    - "Rotating secrets requires opening a manual support ticket with Google Cloud technical engineers."
+    - "Secret Manager automatically SSHs into all running Compute Engine VMs to edit config files."
     - "Secret Manager deletes the entire GCP project if a password is older than 90 days."
-  answer: 2
+    - "Rotating secrets requires opening a manual support ticket with Google Cloud technical engineers."
+  answer: 1
   explanation: "When a rotation schedule matures, Secret Manager sends a notification to a Pub/Sub topic. A subscriber (such as a Cloud Function) consumes the message, provisions the new credential in the target system, and creates the new secret version."
 ---
 

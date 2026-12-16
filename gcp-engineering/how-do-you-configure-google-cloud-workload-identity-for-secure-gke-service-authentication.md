@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary security advantage of using GKE Workload Identity over traditional service account keys?"
   options:
-    - "It enables pods to access the internet without an egress NAT gateway."
-    - "It eliminates the need to generate, store, and rotate long-lived private JSON service account keys by issuing short-lived OAuth tokens directly to mapped Kubernetes ServiceAccounts."
     - "It encrypts all container image layers with AES-512 before pulling."
+    - "It enables pods to access the internet without an egress NAT gateway."
     - "It bypasses Kubernetes RBAC validation for faster deployment."
-  answer: 2
+    - "It eliminates the need to generate, store, and rotate long-lived private JSON service account keys by issuing short-lived OAuth tokens directly to mapped Kubernetes ServiceAccounts."
+  answer: 4
   explanation: "Workload Identity links Kubernetes ServiceAccounts directly to Google ServiceAccounts, generating short-lived tokens dynamically via the GKE metadata server and eliminating the risk of leaked static JSON key files."
 ---
 

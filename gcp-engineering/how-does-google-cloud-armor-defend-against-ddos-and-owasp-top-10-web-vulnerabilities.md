@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Where does Google Cloud Armor filter incoming traffic and enforce WAF security rules?"
   options:
-    - "Directly inside each container pod's Linux kernel network namespace."
-    - "At the edge of Google's global network, inspecting and dropping malicious packets before they reach backend compute resources."
-    - "In a centralized database cluster located exclusively in Iowa."
     - "Only during scheduled offline nightly maintenance scans."
-  answer: 2
+    - "Directly inside each container pod's Linux kernel network namespace."
+    - "In a centralized database cluster located exclusively in Iowa."
+    - "At the edge of Google's global network, inspecting and dropping malicious packets before they reach backend compute resources."
+  answer: 4
   explanation: "Cloud Armor operates at the edge of Google's global network in tandem with Cloud Load Balancing, filtering out malicious requests and mitigating DDoS attacks before traffic ever touches your backend servers."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "How does Google Cloud Binary Authorization determine whether a container image is permitted to deploy onto a GKE cluster?"
   options:
-    - "It decompiles the container binary to inspect the source code comments."
-    - "It verifies whether the image's cryptographic SHA256 digest has valid digital signatures (attestations) created by authorized CI/CD pipeline attestors."
     - "It checks if the image filename ends with the extension '.approved'."
     - "It allows deployments only if they are initiated by the Google account root user."
-  answer: 2
+    - "It verifies whether the image's cryptographic SHA256 digest has valid digital signatures (attestations) created by authorized CI/CD pipeline attestors."
+    - "It decompiles the container binary to inspect the source code comments."
+  answer: 3
   explanation: "Binary Authorization verifies cryptographic attestations attached to the container image's SHA256 digest. If required signatures (e.g., from security scanners or build agents) are missing, the admission controller rejects the deployment."
 ---
 
