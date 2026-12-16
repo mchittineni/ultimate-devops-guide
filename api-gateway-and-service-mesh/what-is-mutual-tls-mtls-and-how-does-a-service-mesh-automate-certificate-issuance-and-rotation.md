@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary operational advantage of delegating mTLS encryption to a Service Mesh sidecar rather than implementing it in application code?"
   options:
+    - "Service mesh mTLS requires no CPU compute power"
     - "Sidecars allow applications to bypass certificate expiration dates"
     - "Developers can write simple HTTP application code while sidecars handle certificate generation, rotation, and encryption transparently without code changes"
-    - "Service mesh mTLS requires no CPU compute power"
     - "Sidecars eliminate the need for Kubernetes ServiceAccounts"
-  answer: 2
+  answer: 3
   explanation: "Offloading mTLS to sidecar proxies frees application teams from managing TLS libraries, private keys, and rotation logic across different programming languages."
 ---
 

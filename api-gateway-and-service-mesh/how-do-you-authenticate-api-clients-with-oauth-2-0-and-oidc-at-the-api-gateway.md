@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "A gateway validates a JWT access token's signature and expiry. Which additional check prevents a token issued for a different API by the same identity provider from being accepted?"
   options:
-    - "Checking that the token is base64-encoded"
     - "Validating the audience (`aud`) claim against this API's identifier, along with the issuer (`iss`)"
-    - "Checking the token length"
+    - "Checking that the token is base64-encoded"
     - "Requiring the token in a query parameter"
-  answer: 2
+    - "Checking the token length"
+  answer: 1
   explanation: "Signature and expiry prove the token is genuine and current, not that it was meant for you. Without an audience check, any valid token from the same issuer - for any API - is accepted."
 ---
 

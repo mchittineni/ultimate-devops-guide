@@ -14,10 +14,10 @@ quiz:
   stem: "What capability of Envoy's Endpoint Discovery Service (EDS) made it superior to traditional reverse proxies in dynamic Kubernetes environments?"
   options:
     - "It eliminates the need for Linux network interfaces"
+    - "It allows containers to run without IP addresses"
     - "It dynamically updates target Pod IP addresses in memory via gRPC streams without requiring process restarts or dropped connections"
     - "It compiles PHP scripts into C++ automatically"
-    - "It allows containers to run without IP addresses"
-  answer: 2
+  answer: 3
   explanation: "In rapidly auto-scaling Kubernetes clusters, pod IPs change continuously. Envoy's EDS updates internal routing tables on the fly over gRPC without reloading the proxy process."
 ---
 

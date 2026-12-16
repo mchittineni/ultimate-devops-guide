@@ -14,10 +14,10 @@ quiz:
   stem: "Why is L7 API Gateway traffic shifting superior to native Kubernetes RollingUpdate deployments for canary testing?"
   options:
     - "Kubernetes rolling updates cannot run in the cloud"
+    - "L7 gateways automatically rewrite application code"
     - "L7 gateways allow routing precise percentages of traffic (e.g. 1%) regardless of how many pod replicas exist, while rolling updates couple traffic to replica count"
     - "Rolling updates require purchasing third-party enterprise licenses"
-    - "L7 gateways automatically rewrite application code"
-  answer: 2
+  answer: 3
   explanation: "In standard Kubernetes, achieving 1% traffic to a canary requires running 99 stable pods and 1 canary pod. L7 gateways route fractional traffic weights across arbitrary replica sizes."
 ---
 
