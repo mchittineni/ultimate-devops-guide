@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why should an enterprise public status page (e.g. `status.mycompany.com`) be hosted on infrastructure separate from the main application cloud provider?"
   options:
-    - "To reduce SSL certificate costs"
     - "To guarantee the status page remains accessible to customers even if the primary cloud provider experiences a total regional outage"
-    - "Public status pages require Windows server architecture"
     - "To comply with browser cookie policies"
-  answer: 2
+    - "To reduce SSL certificate costs"
+    - "Public status pages require Windows server architecture"
+  answer: 1
   explanation: "If your primary cloud account suffers an outage, hosting the status page in that same account guarantees the status page also fails, leaving customers in the dark."
 ---
 

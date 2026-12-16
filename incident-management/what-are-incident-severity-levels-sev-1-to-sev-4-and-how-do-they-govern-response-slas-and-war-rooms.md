@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which operational scenario warrants declaring a Sev-1 incident under standard enterprise incident management frameworks?"
   options:
-    - "An internal engineering wiki has a broken stylesheet"
-    - "A core payment processing API is failing globally, preventing all customers from completing transactions"
     - "A daily analytics batch job completed 10 minutes late"
+    - "An internal engineering wiki has a broken stylesheet"
     - "A developer forgot their staging VPN password"
-  answer: 2
+    - "A core payment processing API is failing globally, preventing all customers from completing transactions"
+  answer: 4
   explanation: "Sev-1 is reserved for catastrophic outages affecting core business functionality, causing severe revenue loss or critical customer impact, and requiring immediate all-hands mobilization."
 ---
 

@@ -14,10 +14,10 @@ quiz:
   stem: "What policy prevents engineering teams from perpetually delaying post-incident reliability action items in favor of new product features?"
   options:
     - "Deleting customer tickets after 7 days"
+    - "Prohibiting code releases on Mondays"
     - "Enforcing error budget policies that halt new feature deployments until overdue high-severity incident action items are completed"
     - "Fining product managers for every unresolved bug"
-    - "Prohibiting code releases on Mondays"
-  answer: 2
+  answer: 3
   explanation: "Linking action items to error budget governance creates real business incentives: teams cannot ship new features until outstanding critical reliability vulnerabilities are remediated."
 ---
 
