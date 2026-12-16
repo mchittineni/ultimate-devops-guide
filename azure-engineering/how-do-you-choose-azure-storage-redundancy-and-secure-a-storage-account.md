@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "A storage account must survive the loss of an availability zone with no data loss, and also keep a copy in another region for a regional disaster. Which redundancy option fits?"
   options:
-    - "LRS"
     - "GRS"
-    - "GZRS"
+    - "LRS"
     - "ZRS"
-  answer: 3
+    - "GZRS"
+  answer: 4
   explanation: "GZRS replicates synchronously across three zones in the primary region (so a zone loss loses no data) and asynchronously to the paired region. GRS also copies to the paired region, but within the primary region it is only LRS - three copies in a single datacenter - so a zone outage takes the primary down. ZRS survives a zone loss but has no second region."
 ---
 

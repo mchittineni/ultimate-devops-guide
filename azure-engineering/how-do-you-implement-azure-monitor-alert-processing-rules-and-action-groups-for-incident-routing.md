@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary operational advantage of using Azure Monitor Alert Processing Rules to manage maintenance windows?"
   options:
+    - "They convert Azure alerts into AWS CloudWatch events automatically."
     - "They permanently delete the underlying virtual machines during downtime."
     - "They suppress notifications and action group triggers during scheduled intervals without requiring engineers to disable or reconfigure the underlying alert rules."
-    - "They convert Azure alerts into AWS CloudWatch events automatically."
     - "They prevent virtual machines from consuming electricity during off-peak hours."
-  answer: 2
+  answer: 3
   explanation: "Alert Processing Rules intercept fired alerts and suppress notification delivery during scheduled maintenance windows, eliminating alert fatigue while keeping the underlying alert rules intact."
 ---
 

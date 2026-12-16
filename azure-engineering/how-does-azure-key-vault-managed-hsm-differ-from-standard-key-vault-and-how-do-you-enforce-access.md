@@ -14,10 +14,10 @@ quiz:
   stem: "What is a major security distinction regarding data-plane access control in Azure Key Vault Managed HSM compared to Standard Key Vault?"
   options:
     - "Managed HSM keys are completely unencrypted in memory."
-    - "Managed HSM uses its own local RBAC system, preventing even Azure Subscription Owners or Global Admins from accessing keys without explicit local role assignment."
-    - "Managed HSM cannot be accessed via Azure Private Endpoints."
     - "Standard Key Vault does not support TLS encryption during transit."
-  answer: 2
+    - "Managed HSM cannot be accessed via Azure Private Endpoints."
+    - "Managed HSM uses its own local RBAC system, preventing even Azure Subscription Owners or Global Admins from accessing keys without explicit local role assignment."
+  answer: 4
   explanation: "Managed HSM features an independent, local data-plane RBAC model. Subscription administrators and Entra ID Global Admins have no implicit access to cryptographic keys unless granted a specific Managed HSM local role."
 ---
 

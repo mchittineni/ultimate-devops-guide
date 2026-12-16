@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "In an Azure Kubernetes Service (AKS) Private Cluster, how is the Kubernetes API server exposed to administrators?"
   options:
-    - "Through a public IPv4 address with an open internet firewall rule."
-    - "Through an Azure Private Endpoint with an internal private IP accessible only via connected VNets, Bastion, or ExpressRoute."
-    - "Through an unauthenticated HTTP proxy hosted on GitHub."
     - "Via a public AWS Route 53 global nameserver."
+    - "Through an Azure Private Endpoint with an internal private IP accessible only via connected VNets, Bastion, or ExpressRoute."
+    - "Through a public IPv4 address with an open internet firewall rule."
+    - "Through an unauthenticated HTTP proxy hosted on GitHub."
   answer: 2
   explanation: "In an AKS Private Cluster, the API server has no public IP; it uses an Azure Private Endpoint backed by Private Link, making it reachable only within private virtual networks or via ExpressRoute/VPN."
 ---
