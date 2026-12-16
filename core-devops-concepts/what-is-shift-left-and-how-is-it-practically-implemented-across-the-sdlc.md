@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary motivation for implementing a Shift-Left approach in DevOps pipelines?"
   options:
-    - "Shifting compute workload to developer laptops to save cloud infrastructure costs"
-    - "Finding and resolving vulnerabilities and defects earlier when remediation cost and blast radius are lowest"
     - "Eliminating all manual testing and production observability requirements"
     - "Moving production servers geographically closer to end users"
-  answer: 2
+    - "Finding and resolving vulnerabilities and defects earlier when remediation cost and blast radius are lowest"
+    - "Shifting compute workload to developer laptops to save cloud infrastructure costs"
+  answer: 3
   explanation: "Bugs caught in early PR or pre-commit stages avoid customer impact and are significantly cheaper and faster to fix than incidents in production."
 ---
 

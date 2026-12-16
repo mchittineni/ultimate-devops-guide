@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "According to DORA research, what is the relationship between software delivery speed and production stability?"
   options:
-    - "Faster delivery frequency inevitably causes higher change failure rates"
     - "Elite teams achieve both higher deployment frequency and lower change failure rates simultaneously"
     - "Stability can only be maintained by enforcing monthly release change advisory boards"
+    - "Faster delivery frequency inevitably causes higher change failure rates"
     - "Lead time for changes has no measurable correlation with mean time to recovery"
-  answer: 2
+  answer: 1
   explanation: "DORA's survey data has consistently shown that top performers do not trade stability for speed (a strong correlation, not a controlled experiment); small, frequent deployments minimize blast radius and accelerate recovery."
 ---
 

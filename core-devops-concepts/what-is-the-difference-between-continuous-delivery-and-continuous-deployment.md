@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "What distinguishes Continuous Deployment from Continuous Delivery?"
   options:
-    - "Continuous Deployment only works with microservices architecture"
+    - "Continuous Delivery builds container images while Continuous Deployment deploys virtual machines"
     - "Continuous Deployment releases every passing change directly to production without human intervention"
     - "Continuous Delivery does not require automated testing in CI pipelines"
-    - "Continuous Delivery builds container images while Continuous Deployment deploys virtual machines"
+    - "Continuous Deployment only works with microservices architecture"
   answer: 2
   explanation: "Continuous Delivery guarantees software is always releasable but retains a manual approval step, whereas Continuous Deployment pushes directly to production automatically."
 ---
