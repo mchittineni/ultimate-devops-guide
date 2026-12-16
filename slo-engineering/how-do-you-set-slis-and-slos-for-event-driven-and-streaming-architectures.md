@@ -14,10 +14,10 @@ quiz:
   stem: "Why are synthetic canary events frequently injected into streaming and event-driven data pipelines for SLI monitoring?"
   options:
     - "To clean up old data records from disk partitions."
-    - "To measure end-to-end delivery freshness and detect pipeline stalls even when genuine user event volume is low or intermittent."
     - "To force Kafka consumer groups to rebalance every minute."
+    - "To measure end-to-end delivery freshness and detect pipeline stalls even when genuine user event volume is low or intermittent."
     - "To bypass TLS encryption checks across internal broker clusters."
-  answer: 2
+  answer: 3
   explanation: "If user traffic drops, passive metrics might show zero errors despite a broken or deadlocked pipeline. Synthetic canary events ensure continuous, proactive measurement of end-to-end propagation latency regardless of user volume."
 ---
 

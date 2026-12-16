@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "What is the primary objective of an agreed-upon Error Budget Policy between product management and engineering?"
   options:
+    - "To eliminate all testing requirements when error budgets are positive."
     - "To automatically deduct salary bonuses from software engineers when bugs are found."
     - "To provide an agreed mechanism that balances feature delivery with reliability by shifting focus to technical debt and stability when the budget is spent."
-    - "To eliminate all testing requirements when error budgets are positive."
     - "To allow security teams to bypass all infrastructure change review boards."
-  answer: 2
+  answer: 3
   explanation: "An error budget policy creates an objective balance between velocity and reliability: when the budget is healthy, teams ship rapidly; when exhausted, teams shift focus to fixing stability and technical debt."
 ---
 

@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "From a modern Site Reliability Engineering (SRE) perspective, why do teams often choose to count planned maintenance downtime against their internal error budgets?"
   options:
-    - "To ensure that cloud providers refund the cost of running compute nodes."
     - "Because users experience unavailability regardless of whether downtime was scheduled, which incentivizes engineering zero-downtime architectures."
-    - "Because Kubernetes does not support rolling updates or blue-green deployments."
+    - "To ensure that cloud providers refund the cost of running compute nodes."
     - "To automatically cancel customer subscription agreements without penalties."
-  answer: 2
+    - "Because Kubernetes does not support rolling updates or blue-green deployments."
+  answer: 1
   explanation: "Users are impacted by unavailability whether planned or unplanned. Counting planned downtime against internal error budgets incentivizes teams to engineer zero-downtime deployment and migration patterns."
 ---
 
