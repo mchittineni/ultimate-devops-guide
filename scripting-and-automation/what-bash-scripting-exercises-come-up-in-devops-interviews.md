@@ -8,6 +8,15 @@ tags:
   - scripting-and-automation
   - interview-questions
   - linux-administration
+quiz:
+  stem: "A cron job runs a backup script every five minutes, but a run sometimes takes ten. Which change stops two copies running at once?"
+  options:
+    - "Start the script with `set -euo pipefail`"
+    - "Run the script in the background with `nohup`"
+    - "Write output to a file created with `mktemp`"
+    - "Wrap the job in `flock -n` with a lock file"
+  answer: 4
+  explanation: "`flock -n` takes a lock and gives up at once if another run holds it. The kernel releases the lock when the process exits, even after a crash, so there is no stale lock to clean up. The other options are useful habits, but none of them prevents overlap."
 ---
 
 # What Bash scripting exercises come up in DevOps interviews?

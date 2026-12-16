@@ -7,6 +7,15 @@ tags:
   - devops
   - scripting-and-automation
   - interview-questions
+quiz:
+  stem: "A script changes into `$BUILD_DIR` with `cd` and then runs `rm -rf ./*`. What does `set -e` protect you from here?"
+  options:
+    - "Deleting files that another process has open"
+    - "Running `rm` in the wrong directory if `cd` fails"
+    - "Expanding `$BUILD_DIR` when the variable is not set"
+    - "Deleting hidden files that the `*` pattern skips"
+  answer: 2
+  explanation: "Without `set -e`, a failed `cd` is ignored and `rm` runs wherever the script started. An unset variable is the job of `set -u`, and this matters here because `cd` with an empty argument can succeed without moving. Add `|| exit 1` to the `cd` as well when the next command is destructive."
 ---
 
 # How do you write a production-grade Bash script?
