@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "What is the most effective application design pattern for preventing database deadlocks when transactions must update multiple rows?"
   options:
-    - "Increasing the database CPU core count to 64"
     - "Ensuring that all transactions acquire locks on rows in the exact same deterministic order (e.g. sorted by Primary Key)"
-    - "Disabling transactions across all application services"
     - "Converting all tables into unindexed heap tables"
-  answer: 2
+    - "Disabling transactions across all application services"
+    - "Increasing the database CPU core count to 64"
+  answer: 1
   explanation: "If every transaction locks rows in the exact same sorted order (e.g. always lock ID 1 before ID 2), circular wait dependencies are mathematically impossible, preventing deadlocks."
 ---
 

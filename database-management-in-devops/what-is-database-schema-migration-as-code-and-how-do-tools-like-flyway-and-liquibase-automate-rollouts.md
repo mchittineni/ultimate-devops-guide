@@ -16,10 +16,10 @@ quiz:
   stem: "What action does Flyway take if a developer modifies the contents of an old migration file (e.g. `V1__init.sql`) that has already been applied to the production database?"
   options:
     - "It drops all database tables automatically"
+    - "It converts the database into SQLite"
     - "It fails the deployment immediately due to a checksum mismatch in `flyway_schema_history`"
     - "It silently ignores the modification and continues"
-    - "It converts the database into SQLite"
-  answer: 2
+  answer: 3
   explanation: "Flyway stores a checksum of every applied migration script. If a historical script is altered, Flyway detects a checksum mismatch and halts to prevent schema corruption."
 ---
 

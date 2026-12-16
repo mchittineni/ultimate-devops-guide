@@ -15,11 +15,11 @@ tags:
 quiz:
   stem: "What does the 'Eventual Consistency' property of the BASE model guarantee?"
   options:
-    - "Data will be written to disk within exactly 10 milliseconds"
-    - "If no further updates are made to a record, all distributed replicas will eventually synchronize and return identical data"
-    - "Transactions are guaranteed to never fail"
     - "The database will automatically delete stale data every 24 hours"
-  answer: 2
+    - "Transactions are guaranteed to never fail"
+    - "If no further updates are made to a record, all distributed replicas will eventually synchronize and return identical data"
+    - "Data will be written to disk within exactly 10 milliseconds"
+  answer: 3
   explanation: "Eventual consistency concedes that replicas may temporarily serve out-of-sync data during updates, but guarantees that all nodes will converge to identical state once replication catches up."
 ---
 
