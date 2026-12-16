@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "What is the default Kubernetes networking behavior regarding inter-pod communication if no NetworkPolicy resources are configured in a cluster?"
   options:
-    - "Pods can only communicate with other pods running on the same physical worker node."
-    - "All pods can communicate freely with any other pod across all namespaces without restriction."
     - "Inter-pod communication is blocked until an ingress controller establishes a proxy route."
+    - "Pods can only communicate with other pods running on the same physical worker node."
     - "Only pods belonging to the 'kube-system' namespace can initiate outbound TCP connections."
-  answer: 2
+    - "All pods can communicate freely with any other pod across all namespaces without restriction."
+  answer: 4
   explanation: "By default, Kubernetes uses an open flat network model where any pod can communicate with any other pod in any namespace unless restricted by NetworkPolicy or service mesh authorization policies."
 ---
 
