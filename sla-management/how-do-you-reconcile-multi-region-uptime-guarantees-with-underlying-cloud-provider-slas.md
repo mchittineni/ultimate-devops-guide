@@ -12,10 +12,10 @@ tags:
 quiz:
   stem: "Why can an application deployed across two 99.9% cloud regions still fail to achieve a 99.99% overall SLA?"
   options:
-    - "Because multi-region deployments require twice the number of developer commits."
-    - "Because global shared serial dependencies (such as DNS, IAM, or centralized databases) limit total composite availability to their individual lower SLAs."
     - "Because cloud providers automatically void SLAs when traffic crosses regional boundaries."
+    - "Because global shared serial dependencies (such as DNS, IAM, or centralized databases) limit total composite availability to their individual lower SLAs."
     - "Because TCP connections cannot route between geographic regions."
+    - "Because multi-region deployments require twice the number of developer commits."
   answer: 2
   explanation: "Even if regional compute is redundant in parallel, any shared global component (such as Route 53, an identity provider, or a global database) acts as a serial bottleneck that bounds the overall composite availability."
 ---

@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "In enterprise cloud agreements, what does the 'sole and exclusive remedy' clause typically mean regarding SLA breaches?"
   options:
-    - "The customer can unilaterally terminate the vendor's cloud data centers."
-    - "Service credits on future bills represent the only compensation available to the customer for downtime, preventing claims for indirect business loss or lost revenue."
     - "The vendor must replace all customer physical servers free of charge."
     - "The cloud provider automatically pays the customer double their monthly contract value in cash."
-  answer: 2
+    - "The customer can unilaterally terminate the vendor's cloud data centers."
+    - "Service credits on future bills represent the only compensation available to the customer for downtime, preventing claims for indirect business loss or lost revenue."
+  answer: 4
   explanation: "The 'sole and exclusive remedy' clause stipulates that service credits are the only financial redress for outages, shielding providers from liability for consequential damages such as lost customer revenue or reputation harm."
 ---
 
