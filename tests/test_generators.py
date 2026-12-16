@@ -21,8 +21,9 @@ sys.path.insert(0, str(SCRIPTS))
 
 from build_knowledge_graph import embed_json, render_html
 from generate_indexes import render_badges, render_headline
-from lib_content import Question, Topic
-from validate_content import manifest_problems, slugify
+from lib_content import Question, Topic, parse_frontmatter
+from shuffle_quiz_options import shuffle_options
+from validate_content import check_quiz_balance, manifest_problems, quiz_balance, slugify
 
 
 def make_topics() -> list[Topic]:
@@ -62,6 +63,60 @@ class ManifestTests(unittest.TestCase):
     def test_marked_excerpt_is_skipped(self):
         excerpt = self.INCOMPLETE.replace("kind:", "# excerpt: selector omitted\nkind:")
         self.assertEqual(manifest_problems(excerpt), [])
+
+
+def make_quiz_topics(answers: list[int], options: list[str], explanation: str = "") -> list[Topic]:
+    topic = Topic(directory="kubernetes", title="Kubernetes", order=1)
+    for n, answer in enumerate(answers, start=1):
+        path = REPO_ROOT / "kubernetes" / f"q{n}.md"
+        question = Question(path=path, slug=f"q{n}", title=f"Q{n}", id=n, category="Kubernetes", difficulty="Beginner")
+        question.quiz = {"options": options, "answer": str(answer), "explanation": explanation}
+        topic.questions.append(question)
+    return [topic]
+
+
+class QuizBalanceTests(unittest.TestCase):
+    EVEN: ClassVar[list[str]] = ["aaaa", "bbbb", "cccc", "dddd"]
+
+    def problems(self, *args) -> list[str]:
+        errors: list[str] = []
+        check_quiz_balance(make_quiz_topics(*args), errors)
+        return errors
+
+    def test_even_positions_pass(self):
+        self.assertEqual(self.problems([1, 2, 3, 4] * 10, self.EVEN), [])
+
+    def test_one_dominant_position_fails(self):
+        errors = self.problems([2] * 37 + [1, 3, 4], self.EVEN)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("option 2 is correct in 92%", errors[0])
+
+    def test_longest_option_is_counted_only_when_unique(self):
+        self.assertEqual(quiz_balance(make_quiz_topics([1, 2], ["long one", "b", "c"]))[2], 1)
+        self.assertEqual(quiz_balance(make_quiz_topics([1], self.EVEN))[2], 0)
+
+    def test_explanation_must_not_name_a_position(self):
+        self.assertEqual(len(self.problems([1], self.EVEN, "Option 2 is right because it is scoped.")), 1)
+        self.assertEqual(self.problems([1], self.EVEN, "There is an option for this in 2 tools."), [])
+
+
+class ShuffleTests(unittest.TestCase):
+    TEXT = (
+        '---\ntitle: "T"\nquiz:\n  options:\n    - "right"\n    - "x"\n    - "y"\n    - "z"\n'
+        '  answer: 1\n  explanation: "why"\n---\n\n# T\n\n  answer: 1\n'
+    )
+
+    def test_answer_still_points_at_the_correct_option(self):
+        for question_id in range(20):
+            updated = shuffle_options(self.TEXT, question_id)
+            quiz = parse_frontmatter(updated)[0]["quiz"]
+            self.assertEqual(quiz["options"][int(quiz["answer"]) - 1], "right")
+            self.assertEqual(sorted(quiz["options"]), ["right", "x", "y", "z"])
+            self.assertTrue(updated.endswith("# T\n\n  answer: 1\n"))
+
+    def test_second_run_changes_nothing(self):
+        once = shuffle_options(self.TEXT, 7)
+        self.assertEqual(shuffle_options(once, 7), once)
 
 
 class IndexRenderingTests(unittest.TestCase):
