@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary operational and security advantage of using Workload Identity Federation instead of downloading a service account JSON private key?"
   options:
-    - "Federation makes API requests run twice as fast"
-    - "Federation issues short-lived temporary credentials, eliminating static secrets that can be leaked in source code or CI systems"
     - "Federation allows unauthenticated anonymous access to cloud resources"
+    - "Federation makes API requests run twice as fast"
     - "Static keys can only be used on Windows operating systems"
-  answer: 2
+    - "Federation issues short-lived temporary credentials, eliminating static secrets that can be leaked in source code or CI systems"
+  answer: 4
   explanation: "Workload Identity Federation eliminates permanent private key files entirely, exchanging ephemeral identity tokens for short-lived credentials that auto-expire."
 ---
 

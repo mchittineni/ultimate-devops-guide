@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which cloud storage type is optimal for training distributed machine learning models where hundreds of compute nodes must read and write concurrently to a shared POSIX file hierarchy?"
   options:
-    - "Single-attach Block Storage (e.g. AWS EBS gp3)"
-    - "Managed Shared File Storage (e.g. AWS EFS or FSx for Lustre)"
     - "Instance Store Ephemeral Swap Disks"
+    - "Single-attach Block Storage (e.g. AWS EBS gp3)"
     - "Tape Archive Cold Storage"
-  answer: 2
+    - "Managed Shared File Storage (e.g. AWS EFS or FSx for Lustre)"
+  answer: 4
   explanation: "Managed file storage (NFS/POSIX) supports concurrent ReadWriteMany access across hundreds of instances simultaneously, allowing distributed workers to share directory trees."
 ---
 

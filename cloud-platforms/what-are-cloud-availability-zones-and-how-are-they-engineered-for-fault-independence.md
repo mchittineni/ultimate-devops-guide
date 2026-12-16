@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why do cloud providers engineer Availability Zones within a region to be separated by several miles while remaining within the same metropolitan area?"
   options:
-    - "To reduce the real estate tax burden of server racks"
-    - "To balance physical disaster isolation (flood/fire) with sub-millisecond network latency required for synchronous replication"
-    - "To comply with international maritime data transfer laws"
     - "Because fiber optic cables cannot transmit signals beyond 5 miles"
+    - "To balance physical disaster isolation (flood/fire) with sub-millisecond network latency required for synchronous replication"
+    - "To reduce the real estate tax burden of server racks"
+    - "To comply with international maritime data transfer laws"
   answer: 2
   explanation: "Separation prevents a single physical event (e.g. utility outage or flooding) from taking down multiple zones, while proximity keeps latency low enough for synchronous database replication."
 ---

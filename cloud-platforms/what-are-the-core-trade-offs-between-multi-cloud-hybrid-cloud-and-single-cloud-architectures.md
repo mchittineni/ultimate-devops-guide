@@ -13,9 +13,9 @@ tags:
 quiz:
   stem: "What is the primary hidden architectural and cost challenge when running active-active microservices across multiple cloud providers?"
   options:
-    - "Linux containers cannot run on more than one cloud platform"
-    - "Substantial inter-cloud network latency and exorbitant cross-cloud data egress transfer costs"
     - "Multi-cloud architectures do not support DNS routing"
+    - "Substantial inter-cloud network latency and exorbitant cross-cloud data egress transfer costs"
+    - "Linux containers cannot run on more than one cloud platform"
     - "Cloud providers automatically cancel subscriptions when detecting competing providers"
   answer: 2
   explanation: "Transferring data across cloud providers incurs high egress fees and substantial public internet latency, making synchronous cross-cloud database replication cost-prohibitive and slow."
