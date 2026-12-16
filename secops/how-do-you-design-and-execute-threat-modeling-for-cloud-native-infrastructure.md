@@ -12,9 +12,9 @@ tags:
 quiz:
   stem: "In cloud-native threat modeling, what is the primary risk associated with unrestricted pod access to the cloud instance metadata service (IMDS)?"
   options:
-    - "The pod can consume all host memory by repeatedly querying CPU telemetry."
-    - "An SSRF vulnerability in the workload could allow an attacker to retrieve node IAM credentials and assume broad cloud privileges."
     - "Access to IMDS forces Kubernetes nodes to automatically reboot without grace periods."
+    - "An SSRF vulnerability in the workload could allow an attacker to retrieve node IAM credentials and assume broad cloud privileges."
+    - "The pod can consume all host memory by repeatedly querying CPU telemetry."
     - "The container runtime will fail its health checks due to packet drops on RFC 1918 subnets."
   answer: 2
   explanation: "If a pod can reach the instance metadata endpoint without restrictions (e.g., via SSRF), an attacker can extract temporary node credentials and move laterally across cloud provider APIs."

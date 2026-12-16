@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "Which capability distinguishes modern EDR solutions from traditional signature-based antivirus software?"
   options:
-    - "EDR only scans disk drives once weekly during scheduled maintenance windows."
     - "EDR continuously captures runtime behavioral telemetry, process lineages, and supports remote live host containment."
-    - "EDR requires no software installation or kernel hooks on target machines."
     - "EDR is designed solely for hardware firewall rule verification."
-  answer: 2
+    - "EDR only scans disk drives once weekly during scheduled maintenance windows."
+    - "EDR requires no software installation or kernel hooks on target machines."
+  answer: 1
   explanation: "EDR continuously monitors real-time process execution, parent-child lineages, and network connections to detect fileless/behavioral attacks, while providing forensic search and immediate network isolation."
 ---
 

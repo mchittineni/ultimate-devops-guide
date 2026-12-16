@@ -12,10 +12,10 @@ tags:
 quiz:
   stem: "Why do honeytokens and canary credentials produce virtually zero false-positive security alerts?"
   options:
-    - "They use complex machine learning algorithms to filter out human errors."
-    - "They have no legitimate operational function in the environment, so any access attempt is inherently unauthorized or anomalous."
     - "They are encrypted with quantum-resistant keys that prevent decryption by standard users."
+    - "They have no legitimate operational function in the environment, so any access attempt is inherently unauthorized or anomalous."
     - "They can only be triggered by automated vulnerability scanners."
+    - "They use complex machine learning algorithms to filter out human errors."
   answer: 2
   explanation: "Because honeytokens and honeypots serve no valid business or system purpose, no legitimate user or service ever touches them. Any access is an immediate indicator of unauthorized probing or compromise."
 ---

@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "Why is simply executing 'git rm' or pushing a new commit with the credential removed insufficient when an API key is committed to a git repository?"
   options:
-    - "Git commits are cached in browser local storage and cannot be refreshed."
-    - "The secret remains stored permanently in the git commit history and reflog unless the entire history is rewritten or purged."
     - "Git branches require manual approval from repository owners to delete deleted line artifacts."
     - "Git automatically generates a mirror tag that publishes credentials to public package managers."
-  answer: 2
+    - "Git commits are cached in browser local storage and cannot be refreshed."
+    - "The secret remains stored permanently in the git commit history and reflog unless the entire history is rewritten or purged."
+  answer: 4
   explanation: "Git preserves historical snapshots in commits and reflogs; removing a secret in a subsequent commit leaves the credential exposed in previous revisions, necessitating immediate key revocation and rotation."
 ---
 

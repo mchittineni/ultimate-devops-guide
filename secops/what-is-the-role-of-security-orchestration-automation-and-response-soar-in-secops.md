@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "What is the primary operational distinction between a SIEM and a SOAR platform?"
   options:
-    - "A SIEM only runs on physical hardware, whereas SOAR runs strictly as a SaaS solution."
     - "A SIEM focuses on aggregating and correlating log data for detection, whereas SOAR focuses on automating investigation workflows and containment actions."
-    - "SOAR replaces firewalls and intrusion prevention systems, whereas SIEM only analyzes host operating system logs."
     - "A SIEM cannot generate security alerts, requiring SOAR to calculate risk scores from scratch."
-  answer: 2
+    - "SOAR replaces firewalls and intrusion prevention systems, whereas SIEM only analyzes host operating system logs."
+    - "A SIEM only runs on physical hardware, whereas SOAR runs strictly as a SaaS solution."
+  answer: 1
   explanation: "SIEM aggregates and correlates security event telemetry to trigger detections, while SOAR connects tools via APIs to automate contextual enrichment, playbook execution, and rapid incident containment."
 ---
 
