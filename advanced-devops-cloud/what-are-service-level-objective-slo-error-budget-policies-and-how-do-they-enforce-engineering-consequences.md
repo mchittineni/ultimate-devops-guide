@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary governance mechanism triggered by an SRE Error Budget Policy when a service burns 100% of its monthly error budget?"
   options:
-    - "Terminating the lead engineer's contract"
     - "Halting non-critical feature releases and redirecting sprint capacity to reliability fixes, bug remediation, and resilience engineering"
     - "Deleting the service's monitoring dashboard"
     - "Lowering the SLO target so the budget appears green again"
-  answer: 2
+    - "Terminating the lead engineer's contract"
+  answer: 1
   explanation: "An Error Budget Policy creates a contractual governor: when the budget is spent, feature releases pause, forcing teams to invest engineering effort into fixing stability issues."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Which security state does Confidential Computing specifically protect that standard disk and network encryption cannot?"
   options:
-    - "Data at rest stored on SSDs"
-    - "Data in transit across fiber optic cables"
     - "Data in use actively executing inside computer RAM and CPU caches"
+    - "Data at rest stored on SSDs"
     - "Data stored in offline tape archives"
-  answer: 3
+    - "Data in transit across fiber optic cables"
+  answer: 1
   explanation: "Disk encryption protects data at rest; TLS protects data in transit. Confidential Computing encrypts memory at the hardware level, protecting 'data in use' while being processed by the CPU."
 ---
 

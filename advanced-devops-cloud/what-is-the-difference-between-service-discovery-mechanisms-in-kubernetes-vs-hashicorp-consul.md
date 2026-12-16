@@ -15,10 +15,10 @@ quiz:
   stem: "In what environment is HashiCorp Consul strongly preferred over native Kubernetes CoreDNS for service discovery?"
   options:
     - "In a standalone single-node minikube development setup"
-    - "In heterogeneous hybrid environments where services running on legacy on-premise VMs must discover and communicate with microservices running in cloud Kubernetes clusters"
     - "Consul can only be used with Windows 95"
+    - "In heterogeneous hybrid environments where services running on legacy on-premise VMs must discover and communicate with microservices running in cloud Kubernetes clusters"
     - "Consul only supports static IP addresses"
-  answer: 2
+  answer: 3
   explanation: "Kubernetes DNS only knows about pods inside its own cluster. Consul operates across heterogeneous infrastructure, unifying VMs, bare metal, and multiple cloud clusters into a single catalog."
 ---
 
