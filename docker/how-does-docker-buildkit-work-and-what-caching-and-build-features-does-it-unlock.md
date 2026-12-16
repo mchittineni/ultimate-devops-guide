@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary security advantage of using BuildKit secret mounts (`--mount=type=secret`) over build arguments (`ARG`)?"
   options:
-    - "BuildKit compiles secrets into machine code before sending to the daemon"
-    - "Secret mounts provide credentials only during command execution without persisting them in image layers or history"
-    - "BuildKit transmits secrets directly over unencrypted DNS records"
-    - "ARG variables are accessible only by the root user in the running container"
-  answer: 2
+    - "The secret never ends up in an image layer or the build history"
+    - "The secret is encrypted in the image and decrypted at run time"
+    - "The secret is available to every later build stage automatically"
+    - "The secret is stored in the final layer with root-only permissions"
+  answer: 1
   explanation: "Values passed via ARG are permanently inspectable via `docker history`. BuildKit secret mounts mount temporary in-memory files that disappear once the instruction finishes."
 ---
 

@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why does using the shell form (`ENTRYPOINT my-app`) instead of exec form (`ENTRYPOINT ["my-app"]`) frequently cause slow container shutdowns?"
   options:
-    - "Shell form forces the container to compile the binary on startup"
-    - "The application runs as a child of `/bin/sh`, which does not forward `SIGTERM` signals, forcing Docker to wait for timeout and issue `SIGKILL`"
-    - "The shell form disables DNS resolution inside the container"
-    - "Docker requires an extra license to stop shell-based containers gracefully"
-  answer: 2
+    - "Docker sends `SIGHUP` instead of `SIGTERM` to shell-form containers"
+    - "The app is PID 1 and ignores signals it has no handler for"
+    - "`/bin/sh` is PID 1 and does not forward `SIGTERM`"
+    - "The shell waits for open connections to drain before exiting"
+  answer: 3
   explanation: "In shell form, `/bin/sh` is PID 1. Standard shells do not forward signals like SIGTERM to child processes, causing `docker stop` to hang for 10 seconds before forcibly killing the container with SIGKILL."
 ---
 

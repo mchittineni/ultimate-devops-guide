@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "You run `docker rmi -f myapp:1.4` while a running container was created from that image. What happens?"
   options:
+    - "Docker refuses, because the image is used by a running container"
+    - "The layers are deleted and the container crashes on its next disk read"
     - "The container is stopped and deleted along with the image"
-    - "The tag is removed, the image shows as `<none>`, and its layers stay because the container still needs them"
-    - "The image layers are deleted and the container crashes on its next disk read"
-    - "Docker refuses the command because `-f` cannot be used on tagged images"
-  answer: 2
+    - "The tag is removed, but the layers stay on disk"
+  answer: 4
   explanation: "A container references its image by ID, not by tag. Force-removing the tag only untags the image; Docker keeps the layers while any container depends on them, so no space is freed and the container keeps running."
 ---
 

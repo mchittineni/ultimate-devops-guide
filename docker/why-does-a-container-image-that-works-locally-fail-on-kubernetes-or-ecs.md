@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "An image built on an Apple Silicon laptop runs locally but every Pod on the cluster's x86 nodes exits immediately with `exec format error`. What is the cause?"
   options:
-    - "The image was built for arm64 only and the nodes run amd64"
-    - "The container is running out of memory"
-    - "The security group blocks the container port"
-    - "The Deployment is missing a readiness probe"
-  answer: 1
+    - "The binary was removed by a multi-stage build"
+    - "The image is arm64 only, and the nodes are amd64"
+    - "The nodes run an older container runtime than the laptop"
+    - "The entrypoint script is missing its execute permission"
+  answer: 2
   explanation: "exec format error means the kernel cannot execute the binary's architecture. Build multi-platform images in CI with docker buildx --platform linux/amd64,linux/arm64, or match the node architecture."
 ---
 
