@@ -81,6 +81,28 @@ The `# <title>` heading must match the frontmatter exactly.
 
 **Do not indent prose by four spaces.** Markdown renders it as a code block; the validator rejects it.
 
+#### Optional quiz block
+
+A `quiz:` block in the frontmatter adds the question to the quiz feed:
+
+```yaml
+quiz:
+  stem: "What does a Deployment do when its Pod template changes?"
+  options:
+    - "It creates a new ReplicaSet and scales the old one down"
+    - "It edits the existing ReplicaSet, which restarts all its Pods"
+    - "It deletes the old ReplicaSet, then creates a new one"
+    - "It patches the running Pods in place, one at a time"
+  answer: 1
+  explanation: "Each Pod template gets its own ReplicaSet, and a rollout shifts replicas between them."
+```
+
+- **Keep the options about the same length.** Put the reasoning in `explanation`, not in the correct option.
+- **Write wrong options that are specific and believable**, such as a common misconception.
+- **Do not refer to an option by position** in the explanation. Then run `python3 scripts/shuffle_quiz_options.py`, which reorders the options and updates `answer`.
+
+The validator fails if one position holds more than 35% of all answers, or if the correct option is the longest too often. It prints both figures.
+
 ### 4. Regenerate indexes and validate
 
 Topic READMEs and the root README's table of contents are **generated**. Never edit them by hand - your change will be overwritten and CI will fail.
@@ -89,6 +111,7 @@ Topic READMEs and the root README's table of contents are **generated**. Never e
 python3 scripts/generate_indexes.py        # rewrite all indexes from the question files
 python3 scripts/inject_wikilinks.py        # inject cross-topic [[wikilinks]]
 python3 scripts/build_knowledge_graph.py   # regenerate 3D knowledge graph (docs/index.html)
+python3 scripts/shuffle_quiz_options.py    # reorder quiz options (only if you added a quiz block)
 python3 scripts/build_quiz_data.py         # regenerate the quiz data feed (docs/data/)
 python3 scripts/validate_content.py        # frontmatter, naming, links, index freshness
 ```
