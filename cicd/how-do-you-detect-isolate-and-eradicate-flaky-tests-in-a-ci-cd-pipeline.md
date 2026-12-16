@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why is blindly adding `retry: 3` to failing CI test steps considered an anti-pattern when addressing flaky tests?"
   options:
-    - "It causes git merge conflicts automatically"
-    - "It masks underlying race conditions and non-deterministic bugs, causing pipeline run times to balloon and real regressions to slip through"
-    - "Test runners crash if configured with retries"
-    - "Retries violate ISO-27001 compliance standards"
-  answer: 2
+    - "It hides real bugs and race conditions and slows the pipeline"
+    - "It marks the build as failed even when a retry passes"
+    - "It makes the runner reuse a cached result for each retry"
+    - "It stops later test stages from running in parallel"
+  answer: 1
   explanation: "Blind retries mask real bugs, quadruple build times, and fail to fix the root cause (such as race conditions or state pollution), eventually failing when the flakiness rate increases."
 ---
 

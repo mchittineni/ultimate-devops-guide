@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What is the primary risk of implementing ephemeral pull-request environments without an automated reaper mechanism?"
   options:
-    - "Git repositories will lock against incoming commits"
-    - "Abandoned or idle environments from merged or inactive PRs will accumulate and inflate cloud infrastructure costs"
-    - "Developers will be unable to run unit tests locally"
-    - "Docker images will automatically delete themselves"
-  answer: 2
+    - "New commits deploy to the environment of an older pull request"
+    - "Production traffic is routed to the preview environments"
+    - "Forgotten environments pile up and keep costing money"
+    - "Merged pull requests are reverted when the environment expires"
+  answer: 3
   explanation: "Without automated cleanup (reapers based on PR closure or TTL timers), forgotten preview environments consume cloud compute, IPs, and databases, leading to high cost waste."
 ---
 

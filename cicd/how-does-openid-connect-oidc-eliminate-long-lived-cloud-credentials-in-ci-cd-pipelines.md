@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How does OIDC authentication verify that a deployment request originates from the `main` branch of an approved repository?"
   options:
-    - "The developer enters an SMS verification code during the pipeline execution"
-    - "The cloud provider validates the cryptographic signature of the OIDC JWT and matches claims like `sub` against its IAM trust policy"
-    - "The CI system stores the cloud provider's master root password"
-    - "OIDC requires an open SSH port on the target cloud virtual machines"
-  answer: 2
+    - "It compares the runner's IP address with an allowlist"
+    - "It calls the Git provider's API to look up the latest commit"
+    - "It checks the signed token's claims against a trust policy"
+    - "It matches a stored access key to the repository's name"
+  answer: 3
   explanation: "The CI provider mints a signed JWT containing claims identifying the repository, branch, and actor. The cloud provider validates the signature and ensures claims match the IAM role trust policy."
 ---
 

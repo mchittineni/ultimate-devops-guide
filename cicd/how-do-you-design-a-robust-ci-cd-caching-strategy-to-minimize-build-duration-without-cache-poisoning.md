@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why should CI dependency caches use the cryptographic hash of the package lockfile in their cache key?"
   options:
-    - "Because package managers delete lockfiles if the hash is missing"
-    - "To ensure the cache is invalidated and rebuilt only when dependencies actually change, maximizing cache hits otherwise"
-    - "To automatically encrypt the node_modules directory with AES-256"
-    - "Because CI platforms cannot store files without a hash in the filename"
-  answer: 2
+    - "The cache is rebuilt only when the dependencies change"
+    - "The cache is checked for vulnerable packages when restored"
+    - "The cache is rebuilt on every commit to the main branch"
+    - "The cache can be shared safely with forked repositories"
+  answer: 1
   explanation: "Hashing the lockfile guarantees that as long as dependencies remain identical, builds reuse the cache archive, but any dependency update produces a new cache key."
 ---
 
