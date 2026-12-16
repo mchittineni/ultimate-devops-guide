@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "How does an `ExternalName` Kubernetes Service direct traffic to an external database endpoint?"
   options:
-    - "kube-proxy translates the database TCP packets through a stateful NAT proxy"
-    - "CoreDNS returns a DNS CNAME record pointing to the external hostname, with no packet proxying"
-    - "The cloud provider automatically provisions an external Network Load Balancer"
-    - "Worker nodes establish a persistent IPSec tunnel to the database host"
+    - "The cloud provider creates a load balancer in front of it"
+    - "Cluster DNS returns a CNAME record for the external hostname"
+    - "kube-proxy forwards the connection to the external IP address"
+    - "An EndpointSlice lists the external database's IP address"
   answer: 2
   explanation: "ExternalName services have no selector or endpoints; CoreDNS simply returns a CNAME record redirecting client DNS resolution directly to the external hostname."
 ---

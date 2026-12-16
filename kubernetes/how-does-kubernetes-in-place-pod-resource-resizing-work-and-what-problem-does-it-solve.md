@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "What is the key operational advantage of Kubernetes In-Place Pod Resource Resizing?"
   options:
-    - "It allows pods to consume more CPU than the physical node actually possesses"
-    - "It mutates CPU and memory limits directly in the container cgroups without restarting the container process"
-    - "It bypasses the need for Kubernetes worker nodes entirely"
-    - "It automatically rewrites application code to be multithreaded"
+    - "Pods move to a larger node without losing their connections"
+    - "CPU and memory can change without recreating the Pod"
+    - "Replicas are added before the existing Pods reach their limits"
+    - "Pods can request more CPU than the node has allocatable"
   answer: 2
   explanation: "In-place resizing allows the Kubelet to adjust underlying cgroup boundaries on the fly, avoiding pod eviction, container restarts, and cache invalidation."
 ---

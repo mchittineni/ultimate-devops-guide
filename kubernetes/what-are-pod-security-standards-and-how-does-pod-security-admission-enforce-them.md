@@ -11,11 +11,11 @@ tags:
 quiz:
   stem: "A namespace is labelled `pod-security.kubernetes.io/enforce: restricted`. What happens to an existing Deployment whose Pods run as root?"
   options:
-    - "Its running Pods are evicted immediately"
-    - "Running Pods keep running, but new Pods it tries to create are rejected at admission"
-    - "The Deployment object itself is deleted"
-    - "Nothing, because Pod Security Admission only audits"
-  answer: 2
+    - "Running Pods continue, but new ones are rejected"
+    - "Running Pods are evicted at the next kubelet sync"
+    - "Running Pods are restarted as a non-root user"
+    - "Nothing changes, because `enforce` only logs warnings"
+  answer: 1
   explanation: "Pod Security Admission evaluates Pods when they are created or updated. Existing Pods are not touched, but the ReplicaSet's next Pod creation (scale-up, rollout, node drain) is denied - which is why you roll out with warn and audit modes first."
 ---
 

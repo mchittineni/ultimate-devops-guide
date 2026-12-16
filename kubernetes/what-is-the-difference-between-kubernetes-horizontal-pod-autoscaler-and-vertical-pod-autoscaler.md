@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "Why is it generally discouraged to configure both HPA and VPA to act concurrently on CPU utilization for the same workload?"
   options:
-    - "The Kubernetes API server will reject the manifest with a validation error"
-    - "Both controllers enter a conflicting race loop: VPA enlarges the pod while HPA simultaneously adds more replicas"
-    - "VPA does not support CPU metrics, only memory metrics"
-    - "HPA can only scale DaemonSets while VPA can only scale Deployments"
+    - "VPA recommends memory only, so its CPU values are ignored"
+    - "Both react to the same signal and over-scale together"
+    - "HPA pauses whenever VPA has changed a Pod in the last hour"
+    - "The API server rejects an HPA and a VPA with the same target"
   answer: 2
   explanation: "If both target the same metric, high load triggers both horizontal scaling (more replicas) and vertical resizing (larger pods) simultaneously, wasting resources and destabilizing metrics."
 ---

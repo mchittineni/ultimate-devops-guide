@@ -11,11 +11,11 @@ tags:
 quiz:
   stem: "A Pod shows `ImagePullBackOff` and its events contain `pull access denied ... repository does not exist or may require authorization`. What is the most likely cause?"
   options:
-    - "The node has run out of memory"
-    - "The image name or tag is wrong, or the kubelet has no valid credentials for a private registry"
-    - "The readiness probe is failing"
-    - "The container's entrypoint is not executable"
-  answer: 2
+    - "The image name or registry credentials are wrong"
+    - "The container starts, but its entrypoint exits with an error"
+    - "The image was built for a different CPU architecture"
+    - "The node's disk is full, so the layers cannot be unpacked"
+  answer: 1
   explanation: "Registries return the same 'not found or unauthorized' response for a missing repository and for missing credentials, so check the exact image reference first, then the imagePullSecrets or node IAM role."
 ---
 

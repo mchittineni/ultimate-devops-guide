@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why does querying an external domain like `api.github.com` from inside a standard Kubernetes Pod generate multiple DNS queries to CoreDNS?"
   options:
-    - "CoreDNS encrypts requests with four distinct TLS certificates"
-    - "The default `ndots:5` setting forces the resolver to test all cluster search domains before querying the root domain"
-    - "Kubernetes requires DNS lookups to query all worker nodes sequentially"
-    - "CoreDNS does not support IPv4 addresses"
-  answer: 2
+    - "The resolver checks every namespace for a Service with that name"
+    - "CoreDNS sends each query to every upstream resolver in parallel"
+    - "The kubelet repeats the lookup once for each container in the Pod"
+    - "`ndots:5` makes the resolver try search domains first"
+  answer: 4
   explanation: "Because `api.github.com` has only 2 dots (less than `ndots:5`), the resolver appends `.default.svc.cluster.local`, `.svc.cluster.local`, etc., generating several NXDOMAIN queries before querying external upstream DNS."
 ---
 

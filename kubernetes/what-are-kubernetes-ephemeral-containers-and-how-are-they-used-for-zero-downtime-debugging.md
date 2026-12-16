@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why are Ephemeral Containers essential when troubleshooting production workloads running in distroless containers?"
   options:
-    - "Distroless images run in read-only RAM disks that cannot receive HTTP traffic"
-    - "Distroless images lack shells and diagnostic binaries, preventing conventional `kubectl exec` access"
-    - "Kubernetes requires an ephemeral container to capture pod stdout logs"
-    - "Ephemeral containers are the only way to restart a failed Pod"
-  answer: 2
+    - "The image has no shell for `kubectl exec` to run"
+    - "The image cannot be pulled again once the Pod is running"
+    - "The image blocks `kubectl port-forward` to its ports"
+    - "The image writes no logs, so `kubectl logs` returns nothing"
+  answer: 1
   explanation: "Because distroless images contain no shell or debug binaries, `kubectl exec` fails. Ephemeral containers bring a full debugging toolchain into the pod's namespaces without restarting it."
 ---
 

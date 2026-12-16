@@ -10,11 +10,11 @@ tags:
 quiz:
   stem: "You change the container image in a Deployment's Pod template. What does the Deployment controller do?"
   options:
-    - "It edits the existing ReplicaSet's template, which restarts all Pods at once"
-    - "It creates a new ReplicaSet for the new template and scales it up while scaling the old one down"
-    - "It deletes the Deployment and recreates it"
-    - "It patches the running containers in place without creating Pods"
-  answer: 2
+    - "It creates a new ReplicaSet and scales the old one down"
+    - "It patches the running Pods in place, one at a time"
+    - "It edits the existing ReplicaSet, which restarts all its Pods"
+    - "It deletes the old ReplicaSet, then creates a new one"
+  answer: 1
   explanation: "Each distinct Pod template gets its own ReplicaSet (named with the pod-template-hash). A rollout shifts replicas from the old ReplicaSet to the new one within maxSurge and maxUnavailable, and keeps old ReplicaSets for rollback."
 ---
 

@@ -13,10 +13,10 @@ tags:
 quiz:
   stem: "In the Kubernetes API request lifecycle, what happens if a Mutating Webhook modifies a Pod manifest?"
   options:
-    - "The Pod is instantly written to etcd, skipping Validating webhooks"
-    - "The modified Pod manifest must then pass schema validation and all Validating Admission Webhooks before persistence"
-    - "The client receives an HTTP 301 redirect to resubmit the request"
-    - "The Mutating Webhook terminates the API server process"
+    - "It is returned to the client, which must submit it again"
+    - "It still has to pass schema validation and the validating webhooks"
+    - "It goes back through authentication as a new request"
+    - "It is written to etcd at once, because mutation is the last step"
   answer: 2
   explanation: "Mutating webhooks execute before validating webhooks. Any modifications made by mutating controllers must pass subsequent schema checks and validating controllers."
 ---
