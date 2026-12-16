@@ -13,10 +13,10 @@ quiz:
   stem: "In Google SRE multi-window burn-rate alerting, what is the primary purpose of requiring the short window (e.g., 5 minutes) to exceed the burn threshold alongside the long window (e.g., 1 hour)?"
   options:
     - "To reduce the number of metrics collected by Prometheus."
-    - "To ensure the alert only fires if the failure is still actively ongoing, preventing pages for brief transient spikes that have already resolved."
     - "To ensure that database queries are executed in parallel across all worker nodes."
     - "To calculate legal service credit percentages automatically."
-  answer: 2
+    - "To ensure the alert only fires if the failure is still actively ongoing, preventing pages for brief transient spikes that have already resolved."
+  answer: 4
   explanation: "If a massive burst of errors lasts only 2 minutes and ends, the 1-hour average may remain elevated, but the short 5-minute window will have recovered. Requiring both ensures the system does not page on-call engineers for incidents that are already over."
 ---
 

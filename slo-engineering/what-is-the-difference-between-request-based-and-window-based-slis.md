@@ -12,11 +12,11 @@ tags:
 quiz:
   stem: "Why are window-based (time-slice) SLIs frequently preferred over request-based SLIs for low-throughput enterprise services?"
   options:
-    - "Window-based SLIs eliminate the need to collect monitoring metrics."
     - "In low-traffic services, a single failed request can dramatically drop a request-based percentage and cause false alarms, whereas window-based SLIs measure whether the service was healthy during each time bucket."
-    - "Window-based SLIs are required by cloud providers to issue service credits."
     - "Request-based SLIs cannot measure HTTP 500 error responses."
-  answer: 2
+    - "Window-based SLIs eliminate the need to collect monitoring metrics."
+    - "Window-based SLIs are required by cloud providers to issue service credits."
+  answer: 1
   explanation: "In low-throughput services, small request counts distort request-based percentages (e.g., 1 failure in 5 requests = 80% availability). Window-based SLIs evaluate whether each discrete time interval satisfied health criteria, avoiding low-volume distortion."
 ---
 
