@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How does progressive delivery decouple software deployment from software release?"
   options:
-    - "By compiling code directly on the host machine before distribution"
-    - "By installing code into production while controlling user exposure through traffic routing and feature flags"
-    - "By requiring all deployments to execute exclusively during off-peak weekend hours"
     - "By storing compiled binaries on client machines rather than web servers"
-  answer: 2
+    - "By requiring all deployments to execute exclusively during off-peak weekend hours"
+    - "By installing code into production while controlling user exposure through traffic routing and feature flags"
+    - "By compiling code directly on the host machine before distribution"
+  answer: 3
   explanation: "Deployment installs the binary/container onto production infrastructure, while release exposes the functionality to users via feature gates and traffic shaping."
 ---
 

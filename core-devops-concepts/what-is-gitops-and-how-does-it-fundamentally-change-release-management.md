@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary security benefit of pull-based GitOps compared to push-based CI/CD?"
   options:
-    - "Deployments complete faster because containers start simultaneously"
-    - "The CI system does not need persistent credentials or firewall access into the target cluster"
-    - "Git repositories automatically encrypt all application secrets on push"
     - "Pull-based deployment eliminates the need for Kubernetes RBAC"
-  answer: 2
+    - "Deployments complete faster because containers start simultaneously"
+    - "Git repositories automatically encrypt all application secrets on push"
+    - "The CI system does not need persistent credentials or firewall access into the target cluster"
+  answer: 4
   explanation: "In pull-based GitOps, an agent running inside the cluster pulls manifests from Git, meaning no external CI system needs cluster admin credentials or open inbound ports."
 ---
 
