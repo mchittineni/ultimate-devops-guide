@@ -15,10 +15,10 @@ quiz:
   stem: "What is the primary operational distinction between SAST (Static AST) and DAST (Dynamic AST)?"
   options:
     - "SAST is only used for databases, while DAST is used for mobile apps"
-    - "SAST analyzes source code without executing it, whereas DAST attacks a live, running application over the network to test exploitability"
     - "DAST cannot run inside CI/CD pipelines"
+    - "SAST analyzes source code without executing it, whereas DAST attacks a live, running application over the network to test exploitability"
     - "SAST runs exclusively on Linux servers"
-  answer: 2
+  answer: 3
   explanation: "SAST analyzes raw code files for theoretical patterns. DAST interacts with the live running application over HTTP, validating whether vulnerabilities can be actively exploited in a deployed state."
 ---
 

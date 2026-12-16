@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "How do automated dependency tools (like Dependabot and Renovate) reduce Mean Time to Remediate (MTTR) for critical CVE disclosures?"
   options:
-    - "By rewriting application source code into Rust"
-    - "By automatically generating pull requests with updated package versions and running CI test suites without waiting for manual developer audits"
-    - "By deleting all third-party libraries permanently"
     - "By changing the application's domain name"
-  answer: 2
+    - "By deleting all third-party libraries permanently"
+    - "By automatically generating pull requests with updated package versions and running CI test suites without waiting for manual developer audits"
+    - "By rewriting application source code into Rust"
+  answer: 3
   explanation: "Automated dependency tools detect CVE alerts instantly and open pull requests bumping the vulnerable package version, allowing teams to review and merge patches rapidly."
 ---
 

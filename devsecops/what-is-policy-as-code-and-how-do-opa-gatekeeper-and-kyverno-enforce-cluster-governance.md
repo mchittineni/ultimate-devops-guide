@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary operational advantage of Kyverno over OPA Gatekeeper for Kubernetes platform teams?"
   options:
-    - "Kyverno runs without a Kubernetes cluster"
-    - "Kyverno policies are written in native Kubernetes YAML rather than requiring engineers to learn the complex Rego programming language"
     - "Kyverno eliminates the need for container images"
     - "Kyverno only functions on Windows nodes"
-  answer: 2
+    - "Kyverno runs without a Kubernetes cluster"
+    - "Kyverno policies are written in native Kubernetes YAML rather than requiring engineers to learn the complex Rego programming language"
+  answer: 4
   explanation: "Kyverno uses standard Kubernetes YAML patterns, allowing teams to author validation, mutation, and generation rules without learning OPA's specialized Rego language."
 ---
 

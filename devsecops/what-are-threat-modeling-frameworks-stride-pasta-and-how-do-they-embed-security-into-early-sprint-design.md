@@ -15,10 +15,10 @@ quiz:
   stem: "Under the STRIDE threat modeling framework, which security control directly mitigates 'Repudiation' threats (where a user claims they did not perform a fraudulent action)?"
   options:
     - "Adding a Web Application Firewall"
-    - "Maintaining immutable, cryptographically verifiable audit logs with tamper-evident user identity tracking"
     - "Increasing database RAM capacity"
+    - "Maintaining immutable, cryptographically verifiable audit logs with tamper-evident user identity tracking"
     - "Enabling multi-region active-active replication"
-  answer: 2
+  answer: 3
   explanation: "Repudiation is the ability to deny performing an action. Comprehensive, tamper-evident audit logs and digital signatures prove non-repudiation."
 ---
 
