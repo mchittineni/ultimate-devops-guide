@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary function of 'Shadow Reads' when migrating from an old database to a new database?"
   options:
+    - "To bypass SQL syntax parsing"
+    - "To encrypt all database tables with AES-256"
     - "To reduce the size of database index files"
     - "To execute queries against the new database asynchronously and compare results against the old database, verifying correctness and performance before cutover"
-    - "To encrypt all database tables with AES-256"
-    - "To bypass SQL syntax parsing"
-  answer: 2
+  answer: 4
   explanation: "Shadow reads query the new database in parallel and compare returned rows and performance against the authoritative old database without impacting users, proving correctness before switching."
 ---
 

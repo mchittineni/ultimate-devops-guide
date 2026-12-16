@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary architectural justification for deploying multiple smaller Kubernetes clusters rather than one massive 5,000-node global cluster?"
   options:
-    - "Smaller clusters use less electrical power"
-    - "Blast radius containment: a control plane failure, bad webhook, or upgrade bug in one cluster cannot take down the entire global business"
     - "Kubernetes limits clusters to 10 nodes maximum"
     - "Multi-cluster architectures do not require container runtimes"
-  answer: 2
+    - "Blast radius containment: a control plane failure, bad webhook, or upgrade bug in one cluster cannot take down the entire global business"
+    - "Smaller clusters use less electrical power"
+  answer: 3
   explanation: "A single giant cluster is a catastrophic single point of failure. Multi-cluster architectures isolate failure domains so incidents remain localized to a single cluster or region."
 ---
 

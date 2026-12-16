@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does failing to close an OpenTelemetry `Scope` in a Java thread pool application cause distributed traces to display corrupted, cross-tenant data?"
   options:
+    - "The Java Virtual Machine deletes the application bytecode"
     - "The OpenTelemetry Collector crashes on memory overflow"
     - "The thread returns to the pool with the old Span still attached to ThreadLocal storage, causing the next unrelated request on that thread to inherit the old TraceID"
     - "Prometheus metrics stop collecting CPU counters"
-    - "The Java Virtual Machine deletes the application bytecode"
-  answer: 2
+  answer: 3
   explanation: "If a ThreadLocal span scope is not closed in a `finally` block, reused worker threads retain the old context, contaminating subsequent requests with stale TraceIDs."
 ---
 
