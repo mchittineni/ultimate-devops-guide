@@ -15,10 +15,10 @@ quiz:
   stem: "In Git's internal object database, which object type is responsible for storing a file's name and POSIX execution permissions?"
   options:
     - "The Blob object"
-    - "The Tree object"
     - "The Commit object"
+    - "The Tree object"
     - "The Reflog object"
-  answer: 2
+  answer: 3
   explanation: "Blobs store only raw file content. The Tree object acts as a directory, recording the mapping between filenames, file permissions (modes), and the corresponding Blob or Sub-tree SHAs."
 ---
 

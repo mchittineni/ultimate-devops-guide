@@ -14,10 +14,10 @@ quiz:
   stem: "Why do software engineering teams frequently experience CI/CD pipeline failures when first integrating Git submodules?"
   options:
     - "Git submodules cannot store binary files"
-    - "Standard `git clone` does not fetch submodule contents by default unless explicitly configured with `--recursive` or `git submodule update --init`"
-    - "Submodules only function on macOS development machines"
     - "CI runners block network traffic to all submodules"
-  answer: 2
+    - "Submodules only function on macOS development machines"
+    - "Standard `git clone` does not fetch submodule contents by default unless explicitly configured with `--recursive` or `git submodule update --init`"
+  answer: 4
   explanation: "By default, cloning a repository containing submodules only checks out empty directories. Pipelines must run `git submodule update --init --recursive` to fetch submodule contents."
 ---
 

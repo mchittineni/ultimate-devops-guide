@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "What requirement must an automated test script satisfy to be used with `git bisect run <script>`?"
   options:
+    - "It must execute in under 5 milliseconds"
+    - "It must output a JSON report to `/tmp/results.json`"
     - "It must be written exclusively in Python"
     - "It must exit with status code 0 if the commit is good/clean, and non-zero (1-127) if the commit is bad/broken"
-    - "It must output a JSON report to `/tmp/results.json`"
-    - "It must execute in under 5 milliseconds"
-  answer: 2
+  answer: 4
   explanation: "`git bisect run` relies on standard Unix process exit codes: exit code 0 marks the commit as 'good', exit codes between 1 and 127 mark it as 'bad'."
 ---
 

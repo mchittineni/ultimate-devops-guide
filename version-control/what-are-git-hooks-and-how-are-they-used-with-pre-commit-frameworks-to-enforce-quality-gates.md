@@ -14,10 +14,10 @@ quiz:
   stem: "Why can an organization NOT rely solely on local Git `pre-commit` hooks to enforce mandatory security scanning policies?"
   options:
     - "Git hooks cannot run security tools"
-    - "Developers can easily bypass client-side hooks using the `--no-verify` flag or forget to install them locally"
     - "Pre-commit hooks only run on Linux servers"
     - "Git hooks require enterprise licenses"
-  answer: 2
+    - "Developers can easily bypass client-side hooks using the `--no-verify` flag or forget to install them locally"
+  answer: 4
   explanation: "Client-side hooks are advisory; developers can bypass them using `git commit --no-verify`. Mandatory security controls must always be duplicated in server-side CI pipelines."
 ---
 

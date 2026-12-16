@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "You pushed tag v2.3.0, the release pipeline published artefacts from it, and then you found a bug. What is the recommended fix?"
   options:
-    - "Check out the tag, commit the fix on it, and push the tag again"
     - "Merge the fix and release it under a new tag such as v2.3.1, leaving v2.3.0 pointing at the original commit"
-    - "Run git tag -f v2.3.0 on the fixed commit and force-push it so everyone gets the fix automatically"
     - "Delete the remote branch the tag was created from so the tag disappears"
-  answer: 2
+    - "Run git tag -f v2.3.0 on the fixed commit and force-push it so everyone gets the fix automatically"
+    - "Check out the tag, commit the fix on it, and push the tag again"
+  answer: 1
   explanation: "A tag is a named pointer to a commit and cannot be edited. It can be moved with git tag -f and a force push, but clones that already fetched it keep the old commit and published artefacts no longer match the tag. Fixing forward with a new patch version keeps every version reproducible."
 ---
 

@@ -15,8 +15,8 @@ quiz:
   options:
     - "`git remote -v`"
     - "`git reflog`"
-    - "`git status`"
     - "`git push --force`"
+    - "`git status`"
   answer: 2
   explanation: "`git reflog` logs every historical movement of the `HEAD` pointer, allowing recovery of orphaned commits that are no longer reachable from branch tips."
 ---
