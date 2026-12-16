@@ -94,7 +94,17 @@
           "topic": "site-reliability-engineering"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A team wants to build a service in a way the golden path does not support. How should a healthy platform respond?",
+        "options": [
+          "Ask the platform team to build and run the service",
+          "Block the deployment until they move to the golden path",
+          "Move the golden path to match what the team has built",
+          "Let them, and explain what they must then support themselves"
+        ],
+        "answerIndex": 3,
+        "explanation": "A golden path wins by being the easiest supported route, not by being compulsory. Teams may leave it, but they take on the maintenance, security and on-call work it would have covered. Repeated departures are useful feedback about a missing feature. Security guardrails still apply everywhere."
+      }
     },
     {
       "id": 224,
@@ -223,7 +233,17 @@
           "topic": "infrastructure-as-code"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "Someone deletes a cloud database by hand in the console. What happens if Crossplane manages it, compared with Terraform?",
+        "options": [
+          "Both recreate it as soon as the provider reports the change",
+          "Crossplane marks it as deleted; Terraform recreates it at once",
+          "Neither notices until an engineer imports the resource again",
+          "Crossplane recreates it; Terraform waits for the next run"
+        ],
+        "answerIndex": 3,
+        "explanation": "Crossplane controllers reconcile continuously, so they see the missing resource and create it again, although the data is not restored. Terraform compares state with reality only when someone or something runs a plan or apply."
+      }
     },
     {
       "id": 227,
@@ -266,7 +286,17 @@
           "topic": "cicd"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "Preview environments are created for every pull request. Which control matters most for keeping their cost under control?",
+        "options": [
+          "A hard time-to-live that deletes each environment",
+          "A manual approval step before each environment starts",
+          "A weekly report of what each environment has cost",
+          "A larger shared cluster that all environments run on"
+        ],
+        "answerIndex": 0,
+        "explanation": "Environments are easy to create and easy to forget, so expiry has to be automatic. A TTL also catches the ones whose pull-request close event was missed. Reports only describe the waste, and approvals remove the self-service that makes previews useful."
+      }
     },
     {
       "id": 228,
@@ -352,7 +382,17 @@
           "topic": "cicd"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A platform team must remove an input from a shared pipeline template that 60 services use. What is the safest order?",
+        "options": [
+          "Copy the template into every service, then delete the original",
+          "Remove the input, then fix the services whose builds fail",
+          "Announce a date, then remove the input from the template",
+          "Ship a new version, migrate the users, then remove the old one"
+        ],
+        "answerIndex": 3,
+        "explanation": "A shared template is a public API. Running both versions side by side lets teams move at different times, automated pull requests do most of the work, and tracking shows when nobody uses the old version. An announcement on its own still breaks everyone who missed it."
+      }
     },
     {
       "id": 240,
@@ -438,7 +478,17 @@
           "topic": "serverless-architecture"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "Why is GPU utilisation a poor signal for autoscaling an LLM inference service?",
+        "options": [
+          "It can be near 100% whether or not requests are waiting",
+          "It always falls as more requests arrive in a batch",
+          "It is reported only when the model server is restarted",
+          "It measures the memory used by weights, not compute"
+        ],
+        "answerIndex": 0,
+        "explanation": "With continuous batching, a GPU can look fully busy while it still meets its latency target, and the figure does not rise further as a queue builds. Queue depth and time to first token show whether users are waiting, so scale on those."
+      }
     },
     {
       "id": 242,

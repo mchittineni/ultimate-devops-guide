@@ -51,7 +51,17 @@
           "topic": "configuration-management"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A script changes into `$BUILD_DIR` with `cd` and then runs `rm -rf ./*`. What does `set -e` protect you from here?",
+        "options": [
+          "Deleting files that another process has open",
+          "Running `rm` in the wrong directory if `cd` fails",
+          "Expanding `$BUILD_DIR` when the variable is not set",
+          "Deleting hidden files that the `*` pattern skips"
+        ],
+        "answerIndex": 1,
+        "explanation": "Without `set -e`, a failed `cd` is ignored and `rm` runs wherever the script started. An unset variable is the job of `set -u`, and this matters here because `cd` with an empty argument can succeed without moving. Add `|| exit 1` to the `cd` as well when the next command is destructive."
+      }
     },
     {
       "id": 267,
@@ -224,7 +234,17 @@
           "topic": "linux-administration"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "A cron job runs a backup script every five minutes, but a run sometimes takes ten. Which change stops two copies running at once?",
+        "options": [
+          "Start the script with `set -euo pipefail`",
+          "Run the script in the background with `nohup`",
+          "Write output to a file created with `mktemp`",
+          "Wrap the job in `flock -n` with a lock file"
+        ],
+        "answerIndex": 3,
+        "explanation": "`flock -n` takes a lock and gives up at once if another run holds it. The kernel releases the lock when the process exits, even after a crash, so there is no stale lock to clean up. The other options are useful habits, but none of them prevents overlap."
+      }
     },
     {
       "id": 503,
@@ -268,7 +288,17 @@
           "topic": "linux-administration"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "You need the ten most frequent IP addresses in a 4 GB access log. Which Python approach is best?",
+        "options": [
+          "Append each address to a list and call `count()`",
+          "Load every line with `readlines()` and sort it",
+          "Loop over the file and update a `Counter`",
+          "Call `read()` and split the text into a list"
+        ],
+        "answerIndex": 2,
+        "explanation": "Iterating over the file object reads one line at a time, so memory depends on the number of distinct addresses and not on the file size. `Counter.most_common(10)` then gives the answer. Calling `count()` on a list for each address also scans the whole list every time."
+      }
     },
     {
       "id": 780,
@@ -365,7 +395,17 @@
           "topic": "version-control"
         }
       ],
-      "quiz": null
+      "quiz": {
+        "stem": "You want to unit test a Bash function that calls `kubectl delete`, without touching a cluster. What is the usual approach?",
+        "options": [
+          "Run the script with `bash -n` and check the output",
+          "Run the tests against the production cluster with `--dry-run`",
+          "Lint the script with `shellcheck` in the pipeline",
+          "Put a fake `kubectl` earlier on the `PATH`"
+        ],
+        "answerIndex": 3,
+        "explanation": "A stub on the `PATH` records the arguments it was called with, so a bats test can check the exact command and simulate failures. `bash -n` only checks syntax and `shellcheck` only reads the code, so neither runs the function."
+      }
     }
   ]
 }
