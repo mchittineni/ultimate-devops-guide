@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does TLS 1.3 mandate Ephemeral Diffie-Hellman key exchange and eliminate static RSA key exchange?"
   options:
-    - "RSA keys can only be generated on Windows machines"
     - "To enforce Perfect Forward Secrecy (PFS), guaranteeing that compromising the server's long-term private key in the future cannot decrypt previously recorded traffic"
     - "Diffie-Hellman requires less memory on mobile phones"
+    - "RSA keys can only be generated on Windows machines"
     - "RSA was banned by the W3C"
-  answer: 2
+  answer: 1
   explanation: "With static RSA, an attacker who captures encrypted traffic today can decrypt all historical sessions if they steal the server's private key years later. Ephemeral Diffie-Hellman generates disposable session keys, guaranteeing PFS."
 ---
 

@@ -15,8 +15,8 @@ quiz:
   options:
     - "Because post-quantum signatures are already mandatory in all browsers"
     - "Because recorded traffic can be decrypted later ('harvest now, decrypt later'), while a forged signature only matters once a quantum computer exists at the moment of the attack"
-    - "Because key exchange uses symmetric cryptography only"
     - "Because certificates cannot be changed until 2035"
+    - "Because key exchange uses symmetric cryptography only"
   answer: 2
   explanation: "Confidentiality has a long tail: traffic captured today can be broken retroactively. Authentication only needs to resist attackers at connection time, so signature migration can follow once PQ certificates are practical."
 ---

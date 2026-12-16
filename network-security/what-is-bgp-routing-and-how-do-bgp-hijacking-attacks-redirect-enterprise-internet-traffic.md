@@ -14,9 +14,9 @@ tags:
 quiz:
   stem: "Which routing rule allows an attacker executing a BGP Hijack to divert traffic away from a legitimate cloud provider?"
   options:
-    - "BGP prefers routes with the lowest alphabetical domain name"
-    - "The Longest Prefix Match rule: routers automatically prefer the more specific IP prefix announcement (e.g. `/24` over `/16`)"
     - "Routers always route traffic to the newest server on the internet"
+    - "The Longest Prefix Match rule: routers automatically prefer the more specific IP prefix announcement (e.g. `/24` over `/16`)"
+    - "BGP prefers routes with the lowest alphabetical domain name"
     - "BGP routes packets based on server CPU load"
   answer: 2
   explanation: "BGP algorithms prioritize specificity. By announcing a `/24` subnet inside an authorized organization's `/16` block, global core routers route traffic to the more specific `/24` path."

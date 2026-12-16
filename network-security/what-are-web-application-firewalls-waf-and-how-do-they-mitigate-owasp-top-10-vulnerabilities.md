@@ -15,10 +15,10 @@ quiz:
   stem: "Why are traditional Layer 4 network firewalls (like AWS Security Groups) incapable of blocking SQL Injection attacks?"
   options:
     - "Layer 4 firewalls only operate on UDP traffic"
-    - "Layer 4 firewalls inspect only IP addresses and port numbers; they cannot inspect the encrypted Layer 7 HTTP application payload containing the malicious SQL string"
     - "SQL Injection attacks do not use the internet"
     - "Layer 4 firewalls are prohibited by PCI-DSS"
-  answer: 2
+    - "Layer 4 firewalls inspect only IP addresses and port numbers; they cannot inspect the encrypted Layer 7 HTTP application payload containing the malicious SQL string"
+  answer: 4
   explanation: "L4 firewalls only evaluate source/destination IPs and TCP ports. Inspecting request bodies and detecting SQL syntax requires a Layer 7 Web Application Firewall (WAF)."
 ---
 

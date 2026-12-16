@@ -13,11 +13,11 @@ tags:
 quiz:
   stem: "Why does applying a Kubernetes NetworkPolicy have zero effect if the cluster is using basic Flannel as its CNI plugin?"
   options:
-    - "NetworkPolicies only work on bare-metal servers"
     - "Flannel only handles packet routing and lacks an internal policy enforcement engine (like iptables or eBPF) to drop unauthorized packets"
     - "NetworkPolicies must be compiled into Go binaries"
     - "Flannel automatically deletes NetworkPolicy resources"
-  answer: 2
+    - "NetworkPolicies only work on bare-metal servers"
+  answer: 1
   explanation: "Flannel provides overlay networking only and does not implement the Kubernetes NetworkPolicy specification. Enforcing policies requires a security-capable CNI like Calico or Cilium."
 ---
 
