@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Where does modern Helm (v3+) store release metadata and revision history inside a Kubernetes cluster?"
   options:
-    - "Inside a dedicated MySQL database"
-    - "As Kubernetes Secrets (gzipped, base64-encoded release records) located in the target release namespace"
-    - "In a centralized Tiller pod running in kube-system"
     - "On the local developer's laptop hard drive"
-  answer: 2
+    - "In a centralized Tiller pod running in kube-system"
+    - "As Kubernetes Secrets (gzipped, base64-encoded release records) located in the target release namespace"
+    - "Inside a dedicated MySQL database"
+  answer: 3
   explanation: "Helm v3 eliminated the insecure Tiller daemon and stores release history directly as Kubernetes Secrets in the target application namespace - encoded, not encrypted, so protect read access to them."
 ---
 

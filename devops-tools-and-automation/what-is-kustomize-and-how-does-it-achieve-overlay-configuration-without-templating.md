@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "What is the primary difference in philosophy between Helm and Kustomize?"
   options:
-    - "Helm only works on AWS, while Kustomize only works on GCP"
-    - "Helm uses parameterizable Go text templates, while Kustomize customizes plain valid YAML manifests using declarative patches and overlays"
-    - "Kustomize requires an external agent daemon running in the cluster"
     - "Helm cannot deploy deployments"
-  answer: 2
+    - "Helm only works on AWS, while Kustomize only works on GCP"
+    - "Kustomize requires an external agent daemon running in the cluster"
+    - "Helm uses parameterizable Go text templates, while Kustomize customizes plain valid YAML manifests using declarative patches and overlays"
+  answer: 4
   explanation: "Helm turns manifests into Go text templates with variable substitution. Kustomize avoids templating completely, modifying valid base YAML files using declarative overlay patches."
 ---
 
