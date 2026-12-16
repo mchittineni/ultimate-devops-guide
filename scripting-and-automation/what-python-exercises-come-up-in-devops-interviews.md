@@ -8,6 +8,15 @@ tags:
   - scripting-and-automation
   - interview-questions
   - aws-engineering
+quiz:
+  stem: "You need the ten most frequent IP addresses in a 4 GB access log. Which Python approach is best?"
+  options:
+    - "Append each address to a list and call `count()`"
+    - "Load every line with `readlines()` and sort it"
+    - "Loop over the file and update a `Counter`"
+    - "Call `read()` and split the text into a list"
+  answer: 3
+  explanation: "Iterating over the file object reads one line at a time, so memory depends on the number of distinct addresses and not on the file size. `Counter.most_common(10)` then gives the answer. Calling `count()` on a list for each address also scans the whole list every time."
 ---
 
 # What Python exercises come up in DevOps interviews?

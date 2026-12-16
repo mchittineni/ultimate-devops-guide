@@ -8,6 +8,15 @@ tags:
   - scripting-and-automation
   - interview-questions
   - cicd
+quiz:
+  stem: "You want to unit test a Bash function that calls `kubectl delete`, without touching a cluster. What is the usual approach?"
+  options:
+    - "Run the script with `bash -n` and check the output"
+    - "Run the tests against the production cluster with `--dry-run`"
+    - "Lint the script with `shellcheck` in the pipeline"
+    - "Put a fake `kubectl` earlier on the `PATH`"
+  answer: 4
+  explanation: "A stub on the `PATH` records the arguments it was called with, so a bats test can check the exact command and simulate failures. `bash -n` only checks syntax and `shellcheck` only reads the code, so neither runs the function."
 ---
 
 # How do you test and lint shell and Python automation scripts?
