@@ -157,6 +157,58 @@ def check_quiz_blocks(topics, errors: list[str]) -> None:
                 errors.append(f"{rel}: quiz.stem is present but empty - omit it to reuse the title")
 
 
+# The whole set must not be guessable. Lower QUIZ_MAX_LONGEST_SHARE as options are rewritten.
+QUIZ_MAX_POSITION_SHARE = 0.35
+QUIZ_MAX_LONGEST_SHARE = 0.85
+QUIZ_TARGET_LONGEST_SHARE = 0.40
+QUIZ_MIN_SAMPLE = 40
+POSITION_REFERENCE_RE = re.compile(
+    r"\b(?:option|choice|answer)s? (?:[A-E]|[1-5])\b|\b(?:first|second|third|fourth|fifth|last) (?:option|choice|answer)\b",
+    re.I,
+)
+
+
+def quiz_balance(topics) -> tuple[int, dict[int, int], int]:
+    """Return the quiz count, answers per position, and how often the answer is the single longest option."""
+    positions: dict[int, int] = {}
+    total = longest = 0
+    for q in all_questions(topics):
+        options, answer = (q.quiz or {}).get("options"), str((q.quiz or {}).get("answer", ""))
+        if not isinstance(options, list) or not answer.isdigit() or not 1 <= int(answer) <= len(options):
+            continue  # malformed blocks are reported by check_quiz_blocks
+        total += 1
+        positions[int(answer)] = positions.get(int(answer), 0) + 1
+        lengths = [len(o) for o in options]
+        top = max(lengths)
+        longest += lengths[int(answer) - 1] == top and lengths.count(top) == 1
+    return total, positions, longest
+
+
+def check_quiz_balance(topics, errors: list[str]) -> None:
+    """Fail when the answers can be guessed from option position or length."""
+    for q in all_questions(topics):
+        if q.quiz and POSITION_REFERENCE_RE.search(str(q.quiz.get("explanation", ""))):
+            errors.append(
+                f"{q.path.relative_to(REPO_ROOT)}: quiz.explanation refers to an option by position - "
+                "options are reordered, so describe the option instead"
+            )
+
+    total, positions, longest = quiz_balance(topics)
+    if total < QUIZ_MIN_SAMPLE:
+        return  # shares mean little on a small set
+    for position, count in sorted(positions.items()):
+        if count / total > QUIZ_MAX_POSITION_SHARE:
+            errors.append(
+                f"quiz: option {position} is correct in {count / total:.0%} of questions "
+                f"(limit {QUIZ_MAX_POSITION_SHARE:.0%}) - run `python3 scripts/shuffle_quiz_options.py`"
+            )
+    if longest / total > QUIZ_MAX_LONGEST_SHARE:
+        errors.append(
+            f"quiz: the correct option is the longest in {longest / total:.0%} of questions "
+            f"(limit {QUIZ_MAX_LONGEST_SHARE:.0%}) - shorten it and move the reasoning into the explanation"
+        )
+
+
 def check_links(errors: list[str]) -> None:
     for md in sorted(REPO_ROOT.rglob("*.md")):
         if ".git" in md.parts or "node_modules" in md.parts:
@@ -279,6 +331,7 @@ def main() -> int:
     check_orphan_files(errors)
     check_questions(topics, errors)
     check_quiz_blocks(topics, errors)
+    check_quiz_balance(topics, errors)
     check_links(errors)
     check_manifests(topics, errors)
     check_indexes(topics, errors)
@@ -287,6 +340,14 @@ def main() -> int:
         print(f"Topics:    {len(topics)}")
         print(f"Questions: {len(questions)}")
         print(f"Quiz-ready: {sum(1 for q in questions if q.quiz)}")
+        total, positions, longest = quiz_balance(topics)
+        if total:
+            shares = ", ".join(f"{p}: {n / total:.0%}" for p, n in sorted(positions.items()))
+            print(f"Quiz answer positions: {shares} (limit {QUIZ_MAX_POSITION_SHARE:.0%})")
+            print(
+                f"Quiz answer is the longest option: {longest / total:.0%} "
+                f"(limit {QUIZ_MAX_LONGEST_SHARE:.0%}, target {QUIZ_TARGET_LONGEST_SHARE:.0%})"
+            )
         ids = sorted(q.id for q in questions if q.id > 0)
         if ids:
             gaps = sorted(set(range(ids[0], ids[-1] + 1)) - set(ids))
