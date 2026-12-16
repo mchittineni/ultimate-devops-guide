@@ -20,7 +20,7 @@ concurrency:
 
 env:
   NODE_VERSION: "24"
-  SURGE: .github/preview/node_modules/.bin/surge
+  SURGE: node_modules/.bin/surge
 
 jobs:
   cleanup:
@@ -63,11 +63,14 @@ jobs:
           echo "Previews to remove:${domains:- none}"
           echo "domains=${domains# }" >> "$GITHUB_OUTPUT"
 
-      - name: Checkout the preview tools
+      - name: Checkout package.json
         if: steps.find.outputs.domains != ''
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          sparse-checkout: .github/preview
+          sparse-checkout: |
+            /package.json
+            /package-lock.json
+          sparse-checkout-cone-mode: false
           persist-credentials: false
 
       - name: Set up Node.js
@@ -83,7 +86,7 @@ jobs:
           SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
           DOMAINS: ${{ steps.find.outputs.domains }}
         run: |
-          npm ci --prefix .github/preview --ignore-scripts
+          npm ci --ignore-scripts
           failed=0
           for domain in $DOMAINS; do
             if ! "$SURGE" teardown "$domain" --token "$SURGE_TOKEN" < /dev/null; then
