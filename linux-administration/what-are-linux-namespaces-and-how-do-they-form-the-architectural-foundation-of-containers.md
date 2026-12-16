@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Which Linux namespace allows a container process to appear as PID 1 inside the container while running as a high PID number on the underlying host?"
   options:
-    - "Network (NET) namespace"
     - "Process ID (PID) namespace"
-    - "Mount (MNT) namespace"
+    - "Network (NET) namespace"
     - "User (USER) namespace"
-  answer: 2
+    - "Mount (MNT) namespace"
+  answer: 1
   explanation: "The PID namespace isolates process ID numbering, allowing the initial container process to be assigned PID 1 while appearing as a regular process on the host."
 ---
 

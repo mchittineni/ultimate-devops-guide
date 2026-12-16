@@ -10,11 +10,11 @@ tags:
 quiz:
   stem: "A directory is mode `drwxrwxrwt` (1777). What does the trailing `t` change compared with plain 777?"
   options:
-    - "Files in it are deleted automatically at reboot"
     - "Any user can create files, but only a file's owner, the directory's owner, or root can delete or rename it"
-    - "Programs in it run with the directory owner's privileges"
+    - "Files in it are deleted automatically at reboot"
     - "New files inherit the directory's group"
-  answer: 2
+    - "Programs in it run with the directory owner's privileges"
+  answer: 1
   explanation: "The sticky bit on a directory restricts unlink and rename to the file owner, the directory owner, or root - which is why /tmp is world-writable without letting users delete each other's files. Inheriting the group is setgid, not sticky."
 ---
 

@@ -14,10 +14,10 @@ quiz:
   stem: "What happens to the target data if the original file is deleted after creating a hard link to it in Linux?"
   options:
     - "The hard link breaks and the data is lost"
-    - "The data remains intact and fully readable via the hard link because the inode link count is still greater than zero"
     - "The Linux kernel reboots to repair filesystem integrity"
+    - "The data remains intact and fully readable via the hard link because the inode link count is still greater than zero"
     - "The hard link automatically converts into a symbolic link"
-  answer: 2
+  answer: 3
   explanation: "Deleting a file decrements the inode's reference count. Since the hard link points directly to the inode, the data is preserved on disk until all hard links are unlinked."
 ---
 

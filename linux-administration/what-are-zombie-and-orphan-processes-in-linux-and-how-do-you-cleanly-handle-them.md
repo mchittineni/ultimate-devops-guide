@@ -14,11 +14,11 @@ tags:
 quiz:
   stem: "Why does executing `kill -9 <PID>` on a zombie process fail to remove it from the output of `ps`?"
   options:
-    - "Zombie processes are protected by immutable SELinux policies"
-    - "The process is already dead and has released its memory; it only exists as an entry in the kernel process table until its parent calls `wait()`"
     - "Only the root user can issue signals to zombies"
+    - "Zombie processes are protected by immutable SELinux policies"
     - "Zombie processes execute exclusively inside the kernel space"
-  answer: 2
+    - "The process is already dead and has released its memory; it only exists as an entry in the kernel process table until its parent calls `wait()`"
+  answer: 4
   explanation: "A zombie has already terminated; no executable code remains to receive signals. It persists only as an entry in the process table until its parent reaps its exit code via `wait()`."
 ---
 
