@@ -326,8 +326,8 @@ WHAT THESE ROUNDS TEST THAT ROUNDS 1-8 DO NOT
 ## Related Concepts
 
 - [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 - [[How do you manage disks, filesystems, and LVM on Linux?]] (`#496`): [How do you manage disks, filesystems, and LVM on Linux?](../linux-administration/how-do-you-manage-disks-filesystems-and-lvm-on-linux.md)
+- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
