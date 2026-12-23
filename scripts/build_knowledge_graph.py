@@ -570,7 +570,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     /* Shown when the CDN library or WebGL is unavailable, so the page never
        renders as a silent blank canvas. */
-    #graph-fallback, #graph-noscript {{
+    #graph-fallback {{
+      margin: 0 0 12px;
+      color: var(--text-body);
+      font-size: 0.85rem;
+    }}
+    #graph-noscript {{
       position: absolute;
       top: 50%;
       left: 50%;
@@ -616,6 +621,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       gap: 6px;
       flex-shrink: 0;
     }}
+    #zoom-controls[hidden] {{ display: none; }}
     .zoom-btn {{
       display: flex;
       align-items: center;
@@ -872,6 +878,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture wikilinks.</p>
     <a id="practice-link" href="practice/">📝 Practise with the quiz</a>
 
+    <div id="graph-fallback" role="status" hidden>
+      The 3D view is unavailable. Search questions and topics below, or browse the
+      <a href="https://github.com/mchittineni/ultimate-devops-guide#-all-questions">repository index</a>.
+    </div>
+
     <div class="search-box">
       <span class="search-icon" aria-hidden="true">🔍</span>
       <input type="search" id="search-input" aria-label="Filter questions or topics" placeholder="Filter questions or topics (e.g. docker, kubernetes)...">
@@ -919,10 +930,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   </div>
 
   <div id="graph"></div>
-  <div id="graph-fallback" role="alert" hidden>
-    The 3D graph needs JavaScript and WebGL. Browse every question in the
-    <a href="https://github.com/mchittineni/ultimate-devops-guide#-all-questions">repository index</a> instead.
-  </div>
   <noscript>
     <div id="graph-noscript" role="alert">
       The 3D graph needs JavaScript and WebGL. Browse every question in the
@@ -946,16 +953,20 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const searchResultsList = document.getElementById('search-results-list');
 
     // Node click handler (shared for graph clicks and list item activation)
+    let Graph = null;
+
     function handleNodeActivation(node) {{
       if (!node) return;
 
-      const distance = 120;
-      const distRatio = 1 + distance/Math.hypot(node.x, node.y, node.z);
-      Graph.cameraPosition(
-        {{ x: node.x * distRatio, y: node.y * distRatio, z: node.z * distRatio }},
-        node,
-        2000
-      );
+      if (Graph) {{
+        const distance = 120;
+        const distRatio = 1 + distance/Math.hypot(node.x, node.y, node.z);
+        Graph.cameraPosition(
+          {{ x: node.x * distRatio, y: node.y * distRatio, z: node.z * distRatio }},
+          node,
+          2000
+        );
+      }}
 
       // Tag colours come from theme tokens keyed off these data attributes,
       // so both light and dark get an accessible foreground automatically.
@@ -1010,11 +1021,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         return false;
       }}
     }})();
-    if (typeof ForceGraph3D !== 'function' || !supportsWebGL) {{
-      document.getElementById('graph-fallback').hidden = false;
-      throw new Error('3D graph unavailable: library failed to load or WebGL is unsupported');
-    }}
-
     /* --------------------------- Globe layout --------------------------- */
     // Every node gets a fixed home on the surface of a globe, and a gentle
     // force pulls it there, so the graph settles into a sphere. Each topic
@@ -1132,28 +1138,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       return force;
     }}
 
-    assignGlobeTargets(gData.nodes);
-
-    const Graph = ForceGraph3D()
-      (document.getElementById('graph'))
-        .graphData(gData)
-        .nodeId('id')
-        .nodeVal('val')
-        .nodeColor('color')
-        .nodeLabel('label')
-        .nodeResolution(16)
-        .backgroundColor(graphTheme.bg)
-        .linkOpacity(graphTheme.linkOpacity)
-        .linkWidth(link => link.type === 'topic-link' ? 1.8 : 0.8)
-        .linkColor(link => link.color || graphTheme.link)
-        .linkDirectionalParticles(link => link.type === 'cross-link' ? 3 : 0)
-        .linkDirectionalParticleWidth(2.0)
-        .linkDirectionalParticleSpeed(0.006)
-        .onNodeHover(node => {{
-          document.body.style.cursor = node ? 'pointer' : 'default';
-        }})
-        .onNodeClick(handleNodeActivation);
-
     document.getElementById('card-dismiss').addEventListener('click', () => {{
       card.style.display = 'none';
     }});
@@ -1183,9 +1167,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       }});
 
       graphTheme = GRAPH_THEME[effective];
-      Graph.backgroundColor(graphTheme.bg);
-      Graph.linkOpacity(graphTheme.linkOpacity);
-      Graph.linkColor(link => link.color || graphTheme.link);
+      if (Graph) {{
+        Graph.backgroundColor(graphTheme.bg);
+        Graph.linkOpacity(graphTheme.linkOpacity);
+        Graph.linkColor(link => link.color || graphTheme.link);
+      }}
       paintNodes();
     }}
 
@@ -1216,6 +1202,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const MAX_DIST = 4000;
 
     function zoomByFactor(factor) {{
+      if (!Graph) return;
       const pos = Graph.cameraPosition();
       const dist = Math.hypot(pos.x, pos.y, pos.z);
       if (!dist) return;
@@ -1254,6 +1241,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     let activeQuery = '';
 
     function paintNodes() {{
+      if (!Graph) return;
       if (!activeQuery) {{
         Graph.nodeColor(node => node.color);
         return;
@@ -1301,15 +1289,51 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       }}
     }});
 
-    // Physics tuning: the home force dominates; charge and links only nudge
-    // neighbours apart, so the shape holds once the layout settles.
-    Graph.d3Force('home', forceHome(0.35));
-    Graph.d3Force('charge').strength(-4);
-    Graph.d3Force('link').strength(0.01);
-    Graph.d3Force('center', null);
-    // Frame the whole globe, tilted slightly from above.
-    Graph.cameraPosition({{ x: 0, y: 220, z: 820 }}, {{ x: 0, y: 0, z: 0 }});
+    function initializeGraph() {{
+      if (typeof ForceGraph3D !== 'function' || !supportsWebGL) return null;
+      assignGlobeTargets(gData.nodes);
 
+      const graph = ForceGraph3D()
+        (document.getElementById('graph'))
+          .graphData(gData)
+          .nodeId('id')
+          .nodeVal('val')
+          .nodeColor('color')
+          .nodeLabel('label')
+          .nodeResolution(16)
+          .backgroundColor(graphTheme.bg)
+          .linkOpacity(graphTheme.linkOpacity)
+          .linkWidth(link => link.type === 'topic-link' ? 1.8 : 0.8)
+          .linkColor(link => link.color || graphTheme.link)
+          .linkDirectionalParticles(link => link.type === 'cross-link' ? 3 : 0)
+          .linkDirectionalParticleWidth(2.0)
+          .linkDirectionalParticleSpeed(0.006)
+          .onNodeHover(node => {{
+            document.body.style.cursor = node ? 'pointer' : 'default';
+          }})
+          .onNodeClick(handleNodeActivation);
+
+      // Physics tuning: the home force dominates; charge and links only nudge
+      // neighbours apart, so the shape holds once the layout settles.
+      graph.d3Force('home', forceHome(0.35));
+      graph.d3Force('charge').strength(-4);
+      graph.d3Force('link').strength(0.01);
+      graph.d3Force('center', null);
+      // Frame the whole globe, tilted slightly from above.
+      graph.cameraPosition({{ x: 0, y: 220, z: 820 }}, {{ x: 0, y: 0, z: 0 }});
+      return graph;
+    }}
+
+    try {{
+      Graph = initializeGraph();
+    }} catch (e) {{
+      // A context can pass the feature check but still fail to initialize.
+      document.getElementById('graph').replaceChildren();
+    }}
+    if (!Graph) {{
+      document.getElementById('graph-fallback').hidden = false;
+      document.getElementById('zoom-controls').hidden = true;
+    }}
 
     // Sync the switcher's checked state and the scene palette with the mode
     // the pre-paint script already resolved. Not persisted: nothing changed yet.
