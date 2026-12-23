@@ -179,7 +179,7 @@
       <p id="available" class="muted" role="status"></p>
       <div class="actions"><button id="start" class="primary" type="submit">Start</button></div>
       <p class="muted"><span id="progress"></span> <button id="reset" type="button">Clear my results</button></p>
-      <p id="saved-note" class="muted" hidden>Your results are saved in this browser only, so they won't appear on your other devices.</p>
+      <p id="saved-note" class="muted" hidden>Results are shared across tabs in this browser. An unfinished session stays in its tab until you close it.</p>
       <p id="storage-note" class="muted" hidden>Your browser blocks storage for this page, so results are lost when you close or reload it.</p>
     </form>
 
@@ -245,23 +245,38 @@
 
     /* ---------- Storage: falls back to memory when it is blocked or full ---------- */
     let storageWorks = true;
+    function storageFor(key) {
+      return key === SESSION_KEY ? sessionStorage : localStorage;
+    }
     function load(key, fallback) {
       try {
-        const value = JSON.parse(localStorage.getItem(key));
+        const value = JSON.parse(storageFor(key).getItem(key));
         return value && typeof value === 'object' ? value : fallback;
       } catch (e) {
-        if (!(e instanceof SyntaxError)) storageWorks = false;
+        if (key === RESULTS_KEY && !(e instanceof SyntaxError)) storageWorks = false;
         return fallback;
       }
     }
     function save(key, value) {
       try {
-        if (value === null) localStorage.removeItem(key);
-        else localStorage.setItem(key, JSON.stringify(value));
-      } catch (e) { storageWorks = false; }
+        if (value === null) storageFor(key).removeItem(key);
+        else storageFor(key).setItem(key, JSON.stringify(value));
+      } catch (e) { if (key === RESULTS_KEY) storageWorks = false; }
     }
 
     let results = load(RESULTS_KEY, {});
+    function refreshResults() {
+      // A missing key means another tab cleared history. A blocked store
+      // means this tab's in-memory results are the only copy we have.
+      if (!storageWorks) return;
+      const latest = load(RESULTS_KEY, {});
+      if (storageWorks) results = latest;
+    }
+    window.addEventListener('storage', (event) => {
+      if (event.key !== RESULTS_KEY && event.key !== null) return;
+      refreshResults();
+      if (!$('setup').hidden) showSetup(false);
+    });
     let session = null; // { ids, topics, index, missed, graded }
     let manifest;
     const files = new Map();     // topic slug -> promise of its questions
@@ -416,6 +431,8 @@
       if (session.graded) return;
       const id = session.ids[session.index];
       session.graded = true;
+      // A storage event from another tab may still be queued.
+      refreshResults();
       results[id] = correct ? 1 : 0;
       if (!correct) session.missed.push(id);
       save(RESULTS_KEY, results);
