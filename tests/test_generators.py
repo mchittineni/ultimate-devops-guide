@@ -157,7 +157,8 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         html = render_html(self.GRAPH)
         self.assertIn('<html lang="en">', html)
         self.assertIn('aria-label="Filter questions or topics"', html)
-        self.assertIn('id="graph-fallback"', html)
+        self.assertIn('id="graph-fallback" role="status" hidden', html)
+        self.assertIn("The 3D view is unavailable. Search questions and topics below", re.sub(r"\s+", " ", html))
         self.assertIn("<noscript>", html)
         self.assertIn('integrity="sha384-', html)
 

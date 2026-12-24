@@ -91,7 +91,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
@@ -125,7 +125,10 @@ jobs:
           zizmor --offline --format=github .github/workflows
 
   pr-success-comment:
-    if: github.event_name == 'pull_request'
+    # Fork PRs get a read-only GITHUB_TOKEN, so the comment would fail with 403.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
     needs: [validate, python, lint, workflows]
     runs-on: ubuntu-latest
     timeout-minutes: 5
