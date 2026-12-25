@@ -152,7 +152,7 @@ jobs:
 ```hcl
 # Backend and provider: state per environment per component, locked and encrypted
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
   backend "s3" {
     bucket       = "acme-tfstate-prod"
     key          = "prod/network/terraform.tfstate" # one state per component
