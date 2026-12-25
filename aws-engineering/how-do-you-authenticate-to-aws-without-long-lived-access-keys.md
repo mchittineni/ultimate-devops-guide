@@ -194,9 +194,9 @@ resource "aws_instance" "app" {
 # Find and kill the keys you already have
 aws iam generate-credential-report >/dev/null && \
 aws iam get-credential-report --query Content --output text | base64 -d \
-  | awk -F, 'NR==1 || ($9=="true")' | cut -d, -f1,9,10,11   # users with active keys
+  | awk -F, 'NR==1 || ($9=="true" || $14=="true")' | cut -d, -f1,9,10,11,14   # users with either key active
 
-aws iam deactivate-access-key --user-name legacy-ci --access-key-id AKIAIOSFODNN7EXAMPLE
+aws iam update-access-key --user-name legacy-ci --access-key-id AKIAIOSFODNN7EXAMPLE --status Inactive
 # ...verify nothing broke, then:
 aws iam delete-access-key --user-name legacy-ci --access-key-id AKIAIOSFODNN7EXAMPLE
 

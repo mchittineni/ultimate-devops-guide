@@ -52,7 +52,7 @@ gcloud run deploy orders-api --image=europe-docker.pkg.dev/acme/apps/orders:1.4.
 
 # Azure Functions Flex Consumption: instance size, scale ceiling, always-ready baseline.
 az functionapp create --resource-group rg-orders --name fn-orders-weu \
-  --storage-account stordersweu --flex-consumption-location westeurope \
+  --storage-account stordersweu --flexconsumption-location westeurope \
   --runtime python --runtime-version 3.12 --instance-memory 2048
 az functionapp scale config set --resource-group rg-orders --name fn-orders-weu \
   --maximum-instance-count 100
