@@ -54,7 +54,7 @@ Locking is what prevents the classic corruption case: two engineers run `apply` 
 ```hcl
 # backend.tf - remote state with native S3 locking and versioning
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
 
   backend "s3" {
     bucket       = "acme-tfstate-prod"
