@@ -81,8 +81,8 @@ wave 2  orders-web (x4) -> orders-app (x4) -> orders-db (x2)     chatty: move to
 ## Related Concepts
 
 - [[What is the difference between hard links and symbolic (soft) links in Linux?]] (`#571`): [What is the difference between hard links and symbolic (soft) links in Linux?](../linux-administration/what-is-the-difference-between-hard-links-and-symbolic-soft-links-in-linux.md)
+- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 - [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -216,10 +216,16 @@ stages:
 az pipelines run --name payments --branch main
 az pipelines runs show --id 4412 --query '[status,result,finishTime]'
 az pipelines variable-group list --project acme --query '[].[id,name,type]' -o table
-# who approved the last production deployment? (audit question)
+# List deployment records for environment 7
 az devops invoke --area distributedtask --resource environmentdeploymentrecords \
   --route-parameters project=acme environmentId=7 --api-version 7.1-preview
 ```
+
+**Who approved production?** Start with the deployment record for the attempt you want to audit. Its `owner.id` is the run ID. Get the [run timeline](https://learn.microsoft.com/en-us/rest/api/azure/devops/build/timeline/get?view=azure-devops-rest-7.1) with `GET .../_apis/build/builds/{runId}/timeline?api-version=7.1`. Match `stageName` and `stageAttempt` to the `Stage` record's `identifier` and `attempt`.
+
+Find the `Checkpoint` children whose `parentId` matches that stage record's `id`, then their `Checkpoint.Approval` children. Each approval child's `id` is an approval ID. These record types and this ID mapping rely on observed Azure Pipelines behaviour and are undocumented in the Timeline API. The environment ID isn't the approval ID. If several approval checks ran on that stage, confirm which one belongs to the production environment.
+
+Call [Approvals Get](https://learn.microsoft.com/en-us/rest/api/azure/devops/approvalsandchecks/approvals/get?view=azure-devops-rest-7.1) with `GET .../_apis/pipelines/approvals/{approvalId}?$expand=steps&api-version=7.1`. Read `actualApprover` on each approved step to identify who approved it. The `assignedApprover` can be a group.
 
 ## Interview tips
 
@@ -239,7 +245,7 @@ az devops invoke --area distributedtask --resource environmentdeploymentrecords 
 
 - [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
 - [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
