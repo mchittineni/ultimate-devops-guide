@@ -56,6 +56,7 @@ resource "aws_security_group_rule" "app_egress_https_only" {
 }
 
 resource "aws_networkfirewall_rule_group" "fqdn_allowlist" {
+  name     = "fqdn-allowlist"
   capacity = 100
   type     = "STATEFUL"
   rule_group {

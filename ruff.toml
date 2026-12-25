@@ -14,9 +14,10 @@ ignore = [
 "scripts/suggest_answer_links.py" = ["E402"]
 "scripts/build_knowledge_graph.py" = ["E402", "RUF001"] # RUF001: the zoom-out button label is a deliberate U+2212 minus
 "scripts/build_quiz_data.py" = ["E402"]
+"scripts/check_terraform_examples.py" = ["E402"]
 "scripts/inject_wikilinks.py" = ["E402"]
 "scripts/shuffle_quiz_options.py" = ["E402"]
 "tests/*" = ["E402"]
 
 [lint.isort]
-known-first-party = ["lib_content", "shuffle_quiz_options", "generate_indexes", "validate_content", "build_knowledge_graph", "build_quiz_data", "inject_wikilinks", "translate_lessons", "question_builder"]
+known-first-party = ["lib_content", "shuffle_quiz_options", "generate_indexes", "validate_content", "build_knowledge_graph", "build_quiz_data", "check_terraform_examples", "inject_wikilinks", "translate_lessons", "question_builder"]

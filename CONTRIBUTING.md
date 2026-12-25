@@ -138,6 +138,7 @@ A few linter conventions worth knowing, all deliberate and encoded in `.markdown
 Fill in the [pull request template](./.github/pull_request_template.md). On every pull request CI runs:
 
 - `validate_content.py`, plus `--check` mode of the index, related-concepts, knowledge-graph, and quiz-feed generators, so committed output can never drift from the question files.
+- `check_terraform_examples.py`, which parses every `hcl` block with `terraform fmt`. It needs Terraform on your `PATH` if you run it locally.
 - Prettier and markdownlint, at the versions pinned in [`validate-and-format.yml`](./.github/workflows/validate-and-format.yml).
 - `ruff check`, `ruff format --check`, and the unit tests under `tests/`.
 - `actionlint` and the `zizmor` security audit over the workflows.

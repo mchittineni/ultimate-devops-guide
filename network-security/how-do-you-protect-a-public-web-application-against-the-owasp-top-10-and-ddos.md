@@ -90,19 +90,25 @@ Headers and platform controls that cost nothing: **HSTS**, **CSP** (the real mit
 resource "aws_wafv2_web_acl" "edge" {
   name  = "edge-protection"
   scope = "CLOUDFRONT"
-  default_action { allow {} }
+  default_action {
+    allow {}
+  }
 
   rule {
     name     = "AWSManagedCommonRuleSet"
     priority = 10
-    override_action { count {} } # <- COUNT first; switch to none{} after tuning
+    override_action {
+      count {} # <- COUNT first; switch to none{} after tuning
+    }
     statement {
       managed_rule_group_statement {
         vendor_name = "AWS"
         name        = "AWSManagedRulesCommonRuleSet"
         rule_action_override { # tune specific rules, not the whole set
-          name           = "SizeRestrictions_BODY"
-          action_to_use { count {} }
+          name = "SizeRestrictions_BODY"
+          action_to_use {
+            count {}
+          }
         }
       }
     }
@@ -116,7 +122,9 @@ resource "aws_wafv2_web_acl" "edge" {
   rule {
     name     = "RateLimitLogin"
     priority = 20
-    action { block {} }
+    action {
+      block {}
+    }
     statement {
       rate_based_statement {
         limit              = 100 # per 5 minutes
@@ -125,7 +133,9 @@ resource "aws_wafv2_web_acl" "edge" {
           byte_match_statement {
             positional_constraint = "STARTS_WITH"
             search_string         = "/login"
-            field_to_match { uri_path {} }
+            field_to_match {
+              uri_path {}
+            }
             text_transformation {
               priority = 0
               type = "LOWERCASE"
@@ -144,7 +154,9 @@ resource "aws_wafv2_web_acl" "edge" {
   rule { # bot control: challenge rather than block, to avoid false positives
     name     = "BotControl"
     priority = 30
-    override_action { none {} }
+    override_action {
+      none {}
+    }
     statement {
       managed_rule_group_statement {
         vendor_name = "AWS"
