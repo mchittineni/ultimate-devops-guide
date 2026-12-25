@@ -35,12 +35,16 @@ tags:
 resource "aws_wafv2_web_acl" "app" {
   name  = "app-waf"
   scope = "REGIONAL"
-  default_action { allow {} }
+  default_action {
+    allow {}
+  }
 
   rule {
     name     = "common-rule-set"
     priority = 1
-    override_action { count {} }        # start in count mode, then switch to none {}
+    override_action {
+      count {} # start in count mode, then switch to none {}
+    }
     statement {
       managed_rule_group_statement {
         vendor_name = "AWS"
