@@ -26,7 +26,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D-граф знаний](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 Переведённые уроки](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ru) · [📋 Полный список вопросов (на английском)](../README.md#-all-questions) · [🤝 Как помочь проекту](../CONTRIBUTING.md)
+[🌐 3D-граф знаний](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Тренировочный тест](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Переведённые уроки](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ru) · [📋 Полный список вопросов (на английском)](../README.md#-all-questions) · [🤝 Как помочь проекту](../CONTRIBUTING.md)
 
 ⭐ Поставьте звезду проекту, если он помог вам получить работу.
 
@@ -42,6 +42,14 @@
 Исследуйте все вопросы и темы визуально: связи между ними, сквозные понятия и живые фильтры по сложности, области или ключевому слову.
 
 👉 **[Открыть интерактивный 3D-граф знаний](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 Тренировочный тест
+
+Проверьте себя перед собеседованием. Тест на английском языке.
+
+👉 **[Открыть тренировочный тест](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

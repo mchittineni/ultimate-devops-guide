@@ -26,7 +26,7 @@ Her yanıt size sesli söyleyebileceğiniz kısa bir cevap, arkasındaki ayrınt
 
 <!-- BADGES:END -->
 
-[🌐 3B Bilgi Grafiği](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 Çevrilmiş dersler](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/tr) · [📋 Tüm soruların dizini (İngilizce)](../README.md#-all-questions) · [🤝 Katkıda bulunma](../CONTRIBUTING.md)
+[🌐 3B Bilgi Grafiği](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Alıştırma testi](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Çevrilmiş dersler](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/tr) · [📋 Tüm soruların dizini (İngilizce)](../README.md#-all-questions) · [🤝 Katkıda bulunma](../CONTRIBUTING.md)
 
 ⭐ İşi almanıza yardımcı olursa projeye yıldız verin.
 
@@ -42,6 +42,14 @@ Her yanıt size sesli söyleyebileceğiniz kısa bir cevap, arkasındaki ayrınt
 Tüm soruları ve konuları görsel olarak keşfedin: aralarındaki ilişkiler, konular arası kavramlar ve zorluk, alan ya da anahtar kelimeye göre canlı filtreler.
 
 👉 **[Etkileşimli 3B bilgi grafiğini açın](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 Alıştırma testi
+
+Mülakattan önce kendinizi sınayın. Test İngilizcedir.
+
+👉 **[Alıştırma testini açın](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

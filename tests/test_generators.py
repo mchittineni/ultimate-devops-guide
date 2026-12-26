@@ -23,7 +23,7 @@ from build_knowledge_graph import embed_json, render_html
 from generate_indexes import render_badges, render_headline
 from lib_content import Question, Topic, parse_frontmatter
 from shuffle_quiz_options import shuffle_options
-from validate_content import check_quiz_balance, manifest_problems, quiz_balance, slugify
+from validate_content import check_quiz_balance, manifest_problems, missing_site_links, quiz_balance, slugify
 
 
 def make_topics() -> list[Topic]:
@@ -63,6 +63,21 @@ class ManifestTests(unittest.TestCase):
     def test_marked_excerpt_is_skipped(self):
         excerpt = self.INCOMPLETE.replace("kind:", "# excerpt: selector omitted\nkind:")
         self.assertEqual(manifest_problems(excerpt), [])
+
+
+class SiteLinkTests(unittest.TestCase):
+    SITE = "https://mchittineni.github.io/ultimate-devops-guide/"
+    ENGLISH = f"[Graph]({SITE}) and [Quiz]({SITE}practice/), again: [quiz]({SITE}practice/). [Docs](./docs/x.md)"
+
+    def test_same_links_in_other_words_pass(self):
+        page = f"[Cuestionario]({self.SITE}practice/) · [Grafo]({self.SITE}) · [Extra]({self.SITE}more/)"
+        self.assertEqual(missing_site_links(self.ENGLISH, page), [])
+
+    def test_missing_link_is_reported_once(self):
+        self.assertEqual(missing_site_links(self.ENGLISH, f"[Grafo]({self.SITE})"), [f"{self.SITE}practice/"])
+
+    def test_a_longer_address_does_not_count(self):
+        self.assertEqual(missing_site_links(self.ENGLISH, f"[Quiz]({self.SITE}practice/)"), [self.SITE])
 
 
 def make_quiz_topics(answers: list[int], options: list[str], explanation: str = "") -> list[Topic]:

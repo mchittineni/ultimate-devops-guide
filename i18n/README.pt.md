@@ -26,7 +26,7 @@ Cada resposta traz uma resposta curta para você dizer em voz alta, o detalhe e 
 
 <!-- BADGES:END -->
 
-[🌐 Grafo de conhecimento 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 Lições traduzidas](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/pt) · [📋 Índice completo de perguntas (inglês)](../README.md#-all-questions) · [🤝 Como contribuir](../CONTRIBUTING.md)
+[🌐 Grafo de conhecimento 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz de prática](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Lições traduzidas](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/pt) · [📋 Índice completo de perguntas (inglês)](../README.md#-all-questions) · [🤝 Como contribuir](../CONTRIBUTING.md)
 
 ⭐ Dê uma estrela ao projeto se ele ajudar você a conquistar a vaga.
 
@@ -42,6 +42,14 @@ Cada resposta traz uma resposta curta para você dizer em voz alta, o detalhe e 
 Explore visualmente todas as perguntas e todos os temas: as relações entre eles, os conceitos que cruzam temas e filtros em tempo real por dificuldade, área ou palavra-chave.
 
 👉 **[Abrir o grafo de conhecimento 3D interativo](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 Quiz de prática
+
+Teste seus conhecimentos antes da entrevista. O quiz está em inglês.
+
+👉 **[Abrir o quiz de prática](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

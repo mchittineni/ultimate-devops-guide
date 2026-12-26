@@ -257,6 +257,14 @@ def check_manifests(topics, errors: list[str]) -> None:
         errors.extend(f"{rel}: {problem}" for problem in manifest_problems(q.body))
 
 
+SITE_LINK_RE = re.compile(r"\]\((https://mchittineni\.github\.io/ultimate-devops-guide/[^)\s]*)\)")
+
+
+def missing_site_links(english: str, page: str) -> list[str]:
+    """Links to the published site that are in ``english`` but not in ``page``."""
+    return sorted(set(SITE_LINK_RE.findall(english)) - set(SITE_LINK_RE.findall(page)))
+
+
 def check_indexes(topics, errors: list[str]) -> None:
     """Fail if generated indexes are stale relative to the question files."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -302,6 +310,8 @@ def check_indexes(topics, errors: list[str]) -> None:
         ):
             if normalize_markdown(payload) not in page:
                 errors.append(f"{rel}: {marker} block is stale - run `python3 scripts/generate_indexes.py`")
+        for link in missing_site_links(root, page):
+            errors.append(f"{rel}: missing site link {link} - it is in the English README.md")
 
 
 def check_orphan_files(errors: list[str]) -> None:

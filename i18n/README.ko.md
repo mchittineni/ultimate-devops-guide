@@ -26,7 +26,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D 지식 그래프](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 번역된 레슨](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ko) · [📋 전체 질문 색인(영어)](../README.md#-all-questions) · [🤝 기여하기](../CONTRIBUTING.md)
+[🌐 3D 지식 그래프](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 연습 퀴즈](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 번역된 레슨](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ko) · [📋 전체 질문 색인(영어)](../README.md#-all-questions) · [🤝 기여하기](../CONTRIBUTING.md)
 
 ⭐ 원하는 직무를 얻는 데 도움이 되었다면 프로젝트에 스타를 눌러 주세요.
 
@@ -42,6 +42,14 @@
 모든 질문과 주제를 시각적으로 탐색하세요. 서로 간의 관계, 주제를 넘나드는 개념, 난이도·분야·키워드별 실시간 필터를 제공합니다.
 
 👉 **[인터랙티브 3D 지식 그래프 열기](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 연습 퀴즈
+
+면접 전에 실력을 점검해 보세요. 퀴즈는 영어로 제공됩니다.
+
+👉 **[연습 퀴즈 열기](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 
