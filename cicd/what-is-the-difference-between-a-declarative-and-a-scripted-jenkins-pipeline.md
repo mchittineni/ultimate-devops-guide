@@ -90,7 +90,7 @@ pipeline {
     }
 
     stage('Deploy to prod') {
-      when { branch 'main'; beforeAgent true }    // decide before allocating an agent
+      when { beforeInput true; branch 'main' }    // decide before asking for approval or allocating an agent
       options { timeout(time: 1, unit: 'HOURS') } // an abandoned approval times out
       input { message 'Deploy to production?'; ok 'Ship it' } // waits BEFORE the agent is allocated
       agent { label 'deployer' }
