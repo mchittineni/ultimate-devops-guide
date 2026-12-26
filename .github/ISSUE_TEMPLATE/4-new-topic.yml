@@ -59,11 +59,13 @@ body:
       options:
         - Foundations
         - Containers and Kubernetes
-        - Automation and Delivery
-        - Cloud
-        - Security
+        - Delivery and Automation
+        - Cloud Providers
+        - Architecture and Scale
         - Reliability and Operations
-        - Advanced and Specialised
+        - Security
+        - Platform and Leadership
+        - Interview Prep
         - Not sure
     validations:
       required: false
