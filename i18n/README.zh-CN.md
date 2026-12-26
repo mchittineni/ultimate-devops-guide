@@ -26,7 +26,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D 知识图谱](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 已翻译的课程](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/zh-CN) · [📋 完整题目索引（英文）](../README.md#-all-questions) · [🤝 参与贡献](../CONTRIBUTING.md)
+[🌐 3D 知识图谱](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 练习测验](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 已翻译的课程](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/zh-CN) · [📋 完整题目索引（英文）](../README.md#-all-questions) · [🤝 参与贡献](../CONTRIBUTING.md)
 
 ⭐ 如果这个项目帮你拿到了心仪的岗位，请给它点个 Star。
 
@@ -42,6 +42,14 @@
 以可视化方式浏览所有题目和主题：它们之间的关联、跨主题的概念，并可按难度、领域或关键词实时筛选。
 
 👉 **[打开交互式 3D 知识图谱](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 练习测验
+
+面试前先自测一下。测验内容为英文。
+
+👉 **[打开练习测验](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

@@ -26,7 +26,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D नॉलेज ग्राफ़](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 अनुवादित पाठ](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/hi) · [📋 सभी सवालों की पूरी सूची (अंग्रेज़ी)](../README.md#-all-questions) · [🤝 योगदान करें](../CONTRIBUTING.md)
+[🌐 3D नॉलेज ग्राफ़](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 अभ्यास क्विज़](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 अनुवादित पाठ](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/hi) · [📋 सभी सवालों की पूरी सूची (अंग्रेज़ी)](../README.md#-all-questions) · [🤝 योगदान करें](../CONTRIBUTING.md)
 
 ⭐ अगर यह प्रोजेक्ट आपको नौकरी पाने में मदद करे, तो इसे स्टार दें।
 
@@ -42,6 +42,14 @@
 सभी सवालों और विषयों को विज़ुअल रूप में देखें: उनके आपसी संबंध, कई विषयों में फैली अवधारणाएँ, और कठिनाई, क्षेत्र या कीवर्ड के आधार पर लाइव फ़िल्टर।
 
 👉 **[इंटरैक्टिव 3D नॉलेज ग्राफ़ खोलें](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 अभ्यास क्विज़
+
+इंटरव्यू से पहले खुद को परखें। क्विज़ अंग्रेज़ी में है।
+
+👉 **[अभ्यास क्विज़ खोलें](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 
