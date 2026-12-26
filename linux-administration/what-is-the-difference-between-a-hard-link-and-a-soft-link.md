@@ -57,7 +57,7 @@ tags:
 ### The gotchas that come up in real work
 
 - **Editing through a link.** Editors differ: a tool that writes in place (`>>`, `sed -i --follow-symlinks`) affects the shared inode; a tool that writes a temp file and renames (`sed -i` by default, many editors) **replaces the symlink or breaks the hard-link relationship**. This is why "I edited the file and the other copy did not change" happens with hard links, and why `sed -i` on a symlink can leave you with a regular file where a link used to be.
-- **`cp` follows symlinks by default**; use `cp -a` (or `-P`/`-d`) to preserve them. Copying a tree of symlinks without `-a` silently turns them into duplicated files, which is a common way to inflate a build artefact.
+- **GNU `cp -r` keeps symlinks; `cp -rL` follows them** and turns them into duplicated files, which is a common way to inflate a build artefact. `cp -a` keeps symlinks too, plus permissions, times, and ownership. Without `-r`, `cp link copy` does follow the link unless you add `-P` or `-d`. On macOS `cp -r` follows symlinks, so use `cp -a` in scripts that run on both.
 - **`tar` and Docker `COPY`** follow their own rules; `tar -h` dereferences, and a Dockerfile `COPY` of a symlink pointing outside the build context simply fails.
 - **`rm` on a symlink to a directory**: `rm -rf mylink/` (with the trailing slash) can act on the **target's contents**, while `rm mylink` removes just the link. Getting this wrong deletes real data.
 - **Relative versus absolute symlink targets**: a relative target survives moving the whole tree (and works inside a `chroot` or container); an absolute one breaks. Prefer relative for anything that might be relocated, and use `ln -sfn` plus `readlink -f` to verify.
@@ -103,8 +103,9 @@ find /backup/2026-08-10 -links +1 | head      # the shared files
 
 ```bash
 # Gotchas, demonstrated
-cp -a  src/ dst/            # preserves symlinks (use this)
-cp -r  src/ dst/            # DEREFERENCES them: duplicated data, larger artefact
+cp -a  src/ dst/            # keeps symlinks, permissions, times and ownership (use this)
+cp -r  src/ dst/            # GNU cp: keeps symlinks, but not times or ownership
+cp -rL src/ dst/            # DEREFERENCES them: duplicated data, larger artefact
 
 # find every name for one inode
 find / -xdev -samefile /var/lib/app/data.db 2>/dev/null
@@ -123,7 +124,7 @@ namei -l    /opt/app/current/VERSION   # every component's type and permissions
 - Prove it the way you would in a shell - `ls -li` showing an identical inode number and a link count of 2. Being able to say "the second column of `ls -l` is the link count" reads as familiarity rather than recall.
 - Give one real use for each: a symlink for `current → 1.9.0` release switching (and note the swap is atomic, which is why it is a deployment primitive), and hard links for `rsync --link-dest` incremental backups.
 - Volunteer the editing gotcha - tools that write a temp file and rename break the hard-link relationship or replace the symlink - because it explains a class of confusing bugs.
-- Mention `cp -a` versus `cp -r` for preserving links, and `find -xtype l` for dangling symlinks. Small, practical, and they signal you have cleaned up a real filesystem.
+- Mention that GNU `cp -r` keeps symlinks, `cp -rL` follows them, and `cp -a` also keeps permissions, times, and ownership, and `find -xtype l` for dangling symlinks. Small, practical, and they signal you have cleaned up a real filesystem.
 - If Kubernetes comes up, note that mounted ConfigMaps and Secrets are directories of symlinks into a versioned directory, which is how atomic updates work - and why `subPath` mounts never refresh. That connects a Linux fundamental to a container problem, which is exactly the kind of link interviewers reward. See [what is Linux File System Hierarchy](./what-is-linux-file-system-hierarchy.md), [basic Linux commands every DevOps engineer should know](./what-are-the-basic-linux-commands-every-devops-engineer-should-know.md), and [how do you manage disks, filesystems, and LVM on Linux](./how-do-you-manage-disks-filesystems-and-lvm-on-linux.md).
 
 <!-- BEGIN GENERATED RELATED TOPICS -->

@@ -78,6 +78,13 @@ Simple but frequently asked: **ingress** is traffic entering your network or wor
 
 ```nginx
 # Reverse proxy: one public origin, TLS terminated, routed by path, CORS handled here
+
+# CORS allowlist (http context): any other origin maps to "", and nginx sends no header for an empty value
+map $http_origin $cors_origin {
+  default                                     "";
+  "~*^https://(app|admin)\.example\.com$"     $http_origin;
+}
+
 server {
   listen 443 ssl;
   http2 on;   # nginx 1.25.1+; the old `listen ... http2` parameter is deprecated
@@ -104,12 +111,12 @@ server {
 
   # if the API must live on another origin, the SERVER opts in - specifically
   location /api/v2/ {
-    if ($http_origin ~* '^https://(app|admin)\.example\.com$') {
-      add_header Access-Control-Allow-Origin      $http_origin always;  # not "*"
-      add_header Access-Control-Allow-Credentials true always;
-      add_header Access-Control-Allow-Headers     "Authorization,Content-Type" always;
-      add_header Access-Control-Max-Age           86400 always;
-    }
+    # set here, not inside an "if": the preflight response below inherits them
+    add_header Access-Control-Allow-Origin      $cors_origin always;  # not "*"
+    add_header Access-Control-Allow-Credentials true always;
+    add_header Access-Control-Allow-Methods     "GET,POST,PUT,PATCH,DELETE" always;
+    add_header Access-Control-Allow-Headers     "Authorization,Content-Type" always;
+    add_header Access-Control-Max-Age           86400 always;
     if ($request_method = OPTIONS) { return 204; }   # answer the preflight
     proxy_pass http://api-v2:8080/;
   }

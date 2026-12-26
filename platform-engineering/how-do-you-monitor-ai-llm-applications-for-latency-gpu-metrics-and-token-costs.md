@@ -20,11 +20,11 @@ Monitoring generative AI workloads requires expanding traditional RED (Rate, Err
 ### 1. GPU Hardware Telemetry (NVIDIA DCGM Exporter)
 
 - **DCGM Exporter:** Scrapes low-level GPU metrics via the NVIDIA Data Center GPU Manager (DCGM) and exposes them to Prometheus.
-- **Key DCGM Metrics:**
-  - `DCGM_FI_DEV_GPU_UTIL`: GPU compute core utilization percentage.
-  - `DCGM_FI_DEV_FB_USED` / `DCGM_FI_DEV_FB_FREE`: Frame buffer (VRAM) memory allocation.
-  - `DCGM_FI_DEV_POWER_USAGE`: Power draw in watts (crucial for energy & cooling management).
-  - `DCGM_FI_DEV_XID_ERRORS`: Hardware errors reported by the GPU driver (e.g. XID 31 memory fault).
+- **Key DCGM Metrics** (default names since DCGM Exporter 4.9.0; the 4.8.4 names are in brackets):
+  - `DCGM_FI_DEV_GPU_UTIL_RATIO` (`DCGM_FI_DEV_GPU_UTIL`): GPU utilization as a ratio from 0 to 1 (was a percentage).
+  - `DCGM_FI_DEV_FB_USED_BYTES` / `DCGM_FI_DEV_FB_FREE_BYTES` (`DCGM_FI_DEV_FB_USED` / `DCGM_FI_DEV_FB_FREE`): Frame buffer (VRAM) memory in bytes (was MiB).
+  - `DCGM_FI_DEV_BOARD_POWER_WATTS` (`DCGM_FI_DEV_POWER_USAGE`): Power draw in watts (crucial for energy & cooling management).
+  - `DCGM_FI_DEV_XID_ERROR` (`DCGM_FI_DEV_XID_ERRORS`): Code of the last XID error reported by the GPU driver (e.g. XID 31 memory fault). It is a gauge that holds the code, not a count.
 
 ### 2. Streaming LLM Inference Metrics
 
@@ -99,20 +99,23 @@ def track_llm_inference(prompt: str, model_name: str, team_id: str):
     TOKEN_COUNTER.labels(type="completion", model=model_name, team=team_id).inc(completion_tokens)
 ```
 
-Useful Grafana PromQL Queries:
+Useful Grafana PromQL Queries (DCGM Exporter 4.9.0 or later):
 
 ```promql
 # Average GPU VRAM Utilization percentage across node pool
-sum(DCGM_FI_DEV_FB_USED) / sum(DCGM_FI_DEV_FB_USED + DCGM_FI_DEV_FB_FREE) * 100
+sum(DCGM_FI_DEV_FB_USED_BYTES) / sum(DCGM_FI_DEV_FB_USED_BYTES + DCGM_FI_DEV_FB_FREE_BYTES) * 100
 
-# GPU Hardware XID Errors (Alert if > 0)
-sum(increase(DCGM_FI_DEV_XID_ERRORS[5m])) by (pod, gpu)
+# GPU XID error alert: the value is the last error code, so compare it, do not use increase()
+DCGM_FI_DEV_XID_ERROR > 0
+
+# To count errors, enable the counter DCGM_EXP_XID_ERRORS_TOTAL in the exporter's metrics CSV and use increase() on it.
+# A series only appears with its first error, so increase() misses that one. Keep the gauge for the alert.
 ```
 
 ## Interview tips
 
 - Define **TTFT** (Time to First Token) vs **ITL** (Inter-Token Latency) clearly: TTFT reflects model startup/prompt processing time, while ITL reflects generation throughput.
-- Know the critical **DCGM metrics**: `DCGM_FI_DEV_GPU_UTIL`, `DCGM_FI_DEV_FB_USED`, and `DCGM_FI_DEV_XID_ERRORS`.
+- Know the critical **DCGM metrics**: `DCGM_FI_DEV_GPU_UTIL_RATIO`, `DCGM_FI_DEV_FB_USED_BYTES`, and `DCGM_FI_DEV_XID_ERROR`.
 - Explain how **AI FinOps** operates: tracking token usage at the API Gateway level (e.g. Kong, Ambassador, or LiteLLM Proxy) allows enforcing per-team rate limits and cost budgets.
 
 <!-- BEGIN GENERATED RELATED TOPICS -->
@@ -120,8 +123,8 @@ sum(increase(DCGM_FI_DEV_XID_ERRORS[5m])) by (pod, gpu)
 ## Related Concepts
 
 - [[What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?]] (`#644`): [What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)
+- [[How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?]] (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
 - [[How do you secure LLM applications and AI agents against prompt injection?]] (`#763`): [How do you secure LLM applications and AI agents against prompt injection?](../devsecops/how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection.md)
-- [[How do you implement real-time Kubernetes cost monitoring using OpenCost or Kubecost?]] (`#246`): [How do you implement real-time Kubernetes cost monitoring using OpenCost or Kubecost?](../cloud-cost-optimization/how-do-you-implement-real-time-kubernetes-cost-monitoring-using-opencost-or-kubecost.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -519,16 +519,16 @@
           "topic": "site-reliability-engineering"
         },
         {
+          "id": 687,
+          "slug": "how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus",
+          "title": "How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?",
+          "topic": "infrastructure-monitoring"
+        },
+        {
           "id": 763,
           "slug": "how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection",
           "title": "How do you secure LLM applications and AI agents against prompt injection?",
           "topic": "devsecops"
-        },
-        {
-          "id": 246,
-          "slug": "how-do-you-implement-real-time-kubernetes-cost-monitoring-using-opencost-or-kubecost",
-          "title": "How do you implement real-time Kubernetes cost monitoring using OpenCost or Kubecost?",
-          "topic": "cloud-cost-optimization"
         }
       ],
       "quiz": null
