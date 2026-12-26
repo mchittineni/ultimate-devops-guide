@@ -20,8 +20,8 @@ SCRIPTS = REPO_ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
 from build_knowledge_graph import embed_json, render_html
-from generate_indexes import render_badges, render_headline
-from lib_content import Question, Topic, parse_frontmatter
+from generate_indexes import grouped_topics, render_badges, render_headline
+from lib_content import Question, Topic, load_topics, parse_frontmatter
 from shuffle_quiz_options import shuffle_options
 from validate_content import check_quiz_balance, manifest_problems, quiz_balance, slugify
 
@@ -179,6 +179,15 @@ class CommittedOutputIsFreshTests(unittest.TestCase):
     def assert_check_passes(self, script: str, *args: str) -> None:
         result = run_script(script, *args)
         self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+    def test_new_topic_form_matches_table_of_contents(self):
+        form = REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "4-new-topic.yml"
+        # Read the plain list in the group dropdown without adding a YAML dependency.
+        field = form.read_text(encoding="utf-8").split("id: group", 1)[1].split("  - type:", 1)[0]
+        options = field.split("options:", 1)[1].split("validations:", 1)[0]
+        names = re.findall(r"^\s*- (.+)$", options, re.MULTILINE)
+        groups = [name for name, _, _ in grouped_topics(load_topics())]
+        self.assertEqual(names, [*groups, "Not sure"])
 
     def test_indexes(self):
         self.assert_check_passes("generate_indexes.py", "--check")
