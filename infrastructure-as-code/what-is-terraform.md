@@ -31,7 +31,7 @@ Key commands: `init`, `fmt`, `validate`, `plan`, `apply`, `destroy`, `test`, `st
 
 ```hcl
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
   required_providers { aws = { source = "hashicorp/aws", version = "~> 6.0" } }
   backend "s3" {
     bucket       = "acme-tfstate"

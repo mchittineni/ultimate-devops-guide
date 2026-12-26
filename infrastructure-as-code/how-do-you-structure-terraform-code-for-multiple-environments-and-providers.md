@@ -124,7 +124,7 @@ Per-environment `terraform.tfvars` committed to Git for non-secret values; secre
 ```hcl
 # live/prod/platform/main.tf - a thin composition root: modules + variables, nothing clever
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
   required_providers { aws = { source = "hashicorp/aws", version = "~> 6.0" } }
 
   backend "s3" {                                   # one state per environment per layer
