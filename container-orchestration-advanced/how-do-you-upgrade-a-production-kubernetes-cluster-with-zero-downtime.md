@@ -72,7 +72,7 @@ for n in $(kubectl get nodes -l version=old -o name); do
     --timeout=15m --grace-period=60          # blocks if a PDB cannot be satisfied
   aws autoscaling terminate-instance-in-auto-scaling-group \
     --instance-id "$(kubectl get "$n" -o jsonpath='{.spec.providerID}' | awk -F/ '{print $NF}')" \
-    --should-decrement-desired-capacity false
+    --no-should-decrement-desired-capacity
   kubectl wait --for=condition=Ready nodes -l version=new --timeout=10m
 done
 
