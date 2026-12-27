@@ -180,7 +180,7 @@ terraform state list | grep aws_instance   # verify the new addresses
 
 - [[How do you manage Ansible inventories and variables across environments?]] (`#469`): [How do you manage Ansible inventories and variables across environments?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)
 - [[What are VPC endpoints, and when do you use a gateway versus an interface endpoint?]] (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
-- [[What is Bicep and how does it compare to ARM templates?]] (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
+- [[How do you structure an Ansible role and share it through Galaxy?]] (`#468`): [How do you structure an Ansible role and share it through Galaxy?](../configuration-management/how-do-you-structure-an-ansible-role-and-share-it-through-galaxy.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

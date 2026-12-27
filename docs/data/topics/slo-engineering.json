@@ -440,16 +440,16 @@
           "topic": "monitoring-and-logging"
         },
         {
+          "id": 303,
+          "slug": "how-do-you-design-a-serverless-system-for-production",
+          "title": "How do you design a serverless system for production?",
+          "topic": "serverless-architecture"
+        },
+        {
           "id": 659,
           "slug": "what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems",
           "title": "What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?",
           "topic": "serverless-architecture"
-        },
-        {
-          "id": 150,
-          "slug": "what-is-a-service-level-indicator-sli",
-          "title": "What is a Service Level Indicator (SLI)?",
-          "topic": "advanced-devops-cloud"
         }
       ],
       "quiz": {
