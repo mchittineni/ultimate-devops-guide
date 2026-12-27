@@ -64,9 +64,9 @@ def handler(event, context):
                     ConditionExpression=(
                         "attribute_not_exists(pk) OR "
                         "(#s = :in_progress AND lease_until <= :now) OR "
-                        "(#s = :done AND ttl <= :now)"
+                        "(#s = :done AND #ttl <= :now)"
                     ),
-                    ExpressionAttributeNames={"#s": "state"},
+                    ExpressionAttributeNames={"#s": "state", "#ttl": "ttl"},
                     ExpressionAttributeValues={
                         ":in_progress": "IN_PROGRESS",
                         ":done": "COMPLETED",
@@ -86,8 +86,8 @@ def handler(event, context):
             process(body)                               # may raise: record stays IN_PROGRESS, retry allowed
             seen.update_item(                           # only now is the key permanently suppressed
                 Key={"pk": key},
-                UpdateExpression="SET #s = :done, ttl = :ttl REMOVE lease_until",
-                ExpressionAttributeNames={"#s": "state"},
+                UpdateExpression="SET #s = :done, #ttl = :ttl REMOVE lease_until",
+                ExpressionAttributeNames={"#s": "state", "#ttl": "ttl"},
                 ExpressionAttributeValues={
                     ":done": "COMPLETED",
                     ":ttl": int(time.time()) + 86400,
