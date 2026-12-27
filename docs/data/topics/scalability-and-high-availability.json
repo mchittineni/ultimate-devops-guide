@@ -76,15 +76,15 @@
       ],
       "related": [
         {
-          "id": 186,
-          "slug": "how-do-you-calculate-composite-availability-across-dependencies",
-          "title": "How do you calculate composite availability across dependencies?",
-          "topic": "sla-management"
-        },
-        {
           "id": 185,
           "slug": "how-do-you-calculate-allowed-downtime-for-an-availability-target",
           "title": "How do you calculate allowed downtime for an availability target?",
+          "topic": "sla-management"
+        },
+        {
+          "id": 186,
+          "slug": "how-do-you-calculate-composite-availability-across-dependencies",
+          "title": "How do you calculate composite availability across dependencies?",
           "topic": "sla-management"
         },
         {

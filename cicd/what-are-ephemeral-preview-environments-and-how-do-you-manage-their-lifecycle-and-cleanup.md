@@ -111,7 +111,7 @@ kubectl get ns -l preview=true -o json \
 
 - [[How do you provide self-service environments to developers?]] (`#227`): [How do you provide self-service environments to developers?](../platform-engineering/how-do-you-provide-self-service-environments-to-developers.md)
 - [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
-- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
+- [[What is Pulumi and how does it compare to Terraform?]] (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

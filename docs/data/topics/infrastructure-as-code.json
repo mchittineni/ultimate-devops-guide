@@ -568,10 +568,10 @@
           "topic": "aws-engineering"
         },
         {
-          "id": 203,
-          "slug": "what-is-bicep-and-how-does-it-compare-to-arm-templates",
-          "title": "What is Bicep and how does it compare to ARM templates?",
-          "topic": "azure-engineering"
+          "id": 468,
+          "slug": "how-do-you-structure-an-ansible-role-and-share-it-through-galaxy",
+          "title": "How do you structure an Ansible role and share it through Galaxy?",
+          "topic": "configuration-management"
         }
       ],
       "quiz": null

@@ -634,16 +634,16 @@
           "topic": "slo-engineering"
         },
         {
-          "id": 298,
-          "slug": "how-do-you-load-test-safely-against-production",
-          "title": "How do you load test safely against production?",
-          "topic": "performance-testing"
-        },
-        {
           "id": 544,
           "slug": "what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence",
           "title": "What are Cloud Availability Zones and how are they engineered for fault independence?",
           "topic": "cloud-platforms"
+        },
+        {
+          "id": 298,
+          "slug": "how-do-you-load-test-safely-against-production",
+          "title": "How do you load test safely against production?",
+          "topic": "performance-testing"
         }
       ],
       "quiz": {
