@@ -55,7 +55,7 @@ This is the part most candidates miss. A clean CI runner has an empty local cach
 - `docker buildx build --cache-from type=registry,ref=repo/app:buildcache --cache-to type=registry,ref=repo/app:buildcache,mode=max` - push and pull the cache through your registry. `mode=max` also exports intermediate stage layers, which is what makes multi-stage builds cache properly.
 - **Cache mounts** for package managers: `RUN --mount=type=cache,target=/root/.m2 mvn package` keeps the dependency cache outside the layer, so it neither bloats the image nor invalidates on manifest changes. The catch is that a cache mount belongs to the builder and is **not** exported by `--cache-to`, so on a fresh runner it starts empty.
 - In GitHub Actions, `type=gha` is the registry cache idea backed by the Actions cache.
-- **Keep the builder, not just the cache.** A builder that outlives the job keeps both the layer cache and the cache mounts, with nothing to import. Run your own BuildKit and connect to it with the buildx `remote` driver, or use a hosted builder such as Docker Build Cloud or [Depot](https://depot.dev/docs/container-builds/overview).
+- **Keep the builder, not just the cache.** A builder that outlives the job keeps both the layer cache and the cache mounts, with nothing to import. Run your own BuildKit and connect to it with the buildx `remote` driver, or use a hosted builder such as [Docker Build Cloud](https://docs.docker.com/build-cloud/) or [Depot](https://depot.dev/docs/container-builds/overview).
 - Pull the previous image before building if you use the legacy builder, or the daemon has nothing to compare against.
 
 ### Layer count is not the metric
