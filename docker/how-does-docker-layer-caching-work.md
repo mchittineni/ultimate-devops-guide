@@ -53,8 +53,9 @@ Every instruction historically produced an intermediate image; those are cache e
 This is the part most candidates miss. A clean CI runner has an empty local cache, so all your careful ordering achieves nothing unless you import cache from somewhere:
 
 - `docker buildx build --cache-from type=registry,ref=repo/app:buildcache --cache-to type=registry,ref=repo/app:buildcache,mode=max` - push and pull the cache through your registry. `mode=max` also exports intermediate stage layers, which is what makes multi-stage builds cache properly.
-- **Cache mounts** for package managers: `RUN --mount=type=cache,target=/root/.m2 mvn -o package` keeps the dependency cache outside the layer, so it neither bloats the image nor invalidates on manifest changes.
-- In GitHub Actions, `type=gha` is the same idea backed by the Actions cache.
+- **Cache mounts** for package managers: `RUN --mount=type=cache,target=/root/.m2 mvn package` keeps the dependency cache outside the layer, so it neither bloats the image nor invalidates on manifest changes. The catch is that a cache mount belongs to the builder and is **not** exported by `--cache-to`, so on a fresh runner it starts empty.
+- In GitHub Actions, `type=gha` is the registry cache idea backed by the Actions cache.
+- **Keep the builder, not just the cache.** A builder that outlives the job keeps both the layer cache and the cache mounts, with nothing to import. Run your own BuildKit and connect to it with the buildx `remote` driver, or use a hosted builder such as Docker Build Cloud or [Depot](https://depot.dev/docs/container-builds/overview).
 - Pull the previous image before building if you use the legacy builder, or the daemon has nothing to compare against.
 
 ### Layer count is not the metric
@@ -72,9 +73,10 @@ WORKDIR /src
 COPY pom.xml .
 RUN --mount=type=cache,target=/root/.m2 mvn -B dependency:go-offline
 
-# 2. source last
+# 2. source last (no -o here: on a fresh runner step 1 can come from the imported
+#    layer cache while the cache mount is empty, and an offline build would fail)
 COPY src ./src
-RUN --mount=type=cache,target=/root/.m2 mvn -B -o package -DskipTests
+RUN --mount=type=cache,target=/root/.m2 mvn -B package -DskipTests
 
 # 3. runtime stage carries no Maven, no source, no build cache
 FROM eclipse-temurin:21-jre-alpine
@@ -109,7 +111,7 @@ docker buildx build --progress=plain . 2>&1 | grep -E "CACHED|=> \["
 - Answer the chaining question crisply: a layer's identity includes its parent, so a miss at step 5 forces 6 onwards to rebuild regardless of their own content. That is the whole mechanism.
 - Distinguish the cache keys: `RUN` is keyed on the **command string** (so `apt-get update` can serve stale indexes forever), `COPY` on the **file checksum**. This is the detail that shows you understand rather than remember.
 - Say "layers are additive" and give the consequence twice - deleted files still occupy space, and copied-in secrets are still extractable. Cleanup belongs in the same `RUN`.
-- Bring up CI cold caches unprompted. "Ordering only helps if the runner can import the cache - `--cache-from`/`--cache-to` against the registry, or cache mounts for the package manager." Very few candidates get here.
+- Bring up CI cold caches unprompted. "Ordering only helps if the runner can import the cache - `--cache-from`/`--cache-to` against the registry, or a builder that persists between runs - and cache mounts only survive with the second." Very few candidates get here.
 - Mention BuildKit cache mounts for `~/.m2`, `~/.npm`, `~/.cache/pip` as the fix for dependency downloads dominating build time.
 - Push back gently on "fewer layers is better": the real goals are cache-hit rate and total content, not layer count. See [reducing Docker image size and build time](./how-do-you-reduce-docker-image-size-and-build-time.md), [COPY versus ADD](./what-is-the-difference-between-the-copy-and-add-instructions-in-a-dockerfile.md), and [speeding up a slow CI/CD pipeline](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md).
 
