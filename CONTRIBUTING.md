@@ -17,6 +17,8 @@ The bar here is **an answer that would land well in a real interview** - not a d
 
 ## Adding or editing a question
 
+To generate a page from Python, call [`write_question`](./scripts/question_builder.py) with the example as Markdown in `example` and the interview tips as a list in `listen_for`.
+
 ### 1. File location and name
 
 ```text
@@ -44,7 +46,7 @@ tags:
 ---
 ```
 
-- `id` must be unique across the whole repository, and must match the number in the `#` heading.
+- `id` must be unique across the whole repository. Keep the number in the frontmatter and use only the title in the heading.
 - `category` must exactly match the topic README's `title`.
 - `difficulty` is one of `Beginner`, `Intermediate`, `Advanced`.
 - `tags` must include `devops` and `interview-questions`, plus the topic slug.
