@@ -135,7 +135,9 @@ COPY pom.xml .
 COPY services/api/pom.xml services/api/
 RUN --mount=type=cache,target=/root/.m2 mvn -B dependency:go-offline
 COPY . .
-RUN --mount=type=cache,target=/root/.m2 mvn -B -o verify -DskipTests=false
+# no -o: cache mounts are not exported with --cache-to, so a fresh CI runner can have
+# the layer above cached and an empty ~/.m2
+RUN --mount=type=cache,target=/root/.m2 mvn -B verify
 
 FROM eclipse-temurin:21-jre-alpine
 COPY --from=build /src/services/api/target/api.jar /app/api.jar
