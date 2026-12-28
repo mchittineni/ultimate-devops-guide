@@ -97,9 +97,9 @@ NOTE THE ABSENCE
 
 ## Related Concepts
 
-- [[How do you manage Ansible inventories and variables across environments?]] (`#469`): [How do you manage Ansible inventories and variables across environments?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)
-- [[How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?]] (`#486`): [How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)
-- [[How do you handle secrets in Ansible with Vault?]] (`#470`): [How do you handle secrets in Ansible with Vault?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)
+- (`#469`): [How do you manage Ansible inventories and variables across environments?](../configuration-management/how-do-you-manage-ansible-inventories-and-variables-across-environments.md)
+- (`#486`): [How do you consume Azure Key Vault secrets from AKS and Azure Pipelines?](../azure-engineering/how-do-you-consume-azure-key-vault-secrets-from-aks-and-azure-pipelines.md)
+- (`#470`): [How do you handle secrets in Ansible with Vault?](../configuration-management/how-do-you-handle-secrets-in-ansible-with-vault.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

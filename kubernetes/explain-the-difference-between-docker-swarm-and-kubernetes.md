@@ -61,9 +61,9 @@ kubectl autoscale deployment web --min=3 --max=10 --cpu-percent=70
 
 ## Related Concepts
 
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
-- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
-- [[What are Docker network types (Bridge, Host, Overlay, Macvlan)?]] (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
+- (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

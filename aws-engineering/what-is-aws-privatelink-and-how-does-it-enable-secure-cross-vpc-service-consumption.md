@@ -129,9 +129,9 @@ aws rds modify-db-parameter-group --db-parameter-group-name partner-replica-pg \
 
 ## Related Concepts
 
-- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[How do you plan CIDR ranges and subnets?]] (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
+- (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

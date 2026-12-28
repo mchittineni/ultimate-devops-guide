@@ -81,9 +81,9 @@ CREATE TABLE Orders (
 
 ## Related Concepts
 
-- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
-- [[How do you run a highly available database on AWS?]] (`#196`): [How do you run a highly available database on AWS?](../aws-engineering/how-do-you-run-a-highly-available-database-on-aws.md)
-- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
+- (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
+- (`#196`): [How do you run a highly available database on AWS?](../aws-engineering/how-do-you-run-a-highly-available-database-on-aws.md)
+- (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

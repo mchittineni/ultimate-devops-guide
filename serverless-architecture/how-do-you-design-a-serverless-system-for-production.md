@@ -160,9 +160,9 @@ Resources:
 
 ## Related Concepts
 
-- [[How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?]] (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
-- [[How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?]] (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
+- (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

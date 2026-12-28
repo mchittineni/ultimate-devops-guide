@@ -128,9 +128,9 @@ ALTER TABLE users DROP COLUMN name;                 -- metadata-only in PostgreS
 
 ## Related Concepts
 
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
-- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
-- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
+- (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

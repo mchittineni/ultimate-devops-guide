@@ -87,9 +87,9 @@ FORMAT WARNING
 
 ## Related Concepts
 
-- [[What is the difference between a security group and a network ACL?]] (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
-- [[What is the difference between git merge, rebase, and cherry-pick?]] (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
+- (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

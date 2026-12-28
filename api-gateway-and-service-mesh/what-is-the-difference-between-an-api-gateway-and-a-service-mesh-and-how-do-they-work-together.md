@@ -96,9 +96,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[What is a Service Mesh Control Plane?]] (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
+- (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

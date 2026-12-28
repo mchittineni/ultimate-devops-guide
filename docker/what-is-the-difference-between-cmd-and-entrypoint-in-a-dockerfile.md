@@ -98,9 +98,9 @@ docker inspect -f 'ENTRYPOINT={{.Config.Entrypoint}} CMD={{.Config.Cmd}}' img
 
 ## Related Concepts
 
-- [[What are Zombie and Orphan processes in Linux and how do you cleanly handle them?]] (`#573`): [What are Zombie and Orphan processes in Linux and how do you cleanly handle them?](../linux-administration/what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them.md)
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
-- [[How do you write a production-grade Bash script?]] (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
+- (`#573`): [What are Zombie and Orphan processes in Linux and how do you cleanly handle them?](../linux-administration/what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#266`): [How do you write a production-grade Bash script?](../scripting-and-automation/how-do-you-write-a-production-grade-bash-script.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -67,9 +67,9 @@ One wide, structured event like this can be sliced by version, region, customer 
 
 ## Related Concepts
 
-- [[What are the Three Pillars of Observability and where do their operational boundaries blur?]] (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
-- [[Explain the difference between monitoring and logging]] (`#35`): [Explain the difference between monitoring and logging](../monitoring-and-logging/explain-the-difference-between-monitoring-and-logging.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
+- (`#35`): [Explain the difference between monitoring and logging](../monitoring-and-logging/explain-the-difference-between-monitoring-and-logging.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

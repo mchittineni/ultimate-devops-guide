@@ -91,9 +91,9 @@ if err == nil {
 
 ## Related Concepts
 
-- [[How does Kubernetes Leader Election work for HA control planes and custom controllers?]] (`#525`): [How does Kubernetes Leader Election work for HA control planes and custom controllers?](../kubernetes/how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers.md)
-- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
-- [[What are the main components of Kubernetes architecture?]] (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
+- (`#525`): [How does Kubernetes Leader Election work for HA control planes and custom controllers?](../kubernetes/how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers.md)
+- (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

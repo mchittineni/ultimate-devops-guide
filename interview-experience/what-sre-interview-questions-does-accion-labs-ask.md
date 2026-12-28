@@ -90,9 +90,9 @@ SENIORITY SIGNAL
 
 ## Related Concepts
 
-- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
-- [[Walk through the Linux boot process]] (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
-- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
+- (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
+- (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

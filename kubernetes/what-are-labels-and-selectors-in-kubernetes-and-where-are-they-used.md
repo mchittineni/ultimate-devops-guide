@@ -106,9 +106,9 @@ kubectl label pod web-stable-5d8c7-abcde track=quarantine --overwrite   # pull o
 
 ## Related Concepts
 
-- [[What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?]] (`#628`): [What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?](../container-orchestration-advanced/what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[What are StatefulSets in Kubernetes?]] (`#81`): [What are StatefulSets in Kubernetes?](../container-orchestration-advanced/what-are-statefulsets-in-kubernetes.md)
+- (`#628`): [What are Kubernetes Admission Webhook failure policies and how do you prevent self-locking outage loops?](../container-orchestration-advanced/what-are-kubernetes-admission-webhook-failure-policies-and-how-do-you-prevent-self-locking-outage-loops.md)
+- (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- (`#81`): [What are StatefulSets in Kubernetes?](../container-orchestration-advanced/what-are-statefulsets-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

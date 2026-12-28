@@ -104,9 +104,9 @@ DIFFICULTY SPLIT
 
 ## Related Concepts
 
-- [[How does a private subnet reach the internet?]] (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
-- [[How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?]] (`#455`): [How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)
-- [[What is the difference between a security group and a network ACL?]] (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
+- (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
+- (`#455`): [How do you trigger a pipeline — webhooks, polling, schedules, and upstream jobs?](../cicd/how-do-you-trigger-a-pipeline-webhooks-polling-schedules-and-upstream-jobs.md)
+- (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

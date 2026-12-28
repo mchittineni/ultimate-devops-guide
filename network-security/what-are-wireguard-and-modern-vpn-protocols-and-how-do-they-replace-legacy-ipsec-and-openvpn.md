@@ -88,9 +88,9 @@ wg show             # peers, latest handshake, bytes transferred
 
 ## Related Concepts
 
-- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
-- [[What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?]] (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
+- (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

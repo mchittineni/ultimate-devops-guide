@@ -51,9 +51,9 @@ ORDER BY calls DESC;
 
 ## Related Concepts
 
-- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
-- [[What is Chaos Engineering?]] (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
-- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
+- (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

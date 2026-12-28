@@ -140,9 +140,9 @@ The change-management habit that prevents most DNS incidents
 
 ## Related Concepts
 
-- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
-- [[How does DNSSEC prevent DNS spoofing and cache poisoning attacks?]] (`#670`): [How does DNSSEC prevent DNS spoofing and cache poisoning attacks?](../network-security/how-does-dnssec-prevent-dns-spoofing-and-cache-poisoning-attacks.md)
-- [[What happens when a user opens your application in a browser?]] (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
+- (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
+- (`#670`): [How does DNSSEC prevent DNS spoofing and cache poisoning attacks?](../network-security/how-does-dnssec-prevent-dns-spoofing-and-cache-poisoning-attacks.md)
+- (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

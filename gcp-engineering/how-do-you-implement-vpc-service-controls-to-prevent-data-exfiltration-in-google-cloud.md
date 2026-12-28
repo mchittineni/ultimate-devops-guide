@@ -115,9 +115,9 @@ gcloud access-context-manager perimeters dry-run enforce prod_data --policy=POLI
 
 ## Related Concepts
 
-- [[How do you design defence in depth for a cloud network?]] (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
-- [[What is Zero Trust Security?]] (`#117`): [What is Zero Trust Security?](../network-security/what-is-zero-trust-security.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
+- (`#117`): [What is Zero Trust Security?](../network-security/what-is-zero-trust-security.md)
+- (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

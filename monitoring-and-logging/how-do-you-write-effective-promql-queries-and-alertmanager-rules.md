@@ -119,9 +119,9 @@ receivers:
 
 ## Related Concepts
 
-- [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
-- [[What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?]] (`#642`): [What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?](../site-reliability-engineering/what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue.md)
-- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
+- (`#642`): [What is Multi-Window Multi-Burn-Rate alerting and why does it eliminate alert fatigue?](../site-reliability-engineering/what-is-multi-window-multi-burn-rate-alerting-and-why-does-it-eliminate-alert-fatigue.md)
+- (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

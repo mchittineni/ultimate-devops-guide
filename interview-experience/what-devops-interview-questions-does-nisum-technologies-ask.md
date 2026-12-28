@@ -95,9 +95,9 @@ TWO QUESTIONS ARE GARBLED IN THE SOURCE
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
-- [[How do you run a service on Amazon ECS?]] (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
+- (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
+- (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

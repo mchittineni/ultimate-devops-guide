@@ -76,9 +76,9 @@ cosign verify-attestation --type cyclonedx \
 
 ## Related Concepts
 
-- [[What is a Software Bill of Materials (SBOM)?]] (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
-- [[What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?]] (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
+- (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
+- (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

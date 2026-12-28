@@ -85,9 +85,9 @@ ALTER TABLE users DROP COLUMN phone;
 
 ## Related Concepts
 
-- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
-- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
-- [[What is Blue/Green Deployment?]] (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
+- (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
+- (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
+- (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

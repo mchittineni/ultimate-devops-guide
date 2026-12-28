@@ -163,9 +163,9 @@ git log --since="3 days ago" --author="alice" -- services/api/
 
 ## Related Concepts
 
-- [[What do terraform init, plan, apply, and refresh actually do?]] (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
-- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
-- [[How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?]] (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
+- (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
+- (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
+- (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -69,9 +69,9 @@ degradation for provider timeouts. Re-review in 2 weeks; capacity item tracked f
 
 ## Related Concepts
 
-- [[How do you handle SLOs for dependencies you do not own?]] (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
-- [[What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?]] (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
-- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
+- (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
+- (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
+- (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

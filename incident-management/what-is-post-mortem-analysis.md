@@ -60,9 +60,9 @@ What we believed at 03:30: "the network is partitioned" (it was not - pools were
 
 ## Related Concepts
 
-- [[What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?]] (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
-- [[What is Blameless Culture?]] (`#128`): [What is Blameless Culture?](../devops-culture-and-practices/what-is-blameless-culture.md)
-- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
+- (`#128`): [What is Blameless Culture?](../devops-culture-and-practices/what-is-blameless-culture.md)
+- (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

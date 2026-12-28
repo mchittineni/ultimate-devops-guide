@@ -56,9 +56,9 @@ CREATE INDEX CONCURRENTLY idx_orders_customer_created
 
 ## Related Concepts
 
-- [[What is Database Connection Pooling and how does improper pool sizing degrade application performance?]] (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
-- [[How to analyze Performance Test Results?]] (`#75`): [How to analyze Performance Test Results?](../performance-testing/how-to-analyze-performance-test-results.md)
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
+- (`#75`): [How to analyze Performance Test Results?](../performance-testing/how-to-analyze-performance-test-results.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

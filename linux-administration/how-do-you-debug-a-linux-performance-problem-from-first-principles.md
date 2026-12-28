@@ -108,9 +108,9 @@ sar -q -s 09:00:00 -e 10:00:00              # run queue during last week's incid
 
 ## Related Concepts
 
-- [[How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?]] (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
-- [[What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?]] (`#686`): [What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?](../infrastructure-monitoring/what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis.md)
-- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
+- (`#686`): [What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?](../infrastructure-monitoring/what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis.md)
+- (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

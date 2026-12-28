@@ -307,9 +307,9 @@ WHAT MAKES THIS ROUND DIFFERENT
 
 ## Related Concepts
 
-- [[What is the difference between a security group and a network ACL?]] (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
-- [[How do you run a service on Amazon ECS?]] (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
+- (`#472`): [What is the difference between a security group and a network ACL?](../aws-engineering/what-is-the-difference-between-a-security-group-and-a-network-acl.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

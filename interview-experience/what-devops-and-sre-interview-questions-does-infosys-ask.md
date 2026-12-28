@@ -148,9 +148,9 @@ THE MOST-REPEATED TOPIC IN THIS COLLECTION
 
 ## Related Concepts
 
-- [[How do you access an instance in a private subnet without SSH keys or a bastion host?]] (`#476`): [How do you access an instance in a private subnet without SSH keys or a bastion host?](../aws-engineering/how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host.md)
-- [[How do the ELK and EFK stacks fit together?]] (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
-- [[How does Prometheus collect metrics, and what components sit around it?]] (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
+- (`#476`): [How do you access an instance in a private subnet without SSH keys or a bastion host?](../aws-engineering/how-do-you-access-an-instance-in-a-private-subnet-without-ssh-keys-or-a-bastion-host.md)
+- (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
+- (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -57,9 +57,9 @@ kubelet → reports status → apiserver → etcd
 
 ## Related Concepts
 
-- [[How do you monitor a Kubernetes cluster end to end?]] (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
-- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
+- (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

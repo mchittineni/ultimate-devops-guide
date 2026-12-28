@@ -100,9 +100,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you containerise a legacy application and move it to Kubernetes?]] (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
-- [[What is the difference between a ConfigMap and a Secret in Kubernetes?]] (`#442`): [What is the difference between a ConfigMap and a Secret in Kubernetes?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)
-- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
+- (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
+- (`#442`): [What is the difference between a ConfigMap and a Secret in Kubernetes?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)
+- (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

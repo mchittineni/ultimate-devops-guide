@@ -132,9 +132,9 @@ Cutover: weighted DNS, both clusters live, old one warm
 
 ## Related Concepts
 
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
-- [[How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?]] (`#600`): [How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?](../backup-and-disaster-recovery/how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests.md)
-- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- (`#600`): [How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?](../backup-and-disaster-recovery/how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests.md)
+- (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

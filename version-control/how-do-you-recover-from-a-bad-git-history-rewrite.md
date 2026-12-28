@@ -118,9 +118,9 @@ git clone --mirror git@github.com:acme/app.git && \
 
 ## Related Concepts
 
-- [[How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?]] (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
-- [[How do you recover a lost or corrupted Terraform state file?]] (`#262`): [How do you recover a lost or corrupted Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)
-- [[How do you manage secrets in CI/CD pipelines?]] (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
+- (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
+- (`#262`): [How do you recover a lost or corrupted Terraform state file?](../infrastructure-as-code/how-do-you-recover-a-lost-or-corrupted-terraform-state-file.md)
+- (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

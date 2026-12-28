@@ -102,9 +102,9 @@ kubectl get managed -n team-orders       # the RDS instance, subnet group, ... a
 
 ## Related Concepts
 
-- [[What is Crossplane and how does it compare to Terraform?]] (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
-- [[What is Cloud Drift and how do you continuously detect and reconcile it in production?]] (`#555`): [What is Cloud Drift and how do you continuously detect and reconcile it in production?](../infrastructure-as-code/what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production.md)
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
+- (`#555`): [What is Cloud Drift and how do you continuously detect and reconcile it in production?](../infrastructure-as-code/what-is-cloud-drift-and-how-do-you-continuously-detect-and-reconcile-it-in-production.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

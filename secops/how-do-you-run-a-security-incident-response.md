@@ -52,9 +52,9 @@ Timeline discipline - every entry timestamped in UTC, source noted
 
 ## Related Concepts
 
-- [[What is an Incident Response Plan?]] (`#122`): [What is an Incident Response Plan?](../incident-management/what-is-an-incident-response-plan.md)
-- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
-- [[How do you run a major incident as incident commander?]] (`#292`): [How do you run a major incident as incident commander?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)
+- (`#122`): [What is an Incident Response Plan?](../incident-management/what-is-an-incident-response-plan.md)
+- (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- (`#292`): [How do you run a major incident as incident commander?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

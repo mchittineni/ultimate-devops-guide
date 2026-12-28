@@ -67,9 +67,9 @@ resource "aws_acm_certificate" "cdn" {
 
 ## Related Concepts
 
-- [[What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?]] (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
-- [[How do you build a CI/CD pipeline for a serverless application?]] (`#424`): [How do you build a CI/CD pipeline for a serverless application?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)
-- [[How does Cloud IAM Role Federation differ from static Service Account keys?]] (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
+- (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
+- (`#424`): [How do you build a CI/CD pipeline for a serverless application?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)
+- (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

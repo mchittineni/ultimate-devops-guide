@@ -104,9 +104,9 @@ ls /proc/<pid>/fd | wc -l      # how many descriptors it is really holding
 
 ## Related Concepts
 
-- [[What is the difference between a hard link and a soft link?]] (`#494`): [What is the difference between a hard link and a soft link?](../linux-administration/what-is-the-difference-between-a-hard-link-and-a-soft-link.md)
-- [[What is the difference between a reverse proxy and a forward proxy?]] (`#493`): [What is the difference between a reverse proxy and a forward proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)
-- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
+- (`#494`): [What is the difference between a hard link and a soft link?](../linux-administration/what-is-the-difference-between-a-hard-link-and-a-soft-link.md)
+- (`#493`): [What is the difference between a reverse proxy and a forward proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)
+- (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -77,9 +77,9 @@ kubectl set image deploy/my-app app="registry.example.com/prod/my-app@${DIGEST}"
 
 ## Related Concepts
 
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
-- [[How do you reduce Docker image size and build time?]] (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
+- (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
+- (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

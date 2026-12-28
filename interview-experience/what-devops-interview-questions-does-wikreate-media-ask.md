@@ -65,9 +65,9 @@ THE SHORTEST FULL ROUND IN THIS COLLECTION
 
 ## Related Concepts
 
-- [[What is Scalability in DevOps?]] (`#56`): [What is Scalability in DevOps?](../scalability-and-high-availability/what-is-scalability-in-devops.md)
-- [[What is the difference between git merge, rebase, and cherry-pick?]] (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
-- [[What is the difference between git fetch, git pull, and git clone?]] (`#499`): [What is the difference between git fetch, git pull, and git clone?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)
+- (`#56`): [What is Scalability in DevOps?](../scalability-and-high-availability/what-is-scalability-in-devops.md)
+- (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
+- (`#499`): [What is the difference between git fetch, git pull, and git clone?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -103,9 +103,9 @@ kubectl get rs checkout-7d9f8c4b6d -o jsonpath='{.metadata.ownerReferences[0].ki
 
 ## Related Concepts
 
-- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[What are DaemonSets in Kubernetes?]] (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
+- (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
+- (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

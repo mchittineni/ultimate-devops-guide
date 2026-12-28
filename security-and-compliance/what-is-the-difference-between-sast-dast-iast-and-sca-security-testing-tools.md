@@ -61,9 +61,9 @@ docker run --rm -t ghcr.io/zaproxy/zaproxy:stable zap-baseline.py -t https://sta
 
 ## Related Concepts
 
-- [[What is the difference between SAST, DAST, IAST, and SCA?]] (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
-- [[What does shift left security mean?]] (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
-- [[What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?]] (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
+- (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
+- (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
+- (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

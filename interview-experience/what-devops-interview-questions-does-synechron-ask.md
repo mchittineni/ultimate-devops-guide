@@ -132,9 +132,9 @@ THREE DIFFERENT INTERVIEWS, THREE DIFFERENT BARS
 
 ## Related Concepts
 
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
-- [[What is the difference between git fetch, git pull, and git clone?]] (`#499`): [What is the difference between git fetch, git pull, and git clone?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)
-- [[How do you promote a release across dev, staging, and production?]] (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#499`): [What is the difference between git fetch, git pull, and git clone?](../version-control/what-is-the-difference-between-git-fetch-git-pull-and-git-clone.md)
+- (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

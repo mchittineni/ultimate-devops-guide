@@ -102,9 +102,9 @@ resources:
 
 ## Related Concepts
 
-- [[What are Linux namespaces and how do they form the architectural foundation of containers?]] (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
-- [[What is Linux File System Hierarchy?]] (`#45`): [What is Linux File System Hierarchy?](../linux-administration/what-is-linux-file-system-hierarchy.md)
+- (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#45`): [What is Linux File System Hierarchy?](../linux-administration/what-is-linux-file-system-hierarchy.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

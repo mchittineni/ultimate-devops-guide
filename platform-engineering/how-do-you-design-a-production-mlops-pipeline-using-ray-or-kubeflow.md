@@ -112,9 +112,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- [[What is the difference between CloudWatch, CloudTrail, and AWS Config?]] (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
+- (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

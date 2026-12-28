@@ -74,9 +74,9 @@ hubble observe --namespace prod --protocol dns --verdict DROPPED
 
 ## Related Concepts
 
-- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
-- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
-- [[How do you profile CPU, memory, and I/O bottlenecks in production with eBPF and flame graphs?]] (`#614`): [How do you profile CPU, memory, and I/O bottlenecks in production with eBPF and flame graphs?](../performance-testing/how-do-you-profile-cpu-memory-and-i-o-bottlenecks-in-production-with-ebpf-and-flame-graphs.md)
+- (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
+- (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
+- (`#614`): [How do you profile CPU, memory, and I/O bottlenecks in production with eBPF and flame graphs?](../performance-testing/how-do-you-profile-cpu-memory-and-i-o-bottlenecks-in-production-with-ebpf-and-flame-graphs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

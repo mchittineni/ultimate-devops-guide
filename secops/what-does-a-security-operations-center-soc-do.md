@@ -51,9 +51,9 @@ ORDER  BY severity;
 
 ## Related Concepts
 
-- [[What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?]] (`#568`): [What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?](../security-and-compliance/what-are-soc-2-iso-27001-and-hipaa-compliance-frameworks-and-how-is-compliance-as-code-implemented.md)
-- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
-- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
+- (`#568`): [What are SOC 2, ISO 27001, and HIPAA compliance frameworks and how is Compliance as Code implemented?](../security-and-compliance/what-are-soc-2-iso-27001-and-hipaa-compliance-frameworks-and-how-is-compliance-as-code-implemented.md)
+- (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

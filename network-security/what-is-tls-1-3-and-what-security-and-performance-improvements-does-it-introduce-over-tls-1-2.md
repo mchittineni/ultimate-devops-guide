@@ -75,9 +75,9 @@ ssl_early_data off;
 
 ## Related Concepts
 
-- [[How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?]] (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
-- [[How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?]] (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
-- [[How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?]] (`#732`): [How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?](../aws-engineering/how-does-aws-kms-envelope-encryption-work-and-how-is-it-audited-with-cloudtrail.md)
+- (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
+- (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
+- (`#732`): [How Does AWS KMS Envelope Encryption Work and How Is It Audited with CloudTrail?](../aws-engineering/how-does-aws-kms-envelope-encryption-work-and-how-is-it-audited-with-cloudtrail.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

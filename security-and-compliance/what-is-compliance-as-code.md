@@ -55,9 +55,9 @@ conftest test terraform-plan.json --policy policy/   # gate in CI
 
 ## Related Concepts
 
-- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
-- [[What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?]] (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
-- [[How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?]] (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
+- (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
+- (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
+- (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

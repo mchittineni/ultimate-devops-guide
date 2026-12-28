@@ -165,9 +165,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?]] (`#668`): [What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?](../network-security/what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic.md)
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
-- [[How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?]] (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
+- (`#668`): [What is Network Microsegmentation and how do Kubernetes NetworkPolicies isolate pod traffic?](../network-security/what-is-network-microsegmentation-and-how-do-kubernetes-networkpolicies-isolate-pod-traffic.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

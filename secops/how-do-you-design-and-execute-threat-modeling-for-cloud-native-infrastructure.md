@@ -90,9 +90,9 @@ tm.process()   # python3 tm.py --report / --dfd emits threats and a data-flow di
 
 ## Related Concepts
 
-- [[What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?]] (`#710`): [What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?](../devsecops/what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design.md)
-- [[What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?]] (`#706`): [What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?](../devsecops/what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers.md)
-- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
+- (`#710`): [What are Threat Modeling frameworks (STRIDE, PASTA) and how do they embed security into early sprint design?](../devsecops/what-are-threat-modeling-frameworks-stride-pasta-and-how-do-they-embed-security-into-early-sprint-design.md)
+- (`#706`): [What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?](../devsecops/what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers.md)
+- (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

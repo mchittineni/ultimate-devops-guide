@@ -63,9 +63,9 @@ override: VP Engineering, recorded in the incident channel with an expiry date
 
 ## Related Concepts
 
-- [[What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?]] (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
-- [[What is Error Budget?]] (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
-- [[What is Site Reliability Engineering?]] (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
+- (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
+- (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
+- (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

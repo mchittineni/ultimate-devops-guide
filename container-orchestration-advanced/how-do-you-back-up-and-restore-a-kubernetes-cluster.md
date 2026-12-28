@@ -143,9 +143,9 @@ Restore runbook - rehearsed quarterly, RTO measured not estimated
 
 ## Related Concepts
 
-- [[How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?]] (`#600`): [How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?](../backup-and-disaster-recovery/how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests.md)
-- [[How do you migrate a Kubernetes cluster to another cloud provider?]] (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
-- [[What is Database Backup Strategy?]] (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
+- (`#600`): [How do you backup and restore Kubernetes state including etcd, PVCs, and cluster manifests?](../backup-and-disaster-recovery/how-do-you-backup-and-restore-kubernetes-state-including-etcd-pvcs-and-cluster-manifests.md)
+- (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
+- (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

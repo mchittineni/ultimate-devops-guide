@@ -79,9 +79,9 @@ tags:
 
 ## Related Concepts
 
-- [[What is an Incident Response Plan?]] (`#122`): [What is an Incident Response Plan?](../incident-management/what-is-an-incident-response-plan.md)
-- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
-- [[What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?]] (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
+- (`#122`): [What is an Incident Response Plan?](../incident-management/what-is-an-incident-response-plan.md)
+- (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

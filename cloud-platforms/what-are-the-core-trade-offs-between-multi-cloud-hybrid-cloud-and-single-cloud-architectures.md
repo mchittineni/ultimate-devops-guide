@@ -80,9 +80,9 @@ module "app_gcp" {
 
 ## Related Concepts
 
-- [[What are the real trade-offs of multi-cloud?]] (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
-- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
-- [[What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?]] (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
+- (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
+- (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- (`#695`): [What are AWS Direct Connect and Azure ExpressRoute and when are dedicated hybrid connections necessary?](../cloud-migration/what-are-aws-direct-connect-and-azure-expressroute-and-when-are-dedicated-hybrid-connections-necessary.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

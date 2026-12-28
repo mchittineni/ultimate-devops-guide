@@ -182,9 +182,9 @@ TF_LOG=DEBUG terraform apply 2>&1 | grep -A5 remote-exec   # see what the script
 
 ## Related Concepts
 
-- [[What is Packer and how does it automate immutable golden machine image generation across clouds?]] (`#632`): [What is Packer and how does it automate immutable golden machine image generation across clouds?](../devops-tools-and-automation/what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds.md)
-- [[What is the difference between mutable and immutable infrastructure in modern deployment patterns?]] (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
-- [[How does Ansible architecture work without agents and how does it execute tasks over SSH?]] (`#584`): [How does Ansible architecture work without agents and how does it execute tasks over SSH?](../configuration-management/how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh.md)
+- (`#632`): [What is Packer and how does it automate immutable golden machine image generation across clouds?](../devops-tools-and-automation/what-is-packer-and-how-does-it-automate-immutable-golden-machine-image-generation-across-clouds.md)
+- (`#586`): [What is the difference between mutable and immutable infrastructure in modern deployment patterns?](../configuration-management/what-is-the-difference-between-mutable-and-immutable-infrastructure-in-modern-deployment-patterns.md)
+- (`#584`): [How does Ansible architecture work without agents and how does it execute tasks over SSH?](../configuration-management/how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

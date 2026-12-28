@@ -79,9 +79,9 @@ rate(node_pressure_io_waiting_seconds_total[5m])                         # I/O p
 
 ## Related Concepts
 
-- [[How do you debug a Linux performance problem from first principles?]] (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
-- [[What is the difference between process states D (uninterruptible sleep) and S (interruptible sleep)?]] (`#574`): [What is the difference between process states D (uninterruptible sleep) and S (interruptible sleep)?](../linux-administration/what-is-the-difference-between-process-states-d-uninterruptible-sleep-and-s-interruptible-sleep.md)
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
+- (`#574`): [What is the difference between process states D (uninterruptible sleep) and S (interruptible sleep)?](../linux-administration/what-is-the-difference-between-process-states-d-uninterruptible-sleep-and-s-interruptible-sleep.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

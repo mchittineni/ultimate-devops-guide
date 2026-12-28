@@ -87,9 +87,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
-- [[What is a Pod in Kubernetes?]] (`#13`): [What is a Pod in Kubernetes?](../kubernetes/what-is-a-pod-in-kubernetes.md)
-- [[What are init containers and sidecar containers in Kubernetes?]] (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
+- (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
+- (`#13`): [What is a Pod in Kubernetes?](../kubernetes/what-is-a-pod-in-kubernetes.md)
+- (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

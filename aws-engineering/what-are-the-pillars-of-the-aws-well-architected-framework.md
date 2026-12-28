@@ -105,9 +105,9 @@ aws wellarchitected list-workloads \
 
 ## Related Concepts
 
-- [[How do you investigate a sudden spike in your cloud bill?]] (`#506`): [How do you investigate a sudden spike in your cloud bill?](../cloud-cost-optimization/how-do-you-investigate-a-sudden-spike-in-your-cloud-bill.md)
-- [[What is Disaster Recovery?]] (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
-- [[What is Cloud Cost Optimization?]] (`#91`): [What is Cloud Cost Optimization?](../cloud-cost-optimization/what-is-cloud-cost-optimization.md)
+- (`#506`): [How do you investigate a sudden spike in your cloud bill?](../cloud-cost-optimization/how-do-you-investigate-a-sudden-spike-in-your-cloud-bill.md)
+- (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
+- (`#91`): [What is Cloud Cost Optimization?](../cloud-cost-optimization/what-is-cloud-cost-optimization.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

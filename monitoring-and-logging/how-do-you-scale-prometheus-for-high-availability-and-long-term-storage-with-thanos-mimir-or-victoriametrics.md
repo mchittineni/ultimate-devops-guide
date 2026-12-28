@@ -119,9 +119,9 @@ max_over_time(prometheus_remote_storage_queue_highest_sent_timestamp_seconds[5m]
 
 ## Related Concepts
 
-- [[How do you control metric cardinality and monitoring cost at scale?]] (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
-- [[What tooling do you use to implement SLOs?]] (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
-- [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
+- (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
+- (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
+- (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

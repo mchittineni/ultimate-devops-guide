@@ -61,9 +61,9 @@ honest - (4 * 2) / 43_200                                                     # 
 
 ## Related Concepts
 
-- [[What is High Availability?]] (`#57`): [What is High Availability?](../scalability-and-high-availability/what-is-high-availability.md)
-- [[How do you handle SLOs for dependencies you do not own?]] (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
-- [[How do you choose an SLO target?]] (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
+- (`#57`): [What is High Availability?](../scalability-and-high-availability/what-is-high-availability.md)
+- (`#182`): [How do you handle SLOs for dependencies you do not own?](../slo-engineering/how-do-you-handle-slos-for-dependencies-you-do-not-own.md)
+- (`#177`): [How do you choose an SLO target?](../slo-engineering/how-do-you-choose-an-slo-target.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

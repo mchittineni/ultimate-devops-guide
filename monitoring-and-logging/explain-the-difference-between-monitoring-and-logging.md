@@ -58,9 +58,9 @@ trace   4bf92f35...  checkout /pay 5.1s -> payments-client 5.0s (timeout)
 
 ## Related Concepts
 
-- [[What is Observability?]] (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
-- [[What is Log Management?]] (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
-- [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
+- (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
+- (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
+- (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

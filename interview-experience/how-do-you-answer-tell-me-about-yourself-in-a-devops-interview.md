@@ -104,9 +104,9 @@ quiz:
 
 ## Related Concepts
 
-- [[How do you use AI assistants and agents safely in day-to-day DevOps work?]] (`#804`): [How do you use AI assistants and agents safely in day-to-day DevOps work?](../devops-tools-and-automation/how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work.md)
-- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
-- [[What does a platform engineer actually do day to day?]] (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
+- (`#804`): [How do you use AI assistants and agents safely in day-to-day DevOps work?](../devops-tools-and-automation/how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work.md)
+- (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

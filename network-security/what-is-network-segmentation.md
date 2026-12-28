@@ -74,9 +74,9 @@ nc -vz -w 3 db.internal 5432   # from a web-tier host: times out
 
 ## Related Concepts
 
-- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?]] (`#716`): [How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?](../secops/how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters.md)
+- (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
+- (`#716`): [How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?](../secops/how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

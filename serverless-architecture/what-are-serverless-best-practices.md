@@ -88,9 +88,9 @@ Resources:
 
 ## Related Concepts
 
-- [[How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?]] (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
-- [[What are Performance Testing Best Practices?]] (`#74`): [What are Performance Testing Best Practices?](../performance-testing/what-are-performance-testing-best-practices.md)
+- (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#74`): [What are Performance Testing Best Practices?](../performance-testing/what-are-performance-testing-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

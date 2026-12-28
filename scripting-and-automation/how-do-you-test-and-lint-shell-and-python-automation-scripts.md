@@ -169,9 +169,9 @@ pytest -q
 
 ## Related Concepts
 
-- [[What is LocalStack and how do you test serverless cloud services locally in development and CI?]] (`#660`): [What is LocalStack and how do you test serverless cloud services locally in development and CI?](../serverless-architecture/what-is-localstack-and-how-do-you-test-serverless-cloud-services-locally-in-development-and-ci.md)
-- [[What is Shell Scripting?]] (`#42`): [What is Shell Scripting?](../linux-administration/what-is-shell-scripting.md)
-- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
+- (`#660`): [What is LocalStack and how do you test serverless cloud services locally in development and CI?](../serverless-architecture/what-is-localstack-and-how-do-you-test-serverless-cloud-services-locally-in-development-and-ci.md)
+- (`#42`): [What is Shell Scripting?](../linux-administration/what-is-shell-scripting.md)
+- (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

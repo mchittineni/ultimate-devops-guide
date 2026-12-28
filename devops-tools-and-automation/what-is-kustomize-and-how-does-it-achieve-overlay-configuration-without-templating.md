@@ -123,9 +123,9 @@ kubectl diff -k overlays/prod                            # compare with the live
 
 ## Related Concepts
 
-- [[What is Helm?]] (`#83`): [What is Helm?](../container-orchestration-advanced/what-is-helm.md)
-- [[What is inside a Helm chart, and how do you customise one?]] (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
-- [[How do you process JSON and YAML on the command line with jq and yq?]] (`#780`): [How do you process JSON and YAML on the command line with jq and yq?](../scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md)
+- (`#83`): [What is Helm?](../container-orchestration-advanced/what-is-helm.md)
+- (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
+- (`#780`): [How do you process JSON and YAML on the command line with jq and yq?](../scripting-and-automation/how-do-you-process-json-and-yaml-on-the-command-line-with-jq-and-yq.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

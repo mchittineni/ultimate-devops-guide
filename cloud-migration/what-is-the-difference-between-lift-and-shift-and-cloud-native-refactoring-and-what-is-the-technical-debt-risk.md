@@ -81,9 +81,9 @@ aws compute-optimizer get-ec2-instance-recommendations \
 
 ## Related Concepts
 
-- [[What is the difference between AWS Savings Plans, Reserved Instances, and On-Demand pricing?]] (`#636`): [What is the difference between AWS Savings Plans, Reserved Instances, and On-Demand pricing?](../cloud-cost-optimization/what-is-the-difference-between-aws-savings-plans-reserved-instances-and-on-demand-pricing.md)
-- [[How do you cut a cloud bill without hurting reliability?]] (`#278`): [How do you cut a cloud bill without hurting reliability?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)
-- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- (`#636`): [What is the difference between AWS Savings Plans, Reserved Instances, and On-Demand pricing?](../cloud-cost-optimization/what-is-the-difference-between-aws-savings-plans-reserved-instances-and-on-demand-pricing.md)
+- (`#278`): [How do you cut a cloud bill without hurting reliability?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)
+- (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

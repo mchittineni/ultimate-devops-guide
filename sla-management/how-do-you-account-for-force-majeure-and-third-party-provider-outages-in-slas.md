@@ -95,9 +95,9 @@ NOT excluded:
 
 ## Related Concepts
 
-- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
-- [[How Do You Handle Planned Maintenance Windows in Error Budget Calculations?]] (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
-- [[How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?]] (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
+- (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
+- (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

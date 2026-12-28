@@ -64,9 +64,9 @@ export default function () {
 
 ## Related Concepts
 
-- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
-- [[What is Chaos Engineering?]] (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
-- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
+- (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

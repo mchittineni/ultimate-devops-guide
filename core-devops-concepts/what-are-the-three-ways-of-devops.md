@@ -50,9 +50,9 @@ Learning     blameless reviews, 20% improvement capacity,       actions change s
 
 ## Related Concepts
 
-- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
-- [[What is the CALMS framework and how does it assess organizational DevOps maturity?]] (`#681`): [What is the CALMS framework and how does it assess organizational DevOps maturity?](../devops-culture-and-practices/what-is-the-calms-framework-and-how-does-it-assess-organizational-devops-maturity.md)
-- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
+- (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- (`#681`): [What is the CALMS framework and how does it assess organizational DevOps maturity?](../devops-culture-and-practices/what-is-the-calms-framework-and-how-does-it-assess-organizational-devops-maturity.md)
+- (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

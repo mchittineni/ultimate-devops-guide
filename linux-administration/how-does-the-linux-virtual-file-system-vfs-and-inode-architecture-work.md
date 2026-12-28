@@ -79,9 +79,9 @@ strace -e trace=openat,read,close cat /proc/loadavg   # procfs has no disk at al
 
 ## Related Concepts
 
-- [[What are the core differences between Cloud Object Storage, Block Storage, and File Storage?]] (`#545`): [What are the core differences between Cloud Object Storage, Block Storage, and File Storage?](../cloud-platforms/what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage.md)
-- [[How do you troubleshoot a Kubernetes node that is NotReady?]] (`#449`): [How do you troubleshoot a Kubernetes node that is NotReady?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)
-- [[How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?]] (`#578`): [How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)
+- (`#545`): [What are the core differences between Cloud Object Storage, Block Storage, and File Storage?](../cloud-platforms/what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage.md)
+- (`#449`): [How do you troubleshoot a Kubernetes node that is NotReady?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-node-that-is-notready.md)
+- (`#578`): [How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

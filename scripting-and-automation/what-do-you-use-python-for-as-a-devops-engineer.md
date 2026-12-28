@@ -124,9 +124,9 @@ if __name__ == "__main__":
 
 ## Related Concepts
 
-- [[How does Ansible architecture work without agents and how does it execute tasks over SSH?]] (`#584`): [How does Ansible architecture work without agents and how does it execute tasks over SSH?](../configuration-management/how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh.md)
-- [[How do you debug and safely test an Ansible playbook?]] (`#471`): [How do you debug and safely test an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)
-- [[What are CustomResourceDefinitions and operators in Kubernetes?]] (`#452`): [What are CustomResourceDefinitions and operators in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)
+- (`#584`): [How does Ansible architecture work without agents and how does it execute tasks over SSH?](../configuration-management/how-does-ansible-architecture-work-without-agents-and-how-does-it-execute-tasks-over-ssh.md)
+- (`#471`): [How do you debug and safely test an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)
+- (`#452`): [What are CustomResourceDefinitions and operators in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

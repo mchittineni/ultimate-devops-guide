@@ -105,9 +105,9 @@ avg_over_time((max(pipeline_canary_e2e_latency_seconds) < bool 2)[28d:1m])
 
 ## Related Concepts
 
-- [[What are Service Level Indicators (SLIs)?]] (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
-- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
-- [[What is Event-Driven Architecture?]] (`#69`): [What is Event-Driven Architecture?](../cloud-native-architecture/what-is-event-driven-architecture.md)
+- (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
+- (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- (`#69`): [What is Event-Driven Architecture?](../cloud-native-architecture/what-is-event-driven-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

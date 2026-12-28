@@ -123,9 +123,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
-- [[What is Azure Kubernetes Service (AKS)?]] (`#202`): [What is Azure Kubernetes Service (AKS)?](../azure-engineering/what-is-azure-kubernetes-service-aks.md)
-- [[How do you migrate a Kubernetes cluster to another cloud provider?]] (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
+- (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- (`#202`): [What is Azure Kubernetes Service (AKS)?](../azure-engineering/what-is-azure-kubernetes-service-aks.md)
+- (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

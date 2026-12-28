@@ -188,9 +188,9 @@ aws cloudwatch get-metric-statistics --namespace AWS/RDS --metric-name FreeStora
 
 ## Related Concepts
 
-- [[How do you upgrade PostgreSQL to a new major version with minimal downtime?]] (`#782`): [How do you upgrade PostgreSQL to a new major version with minimal downtime?](../database-management-in-devops/how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime.md)
-- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
-- [[What does a DevOps engineer need to know about databases?]] (`#286`): [What does a DevOps engineer need to know about databases?](../database-management-in-devops/what-does-a-devops-engineer-need-to-know-about-databases.md)
+- (`#782`): [How do you upgrade PostgreSQL to a new major version with minimal downtime?](../database-management-in-devops/how-do-you-upgrade-postgresql-to-a-new-major-version-with-minimal-downtime.md)
+- (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- (`#286`): [What does a DevOps engineer need to know about databases?](../database-management-in-devops/what-does-a-devops-engineer-need-to-know-about-databases.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

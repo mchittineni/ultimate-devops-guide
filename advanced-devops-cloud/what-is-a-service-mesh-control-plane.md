@@ -55,9 +55,9 @@ istioctl proxy-config secret  deploy/checkout -n prod   # workload cert and expi
 
 ## Related Concepts
 
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?]] (`#617`): [What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)
-- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#617`): [What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)
+- (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

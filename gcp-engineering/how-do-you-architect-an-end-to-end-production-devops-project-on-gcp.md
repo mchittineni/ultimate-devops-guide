@@ -116,9 +116,9 @@ resource "google_container_cluster" "primary" {
 
 ## Related Concepts
 
-- [[How do you architect an end-to-end production DevOps project on AWS?]] (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
-- [[How do you architect an end-to-end production DevOps project on Azure?]] (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
+- (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
+- (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

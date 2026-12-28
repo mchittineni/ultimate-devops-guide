@@ -69,9 +69,9 @@ crictl inspect <id>  # runtime view of one container, including its OCI runtime
 
 ## Related Concepts
 
-- [[Explain Docker Architecture]] (`#10`): [Explain Docker Architecture](../docker/explain-docker-architecture.md)
-- [[What is Docker?]] (`#6`): [What is Docker?](../docker/what-is-docker.md)
-- [[What are Linux namespaces and how do they form the architectural foundation of containers?]] (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
+- (`#10`): [Explain Docker Architecture](../docker/explain-docker-architecture.md)
+- (`#6`): [What is Docker?](../docker/what-is-docker.md)
+- (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

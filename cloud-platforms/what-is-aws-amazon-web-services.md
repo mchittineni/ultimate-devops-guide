@@ -52,9 +52,9 @@ aws ec2 describe-instances \
 
 ## Related Concepts
 
-- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
-- [[How do you architect an end-to-end production DevOps project on AWS?]] (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

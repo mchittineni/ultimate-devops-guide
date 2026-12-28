@@ -146,9 +146,9 @@ A JUNIOR ROUND THAT ASKS YOU TO WRITE
 
 ## Related Concepts
 
-- [[What is Dockerfile?]] (`#8`): [What is Dockerfile?](../docker/what-is-dockerfile.md)
-- [[What do terraform init, plan, apply, and refresh actually do?]] (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
-- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- (`#8`): [What is Dockerfile?](../docker/what-is-dockerfile.md)
+- (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
+- (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

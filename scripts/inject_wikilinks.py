@@ -100,7 +100,7 @@ def validate_ids(questions: list[Question]) -> None:
 
 def render_block(targets: list[Question]) -> str:
     # Blank lines around the markers keep the block Prettier-clean.
-    items = "\n".join(f"- [[{t.title}]] (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets)
+    items = "\n".join(f"- (`#{t.id}`): [{t.title}](../{t.topic_dir}/{t.filename})" for t in targets)
     return f"{BEGIN}\n\n## Related Concepts\n\n{items}\n\n{END}"
 
 

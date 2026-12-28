@@ -112,9 +112,9 @@ module "eks" {
 
 ## Related Concepts
 
-- [[How do you architect an end-to-end production DevOps project on GCP?]] (`#251`): [How do you architect an end-to-end production DevOps project on GCP?](../gcp-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-gcp.md)
-- [[How do you architect an end-to-end production DevOps project on Azure?]] (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
+- (`#251`): [How do you architect an end-to-end production DevOps project on GCP?](../gcp-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-gcp.md)
+- (`#250`): [How do you architect an end-to-end production DevOps project on Azure?](../azure-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-azure.md)
+- (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

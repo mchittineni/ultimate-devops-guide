@@ -91,9 +91,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you test and lint shell and Python automation scripts?]] (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
-- [[How do you test and validate Infrastructure as Code before applying changes to production?]] (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
-- [[What is Docker Compose?]] (`#9`): [What is Docker Compose?](../docker/what-is-docker-compose.md)
+- (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
+- (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
+- (`#9`): [What is Docker Compose?](../docker/what-is-docker-compose.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -82,9 +82,9 @@ java -Dio.opentelemetry.context.enableStrictContext=true -jar app-tests.jar
 
 ## Related Concepts
 
-- [[How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?]] (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
-- [[What are the Three Pillars of Observability and where do their operational boundaries blur?]] (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
+- (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

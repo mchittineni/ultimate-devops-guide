@@ -73,9 +73,9 @@ tags:
 
 ## Related Concepts
 
-- [[What are Cloud Egress fees and how do you architect networks to minimize them?]] (`#547`): [What are Cloud Egress fees and how do you architect networks to minimize them?](../cloud-platforms/what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them.md)
-- [[How do you choose Azure Storage redundancy and secure a storage account?]] (`#756`): [How do you choose Azure Storage redundancy and secure a storage account?](../azure-engineering/how-do-you-choose-azure-storage-redundancy-and-secure-a-storage-account.md)
-- [[What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?]] (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
+- (`#547`): [What are Cloud Egress fees and how do you architect networks to minimize them?](../cloud-platforms/what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them.md)
+- (`#756`): [How do you choose Azure Storage redundancy and secure a storage account?](../azure-engineering/how-do-you-choose-azure-storage-redundancy-and-secure-a-storage-account.md)
+- (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

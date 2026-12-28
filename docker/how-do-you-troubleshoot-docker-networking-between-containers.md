@@ -122,9 +122,9 @@ secrets:
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Kubernetes Service that has no endpoints?]] (`#403`): [How do you troubleshoot a Kubernetes Service that has no endpoints?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints.md)
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
-- [[What is the OSI model, and what is the difference between TCP and UDP?]] (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
+- (`#403`): [How do you troubleshoot a Kubernetes Service that has no endpoints?](../kubernetes/how-do-you-troubleshoot-a-kubernetes-service-that-has-no-endpoints.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
