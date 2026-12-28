@@ -52,7 +52,7 @@ Explore the entire repository visually through our **Interactive 3D Telemetry Gr
 👉 **[Launch Interactive 3D Knowledge Graph](https://mchittineni.github.io/ultimate-devops-guide/)**
 
 - **Visual Infrastructure Mapping**: Explore relationship edges connecting every question and topic in the repository.
-- **Cross-Topic Concept Wikilinks**: Discover cross-cutting concepts between Docker, Kubernetes, CI/CD, IaC, and SRE.
+- **Cross-Topic Concept Links**: Discover cross-cutting concepts between Docker, Kubernetes, CI/CD, IaC, and SRE.
 - **Filterable Telemetry**: Filter nodes live by difficulty, domain group, or specific keywords.
 - **Globe Layout**: Every question sits on the surface of a globe, with each topic domain as its own region and topic hubs just below the surface.
 

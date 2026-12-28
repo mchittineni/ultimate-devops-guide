@@ -109,7 +109,7 @@ Topic READMEs and the root README's table of contents are **generated**. Never e
 
 ```bash
 python3 scripts/generate_indexes.py        # rewrite all indexes from the question files
-python3 scripts/inject_wikilinks.py        # inject cross-topic [[wikilinks]]
+python3 scripts/inject_wikilinks.py        # add Markdown links to related questions
 python3 scripts/build_knowledge_graph.py   # regenerate 3D knowledge graph (docs/index.html)
 python3 scripts/shuffle_quiz_options.py    # reorder quiz options (only if you added a quiz block)
 python3 scripts/build_quiz_data.py         # regenerate the quiz data feed (docs/data/)
