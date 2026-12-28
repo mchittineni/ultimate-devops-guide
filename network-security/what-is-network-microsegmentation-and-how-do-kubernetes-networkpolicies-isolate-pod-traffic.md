@@ -98,9 +98,9 @@ kubectl -n production get networkpolicy
 
 ## Related Concepts
 
-- [[How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?]] (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
-- [[How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?]] (`#739`): [How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?](../azure-engineering/how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni.md)
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#405`): [How do Kubernetes NetworkPolicies work, and how do you debug one that blocks traffic?](../kubernetes/how-do-kubernetes-networkpolicies-work-and-how-do-you-debug-one-that-blocks-traffic.md)
+- (`#739`): [How Do You Secure Azure Kubernetes Service (AKS) Using Azure Private Clusters and Calico CNI?](../azure-engineering/how-do-you-secure-azure-kubernetes-service-aks-using-azure-private-clusters-and-calico-cni.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

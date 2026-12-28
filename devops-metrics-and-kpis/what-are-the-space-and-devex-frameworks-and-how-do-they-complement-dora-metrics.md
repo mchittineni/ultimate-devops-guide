@@ -88,9 +88,9 @@ rules: team-level only; trends not rankings; never in performance reviews
 
 ## Related Concepts
 
-- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[How do you treat a platform as a product?]] (`#224`): [How do you treat a platform as a product?](../platform-engineering/how-do-you-treat-a-platform-as-a-product.md)
+- (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- (`#224`): [How do you treat a platform as a product?](../platform-engineering/how-do-you-treat-a-platform-as-a-product.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -100,9 +100,9 @@ aws s3api delete-object --bucket acme-backups --key db/2026-09-20.dump --version
 
 ## Related Concepts
 
-- [[What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?]] (`#597`): [What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)
-- [[What is Backup and Disaster Recovery?]] (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
-- [[What are backup best practices?]] (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
+- (`#597`): [What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)
+- (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
+- (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

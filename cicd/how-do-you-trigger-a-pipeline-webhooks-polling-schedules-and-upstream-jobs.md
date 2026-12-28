@@ -158,9 +158,9 @@ gh workflow run api.yml -f environment=staging      # GitHub Actions equivalent
 
 ## Related Concepts
 
-- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
-- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

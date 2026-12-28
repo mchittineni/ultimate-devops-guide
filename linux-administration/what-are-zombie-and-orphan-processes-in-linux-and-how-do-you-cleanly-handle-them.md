@@ -100,9 +100,9 @@ CMD ["/usr/local/bin/app"]
 
 ## Related Concepts
 
-- [[What is the difference between CMD and ENTRYPOINT in a Dockerfile?]] (`#437`): [What is the difference between CMD and ENTRYPOINT in a Dockerfile?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)
-- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
-- [[What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?]] (`#519`): [What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?](../docker/what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact.md)
+- (`#437`): [What is the difference between CMD and ENTRYPOINT in a Dockerfile?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)
+- (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- (`#519`): [What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?](../docker/what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

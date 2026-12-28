@@ -52,9 +52,9 @@ semgrep --config p/owasp-top-ten --config ./.semgrep/rules \
 
 ## Related Concepts
 
-- [[What is the difference between SAST, DAST, IAST, and SCA security testing tools?]] (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
-- [[What is DevSecOps?]] (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
-- [[How do you keep dependencies up to date without breaking the build?]] (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
+- (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
+- (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
+- (`#401`): [How do you keep dependencies up to date without breaking the build?](../cicd/how-do-you-keep-dependencies-up-to-date-without-breaking-the-build.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

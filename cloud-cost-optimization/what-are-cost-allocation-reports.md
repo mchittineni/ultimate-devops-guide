@@ -54,9 +54,9 @@ ORDER BY effective_cost DESC;
 
 ## Related Concepts
 
-- [[What is FinOps?]] (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
-- [[What are Cloud Egress fees and how do you architect networks to minimize them?]] (`#547`): [What are Cloud Egress fees and how do you architect networks to minimize them?](../cloud-platforms/what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them.md)
-- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
+- (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
+- (`#547`): [What are Cloud Egress fees and how do you architect networks to minimize them?](../cloud-platforms/what-are-cloud-egress-fees-and-how-do-you-architect-networks-to-minimize-them.md)
+- (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

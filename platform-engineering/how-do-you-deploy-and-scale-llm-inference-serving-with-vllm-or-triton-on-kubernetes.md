@@ -126,9 +126,9 @@ curl http://vllm-llama3.ai-platform.svc.cluster.local:8000/v1/chat/completions \
 
 ## Related Concepts
 
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
-- [[How do you implement Canary Releases with weighted traffic shifting in an API Gateway?]] (`#620`): [How do you implement Canary Releases with weighted traffic shifting in an API Gateway?](../api-gateway-and-service-mesh/how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway.md)
-- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#620`): [How do you implement Canary Releases with weighted traffic shifting in an API Gateway?](../api-gateway-and-service-mesh/how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway.md)
+- (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

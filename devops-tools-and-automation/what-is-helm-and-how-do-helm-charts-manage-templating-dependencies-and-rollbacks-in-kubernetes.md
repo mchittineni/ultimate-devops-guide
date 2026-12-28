@@ -82,9 +82,9 @@ kubectl get secret -n payments -l owner=helm       # where the release history l
 
 ## Related Concepts
 
-- [[What is Helm?]] (`#83`): [What is Helm?](../container-orchestration-advanced/what-is-helm.md)
-- [[What is inside a Helm chart, and how do you customise one?]] (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- (`#83`): [What is Helm?](../container-orchestration-advanced/what-is-helm.md)
+- (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
+- (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -112,9 +112,9 @@ spec:
 
 ## Related Concepts
 
-- [[What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?]] (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[How do you debug a service mesh that is breaking service-to-service traffic?]] (`#427`): [How do you debug a service mesh that is breaking service-to-service traffic?](../api-gateway-and-service-mesh/how-do-you-debug-a-service-mesh-that-is-breaking-service-to-service-traffic.md)
+- (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
+- (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
+- (`#427`): [How do you debug a service mesh that is breaking service-to-service traffic?](../api-gateway-and-service-mesh/how-do-you-debug-a-service-mesh-that-is-breaking-service-to-service-traffic.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

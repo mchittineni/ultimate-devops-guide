@@ -60,9 +60,9 @@ sam deploy --guided          # creates the function, API, IAM role and log group
 
 ## Related Concepts
 
-- [[When do you choose App Service, Container Apps, or Azure Functions?]] (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
-- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
+- (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
+- (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -89,9 +89,9 @@ Note `le="180.0"`: Prometheus 3 normalises classic-histogram bucket labels to fl
 
 ## Related Concepts
 
-- [[How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?]] (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
-- [[How do you design a serverless system for production?]] (`#303`): [How do you design a serverless system for production?](../serverless-architecture/how-do-you-design-a-serverless-system-for-production.md)
-- [[What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?]] (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
+- (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
+- (`#303`): [How do you design a serverless system for production?](../serverless-architecture/how-do-you-design-a-serverless-system-for-production.md)
+- (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

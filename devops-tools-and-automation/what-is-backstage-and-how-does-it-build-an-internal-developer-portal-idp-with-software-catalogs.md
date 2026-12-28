@@ -105,9 +105,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Backstage?]] (`#225`): [What is Backstage?](../platform-engineering/what-is-backstage.md)
-- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
-- [[What is an Internal Developer Platform (IDP)?]] (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
+- (`#225`): [What is Backstage?](../platform-engineering/what-is-backstage.md)
+- (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
+- (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

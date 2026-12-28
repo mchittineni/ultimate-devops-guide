@@ -106,9 +106,9 @@ STAR, BUT WITH THE PROPORTIONS RIGHT
 
 ## Related Concepts
 
-- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
-- [[How do you run a major incident as incident commander?]] (`#292`): [How do you run a major incident as incident commander?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)
-- [[What is Incident Management?]] (`#121`): [What is Incident Management?](../incident-management/what-is-incident-management.md)
+- (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- (`#292`): [How do you run a major incident as incident commander?](../incident-management/how-do-you-run-a-major-incident-as-incident-commander.md)
+- (`#121`): [What is Incident Management?](../incident-management/what-is-incident-management.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

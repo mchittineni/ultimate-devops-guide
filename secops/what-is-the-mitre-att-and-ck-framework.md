@@ -52,9 +52,9 @@ T1530      Data from Cloud Storage Object     ← mass GetObject on a data bucke
 
 ## Related Concepts
 
-- [[How do you secure LLM applications and AI agents against prompt injection?]] (`#763`): [How do you secure LLM applications and AI agents against prompt injection?](../devsecops/how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection.md)
-- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
-- [[What is a Service Catalog?]] (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
+- (`#763`): [How do you secure LLM applications and AI agents against prompt injection?](../devsecops/how-do-you-secure-llm-applications-and-ai-agents-against-prompt-injection.md)
+- (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- (`#147`): [What is a Service Catalog?](../advanced-devops-cloud/what-is-a-service-catalog.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

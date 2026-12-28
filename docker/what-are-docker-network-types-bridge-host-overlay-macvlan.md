@@ -103,9 +103,9 @@ networks:
 
 ## Related Concepts
 
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
-- [[What is the difference between iptables, nftables, firewalld, and ufw?]] (`#779`): [What is the difference between iptables, nftables, firewalld, and ufw?](../linux-administration/what-is-the-difference-between-iptables-nftables-firewalld-and-ufw.md)
-- [[What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?]] (`#528`): [What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?](../kubernetes/what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#779`): [What is the difference between iptables, nftables, firewalld, and ufw?](../linux-administration/what-is-the-difference-between-iptables-nftables-firewalld-and-ufw.md)
+- (`#528`): [What is the Container Network Interface (CNI) and how do overlay and routed CNI plugins differ?](../kubernetes/what-is-the-container-network-interface-cni-and-how-do-overlay-and-routed-cni-plugins-differ.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

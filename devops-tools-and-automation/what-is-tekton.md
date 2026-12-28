@@ -75,9 +75,9 @@ spec:
 
 ## Related Concepts
 
-- [[What does a platform engineer actually do day to day?]] (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
-- [[What is SLSA and how do you secure the software supply chain?]] (`#164`): [What is SLSA and how do you secure the software supply chain?](../devsecops/what-is-slsa-and-how-do-you-secure-the-software-supply-chain.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
+- (`#164`): [What is SLSA and how do you secure the software supply chain?](../devsecops/what-is-slsa-and-how-do-you-secure-the-software-supply-chain.md)
+- (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

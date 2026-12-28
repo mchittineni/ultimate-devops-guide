@@ -126,9 +126,9 @@ aws accessanalyzer create-analyzer --analyzer-name account-external --type ACCOU
 
 ## Related Concepts
 
-- [[How do you design defence in depth for a cloud network?]] (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
-- [[How do you design least-privilege identity in the cloud?]] (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
-- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- (`#297`): [How do you design defence in depth for a cloud network?](../network-security/how-do-you-design-defence-in-depth-for-a-cloud-network.md)
+- (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
+- (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -97,9 +97,9 @@ kubectl get pod api -o jsonpath='{.status.containerStatuses[0].restartCount}{"\n
 
 ## Related Concepts
 
-- [[How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?]] (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
-- [[What happens under the hood when a container experiences an Out Of Memory (OOM) kill?]] (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
-- [[What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?]] (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
+- (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
+- (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
+- (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

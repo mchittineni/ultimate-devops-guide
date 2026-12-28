@@ -144,9 +144,9 @@ bash -x promote.sh --env staging --image api:1.4.0   # trace execution
 
 ## Related Concepts
 
-- [[What is Shell Scripting?]] (`#42`): [What is Shell Scripting?](../linux-administration/what-is-shell-scripting.md)
-- [[How do you schedule work with cron and systemd timers?]] (`#497`): [How do you schedule work with cron and systemd timers?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)
-- [[How do you debug and safely test an Ansible playbook?]] (`#471`): [How do you debug and safely test an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)
+- (`#42`): [What is Shell Scripting?](../linux-administration/what-is-shell-scripting.md)
+- (`#497`): [How do you schedule work with cron and systemd timers?](../linux-administration/how-do-you-schedule-work-with-cron-and-systemd-timers.md)
+- (`#471`): [How do you debug and safely test an Ansible playbook?](../configuration-management/how-do-you-debug-and-safely-test-an-ansible-playbook.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

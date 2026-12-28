@@ -61,9 +61,9 @@ AzureActivity
 
 ## Related Concepts
 
-- [[How do you design a logging pipeline that stays affordable at scale?]] (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
-- [[How do you monitor Google Cloud with the Cloud Operations Suite?]] (`#212`): [How do you monitor Google Cloud with the Cloud Operations Suite?](../gcp-engineering/how-do-you-monitor-google-cloud-with-the-cloud-operations-suite.md)
-- [[What is the difference between CloudWatch, CloudTrail, and AWS Config?]] (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
+- (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
+- (`#212`): [How do you monitor Google Cloud with the Cloud Operations Suite?](../gcp-engineering/how-do-you-monitor-google-cloud-with-the-cloud-operations-suite.md)
+- (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

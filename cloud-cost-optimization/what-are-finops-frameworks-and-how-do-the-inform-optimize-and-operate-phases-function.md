@@ -84,9 +84,9 @@ Result    cost per 1k queries back to $0.31 while query volume grew 18%
 
 ## Related Concepts
 
-- [[What is FinOps?]] (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
-- [[What is Cloud Migration?]] (`#136`): [What is Cloud Migration?](../cloud-migration/what-is-cloud-migration.md)
-- [[What are the pillars of the AWS Well-Architected Framework?]] (`#797`): [What are the pillars of the AWS Well-Architected Framework?](../aws-engineering/what-are-the-pillars-of-the-aws-well-architected-framework.md)
+- (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
+- (`#136`): [What is Cloud Migration?](../cloud-migration/what-is-cloud-migration.md)
+- (`#797`): [What are the pillars of the AWS Well-Architected Framework?](../aws-engineering/what-are-the-pillars-of-the-aws-well-architected-framework.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

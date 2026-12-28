@@ -81,9 +81,9 @@ core-ledger       data residency, mainframe                   retain       -
 
 ## Related Concepts
 
-- [[What are the different types of cloud services?]] (`#25`): [What are the different types of cloud services?](../cloud-platforms/what-are-the-different-types-of-cloud-services.md)
-- [[When do you choose App Service, Container Apps, or Azure Functions?]] (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
-- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
+- (`#25`): [What are the different types of cloud services?](../cloud-platforms/what-are-the-different-types-of-cloud-services.md)
+- (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
+- (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

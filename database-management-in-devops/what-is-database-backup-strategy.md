@@ -62,9 +62,9 @@ touch "$PGDATA/recovery.signal"   # replaces the old recovery.conf file
 
 ## Related Concepts
 
-- [[What are different types of backups?]] (`#62`): [What are different types of backups?](../backup-and-disaster-recovery/what-are-different-types-of-backups.md)
-- [[What is Backup and Disaster Recovery?]] (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
-- [[What are backup best practices?]] (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
+- (`#62`): [What are different types of backups?](../backup-and-disaster-recovery/what-are-different-types-of-backups.md)
+- (`#61`): [What is Backup and Disaster Recovery?](../backup-and-disaster-recovery/what-is-backup-and-disaster-recovery.md)
+- (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

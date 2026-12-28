@@ -84,9 +84,9 @@ az monitor metrics list \
 
 ## Related Concepts
 
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[How does a private subnet reach the internet?]] (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
-- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
+- (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

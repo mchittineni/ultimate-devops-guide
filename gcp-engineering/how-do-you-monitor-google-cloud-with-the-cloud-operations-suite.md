@@ -59,9 +59,9 @@ gcloud logging sinks create logs-to-bq \
 
 ## Related Concepts
 
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
-- [[How do you add monitoring to an application that has none?]] (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
-- [[What is the difference between head-based and tail-based trace sampling?]] (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
+- (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
+- (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

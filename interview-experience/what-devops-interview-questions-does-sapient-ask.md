@@ -95,9 +95,9 @@ THE QUESTION THAT IS A TRAP
 
 ## Related Concepts
 
-- [[How does a private subnet reach the internet?]] (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
-- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- (`#473`): [How does a private subnet reach the internet?](../aws-engineering/how-does-a-private-subnet-reach-the-internet.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

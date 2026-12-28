@@ -86,9 +86,9 @@ kubectl get ns stuck-namespace -o json | jq '.spec.finalizers = []' \
 
 ## Related Concepts
 
-- [[What are CustomResourceDefinitions and operators in Kubernetes?]] (`#452`): [What are CustomResourceDefinitions and operators in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)
-- [[What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?]] (`#623`): [What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?](../container-orchestration-advanced/what-are-custom-resource-definitions-crds-and-how-do-custom-operators-extend-the-kubernetes-api.md)
-- [[How does the Kubernetes Controller Pattern implement declarative reconciliation loops?]] (`#622`): [How does the Kubernetes Controller Pattern implement declarative reconciliation loops?](../container-orchestration-advanced/how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops.md)
+- (`#452`): [What are CustomResourceDefinitions and operators in Kubernetes?](../container-orchestration-advanced/what-are-customresourcedefinitions-and-operators-in-kubernetes.md)
+- (`#623`): [What are Custom Resource Definitions (CRDs) and how do Custom Operators extend the Kubernetes API?](../container-orchestration-advanced/what-are-custom-resource-definitions-crds-and-how-do-custom-operators-extend-the-kubernetes-api.md)
+- (`#622`): [How does the Kubernetes Controller Pattern implement declarative reconciliation loops?](../container-orchestration-advanced/how-does-the-kubernetes-controller-pattern-implement-declarative-reconciliation-loops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

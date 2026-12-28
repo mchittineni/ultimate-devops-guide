@@ -163,9 +163,9 @@ kubectl get events -A --field-selector reason=FailedCreatePodSandBox | grep -i '
 
 ## Related Concepts
 
-- [[How do you design a production-ready VPC on AWS?]] (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
-- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#191`): [How do you design a production-ready VPC on AWS?](../aws-engineering/how-do-you-design-a-production-ready-vpc-on-aws.md)
+- (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

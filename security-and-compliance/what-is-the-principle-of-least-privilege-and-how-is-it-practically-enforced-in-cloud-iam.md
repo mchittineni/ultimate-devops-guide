@@ -76,9 +76,9 @@ aws iam generate-service-last-accessed-details --arn arn:aws:iam::123456789012:r
 
 ## Related Concepts
 
-- [[How do you design least-privilege identity in the cloud?]] (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
-- [[How does AWS IAM evaluate a request?]] (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
-- [[How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?]] (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
+- (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
+- (`#192`): [How does AWS IAM evaluate a request?](../aws-engineering/how-does-aws-iam-evaluate-a-request.md)
+- (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

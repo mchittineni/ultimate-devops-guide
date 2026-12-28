@@ -156,9 +156,9 @@ groups:
 
 ## Related Concepts
 
-- [[What is Database Backup Strategy?]] (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
-- [[What is Disaster Recovery?]] (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- (`#114`): [What is Database Backup Strategy?](../database-management-in-devops/what-is-database-backup-strategy.md)
+- (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
+- (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

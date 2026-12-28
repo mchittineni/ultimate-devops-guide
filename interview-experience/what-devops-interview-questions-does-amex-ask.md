@@ -79,9 +79,9 @@ WHERE THE WEIGHT SITS
 
 ## Related Concepts
 
-- [[What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?]] (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
-- [[How do the ELK and EFK stacks fit together?]] (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
-- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
+- (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
+- (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
+- (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -120,9 +120,9 @@ other    = [s for s in items if not s.startswith(("a", "b"))]  # ['vca']
 
 ## Related Concepts
 
-- [[How does RBAC work in Kubernetes?]] (`#257`): [How does RBAC work in Kubernetes?](../kubernetes/how-does-rbac-work-in-kubernetes.md)
-- [[What do terraform init, plan, apply, and refresh actually do?]] (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
-- [[What are Terraform provisioners and when should you avoid them?]] (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
+- (`#257`): [How does RBAC work in Kubernetes?](../kubernetes/how-does-rbac-work-in-kubernetes.md)
+- (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
+- (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

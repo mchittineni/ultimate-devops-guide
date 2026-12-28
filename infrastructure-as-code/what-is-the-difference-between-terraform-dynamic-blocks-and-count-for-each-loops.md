@@ -100,9 +100,9 @@ resource "aws_vpc_security_group_ingress_rule" "web" {
 
 ## Related Concepts
 
-- [[What is Bicep and how does it compare to ARM templates?]] (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
-- [[What is the difference between a declarative and a scripted Jenkins pipeline?]] (`#454`): [What is the difference between a declarative and a scripted Jenkins pipeline?](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
+- (`#454`): [What is the difference between a declarative and a scripted Jenkins pipeline?](../cicd/what-is-the-difference-between-a-declarative-and-a-scripted-jenkins-pipeline.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

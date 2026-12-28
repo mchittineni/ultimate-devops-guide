@@ -167,9 +167,9 @@ cat /proc/4412/oom_score /proc/4412/oom_score_adj
 
 ## Related Concepts
 
-- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
-- [[What happens under the hood when a container experiences an Out Of Memory (OOM) kill?]] (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
-- [[What is the difference between CMD and ENTRYPOINT in a Dockerfile?]] (`#437`): [What is the difference between CMD and ENTRYPOINT in a Dockerfile?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)
+- (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
+- (`#437`): [What is the difference between CMD and ENTRYPOINT in a Dockerfile?](../docker/what-is-the-difference-between-cmd-and-entrypoint-in-a-dockerfile.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

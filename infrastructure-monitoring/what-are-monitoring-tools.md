@@ -60,9 +60,9 @@ opentelemetry-instrument python app.py
 
 ## Related Concepts
 
-- [[What is Grafana?]] (`#34`): [What is Grafana?](../monitoring-and-logging/what-is-grafana.md)
-- [[What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?]] (`#558`): [What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?](../monitoring-and-logging/what-is-opentelemetry-otel-and-how-does-the-opentelemetry-collector-architecture-work.md)
-- [[How does Grafana Loki store logs, and how do you query them with LogQL?]] (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
+- (`#34`): [What is Grafana?](../monitoring-and-logging/what-is-grafana.md)
+- (`#558`): [What is OpenTelemetry (OTel) and how does the OpenTelemetry Collector architecture work?](../monitoring-and-logging/what-is-opentelemetry-otel-and-how-does-the-opentelemetry-collector-architecture-work.md)
+- (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

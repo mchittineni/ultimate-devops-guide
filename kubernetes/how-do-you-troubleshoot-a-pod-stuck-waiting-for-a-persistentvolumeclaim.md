@@ -104,9 +104,9 @@ spec:
 
 ## Related Concepts
 
-- [[How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?]] (`#627`): [How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?](../container-orchestration-advanced/how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- (`#627`): [How does Kubernetes Storage Architecture coordinate CSI Plugins, Provisioners, and Attachers?](../container-orchestration-advanced/how-does-kubernetes-storage-architecture-coordinate-csi-plugins-provisioners-and-attachers.md)
+- (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

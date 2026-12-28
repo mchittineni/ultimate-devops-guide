@@ -84,9 +84,9 @@ aws artifact list-reports --max-results 5
 
 ## Related Concepts
 
-- [[How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?]] (`#726`): [How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?](../sla-management/how-do-you-account-for-force-majeure-and-third-party-provider-outages-in-slas.md)
-- [[What is Infrastructure Security?]] (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
-- [[What are backup best practices?]] (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
+- (`#726`): [How Do You Account for Force Majeure and Third-Party Provider Outages in SLAs?](../sla-management/how-do-you-account-for-force-majeure-and-third-party-provider-outages-in-slas.md)
+- (`#37`): [What is Infrastructure Security?](../security-and-compliance/what-is-infrastructure-security.md)
+- (`#65`): [What are backup best practices?](../backup-and-disaster-recovery/what-are-backup-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

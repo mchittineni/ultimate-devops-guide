@@ -78,9 +78,9 @@ Resources:
 
 ## Related Concepts
 
-- [[What is the difference between a reverse proxy and a forward proxy?]] (`#493`): [What is the difference between a reverse proxy and a forward proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)
-- [[When do you use Amazon API Gateway versus an Application Load Balancer?]] (`#798`): [When do you use Amazon API Gateway versus an Application Load Balancer?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)
-- [[What are the benefits of Serverless?]] (`#108`): [What are the benefits of Serverless?](../serverless-architecture/what-are-the-benefits-of-serverless.md)
+- (`#493`): [What is the difference between a reverse proxy and a forward proxy?](../network-security/what-is-the-difference-between-a-reverse-proxy-and-a-forward-proxy.md)
+- (`#798`): [When do you use Amazon API Gateway versus an Application Load Balancer?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)
+- (`#108`): [What are the benefits of Serverless?](../serverless-architecture/what-are-the-benefits-of-serverless.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

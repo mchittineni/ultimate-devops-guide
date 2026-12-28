@@ -63,9 +63,9 @@ gcloud run deploy hello --image=us-docker.pkg.dev/cloudrun/container/hello \
 
 ## Related Concepts
 
-- [[What is Serverless Computing?]] (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
-- [[What is Function as a Service (FaaS)?]] (`#110`): [What is Function as a Service (FaaS)?](../serverless-architecture/what-is-function-as-a-service-faas.md)
-- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
+- (`#110`): [What is Function as a Service (FaaS)?](../serverless-architecture/what-is-function-as-a-service-faas.md)
+- (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

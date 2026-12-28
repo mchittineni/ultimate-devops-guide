@@ -108,9 +108,9 @@ terraform plan -detailed-exitcode   # exit 0 = no changes, 2 = drift, 1 = error
 
 ## Related Concepts
 
-- [[How do you manage Google Cloud infrastructure as code?]] (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

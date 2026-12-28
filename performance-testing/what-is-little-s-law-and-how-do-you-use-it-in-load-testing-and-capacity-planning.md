@@ -89,9 +89,9 @@ export default function () {
 
 ## Related Concepts
 
-- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
-- [[What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?]] (`#686`): [What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?](../infrastructure-monitoring/what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis.md)
-- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
+- (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- (`#686`): [What is the USE Method (Utilization, Saturation, and Errors) for hardware capacity and performance analysis?](../infrastructure-monitoring/what-is-the-use-method-utilization-saturation-and-errors-for-hardware-capacity-and-performance-analysis.md)
+- (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

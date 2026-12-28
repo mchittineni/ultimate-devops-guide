@@ -90,9 +90,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you load test safely against production?]] (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
-- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
-- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
+- (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
+- (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
+- (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -96,9 +96,9 @@ steps:
 
 ## Related Concepts
 
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[How do you authenticate to AWS without long-lived access keys?]] (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
-- [[What is the difference between a managed identity, a service principal, and an app registration?]] (`#488`): [What is the difference between a managed identity, a service principal, and an app registration?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)
+- (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
+- (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
+- (`#488`): [What is the difference between a managed identity, a service principal, and an app registration?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

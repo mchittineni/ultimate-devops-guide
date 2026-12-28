@@ -175,9 +175,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
-- [[How do you manage secrets in CI/CD pipelines?]] (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

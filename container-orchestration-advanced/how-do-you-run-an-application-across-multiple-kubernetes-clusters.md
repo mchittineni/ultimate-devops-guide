@@ -126,9 +126,9 @@ Traffic and data, active/active reads with a single write region
 
 ## Related Concepts
 
-- [[What are Multi-Cluster Kubernetes management architectures and how does Cluster Federation work?]] (`#700`): [What are Multi-Cluster Kubernetes management architectures and how does Cluster Federation work?](../advanced-devops-cloud/what-are-multi-cluster-kubernetes-management-architectures-and-how-does-cluster-federation-work.md)
-- [[What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?]] (`#593`): [What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)
-- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
+- (`#700`): [What are Multi-Cluster Kubernetes management architectures and how does Cluster Federation work?](../advanced-devops-cloud/what-are-multi-cluster-kubernetes-management-architectures-and-how-does-cluster-federation-work.md)
+- (`#593`): [What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)
+- (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

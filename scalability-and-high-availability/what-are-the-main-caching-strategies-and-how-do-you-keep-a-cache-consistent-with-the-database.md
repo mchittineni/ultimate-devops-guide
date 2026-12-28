@@ -92,9 +92,9 @@ redis-cli INFO stats | grep -E 'keyspace_(hits|misses)|evicted_keys'   # hit rat
 
 ## Related Concepts
 
-- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
-- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
-- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
+- (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
+- (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

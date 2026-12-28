@@ -65,9 +65,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
-- [[What is a Self-Healing System?]] (`#158`): [What is a Self-Healing System?](../advanced-devops-cloud/what-is-a-self-healing-system.md)
-- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
+- (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- (`#158`): [What is a Self-Healing System?](../advanced-devops-cloud/what-is-a-self-healing-system.md)
+- (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

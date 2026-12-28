@@ -89,9 +89,9 @@ resource "aws_dx_gateway_association" "prod_vpc" {
 
 ## Related Concepts
 
-- [[How do you connect an on-premises network to the cloud?]] (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
-- [[How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?]] (`#729`): [How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?](../aws-engineering/how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity.md)
-- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
+- (`#216`): [How do you connect an on-premises network to the cloud?](../cloud-engineering/how-do-you-connect-an-on-premises-network-to-the-cloud.md)
+- (`#729`): [How Do AWS Transit Gateway and VPC Peering Compare for Enterprise Interconnectivity?](../aws-engineering/how-do-aws-transit-gateway-and-vpc-peering-compare-for-enterprise-interconnectivity.md)
+- (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

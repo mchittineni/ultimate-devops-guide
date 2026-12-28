@@ -49,9 +49,9 @@ docker exec -it web sh
 
 ## Related Concepts
 
-- [[What is Container Runtime Interface (CRI)?]] (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
-- [[What are Linux namespaces and how do they form the architectural foundation of containers?]] (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
-- [[What are WebAssembly (Wasm) and WASI and what role do they play alongside containers in cloud computing?]] (`#698`): [What are WebAssembly (Wasm) and WASI and what role do they play alongside containers in cloud computing?](../advanced-devops-cloud/what-are-webassembly-wasm-and-wasi-and-what-role-do-they-play-alongside-containers-in-cloud-computing.md)
+- (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
+- (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
+- (`#698`): [What are WebAssembly (Wasm) and WASI and what role do they play alongside containers in cloud computing?](../advanced-devops-cloud/what-are-webassembly-wasm-and-wasi-and-what-role-do-they-play-alongside-containers-in-cloud-computing.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -228,9 +228,9 @@ curl -s 'http://es:9200/_cat/indices/.kibana*?v'               # Kibana's own ob
 
 ## Related Concepts
 
-- [[What is Log Management?]] (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
-- [[How do you add monitoring to an application that has none?]] (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
-- [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
+- (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
+- (`#433`): [How do you add monitoring to an application that has none?](../infrastructure-monitoring/how-do-you-add-monitoring-to-an-application-that-has-none.md)
+- (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

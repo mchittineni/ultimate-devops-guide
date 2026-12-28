@@ -77,9 +77,9 @@ tags:
 
 ## Related Concepts
 
-- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
-- [[What is container orchestration and why do you need it?]] (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
-- [[What is the difference between GKE Standard and GKE Autopilot?]] (`#210`): [What is the difference between GKE Standard and GKE Autopilot?](../gcp-engineering/what-is-the-difference-between-gke-standard-and-gke-autopilot.md)
+- (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- (`#284`): [What is container orchestration and why do you need it?](../container-orchestration-advanced/what-is-container-orchestration-and-why-do-you-need-it.md)
+- (`#210`): [What is the difference between GKE Standard and GKE Autopilot?](../gcp-engineering/what-is-the-difference-between-gke-standard-and-gke-autopilot.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -110,9 +110,9 @@ kubectl run -it --rm dnsdebug --image=nicolaka/netshoot -- \
 
 ## Related Concepts
 
-- [[How do you troubleshoot a DNS problem in production?]] (`#435`): [How do you troubleshoot a DNS problem in production?](../cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md)
-- [[What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?]] (`#704`): [What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)
-- [[What happens when a user opens your application in a browser?]] (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
+- (`#435`): [How do you troubleshoot a DNS problem in production?](../cloud-engineering/how-do-you-troubleshoot-a-dns-problem-in-production.md)
+- (`#704`): [What is the difference between Service Discovery mechanisms in Kubernetes vs HashiCorp Consul?](../advanced-devops-cloud/what-is-the-difference-between-service-discovery-mechanisms-in-kubernetes-vs-hashicorp-consul.md)
+- (`#270`): [What happens when a user opens your application in a browser?](../network-security/what-happens-when-a-user-opens-your-application-in-a-browser.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -93,9 +93,9 @@ velero restore create --from-backup prod-daily-20260923020000 \
 
 ## Related Concepts
 
-- [[How do you back up and restore a Kubernetes cluster?]] (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
-- [[How do you migrate a Kubernetes cluster to another cloud provider?]] (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
-- [[What happens when a Kubernetes control-plane node or etcd fails?]] (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
+- (`#451`): [How do you back up and restore a Kubernetes cluster?](../container-orchestration-advanced/how-do-you-back-up-and-restore-a-kubernetes-cluster.md)
+- (`#432`): [How do you migrate a Kubernetes cluster to another cloud provider?](../cloud-migration/how-do-you-migrate-a-kubernetes-cluster-to-another-cloud-provider.md)
+- (`#448`): [What happens when a Kubernetes control-plane node or etcd fails?](../kubernetes/what-happens-when-a-kubernetes-control-plane-node-or-etcd-fails.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

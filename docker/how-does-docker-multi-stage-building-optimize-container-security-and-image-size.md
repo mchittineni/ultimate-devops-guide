@@ -89,9 +89,9 @@ trivy image api:1.4.0                        # far fewer packages, far fewer fin
 
 ## Related Concepts
 
-- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
-- [[What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?]] (`#523`): [What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
+- (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
+- (`#523`): [What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)
+- (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

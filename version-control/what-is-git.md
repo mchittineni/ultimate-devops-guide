@@ -59,9 +59,9 @@ cat .git/refs/heads/main                 # the "branch" is one line: a commit ID
 
 ## Related Concepts
 
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- [[What do terraform init, plan, apply, and refresh actually do?]] (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
+- (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
+- (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
+- (`#462`): [What do terraform init, plan, apply, and refresh actually do?](../infrastructure-as-code/what-do-terraform-init-plan-apply-and-refresh-actually-do.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

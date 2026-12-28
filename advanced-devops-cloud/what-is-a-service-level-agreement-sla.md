@@ -64,9 +64,9 @@ Internal targets that sit behind it
 
 ## Related Concepts
 
-- [[What is the difference between an SLA, an SLO, an SLI, and an OLA?]] (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
-- [[What belongs in a well-written SLA?]] (`#187`): [What belongs in a well-written SLA?](../sla-management/what-belongs-in-a-well-written-sla.md)
-- [[What is the Difference Between an SLA, an SLO, and an OLA?]] (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
+- (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
+- (`#187`): [What belongs in a well-written SLA?](../sla-management/what-belongs-in-a-well-written-sla.md)
+- (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -86,9 +86,9 @@ WHAT MAKES THIS AN MLOPS ROUND, NOT A DEVOPS ONE
 
 ## Related Concepts
 
-- [[How do you design a production MLOps pipeline using Ray or Kubeflow?]] (`#243`): [How do you design a production MLOps pipeline using Ray or Kubeflow?](../platform-engineering/how-do-you-design-a-production-mlops-pipeline-using-ray-or-kubeflow.md)
-- [[How do you run a service on Amazon ECS?]] (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#243`): [How do you design a production MLOps pipeline using Ray or Kubeflow?](../platform-engineering/how-do-you-design-a-production-mlops-pipeline-using-ray-or-kubeflow.md)
+- (`#484`): [How do you run a service on Amazon ECS?](../aws-engineering/how-do-you-run-a-service-on-amazon-ecs.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

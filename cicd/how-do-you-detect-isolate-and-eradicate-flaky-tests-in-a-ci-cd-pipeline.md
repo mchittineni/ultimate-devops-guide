@@ -81,9 +81,9 @@ go test ./... -shuffle=on -count=10
 
 ## Related Concepts
 
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
-- [[How do you take a monthly release process to daily deployments?]] (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
-- [[How does Git Bisect automate root-cause debugging across hundreds of commits?]] (`#580`): [How does Git Bisect automate root-cause debugging across hundreds of commits?](../version-control/how-does-git-bisect-automate-root-cause-debugging-across-hundreds-of-commits.md)
+- (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- (`#285`): [How do you take a monthly release process to daily deployments?](../core-devops-concepts/how-do-you-take-a-monthly-release-process-to-daily-deployments.md)
+- (`#580`): [How does Git Bisect automate root-cause debugging across hundreds of commits?](../version-control/how-does-git-bisect-automate-root-cause-debugging-across-hundreds-of-commits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

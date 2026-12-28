@@ -117,9 +117,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you autoscale workloads and nodes in Kubernetes?]] (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
-- [[How do you configure Auto Scaling group policies, health checks, and instance refresh?]] (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
-- [[What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?]] (`#521`): [What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?](../kubernetes/what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler.md)
+- (`#258`): [How do you autoscale workloads and nodes in Kubernetes?](../kubernetes/how-do-you-autoscale-workloads-and-nodes-in-kubernetes.md)
+- (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
+- (`#521`): [What is the difference between Kubernetes Horizontal Pod Autoscaler and Vertical Pod Autoscaler?](../kubernetes/what-is-the-difference-between-kubernetes-horizontal-pod-autoscaler-and-vertical-pod-autoscaler.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

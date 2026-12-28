@@ -75,9 +75,9 @@ Total measured toil                                    55.0 h  = 23% of capacity
 
 ## Related Concepts
 
-- [[What are the benefits of DevOps?]] (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
-- [[How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?]] (`#654`): [How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?](../devops-metrics-and-kpis/how-do-you-measure-and-reduce-developer-cognitive-load-to-accelerate-delivery-velocity.md)
-- [[How do you build a metrics program without teams gaming the numbers?]] (`#288`): [How do you build a metrics program without teams gaming the numbers?](../devops-metrics-and-kpis/how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers.md)
+- (`#2`): [What are the benefits of DevOps?](../core-devops-concepts/what-are-the-benefits-of-devops.md)
+- (`#654`): [How do you measure and reduce Developer Cognitive Load to accelerate delivery velocity?](../devops-metrics-and-kpis/how-do-you-measure-and-reduce-developer-cognitive-load-to-accelerate-delivery-velocity.md)
+- (`#288`): [How do you build a metrics program without teams gaming the numbers?](../devops-metrics-and-kpis/how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

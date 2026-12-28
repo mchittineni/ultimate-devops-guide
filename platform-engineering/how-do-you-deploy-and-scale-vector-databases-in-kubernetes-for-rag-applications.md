@@ -119,9 +119,9 @@ for point in response.points:
 
 ## Related Concepts
 
-- [[How does Grafana Loki store logs, and how do you query them with LogQL?]] (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
-- [[How do the ELK and EFK stacks fit together?]] (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
-- [[What is Database Performance Tuning?]] (`#115`): [What is Database Performance Tuning?](../database-management-in-devops/what-is-database-performance-tuning.md)
+- (`#769`): [How does Grafana Loki store logs, and how do you query them with LogQL?](../monitoring-and-logging/how-does-grafana-loki-store-logs-and-how-do-you-query-them-with-logql.md)
+- (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
+- (`#115`): [What is Database Performance Tuning?](../database-management-in-devops/what-is-database-performance-tuning.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

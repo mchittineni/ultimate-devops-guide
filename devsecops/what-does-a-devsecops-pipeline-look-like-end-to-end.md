@@ -97,9 +97,9 @@ The ECR repository policy above denies image pushes from every principal except 
 
 ## Related Concepts
 
-- [[What is DevSecOps?]] (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
-- [[How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?]] (`#749`): [How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?](../gcp-engineering/how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments.md)
+- (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
+- (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
+- (`#749`): [How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?](../gcp-engineering/how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

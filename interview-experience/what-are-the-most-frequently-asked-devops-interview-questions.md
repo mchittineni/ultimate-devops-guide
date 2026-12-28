@@ -140,9 +140,9 @@ SELF-CHECK — can you answer each in 2-4 sentences, with a trade-off?
 
 ## Related Concepts
 
-- [[What is the difference between git merge, rebase, and cherry-pick?]] (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
-- [[How do you architect an end-to-end production DevOps project on AWS?]] (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
+- (`#263`): [What is the difference between git merge, rebase, and cherry-pick?](../version-control/what-is-the-difference-between-git-merge-rebase-and-cherry-pick.md)
+- (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- (`#249`): [How do you architect an end-to-end production DevOps project on AWS?](../aws-engineering/how-do-you-architect-an-end-to-end-production-devops-project-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

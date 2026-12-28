@@ -122,9 +122,9 @@ getcap /usr/local/bin/server
 
 ## Related Concepts
 
-- [[Why does a container fail to start with a permission denied error?]] (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
-- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
-- [[What is the difference between a bind mount and a volume in Docker?]] (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
+- (`#416`): [Why does a container fail to start with a permission denied error?](../docker/why-does-a-container-fail-to-start-with-a-permission-denied-error.md)
+- (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

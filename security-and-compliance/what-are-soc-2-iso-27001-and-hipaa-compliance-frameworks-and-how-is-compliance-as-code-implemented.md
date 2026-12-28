@@ -77,9 +77,9 @@ powerpipe benchmark run aws_compliance.benchmark.soc_2 --export=soc2-$(date +%F)
 
 ## Related Concepts
 
-- [[What does a Security Operations Center (SOC) do?]] (`#169`): [What does a Security Operations Center (SOC) do?](../secops/what-does-a-security-operations-center-soc-do.md)
-- [[How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?]] (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
-- [[What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?]] (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
+- (`#169`): [What does a Security Operations Center (SOC) do?](../secops/what-does-a-security-operations-center-soc-do.md)
+- (`#543`): [How does the Cloud Shared Responsibility Model divide security obligations between IaaS, PaaS, and SaaS?](../cloud-platforms/how-does-the-cloud-shared-responsibility-model-divide-security-obligations-between-iaas-paas-and-saas.md)
+- (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -115,9 +115,9 @@ kubectl get events -n payments --field-selector reason=FailedCreate
 
 ## Related Concepts
 
-- [[Why should you avoid running containers as the root user and how do you enforce non-root execution?]] (`#518`): [Why should you avoid running containers as the root user and how do you enforce non-root execution?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)
-- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
-- [[How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?]] (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
+- (`#518`): [Why should you avoid running containers as the root user and how do you enforce non-root execution?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)
+- (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
+- (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

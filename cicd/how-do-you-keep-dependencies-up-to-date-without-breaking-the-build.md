@@ -92,9 +92,9 @@ npm ci && npm test                # frozen lockfile: exactly what CI will instal
 
 ## Related Concepts
 
-- [[What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?]] (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
-- [[What is the difference between SAST, DAST, IAST, and SCA?]] (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
-- [[How do you harden a container image and a Dockerfile?]] (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
+- (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
+- (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
+- (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

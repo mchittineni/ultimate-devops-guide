@@ -93,9 +93,9 @@ kubectl -n kube-system logs ds/ebs-csi-node -c ebs-plugin --tail=50   # stage/pu
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[What is the difference between a bind mount and a volume in Docker?]] (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
+- (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

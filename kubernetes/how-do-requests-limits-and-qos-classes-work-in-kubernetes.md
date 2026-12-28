@@ -137,9 +137,9 @@ kubectl describe node | grep -A6 "Allocated resources"
 
 ## Related Concepts
 
-- [[How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?]] (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
-- [[What happens under the hood when a container experiences an Out Of Memory (OOM) kill?]] (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
-- [[How do you monitor a Kubernetes cluster end to end?]] (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
+- (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
+- (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
+- (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

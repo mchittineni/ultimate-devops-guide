@@ -85,9 +85,9 @@ Biggest lever: the 9-day release-train wait, not development.
 
 ## Related Concepts
 
-- [[What are the Three Ways of DevOps?]] (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
-- [[What are Team Topologies patterns and how do Stream-Aligned and Platform teams interact?]] (`#683`): [What are Team Topologies patterns and how do Stream-Aligned and Platform teams interact?](../devops-culture-and-practices/what-are-team-topologies-patterns-and-how-do-stream-aligned-and-platform-teams-interact.md)
-- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- (`#783`): [What are the Three Ways of DevOps?](../core-devops-concepts/what-are-the-three-ways-of-devops.md)
+- (`#683`): [What are Team Topologies patterns and how do Stream-Aligned and Platform teams interact?](../devops-culture-and-practices/what-are-team-topologies-patterns-and-how-do-stream-aligned-and-platform-teams-interact.md)
+- (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

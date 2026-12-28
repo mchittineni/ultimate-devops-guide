@@ -109,9 +109,9 @@ docker volume prune                    # DESTRUCTIVE: deletes unused volumes
 
 ## Related Concepts
 
-- [[How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?]] (`#778`): [How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?](../linux-administration/how-do-linux-file-permissions-umask-and-the-setuid-setgid-and-sticky-bits-work.md)
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?]] (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
+- (`#778`): [How do Linux file permissions, umask, and the setuid, setgid, and sticky bits work?](../linux-administration/how-do-linux-file-permissions-umask-and-the-setuid-setgid-and-sticky-bits-work.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#407`): [How do you troubleshoot a Pod stuck waiting for a PersistentVolumeClaim?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-waiting-for-a-persistentvolumeclaim.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

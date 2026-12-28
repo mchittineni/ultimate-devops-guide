@@ -106,9 +106,9 @@ gcloud container binauthz attestations sign-and-create \
 
 ## Related Concepts
 
-- [[How do you sign and verify container images?]] (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?]] (`#706`): [What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?](../devsecops/what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers.md)
+- (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
+- (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- (`#706`): [What is Container Image Signing with Sigstore and Cosign and how is it verified by Kubernetes admission controllers?](../devsecops/what-is-container-image-signing-with-sigstore-and-cosign-and-how-is-it-verified-by-kubernetes-admission-controllers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

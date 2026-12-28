@@ -97,9 +97,9 @@ gcloud compute instances create api-1 --project=payments-prod --zone=europe-west
 
 ## Related Concepts
 
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
-- [[What is AWS PrivateLink and How Does It Enable Secure Cross-VPC Service Consumption?]] (`#734`): [What is AWS PrivateLink and How Does It Enable Secure Cross-VPC Service Consumption?](../aws-engineering/what-is-aws-privatelink-and-how-does-it-enable-secure-cross-vpc-service-consumption.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
+- (`#734`): [What is AWS PrivateLink and How Does It Enable Secure Cross-VPC Service Consumption?](../aws-engineering/what-is-aws-privatelink-and-how-does-it-enable-secure-cross-vpc-service-consumption.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -97,9 +97,9 @@ repos:
 
 ## Related Concepts
 
-- [[How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?]] (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
-- [[How Do You Implement Automated Credential and API Key Exposure Detection?]] (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
-- [[How do you manage secrets in CI/CD pipelines?]] (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
+- (`#705`): [How do you integrate automated secret scanning into pre-commit and CI pipelines to prevent credential leaks?](../devsecops/how-do-you-integrate-automated-secret-scanning-into-pre-commit-and-ci-pipelines-to-prevent-credential-leaks.md)
+- (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
+- (`#166`): [How do you manage secrets in CI/CD pipelines?](../devsecops/how-do-you-manage-secrets-in-ci-cd-pipelines.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -70,9 +70,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Backstage?]] (`#225`): [What is Backstage?](../platform-engineering/what-is-backstage.md)
-- [[What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?]] (`#634`): [What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?](../devops-tools-and-automation/what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs.md)
-- [[What tooling do you use to implement SLOs?]] (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
+- (`#225`): [What is Backstage?](../platform-engineering/what-is-backstage.md)
+- (`#634`): [What is Backstage and how does it build an Internal Developer Portal (IDP) with software catalogs?](../devops-tools-and-automation/what-is-backstage-and-how-does-it-build-an-internal-developer-portal-idp-with-software-catalogs.md)
+- (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

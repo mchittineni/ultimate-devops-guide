@@ -98,9 +98,9 @@ kubectl delete virtualservice inventory -n prod   # abort switch (or re-apply wi
 
 ## Related Concepts
 
-- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
-- [[What is Chaos Engineering?]] (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- (`#144`): [What is Chaos Engineering?](../advanced-devops-cloud/what-is-chaos-engineering.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

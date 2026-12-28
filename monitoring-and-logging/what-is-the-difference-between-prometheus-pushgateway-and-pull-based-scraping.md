@@ -78,9 +78,9 @@ scrape_configs:
 
 ## Related Concepts
 
-- [[How do you control metric cardinality and monitoring cost at scale?]] (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
-- [[How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?]] (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
-- [[How do you monitor Google Cloud with the Cloud Operations Suite?]] (`#212`): [How do you monitor Google Cloud with the Cloud Operations Suite?](../gcp-engineering/how-do-you-monitor-google-cloud-with-the-cloud-operations-suite.md)
+- (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
+- (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
+- (`#212`): [How do you monitor Google Cloud with the Cloud Operations Suite?](../gcp-engineering/how-do-you-monitor-google-cloud-with-the-cloud-operations-suite.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

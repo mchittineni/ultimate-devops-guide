@@ -88,9 +88,9 @@ resource "aws_autoscaling_policy" "api_rps" {
 
 ## Related Concepts
 
-- [[How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?]] (`#419`): [How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)
-- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#419`): [How do you troubleshoot a load balancer returning 5xx errors or sending traffic unevenly?](../scalability-and-high-availability/how-do-you-troubleshoot-a-load-balancer-returning-5xx-errors-or-sending-traffic-unevenly.md)
+- (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

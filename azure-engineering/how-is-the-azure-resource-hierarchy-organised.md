@@ -54,9 +54,9 @@ Tenant root group
 
 ## Related Concepts
 
-- [[How is the GCP resource hierarchy organised?]] (`#207`): [How is the GCP resource hierarchy organised?](../gcp-engineering/how-is-the-gcp-resource-hierarchy-organised.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[How do you structure a multi-account AWS organisation?]] (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
+- (`#207`): [How is the GCP resource hierarchy organised?](../gcp-engineering/how-is-the-gcp-resource-hierarchy-organised.md)
+- (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

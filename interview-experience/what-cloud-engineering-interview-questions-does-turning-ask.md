@@ -80,9 +80,9 @@ THE QUESTION THAT DECIDES THE ROUND
 
 ## Related Concepts
 
-- [[How do you design a serverless system for production?]] (`#303`): [How do you design a serverless system for production?](../serverless-architecture/how-do-you-design-a-serverless-system-for-production.md)
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
-- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- (`#303`): [How do you design a serverless system for production?](../serverless-architecture/how-do-you-design-a-serverless-system-for-production.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

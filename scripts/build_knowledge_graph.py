@@ -875,7 +875,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
     <h1>⚡ DevOps Knowledge Graph</h1>
-    <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture wikilinks.</p>
+    <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture cross-links.</p>
     <a id="practice-link" href="practice/">📝 Practise with the quiz</a>
 
     <div id="graph-fallback" role="status" hidden>

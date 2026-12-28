@@ -114,9 +114,9 @@ quiz:
 
 ## Related Concepts
 
-- [[What is the difference between Orchestration and Choreography in microservice event-driven architectures?]] (`#603`): [What is the difference between Orchestration and Choreography in microservice event-driven architectures?](../cloud-native-architecture/what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures.md)
-- [[How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?]] (`#604`): [How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?](../cloud-native-architecture/how-does-the-saga-pattern-manage-distributed-transactions-across-microservices-without-two-phase-commit-2pc.md)
-- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
+- (`#603`): [What is the difference between Orchestration and Choreography in microservice event-driven architectures?](../cloud-native-architecture/what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures.md)
+- (`#604`): [How does the Saga pattern manage distributed transactions across microservices without two-phase commit (2PC)?](../cloud-native-architecture/how-does-the-saga-pattern-manage-distributed-transactions-across-microservices-without-two-phase-commit-2pc.md)
+- (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

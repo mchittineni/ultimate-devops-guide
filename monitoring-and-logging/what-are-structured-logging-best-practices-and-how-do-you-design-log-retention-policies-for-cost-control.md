@@ -91,9 +91,9 @@ limits_config:
 
 ## Related Concepts
 
-- [[What is Log Management?]] (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
-- [[How do you monitor and debug a serverless application?]] (`#423`): [How do you monitor and debug a serverless application?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)
-- [[How do you control metric cardinality and monitoring cost at scale?]] (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
+- (`#135`): [What is Log Management?](../infrastructure-monitoring/what-is-log-management.md)
+- (`#423`): [How do you monitor and debug a serverless application?](../serverless-architecture/how-do-you-monitor-and-debug-a-serverless-application.md)
+- (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

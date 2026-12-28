@@ -86,9 +86,9 @@ tcpdump -nn -r /tmp/db.pcap 'tcp[tcpflags] & tcp-rst != 0' | head   # who is res
 
 ## Related Concepts
 
-- [[What is the OSI model, and what is the difference between TCP and UDP?]] (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
-- [[How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?]] (`#612`): [How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?](../performance-testing/how-do-you-test-and-tune-linux-kernel-tcp-networking-parameters-for-high-throughput-low-latency-workloads.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
+- (`#612`): [How do you test and tune Linux kernel TCP networking parameters for high-throughput, low-latency workloads?](../performance-testing/how-do-you-test-and-tune-linux-kernel-tcp-networking-parameters-for-high-throughput-low-latency-workloads.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

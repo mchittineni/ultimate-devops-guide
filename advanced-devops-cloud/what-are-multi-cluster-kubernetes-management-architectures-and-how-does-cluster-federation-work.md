@@ -90,9 +90,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you run an application across multiple Kubernetes clusters?]] (`#414`): [How do you run an application across multiple Kubernetes clusters?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
-- [[What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?]] (`#618`): [What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?](../api-gateway-and-service-mesh/what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed.md)
+- (`#414`): [How do you run an application across multiple Kubernetes clusters?](../container-orchestration-advanced/how-do-you-run-an-application-across-multiple-kubernetes-clusters.md)
+- (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
+- (`#618`): [What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?](../api-gateway-and-service-mesh/what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

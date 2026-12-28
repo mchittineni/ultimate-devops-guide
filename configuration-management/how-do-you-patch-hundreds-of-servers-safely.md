@@ -152,9 +152,9 @@ aws ec2 create-snapshot --volume-id vol-0abc ...   # take this BEFORE patching
 
 ## Related Concepts
 
-- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
-- [[What is immutable infrastructure and how do you adopt it?]] (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
-- [[Walk through the Linux boot process]] (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
+- (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
+- (`#495`): [Walk through the Linux boot process](../linux-administration/walk-through-the-linux-boot-process.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

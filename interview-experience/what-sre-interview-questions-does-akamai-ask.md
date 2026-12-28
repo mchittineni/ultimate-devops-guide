@@ -89,9 +89,9 @@ grep -i "ERROR" application.log
 
 ## Related Concepts
 
-- [[What is the difference between iptables, nftables, firewalld, and ufw?]] (`#779`): [What is the difference between iptables, nftables, firewalld, and ufw?](../linux-administration/what-is-the-difference-between-iptables-nftables-firewalld-and-ufw.md)
-- [[What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?]] (`#519`): [What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?](../docker/what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact.md)
-- [[How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?]] (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
+- (`#779`): [What is the difference between iptables, nftables, firewalld, and ufw?](../linux-administration/what-is-the-difference-between-iptables-nftables-firewalld-and-ufw.md)
+- (`#519`): [What is the difference between ENTRYPOINT and CMD in a Dockerfile and how do they interact?](../docker/what-is-the-difference-between-entrypoint-and-cmd-in-a-dockerfile-and-how-do-they-interact.md)
+- (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

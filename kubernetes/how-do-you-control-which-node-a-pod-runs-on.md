@@ -111,9 +111,9 @@ kubectl describe pod inference-xxx | grep -A10 Events
 
 ## Related Concepts
 
-- [[What are DaemonSets in Kubernetes?]] (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
-- [[How do you orchestrate and autoscale GPU workloads in Kubernetes?]] (`#240`): [How do you orchestrate and autoscale GPU workloads in Kubernetes?](../platform-engineering/how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes.md)
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
+- (`#240`): [How do you orchestrate and autoscale GPU workloads in Kubernetes?](../platform-engineering/how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes.md)
+- (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

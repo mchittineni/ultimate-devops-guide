@@ -99,9 +99,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How does Docker layer caching work?]] (`#439`): [How does Docker layer caching work?](../docker/how-does-docker-layer-caching-work.md)
-- [[How do you reduce Docker image size and build time?]] (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
-- [[What do you need to know about Maven as a DevOps engineer?]] (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
+- (`#439`): [How does Docker layer caching work?](../docker/how-does-docker-layer-caching-work.md)
+- (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
+- (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

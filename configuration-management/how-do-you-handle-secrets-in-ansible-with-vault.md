@@ -186,9 +186,9 @@ ansible-playbook site.yml --check --diff -i inventories/prod     # --diff can pr
 
 ## Related Concepts
 
-- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
-- [[How do you keep secrets out of Terraform state?]] (`#759`): [How do you keep secrets out of Terraform state?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)
-- [[What is the difference between a ConfigMap and a Secret in Kubernetes?]] (`#442`): [What is the difference between a ConfigMap and a Secret in Kubernetes?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)
+- (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- (`#759`): [How do you keep secrets out of Terraform state?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)
+- (`#442`): [What is the difference between a ConfigMap and a Secret in Kubernetes?](../kubernetes/what-is-the-difference-between-a-configmap-and-a-secret-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

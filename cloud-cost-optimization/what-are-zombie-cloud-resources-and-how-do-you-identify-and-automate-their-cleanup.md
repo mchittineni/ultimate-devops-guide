@@ -99,9 +99,9 @@ aws ec2 describe-volumes --filters Name=status,Values=available \
 
 ## Related Concepts
 
-- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
-- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
-- [[How do you manage cloud service quotas and capacity limits?]] (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
+- (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
+- (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
+- (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -71,9 +71,9 @@ changes we are making within 5 business days.
 
 ## Related Concepts
 
-- [[How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?]] (`#728`): [How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?](../sla-management/how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency.md)
-- [[How do you report SLA compliance to customers?]] (`#189`): [How do you report SLA compliance to customers?](../sla-management/how-do-you-report-sla-compliance-to-customers.md)
-- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- (`#728`): [How Do You Design Customer-Facing Status Pages and Real-Time SLA Transparency?](../sla-management/how-do-you-design-customer-facing-status-pages-and-real-time-sla-transparency.md)
+- (`#189`): [How do you report SLA compliance to customers?](../sla-management/how-do-you-report-sla-compliance-to-customers.md)
+- (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

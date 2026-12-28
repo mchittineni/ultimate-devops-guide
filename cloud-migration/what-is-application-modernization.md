@@ -58,9 +58,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is the Strangler Fig pattern and how is it used to safely decommission monolithic applications?]] (`#606`): [What is the Strangler Fig pattern and how is it used to safely decommission monolithic applications?](../cloud-native-architecture/what-is-the-strangler-fig-pattern-and-how-is-it-used-to-safely-decommission-monolithic-applications.md)
-- [[What are the benefits of Serverless?]] (`#108`): [What are the benefits of Serverless?](../serverless-architecture/what-are-the-benefits-of-serverless.md)
-- [[What is the difference between a monolith and microservices?]] (`#280`): [What is the difference between a monolith and microservices?](../cloud-native-architecture/what-is-the-difference-between-a-monolith-and-microservices.md)
+- (`#606`): [What is the Strangler Fig pattern and how is it used to safely decommission monolithic applications?](../cloud-native-architecture/what-is-the-strangler-fig-pattern-and-how-is-it-used-to-safely-decommission-monolithic-applications.md)
+- (`#108`): [What are the benefits of Serverless?](../serverless-architecture/what-are-the-benefits-of-serverless.md)
+- (`#280`): [What is the difference between a monolith and microservices?](../cloud-native-architecture/what-is-the-difference-between-a-monolith-and-microservices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
