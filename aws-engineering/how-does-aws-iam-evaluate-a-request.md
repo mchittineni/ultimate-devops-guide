@@ -42,11 +42,17 @@ tags:
     {
       "Sid": "ReadOnlyOwnTeamData",
       "Effect": "Allow",
-      "Action": ["s3:GetObject", "s3:ListBucket"],
-      "Resource": ["arn:aws:s3:::acme-data", "arn:aws:s3:::acme-data/*"],
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::acme-data/*",
       "Condition": {
         "StringEquals": { "s3:ExistingObjectTag/team": "${aws:PrincipalTag/team}" }
       }
+    },
+    {
+      "Sid": "ListBucket",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::acme-data"
     },
     {
       "Sid": "DenyOutsideOrg",
@@ -65,6 +71,8 @@ tags:
   ]
 }
 ```
+
+`s3:ListBucket` has its own statement because it acts on the bucket: listing shows object names, and object tags cannot limit it. An `s3:prefix` condition can.
 
 ## Interview tips
 
