@@ -33,16 +33,16 @@
       ],
       "related": [
         {
-          "id": 460,
-          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
-          "title": "How do you manage build artefacts with Nexus or Artifactory?",
-          "topic": "devops-tools-and-automation"
-        },
-        {
           "id": 459,
           "slug": "how-do-you-scale-ci-cd-across-many-services-and-teams",
           "title": "How do you scale CI/CD across many services and teams?",
           "topic": "cicd"
+        },
+        {
+          "id": 460,
+          "slug": "how-do-you-manage-build-artefacts-with-nexus-or-artifactory",
+          "title": "How do you manage build artefacts with Nexus or Artifactory?",
+          "topic": "devops-tools-and-automation"
         },
         {
           "id": 462,
