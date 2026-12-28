@@ -100,9 +100,15 @@ A platform engineering team wants developers to provision AWS Lambda execution r
   "Version": "2012-10-17",
   "Statement": [
     {
-      "Sid": "DenyBoundaryRemovalOrSwap",
+      "Sid": "DenyBoundaryRemoval",
       "Effect": "Deny",
-      "Action": ["iam:DeleteRolePermissionsBoundary", "iam:PutRolePermissionsBoundary"],
+      "Action": "iam:DeleteRolePermissionsBoundary",
+      "Resource": "*"
+    },
+    {
+      "Sid": "DenyBoundarySwap",
+      "Effect": "Deny",
+      "Action": "iam:PutRolePermissionsBoundary",
       "Resource": "*",
       "Condition": {
         "StringNotEquals": {
