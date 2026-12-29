@@ -64,18 +64,20 @@ Some changes genuinely need one - a storage engine change, a major-version upgra
 ## Example
 
 ```sql
+-- Always first: never let DDL queue behind a long read and block the world
+SET lock_timeout = '3s';                            -- fail fast, retry, do not block
+SET statement_timeout = '0';                        -- but let the DDL itself finish
+
 -- Release 1: expand. Additive, inert, safe with old and new code running.
 ALTER TABLE users ADD COLUMN first_name text;      -- nullable, no volatile default
 ALTER TABLE users ADD COLUMN last_name  text;
 
 -- Index without blocking writes (cannot run inside a transaction)
+-- It waits for older transactions, but blocks nobody meanwhile: a lock_timeout would only abort the build
+SET lock_timeout = '0';
 CREATE INDEX CONCURRENTLY idx_users_last_name ON users (last_name);
 -- if it fails it leaves an INVALID index:
 --   SELECT indexrelid::regclass FROM pg_index WHERE NOT indisvalid;  then DROP and retry
-
--- Always: never let DDL queue behind a long read and block the world
-SET lock_timeout = '3s';                            -- fail fast, retry, do not block
-SET statement_timeout = '0';                        -- but let the DDL itself finish
 ```
 
 ```bash

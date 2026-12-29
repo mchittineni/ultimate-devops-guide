@@ -61,8 +61,10 @@ So the practical question is per operation: _which invariants must never be viol
 
 ```sql
 -- ACID: a transfer either fully happens or not at all, and cannot overdraw.
+CREATE TABLE accounts (id int PRIMARY KEY, balance int NOT NULL CHECK (balance >= 0));
+
 BEGIN ISOLATION LEVEL SERIALIZABLE;
-UPDATE accounts SET balance = balance - 100 WHERE id = 1 AND balance >= 100;
+UPDATE accounts SET balance = balance - 100 WHERE id = 1;  -- an overdraft violates the CHECK and aborts it all
 UPDATE accounts SET balance = balance + 100 WHERE id = 2;
 COMMIT;  -- on a serialization failure (SQLSTATE 40001) the app retries the whole transaction
 ```

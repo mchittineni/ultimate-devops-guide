@@ -21,7 +21,7 @@ tags:
 
 1. **Reflog.** `git reflog show main` (or `git reflog` for `HEAD`) lists every position the ref has held locally, with the reason. `main@{1}` is where it was before the last move. Reflogs are per-clone and local, so check the machine of the person who did the rewrite _and_ anyone who had fetched previously. On a self-hosted server, the bare repo may also have reflogs enabled.
 2. **Dangling objects.** `git fsck --full --no-reflogs --unreachable --lost-found` lists unreachable commits; `git log --graph <sha>` lets you identify the right one. This works even when a reflog entry has expired, as long as `git gc` has not pruned the objects.
-3. **The forge.** GitHub, GitLab, and Bitbucket all record ref updates: GitHub's events API and the "Activity" view show force-pushes with before/after SHAs, and a pull request page keeps the old commit SHAs in its timeline even when the branch no longer points at them. GitLab and Bitbucket have similar audit data. An SHA from any of these is enough - the objects usually still exist server-side.
+3. **The forge.** GitHub, GitLab, and Bitbucket all record ref updates: GitHub's repository activity API and the "Activity" view show force-pushes with before/after SHAs, and a pull request page keeps the old commit SHAs in its timeline even when the branch no longer points at them. GitLab and Bitbucket have similar audit data. An SHA from any of these is enough - the objects usually still exist server-side.
 4. **CI logs.** Every pipeline run records the commit SHA it built. That is a free, durable record of the history that existed.
 5. **A backup or mirror.** `git clone --mirror` backups, or the forge's own backup/restore support - the slowest option, and the one you use when the objects really are gone.
 
@@ -61,9 +61,9 @@ git fsck --full --no-reflogs --unreachable --lost-found | grep commit
 git log --graph --oneline <candidate-sha> | head -20   # identify the right one
 
 # 3. Or get the SHA from the forge's record of the force-push.
-gh api repos/acme/app/events --jq \
-  '.[] | select(.type=="PushEvent" and .payload.forced==true)
-       | {ref: .payload.ref, before: .payload.before, head: .payload.head, at: .created_at}'
+#    "before" is the commit to restore.
+gh api "repos/acme/app/activity?activity_type=force_push" \
+  --jq '.[] | {ref, before, after, at: .timestamp}'
 
 # 4. Restore the branch to its previous state.
 git checkout main
