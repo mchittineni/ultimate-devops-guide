@@ -351,10 +351,10 @@
           "topic": "cicd"
         },
         {
-          "id": 799,
-          "slug": "how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed",
-          "title": "How do you version releases with Git tags, and how do you fix a tag that is already pushed?",
-          "topic": "version-control"
+          "id": 396,
+          "slug": "how-do-you-speed-up-a-slow-ci-cd-pipeline",
+          "title": "How do you speed up a slow CI/CD pipeline?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
