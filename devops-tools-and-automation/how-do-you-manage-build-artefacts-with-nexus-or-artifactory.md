@@ -25,7 +25,7 @@ tags:
 | **Remote (proxy)**  | Cache in front of an upstream registry         | `maven-central`, `npm-registry`, `docker-hub`, `pypi`, `nuget.org`                      |
 | **Group (virtual)** | Aggregates several repositories behind one URL | `maven-all` = releases + snapshots + central; clients configure one URL                 |
 
-Ordering inside a group matters: put hosted repositories **before** proxies so an internal artefact wins over a same-named public one - the basic mitigation for **dependency confusion** attacks, alongside scoping your namespaces and refusing to resolve internal package names from public registries.
+Ordering inside a group matters: put hosted repositories **before** proxies so an internal artefact wins over a same-named public one - the basic mitigation for **dependency confusion** attacks, alongside scoping your namespaces and refusing to resolve internal package names from public registries. Ordering alone is not enough: a higher public version can still win. Nexus closes that gap with [routing rules](https://help.sonatype.com/en/routing-rules.html), and Artifactory with [Priority Resolution](https://docs.jfrog.com/artifactory/docs/local-repositories) (not every format).
 
 Both products are multi-format: Maven, npm, PyPI, NuGet, Go, Helm, Docker/OCI, Debian/RPM, and generic "raw". One system for every ecosystem is the main argument for having one at all.
 
@@ -149,7 +149,7 @@ curl -s -u "$U:$T" "https://nexus.example.com/service/rest/v1/status/check" | jq
 
 - (`#534`): [What is the difference between Artifact Promotion and rebuilding binaries across environments?](../cicd/what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments.md)
 - (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- (`#799`): [How do you version releases with Git tags, and how do you fix a tag that is already pushed?](../version-control/how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed.md)
+- (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
