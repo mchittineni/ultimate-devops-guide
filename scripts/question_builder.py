@@ -34,6 +34,7 @@ def write_question(
     tags: list[str],
     short_answer: str,
     detail: str,
+    example: str,
     listen_for: list[str],
     related: list[tuple[str, str]],  # (concept_name, relative_path)
     quiz: dict,  # {"stem": ..., "options": [...], "answer": 1-based int, "explanation": ...}
@@ -84,7 +85,11 @@ quiz:
 
 {detail.strip()}
 
-## What the interviewer is listening for
+## Example
+
+{example.strip()}
+
+## Interview tips
 
 {tips_lines}
 
@@ -95,6 +100,10 @@ quiz:
 {related_lines}
 
 <!-- END GENERATED RELATED TOPICS -->
+
+---
+
+[⬅ Back to {category}](./README.md) · [All topics](../README.md)
 """
 
     target_file.write_text(content, encoding="utf-8")
