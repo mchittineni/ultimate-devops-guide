@@ -119,9 +119,9 @@ kubectl describe httproute checkout -n shop   # status.parents shows Accepted / 
 
 ## Related Concepts
 
-- [[How do you implement Canary Releases with weighted traffic shifting in an API Gateway?]] (`#620`): [How do you implement Canary Releases with weighted traffic shifting in an API Gateway?](../api-gateway-and-service-mesh/how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway.md)
-- [[What is an API Gateway?]] (`#76`): [What is an API Gateway?](../api-gateway-and-service-mesh/what-is-an-api-gateway.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#620`): [How do you implement Canary Releases with weighted traffic shifting in an API Gateway?](../api-gateway-and-service-mesh/how-do-you-implement-canary-releases-with-weighted-traffic-shifting-in-an-api-gateway.md)
+- (`#76`): [What is an API Gateway?](../api-gateway-and-service-mesh/what-is-an-api-gateway.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -108,9 +108,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you version releases with Git tags, and how do you fix a tag that is already pushed?]] (`#799`): [How do you version releases with Git tags, and how do you fix a tag that is already pushed?](../version-control/how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed.md)
-- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
-- [[What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?]] (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
+- (`#799`): [How do you version releases with Git tags, and how do you fix a tag that is already pushed?](../version-control/how-do-you-version-releases-with-git-tags-and-how-do-you-fix-a-tag-that-is-already-pushed.md)
+- (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
+- (`#708`): [What are dependency vulnerabilities (CVEs) and how do Dependabot and Renovate automate security remediation?](../devsecops/what-are-dependency-vulnerabilities-cves-and-how-do-dependabot-and-renovate-automate-security-remediation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

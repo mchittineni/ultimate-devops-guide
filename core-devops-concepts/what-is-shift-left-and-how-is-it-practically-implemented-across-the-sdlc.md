@@ -72,9 +72,9 @@ Local hooks can be skipped with `--no-verify`, so the same checks must also run 
 
 ## Related Concepts
 
-- [[What does shift left security mean?]] (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
-- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
-- [[What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?]] (`#582`): [What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?](../version-control/what-are-git-hooks-and-how-are-they-used-with-pre-commit-frameworks-to-enforce-quality-gates.md)
+- (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
+- (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
+- (`#582`): [What are Git Hooks and how are they used with pre-commit frameworks to enforce quality gates?](../version-control/what-are-git-hooks-and-how-are-they-used-with-pre-commit-frameworks-to-enforce-quality-gates.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

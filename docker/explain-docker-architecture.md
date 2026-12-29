@@ -49,9 +49,9 @@ docker CLI ──REST/socket──▶ dockerd ──gRPC──▶ containerd ─
 
 ## Related Concepts
 
-- [[What is Container Runtime Interface (CRI)?]] (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
-- [[What is Container Security?]] (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
-- [[How do you troubleshoot a Pod stuck in ImagePullBackOff?]] (`#751`): [How do you troubleshoot a Pod stuck in ImagePullBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)
+- (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
+- (`#38`): [What is Container Security?](../security-and-compliance/what-is-container-security.md)
+- (`#751`): [How do you troubleshoot a Pod stuck in ImagePullBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-imagepullbackoff.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

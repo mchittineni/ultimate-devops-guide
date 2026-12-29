@@ -62,9 +62,9 @@ tags:
 
 ## Related Concepts
 
-- [[How do the ELK and EFK stacks fit together?]] (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
-- [[What are structured logging best practices and how do you design log retention policies for cost control?]] (`#561`): [What are structured logging best practices and how do you design log retention policies for cost control?](../monitoring-and-logging/what-are-structured-logging-best-practices-and-how-do-you-design-log-retention-policies-for-cost-control.md)
-- [[How do you design a logging pipeline that stays affordable at scale?]] (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
+- (`#501`): [How do the ELK and EFK stacks fit together?](../monitoring-and-logging/how-do-the-elk-and-efk-stacks-fit-together.md)
+- (`#561`): [What are structured logging best practices and how do you design log retention policies for cost control?](../monitoring-and-logging/what-are-structured-logging-best-practices-and-how-do-you-design-log-retention-policies-for-cost-control.md)
+- (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

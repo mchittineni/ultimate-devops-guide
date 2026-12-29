@@ -875,7 +875,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
     <h1>⚡ DevOps Knowledge Graph</h1>
-    <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture wikilinks.</p>
+    <p>A 3D globe linking {question_count} DevOps interview questions, platform topics, and architecture cross-links.</p>
     <a id="practice-link" href="practice/">📝 Practise with the quiz</a>
 
     <div id="graph-fallback" role="status" hidden>
@@ -888,6 +888,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <input type="search" id="search-input" aria-label="Filter questions or topics" placeholder="Filter questions or topics (e.g. docker, kubernetes)...">
     </div>
 
+    <div id="search-status" role="status" aria-live="polite"></div>
     <div id="search-results" role="region" aria-label="Search results">
       <ul id="search-results-list"></ul>
     </div>
@@ -908,7 +909,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   </div>
 
   <div id="bottom-right">
-    <div id="info-card">
+    <div id="info-card" tabindex="-1" role="region" aria-labelledby="card-title">
       <div class="card-meta">
         <span id="card-type" class="card-tag" data-kind="question">QUESTION</span>
         <span id="card-difficulty" class="card-tag" data-level="beginner">BEGINNER</span>
@@ -949,13 +950,16 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     const cardTitle = document.getElementById('card-title');
     const cardDesc = document.getElementById('card-desc');
     const cardLink = document.getElementById('card-link');
+    const searchStatus = document.getElementById('search-status');
     const searchResults = document.getElementById('search-results');
     const searchResultsList = document.getElementById('search-results-list');
 
     // Node click handler (shared for graph clicks and list item activation)
     let Graph = null;
 
-    function handleNodeActivation(node) {{
+    let cardTrigger = null;
+
+    function handleNodeActivation(node, trigger = null) {{
       if (!node) return;
 
       if (Graph) {{
@@ -986,6 +990,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       cardTitle.innerText = node.label;
       cardDesc.innerText = `Domain: ${{node.section || node.category || 'DevOps Platform'}}\\nCategory: ${{node.category || 'Topic Index'}}\\nNode Type: ${{node.type}}`;
       cardLink.href = `https://github.com/mchittineni/ultimate-devops-guide/blob/main/${{node.url.replace('./', '')}}`;
+      cardTrigger = trigger;
       card.style.display = 'block';
       card.focus();
     }}
@@ -1140,6 +1145,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     document.getElementById('card-dismiss').addEventListener('click', () => {{
       card.style.display = 'none';
+      if (cardTrigger) {{
+        const target = cardTrigger.isConnected ? cardTrigger : document.getElementById('search-input');
+        target.focus();
+        cardTrigger = null;
+      }}
     }});
 
     /* ----------------------------- Theme ----------------------------- */
@@ -1253,6 +1263,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     document.getElementById('search-input').addEventListener('input', (e) => {{
       const query = e.target.value.toLowerCase().trim();
       activeQuery = query;
+      searchStatus.textContent = '';
       if (!query) {{
         paintNodes();
         searchResults.classList.remove('visible');
@@ -1273,11 +1284,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           const btn = document.createElement('button');
           btn.textContent = node.label;
           btn.setAttribute('type', 'button');
-          btn.addEventListener('click', () => handleNodeActivation(node));
+          btn.addEventListener('click', () => handleNodeActivation(node, btn));
           btn.addEventListener('keydown', (evt) => {{
             if (evt.key === 'Enter' || evt.key === ' ') {{
               evt.preventDefault();
-              handleNodeActivation(node);
+              handleNodeActivation(node, btn);
             }}
           }});
           li.appendChild(btn);
@@ -1286,6 +1297,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         searchResults.classList.add('visible');
       }} else {{
         searchResults.classList.remove('visible');
+        searchStatus.textContent = 'No matching questions';
       }}
     }});
 
@@ -1311,7 +1323,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           .onNodeHover(node => {{
             document.body.style.cursor = node ? 'pointer' : 'default';
           }})
-          .onNodeClick(handleNodeActivation);
+          .onNodeClick(node => handleNodeActivation(node));
 
       // Physics tuning: the home force dominates; charge and links only nudge
       // neighbours apart, so the shape holds once the layout settles.

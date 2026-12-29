@@ -111,9 +111,9 @@ partner-vpn    IKEv2      DH group 14       RSA-3072         7 years         ven
 
 ## Related Concepts
 
-- [[How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?]] (`#742`): [How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?](../azure-engineering/how-does-azure-key-vault-managed-hsm-differ-from-standard-key-vault-and-how-do-you-enforce-access.md)
-- [[How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?]] (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
-- [[What is a Software Bill of Materials (SBOM)?]] (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
+- (`#742`): [How Does Azure Key Vault Managed HSM Differ from Standard Key Vault and How Do You Enforce Access?](../azure-engineering/how-does-azure-key-vault-managed-hsm-differ-from-standard-key-vault-and-how-do-you-enforce-access.md)
+- (`#238`): [How do you troubleshoot SSH failures, high CPU, and disk space on Linux servers?](../linux-administration/how-do-you-troubleshoot-ssh-failures-high-cpu-and-disk-space-on-linux-servers.md)
+- (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -105,9 +105,9 @@ gh attestation verify oci://ghcr.io/acme/api:v1.4.0 --repo acme/api
 
 ## Related Concepts
 
-- [[What is SLSA and how do you secure the software supply chain?]] (`#164`): [What is SLSA and how do you secure the software supply chain?](../devsecops/what-is-slsa-and-how-do-you-secure-the-software-supply-chain.md)
-- [[How do you sign and verify container images?]] (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
-- [[How do you sign Git commits and enforce signed commits?]] (`#760`): [How do you sign Git commits and enforce signed commits?](../version-control/how-do-you-sign-git-commits-and-enforce-signed-commits.md)
+- (`#164`): [What is SLSA and how do you secure the software supply chain?](../devsecops/what-is-slsa-and-how-do-you-secure-the-software-supply-chain.md)
+- (`#165`): [How do you sign and verify container images?](../devsecops/how-do-you-sign-and-verify-container-images.md)
+- (`#760`): [How do you sign Git commits and enforce signed commits?](../version-control/how-do-you-sign-git-commits-and-enforce-signed-commits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

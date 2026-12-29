@@ -82,9 +82,9 @@ sudo biolatency-bpfcc 10 1
 
 ## Related Concepts
 
-- [[What are the Three Pillars of Observability and where do their operational boundaries blur?]] (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
-- [[What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?]] (`#689`): [What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?](../infrastructure-monitoring/what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability.md)
+- (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#689`): [What is eBPF-based infrastructure monitoring and how does Cilium provide kernel-level network observability?](../infrastructure-monitoring/what-is-ebpf-based-infrastructure-monitoring-and-how-does-cilium-provide-kernel-level-network-observability.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

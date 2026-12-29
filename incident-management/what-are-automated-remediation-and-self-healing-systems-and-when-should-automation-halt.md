@@ -90,9 +90,9 @@ def remediate(pod: str, ready: int, total: int, upstream_healthy: bool) -> str:
 
 ## Related Concepts
 
-- [[What is a Self-Healing System?]] (`#158`): [What is a Self-Healing System?](../advanced-devops-cloud/what-is-a-self-healing-system.md)
-- [[What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?]] (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
-- [[How does the Circuit Breaker pattern prevent cascading failures in microservice architectures?]] (`#591`): [How does the Circuit Breaker pattern prevent cascading failures in microservice architectures?](../scalability-and-high-availability/how-does-the-circuit-breaker-pattern-prevent-cascading-failures-in-microservice-architectures.md)
+- (`#158`): [What is a Self-Healing System?](../advanced-devops-cloud/what-is-a-self-healing-system.md)
+- (`#648`): [What are Runbooks and Playbooks and how do you transition procedural runbooks into automated runbooks?](../site-reliability-engineering/what-are-runbooks-and-playbooks-and-how-do-you-transition-procedural-runbooks-into-automated-runbooks.md)
+- (`#591`): [How does the Circuit Breaker pattern prevent cascading failures in microservice architectures?](../scalability-and-high-availability/how-does-the-circuit-breaker-pattern-prevent-cascading-failures-in-microservice-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

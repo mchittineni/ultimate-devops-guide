@@ -113,9 +113,9 @@ terraform plan
 
 ## Related Concepts
 
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[What is Infrastructure Automation?]] (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
-- [[How do you build a CI/CD pipeline for a serverless application?]] (`#424`): [How do you build a CI/CD pipeline for a serverless application?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
+- (`#424`): [How do you build a CI/CD pipeline for a serverless application?](../serverless-architecture/how-do-you-build-a-ci-cd-pipeline-for-a-serverless-application.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

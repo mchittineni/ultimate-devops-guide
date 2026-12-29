@@ -89,9 +89,9 @@ sum by (team) (increase(pages_total[7d]))                            # operation
 
 ## Related Concepts
 
-- [[What is Platform Engineering?]] (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
-- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
-- [[What does a platform engineer actually do day to day?]] (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
+- (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
+- (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
+- (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

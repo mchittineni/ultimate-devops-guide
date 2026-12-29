@@ -106,9 +106,9 @@ resource "aws_route53_record" "secondary" {
 
 ## Related Concepts
 
-- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
-- [[What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?]] (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
-- [[How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?]] (`#731`): [How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?](../aws-engineering/how-do-you-architect-multi-region-active-active-deployments-on-aws-with-dynamodb-global-tables.md)
+- (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
+- (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
+- (`#731`): [How Do You Architect Multi-Region Active-Active Deployments on AWS with DynamoDB Global Tables?](../aws-engineering/how-do-you-architect-multi-region-active-active-deployments-on-aws-with-dynamodb-global-tables.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

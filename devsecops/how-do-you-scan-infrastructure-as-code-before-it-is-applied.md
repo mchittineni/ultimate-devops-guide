@@ -64,9 +64,9 @@ deny contains msg if {
 
 ## Related Concepts
 
-- [[How do you test and validate Infrastructure as Code before applying changes to production?]] (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
-- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
-- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
+- (`#552`): [How do you test and validate Infrastructure as Code before applying changes to production?](../infrastructure-as-code/how-do-you-test-and-validate-infrastructure-as-code-before-applying-changes-to-production.md)
+- (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

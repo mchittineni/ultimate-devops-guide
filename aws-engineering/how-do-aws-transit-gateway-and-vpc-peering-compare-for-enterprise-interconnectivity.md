@@ -122,9 +122,9 @@ resource "aws_vpc_peering_connection" "analytics_to_lake" {
 
 ## Related Concepts
 
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[What makes a Google Cloud VPC different?]] (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
-- [[How do you design an Azure virtual network?]] (`#201`): [How do you design an Azure virtual network?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#209`): [What makes a Google Cloud VPC different?](../gcp-engineering/what-makes-a-google-cloud-vpc-different.md)
+- (`#201`): [How do you design an Azure virtual network?](../azure-engineering/how-do-you-design-an-azure-virtual-network.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

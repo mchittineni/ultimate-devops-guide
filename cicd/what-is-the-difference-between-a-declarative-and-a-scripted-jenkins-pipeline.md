@@ -155,9 +155,9 @@ buildJavaService(
 
 ## Related Concepts
 
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
-- [[What is the difference between declarative and imperative Infrastructure as Code?]] (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
-- [[How do you turn a pile of ad hoc scripts into maintainable automation?]] (`#302`): [How do you turn a pile of ad hoc scripts into maintainable automation?](../scripting-and-automation/how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
+- (`#302`): [How do you turn a pile of ad hoc scripts into maintainable automation?](../scripting-and-automation/how-do-you-turn-a-pile-of-ad-hoc-scripts-into-maintainable-automation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

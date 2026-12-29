@@ -93,9 +93,9 @@ cosign verify ghcr.io/my-org/my-app@"$DIGEST" \
 
 ## Related Concepts
 
-- [[How do you sign Git commits and enforce signed commits?]] (`#760`): [How do you sign Git commits and enforce signed commits?](../version-control/how-do-you-sign-git-commits-and-enforce-signed-commits.md)
-- [[What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?]] (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
-- [[How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?]] (`#749`): [How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?](../gcp-engineering/how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments.md)
+- (`#760`): [How do you sign Git commits and enforce signed commits?](../version-control/how-do-you-sign-git-commits-and-enforce-signed-commits.md)
+- (`#539`): [What are SLSA (Supply-chain Levels for Software Artifacts) frameworks and how do they verify build integrity?](../cicd/what-are-slsa-supply-chain-levels-for-software-artifacts-frameworks-and-how-do-they-verify-build-integrity.md)
+- (`#749`): [How Does Google Cloud Binary Authorization Prevent Unauthorized Container Deployments?](../gcp-engineering/how-does-google-cloud-binary-authorization-prevent-unauthorized-container-deployments.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

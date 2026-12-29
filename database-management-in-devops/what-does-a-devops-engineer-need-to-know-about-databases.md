@@ -86,9 +86,9 @@ aws rds restore-db-instance-to-point-in-time \
 
 ## Related Concepts
 
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
-- [[How do you run a highly available database on AWS?]] (`#196`): [How do you run a highly available database on AWS?](../aws-engineering/how-do-you-run-a-highly-available-database-on-aws.md)
-- [[What is RPO and RTO?]] (`#63`): [What is RPO and RTO?](../backup-and-disaster-recovery/what-is-rpo-and-rto.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#196`): [How do you run a highly available database on AWS?](../aws-engineering/how-do-you-run-a-highly-available-database-on-aws.md)
+- (`#63`): [What is RPO and RTO?](../backup-and-disaster-recovery/what-is-rpo-and-rto.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

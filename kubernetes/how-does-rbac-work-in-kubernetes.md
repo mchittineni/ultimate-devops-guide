@@ -101,9 +101,9 @@ kubectl auth whoami                     # GA since 1.28
 
 ## Related Concepts
 
-- [[How does IAM work in Google Cloud?]] (`#208`): [How does IAM work in Google Cloud?](../gcp-engineering/how-does-iam-work-in-google-cloud.md)
-- [[How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?]] (`#716`): [How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?](../secops/how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters.md)
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
+- (`#208`): [How does IAM work in Google Cloud?](../gcp-engineering/how-does-iam-work-in-google-cloud.md)
+- (`#716`): [How Do You Detect and Respond to Lateral Movement Within Kubernetes Clusters?](../secops/how-do-you-detect-and-respond-to-lateral-movement-within-kubernetes-clusters.md)
+- (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

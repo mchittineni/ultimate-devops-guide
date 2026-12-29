@@ -62,9 +62,9 @@ security:
 
 ## Related Concepts
 
-- [[What does shift left security mean?]] (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
-- [[What does a DevSecOps pipeline look like end to end?]] (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
-- [[What is the difference between SAST, DAST, IAST, and SCA?]] (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
+- (`#290`): [What does shift left security mean?](../devsecops/what-does-shift-left-security-mean.md)
+- (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
+- (`#162`): [What is the difference between SAST, DAST, IAST, and SCA?](../devsecops/what-is-the-difference-between-sast-dast-iast-and-sca.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

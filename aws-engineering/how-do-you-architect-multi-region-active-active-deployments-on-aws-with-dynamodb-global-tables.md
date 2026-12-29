@@ -118,9 +118,9 @@ aws cloudwatch get-metric-statistics --region us-east-1 --namespace AWS/DynamoDB
 
 ## Related Concepts
 
-- [[What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?]] (`#593`): [What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)
-- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
-- [[How do you execute a Disaster Recovery failover with minimal RTO and RPO?]] (`#239`): [How do you execute a Disaster Recovery failover with minimal RTO and RPO?](../backup-and-disaster-recovery/how-do-you-execute-a-disaster-recovery-failover-with-minimal-rto-and-rpo.md)
+- (`#593`): [What are the differences between Active-Active and Active-Passive multi-region disaster recovery architectures?](../scalability-and-high-availability/what-are-the-differences-between-active-active-and-active-passive-multi-region-disaster-recovery-architectures.md)
+- (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
+- (`#239`): [How do you execute a Disaster Recovery failover with minimal RTO and RPO?](../backup-and-disaster-recovery/how-do-you-execute-a-disaster-recovery-failover-with-minimal-rto-and-rpo.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

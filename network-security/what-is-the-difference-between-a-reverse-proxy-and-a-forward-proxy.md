@@ -185,9 +185,9 @@ curl -isS -X OPTIONS https://api.example.com/v2/orders \
 
 ## Related Concepts
 
-- [[How do you choose between Azure Load Balancer, Application Gateway, and Front Door?]] (`#487`): [How do you choose between Azure Load Balancer, Application Gateway, and Front Door?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
-- [[How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?]] (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
+- (`#487`): [How do you choose between Azure Load Balancer, Application Gateway, and Front Door?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

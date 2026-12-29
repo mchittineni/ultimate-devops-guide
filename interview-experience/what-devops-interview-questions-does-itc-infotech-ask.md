@@ -65,9 +65,9 @@ SHORT ROUND, NO FILLER
 
 ## Related Concepts
 
-- [[How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?]] (`#247`): [How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?](../aws-engineering/how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa.md)
-- [[How do you authenticate to AWS without long-lived access keys?]] (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#247`): [How do you secure pod access to AWS resources using EKS Pod Identity or IRSA?](../aws-engineering/how-do-you-secure-pod-access-to-aws-resources-using-eks-pod-identity-or-irsa.md)
+- (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

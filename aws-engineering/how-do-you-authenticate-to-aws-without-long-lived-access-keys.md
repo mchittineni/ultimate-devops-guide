@@ -220,9 +220,9 @@ aws configure list | grep token
 
 ## Related Concepts
 
-- [[How does Cloud IAM Role Federation differ from static Service Account keys?]] (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
-- [[What is the difference between a managed identity, a service principal, and an app registration?]] (`#488`): [What is the difference between a managed identity, a service principal, and an app registration?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)
+- (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
+- (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
+- (`#488`): [What is the difference between a managed identity, a service principal, and an app registration?](../azure-engineering/what-is-the-difference-between-a-managed-identity-a-service-principal-and-an-app-registration.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

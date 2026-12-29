@@ -149,9 +149,9 @@ spec:
 
 ## Related Concepts
 
-- [[What are the core differences between Cloud Object Storage, Block Storage, and File Storage?]] (`#545`): [What are the core differences between Cloud Object Storage, Block Storage, and File Storage?](../cloud-platforms/what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage.md)
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[How do you manage disks, filesystems, and LVM on Linux?]] (`#496`): [How do you manage disks, filesystems, and LVM on Linux?](../linux-administration/how-do-you-manage-disks-filesystems-and-lvm-on-linux.md)
+- (`#545`): [What are the core differences between Cloud Object Storage, Block Storage, and File Storage?](../cloud-platforms/what-are-the-core-differences-between-cloud-object-storage-block-storage-and-file-storage.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#496`): [How do you manage disks, filesystems, and LVM on Linux?](../linux-administration/how-do-you-manage-disks-filesystems-and-lvm-on-linux.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

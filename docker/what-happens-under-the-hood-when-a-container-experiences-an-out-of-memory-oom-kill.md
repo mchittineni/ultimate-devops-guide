@@ -78,9 +78,9 @@ kubectl get pod api-7d9f -o jsonpath='{.status.containerStatuses[0].lastState.te
 
 ## Related Concepts
 
-- [[How does Linux memory management handle buffers, cached memory, and swap space?]] (`#572`): [How does Linux memory management handle buffers, cached memory, and swap space?](../linux-administration/how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space.md)
-- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#572`): [How does Linux memory management handle buffers, cached memory, and swap space?](../linux-administration/how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space.md)
+- (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

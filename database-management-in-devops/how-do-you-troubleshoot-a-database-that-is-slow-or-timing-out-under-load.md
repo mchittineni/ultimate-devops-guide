@@ -112,9 +112,9 @@ The pool-exhaustion shape - why "the database is slow" was wrong
 
 ## Related Concepts
 
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
-- [[What is Database Connection Pooling and how does improper pool sizing degrade application performance?]] (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
-- [[How do you manage relational database connections in serverless functions without port exhaustion?]] (`#657`): [How do you manage relational database connections in serverless functions without port exhaustion?](../serverless-architecture/how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#613`): [What is Database Connection Pooling and how does improper pool sizing degrade application performance?](../performance-testing/what-is-database-connection-pooling-and-how-does-improper-pool-sizing-degrade-application-performance.md)
+- (`#657`): [How do you manage relational database connections in serverless functions without port exhaustion?](../serverless-architecture/how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

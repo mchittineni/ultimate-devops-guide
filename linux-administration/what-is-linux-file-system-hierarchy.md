@@ -56,9 +56,9 @@ findmnt -t ext4,xfs                         # what is mounted where
 
 ## Related Concepts
 
-- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
-- [[How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?]] (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
-- [[What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?]] (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
+- (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
+- (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

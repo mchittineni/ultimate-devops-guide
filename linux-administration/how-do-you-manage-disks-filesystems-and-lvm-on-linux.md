@@ -175,9 +175,9 @@ umount /data && xfs_repair /dev/vg0/data   # only on an UNMOUNTED device
 
 ## Related Concepts
 
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
-- [[How do you upgrade, scale, and resize an RDS instance without downtime?]] (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- (`#480`): [How do you upgrade, scale, and resize an RDS instance without downtime?](../aws-engineering/how-do-you-upgrade-scale-and-resize-an-rds-instance-without-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

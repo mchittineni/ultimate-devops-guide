@@ -68,9 +68,9 @@ A post-mortem skeleton that steers the writing towards systems, not people:
 
 ## Related Concepts
 
-- [[What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?]] (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
-- [[What is Post-Mortem Analysis?]] (`#123`): [What is Post-Mortem Analysis?](../incident-management/what-is-post-mortem-analysis.md)
-- [[How do you conduct post-incident action item tracking to prevent repeat outages?]] (`#680`): [How do you conduct post-incident action item tracking to prevent repeat outages?](../incident-management/how-do-you-conduct-post-incident-action-item-tracking-to-prevent-repeat-outages.md)
+- (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
+- (`#123`): [What is Post-Mortem Analysis?](../incident-management/what-is-post-mortem-analysis.md)
+- (`#680`): [How do you conduct post-incident action item tracking to prevent repeat outages?](../incident-management/how-do-you-conduct-post-incident-action-item-tracking-to-prevent-repeat-outages.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

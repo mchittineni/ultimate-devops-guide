@@ -80,9 +80,9 @@ histogram_quantile(0.99, sum by (le) (rate(http_request_duration_seconds_bucket[
 
 ## Related Concepts
 
-- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
-- [[Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?]] (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
-- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
+- (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

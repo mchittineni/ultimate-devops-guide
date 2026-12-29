@@ -71,9 +71,9 @@ All                         R: "I never uploaded that"       CloudTrail data eve
 
 ## Related Concepts
 
-- [[How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?]] (`#713`): [How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?](../secops/how-do-you-design-and-execute-threat-modeling-for-cloud-native-infrastructure.md)
-- [[What are Security Best Practices in DevOps?]] (`#40`): [What are Security Best Practices in DevOps?](../security-and-compliance/what-are-security-best-practices-in-devops.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
+- (`#713`): [How Do You Design and Execute Threat Modeling for Cloud-Native Infrastructure?](../secops/how-do-you-design-and-execute-threat-modeling-for-cloud-native-infrastructure.md)
+- (`#40`): [What are Security Best Practices in DevOps?](../security-and-compliance/what-are-security-best-practices-in-devops.md)
+- (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

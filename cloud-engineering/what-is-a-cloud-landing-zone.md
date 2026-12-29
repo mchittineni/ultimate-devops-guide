@@ -65,9 +65,9 @@ Expand only when a real requirement appears. Every guardrail must have an owner.
 
 ## Related Concepts
 
-- [[How Do You Structure Azure Management Groups, Subscriptions, and Resource Groups for Landing Zones?]] (`#741`): [How Do You Structure Azure Management Groups, Subscriptions, and Resource Groups for Landing Zones?](../azure-engineering/how-do-you-structure-azure-management-groups-subscriptions-and-resource-groups-for-landing-zones.md)
-- [[How do you structure a multi-account AWS organisation?]] (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
-- [[What is Azure Policy and how do landing zones use it?]] (`#204`): [What is Azure Policy and how do landing zones use it?](../azure-engineering/what-is-azure-policy-and-how-do-landing-zones-use-it.md)
+- (`#741`): [How Do You Structure Azure Management Groups, Subscriptions, and Resource Groups for Landing Zones?](../azure-engineering/how-do-you-structure-azure-management-groups-subscriptions-and-resource-groups-for-landing-zones.md)
+- (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
+- (`#204`): [What is Azure Policy and how do landing zones use it?](../azure-engineering/what-is-azure-policy-and-how-do-landing-zones-use-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

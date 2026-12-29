@@ -102,9 +102,9 @@ conftest test tfplan.json --policy policy/ # organisational guardrails on the re
 
 ## Related Concepts
 
-- [[How do you scan Infrastructure as Code before it is applied?]] (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
-- [[What is Policy as Code?]] (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
-- [[What is CI/CD Pipeline?]] (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
+- (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
+- (`#143`): [What is Policy as Code?](../advanced-devops-cloud/what-is-policy-as-code.md)
+- (`#16`): [What is CI/CD Pipeline?](../cicd/what-is-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

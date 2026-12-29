@@ -64,9 +64,9 @@ Policy: < 50% remaining -> no risky migrations, canary time doubled
 
 ## Related Concepts
 
-- [[What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?]] (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
-- [[What is an error budget policy?]] (`#180`): [What is an error budget policy?](../slo-engineering/what-is-an-error-budget-policy.md)
-- [[What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?]] (`#721`): [What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?](../slo-engineering/what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds.md)
+- (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
+- (`#180`): [What is an error budget policy?](../slo-engineering/what-is-an-error-budget-policy.md)
+- (`#721`): [What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?](../slo-engineering/what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -100,9 +100,9 @@ Sample JSON cost allocation output:
 
 ## Related Concepts
 
-- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
-- [[What is FinOps?]] (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
-- [[How do you run a multi-tenant Kubernetes cluster?]] (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
+- (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
+- (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
+- (`#453`): [How do you run a multi-tenant Kubernetes cluster?](../container-orchestration-advanced/how-do-you-run-a-multi-tenant-kubernetes-cluster.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

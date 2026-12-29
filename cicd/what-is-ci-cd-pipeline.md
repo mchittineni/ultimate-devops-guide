@@ -74,9 +74,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What does a DevSecOps pipeline look like end to end?]] (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
-- [[What are DevOps Best Practices?]] (`#127`): [What are DevOps Best Practices?](../devops-culture-and-practices/what-are-devops-best-practices.md)
-- [[What is Continuous Delivery?]] (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
+- (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
+- (`#127`): [What are DevOps Best Practices?](../devops-culture-and-practices/what-are-devops-best-practices.md)
+- (`#4`): [What is Continuous Delivery?](../core-devops-concepts/what-is-continuous-delivery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

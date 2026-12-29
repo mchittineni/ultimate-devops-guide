@@ -145,9 +145,9 @@ Where the cloud controls sit - the mapping that makes OSI useful
 
 ## Related Concepts
 
-- [[What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?]] (`#576`): [What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?](../linux-administration/what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump.md)
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#576`): [What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?](../linux-administration/what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump.md)
+- (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

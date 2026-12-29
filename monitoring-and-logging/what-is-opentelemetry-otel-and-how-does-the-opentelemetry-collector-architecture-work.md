@@ -100,9 +100,9 @@ The HTTP exporter was renamed the same way (`otlphttp` -> `otlp_http`); older co
 
 ## Related Concepts
 
-- [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
-- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
+- (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -61,9 +61,9 @@ One incident, walked through the lifecycle
 
 ## Related Concepts
 
-- [[What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?]] (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
-- [[What are Monitoring Tools?]] (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
-- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
+- (`#132`): [What are Monitoring Tools?](../infrastructure-monitoring/what-are-monitoring-tools.md)
+- (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

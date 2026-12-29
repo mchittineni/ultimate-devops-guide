@@ -114,9 +114,9 @@ A PRECISION ROUND
 
 ## Related Concepts
 
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
-- [[How do you handle node pressure and Pod evictions in Kubernetes?]] (`#409`): [How do you handle node pressure and Pod evictions in Kubernetes?](../kubernetes/how-do-you-handle-node-pressure-and-pod-evictions-in-kubernetes.md)
-- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#409`): [How do you handle node pressure and Pod evictions in Kubernetes?](../kubernetes/how-do-you-handle-node-pressure-and-pod-evictions-in-kubernetes.md)
+- (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

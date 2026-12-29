@@ -71,9 +71,9 @@ ansible-vault rekey --vault-id prod@prompt --new-vault-id prod@prompt group_vars
 
 ## Related Concepts
 
-- [[How do you manage Kubernetes secrets in a GitOps workflow?]] (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
-- [[How do you keep secrets out of Terraform state?]] (`#759`): [How do you keep secrets out of Terraform state?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)
-- [[What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?]] (`#631`): [What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?](../devops-tools-and-automation/what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials.md)
+- (`#504`): [How do you manage Kubernetes secrets in a GitOps workflow?](../devsecops/how-do-you-manage-kubernetes-secrets-in-a-gitops-workflow.md)
+- (`#759`): [How do you keep secrets out of Terraform state?](../infrastructure-as-code/how-do-you-keep-secrets-out-of-terraform-state.md)
+- (`#631`): [What is HashiCorp Vault and how does dynamic secret generation eliminate static credentials?](../devops-tools-and-automation/what-is-hashicorp-vault-and-how-does-dynamic-secret-generation-eliminate-static-credentials.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -96,9 +96,9 @@ terraform plan                  # "No changes."
 
 ## Related Concepts
 
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
-- [[What is Bicep and how does it compare to ARM templates?]] (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#203`): [What is Bicep and how does it compare to ARM templates?](../azure-engineering/what-is-bicep-and-how-does-it-compare-to-arm-templates.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

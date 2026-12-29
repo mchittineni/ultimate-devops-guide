@@ -289,9 +289,9 @@ aws accessanalyzer list-findings --analyzer-arn "$ANALYZER"   # unintended publi
 
 ## Related Concepts
 
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
-- [[How do you manage TLS certificates in production?]] (`#491`): [How do you manage TLS certificates in production?](../network-security/how-do-you-manage-tls-certificates-in-production.md)
-- [[What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?]] (`#597`): [What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#491`): [How do you manage TLS certificates in production?](../network-security/how-do-you-manage-tls-certificates-in-production.md)
+- (`#597`): [What is the 3-2-1 backup rule and how is it modernized for cloud and ransomware protection?](../backup-and-disaster-recovery/what-is-the-3-2-1-backup-rule-and-how-is-it-modernized-for-cloud-and-ransomware-protection.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -111,9 +111,9 @@ spec:
 
 ## Related Concepts
 
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
-- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
-- [[How do you troubleshoot a failed Helm release?]] (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
+- (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
+- (`#412`): [How do you troubleshoot a failed Helm release?](../container-orchestration-advanced/how-do-you-troubleshoot-a-failed-helm-release.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

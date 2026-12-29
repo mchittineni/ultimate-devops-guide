@@ -106,9 +106,9 @@ histogram_quantile(0.99, sum by (le) (rate(db_pool_wait_seconds_bucket[5m])))
 
 ## Related Concepts
 
-- [[Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?]] (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
-- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
-- [[How to analyze Performance Test Results?]] (`#75`): [How to analyze Performance Test Results?](../performance-testing/how-to-analyze-performance-test-results.md)
+- (`#610`): [Why are latency percentiles (p95, p99, p99.9) vastly more informative than average latency?](../performance-testing/why-are-latency-percentiles-p95-p99-p99-9-vastly-more-informative-than-average-latency.md)
+- (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- (`#75`): [How to analyze Performance Test Results?](../performance-testing/how-to-analyze-performance-test-results.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

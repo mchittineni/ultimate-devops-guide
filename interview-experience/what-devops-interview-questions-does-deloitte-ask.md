@@ -161,9 +161,9 @@ DELOITTE'S SIGNATURE
 
 ## Related Concepts
 
-- [[How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?]] (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
-- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
-- [[What are VPC endpoints, and when do you use a gateway versus an interface endpoint?]] (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
+- (`#475`): [How do you connect many VPCs — peering, Transit Gateway, or PrivateLink?](../aws-engineering/how-do-you-connect-many-vpcs-peering-transit-gateway-or-privatelink.md)
+- (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

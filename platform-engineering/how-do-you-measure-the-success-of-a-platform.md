@@ -72,9 +72,9 @@ for deploy debugging. Not done: secret rotation (moved to Q4, now top request).
 
 ## Related Concepts
 
-- [[How do you build a metrics program without teams gaming the numbers?]] (`#288`): [How do you build a metrics program without teams gaming the numbers?](../devops-metrics-and-kpis/how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers.md)
-- [[What are DevOps Metrics?]] (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
-- [[How do you measure the impact of AI coding assistants on software delivery?]] (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
+- (`#288`): [How do you build a metrics program without teams gaming the numbers?](../devops-metrics-and-kpis/how-do-you-build-a-metrics-program-without-teams-gaming-the-numbers.md)
+- (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
+- (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

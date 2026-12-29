@@ -107,9 +107,9 @@ kubectl rollout undo deploy/api                # and the rollback
 
 ## Related Concepts
 
-- [[What is Kubernetes?]] (`#11`): [What is Kubernetes?](../kubernetes/what-is-kubernetes.md)
-- [[What is the difference between ECS, EKS, and Fargate?]] (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
-- [[What is Docker Compose?]] (`#9`): [What is Docker Compose?](../docker/what-is-docker-compose.md)
+- (`#11`): [What is Kubernetes?](../kubernetes/what-is-kubernetes.md)
+- (`#193`): [What is the difference between ECS, EKS, and Fargate?](../aws-engineering/what-is-the-difference-between-ecs-eks-and-fargate.md)
+- (`#9`): [What is Docker Compose?](../docker/what-is-docker-compose.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

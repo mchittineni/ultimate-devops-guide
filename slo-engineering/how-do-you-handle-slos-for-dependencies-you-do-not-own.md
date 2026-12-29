@@ -80,9 +80,9 @@ sum by (dependency) (
 
 ## Related Concepts
 
-- [[What is High Availability?]] (`#57`): [What is High Availability?](../scalability-and-high-availability/what-is-high-availability.md)
-- [[How do you design a system to degrade gracefully under overload?]] (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
-- [[What is Fault Injection testing and how is it executed via a Service Mesh?]] (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
+- (`#57`): [What is High Availability?](../scalability-and-high-availability/what-is-high-availability.md)
+- (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
+- (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

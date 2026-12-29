@@ -77,9 +77,9 @@ cat $cg/cpu.stat | grep throttled                # CPU quota throttling counters
 
 ## Related Concepts
 
-- [[How does Linux memory management handle buffers, cached memory, and swap space?]] (`#572`): [How does Linux memory management handle buffers, cached memory, and swap space?](../linux-administration/how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space.md)
-- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
-- [[What are Linux namespaces and how do they form the architectural foundation of containers?]] (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
+- (`#572`): [How does Linux memory management handle buffers, cached memory, and swap space?](../linux-administration/how-does-linux-memory-management-handle-buffers-cached-memory-and-swap-space.md)
+- (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

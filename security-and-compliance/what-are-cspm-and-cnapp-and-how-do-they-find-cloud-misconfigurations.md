@@ -100,9 +100,9 @@ Fix order: patch or isolate i-0abc -> scope the role -> then the long tail of fi
 
 ## Related Concepts
 
-- [[How do you scan Infrastructure as Code before it is applied?]] (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
-- [[What baseline security controls would you apply to an AWS account on a tight budget?]] (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
-- [[How do you prioritise vulnerabilities without blocking delivery?]] (`#168`): [How do you prioritise vulnerabilities without blocking delivery?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)
+- (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
+- (`#796`): [What baseline security controls would you apply to an AWS account on a tight budget?](../aws-engineering/what-baseline-security-controls-would-you-apply-to-an-aws-account-on-a-tight-budget.md)
+- (`#168`): [How do you prioritise vulnerabilities without blocking delivery?](../devsecops/how-do-you-prioritise-vulnerabilities-without-blocking-delivery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

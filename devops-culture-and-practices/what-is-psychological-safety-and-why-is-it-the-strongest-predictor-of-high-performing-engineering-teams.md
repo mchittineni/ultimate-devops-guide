@@ -75,9 +75,9 @@ reporting: team-level averages only, never individual responses
 
 ## Related Concepts
 
-- [[What are the core capabilities measured by DORA metrics and why do they correlate with high performance?]] (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
-- [[What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?]] (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
-- [[How is Deployment Frequency calculated and what engineering practices increase it safely?]] (`#649`): [How is Deployment Frequency calculated and what engineering practices increase it safely?](../devops-metrics-and-kpis/how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely.md)
+- (`#512`): [What are the core capabilities measured by DORA metrics and why do they correlate with high performance?](../core-devops-concepts/what-are-the-core-capabilities-measured-by-dora-metrics-and-why-do-they-correlate-with-high-performance.md)
+- (`#645`): [What is a Blameless Post-Mortem and how do you write effective incident reviews that drive systemic changes?](../site-reliability-engineering/what-is-a-blameless-post-mortem-and-how-do-you-write-effective-incident-reviews-that-drive-systemic-changes.md)
+- (`#649`): [How is Deployment Frequency calculated and what engineering practices increase it safely?](../devops-metrics-and-kpis/how-is-deployment-frequency-calculated-and-what-engineering-practices-increase-it-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

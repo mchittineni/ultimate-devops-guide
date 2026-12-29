@@ -51,9 +51,9 @@ Breach response checklist - run in this order
 
 ## Related Concepts
 
-- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
-- [[How Do You Handle Planned Maintenance Windows in Error Budget Calculations?]] (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
-- [[What are Service Level Objectives (SLOs)?]] (`#97`): [What are Service Level Objectives (SLOs)?](../site-reliability-engineering/what-are-service-level-objectives-slos.md)
+- (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
+- (`#97`): [What are Service Level Objectives (SLOs)?](../site-reliability-engineering/what-are-service-level-objectives-slos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

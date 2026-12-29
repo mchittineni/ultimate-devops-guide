@@ -90,9 +90,9 @@ resource "pagerduty_escalation_policy" "checkout" {
 
 ## Related Concepts
 
-- [[What is On-Call Management?]] (`#125`): [What is On-Call Management?](../incident-management/what-is-on-call-management.md)
-- [[What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?]] (`#721`): [What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?](../slo-engineering/what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds.md)
-- [[What are Incident Severity Levels?]] (`#124`): [What are Incident Severity Levels?](../incident-management/what-are-incident-severity-levels.md)
+- (`#125`): [What is On-Call Management?](../incident-management/what-is-on-call-management.md)
+- (`#721`): [What is Error Budget Burn-Rate Alerting and How Do You Tune Thresholds?](../slo-engineering/what-is-error-budget-burn-rate-alerting-and-how-do-you-tune-thresholds.md)
+- (`#124`): [What are Incident Severity Levels?](../incident-management/what-are-incident-severity-levels.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

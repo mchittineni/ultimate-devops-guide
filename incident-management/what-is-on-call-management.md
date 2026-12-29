@@ -58,9 +58,9 @@ Compensation: 1 day off in lieu per week of primary on-call.
 
 ## Related Concepts
 
-- [[How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?]] (`#647`): [How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?](../site-reliability-engineering/how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout.md)
-- [[How do you design alerts that page a human?]] (`#233`): [How do you design alerts that page a human?](../site-reliability-engineering/how-do-you-design-alerts-that-page-a-human.md)
-- [[What are Monitoring Best Practices?]] (`#133`): [What are Monitoring Best Practices?](../infrastructure-monitoring/what-are-monitoring-best-practices.md)
+- (`#647`): [How do On-Call rotations and escalation policies ensure rapid incident triage without engineer burnout?](../site-reliability-engineering/how-do-on-call-rotations-and-escalation-policies-ensure-rapid-incident-triage-without-engineer-burnout.md)
+- (`#233`): [How do you design alerts that page a human?](../site-reliability-engineering/how-do-you-design-alerts-that-page-a-human.md)
+- (`#133`): [What are Monitoring Best Practices?](../infrastructure-monitoring/what-are-monitoring-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

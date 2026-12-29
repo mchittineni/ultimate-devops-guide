@@ -176,9 +176,9 @@ curl -s 'localhost:9003/allocation?window=7d&aggregate=namespace' \
 
 ## Related Concepts
 
-- [[What is the difference between CloudWatch, CloudTrail, and AWS Config?]] (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
-- [[How do you structure a multi-account AWS organisation?]] (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
-- [[What are VPC endpoints, and when do you use a gateway versus an interface endpoint?]] (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
+- (`#483`): [What is the difference between CloudWatch, CloudTrail, and AWS Config?](../aws-engineering/what-is-the-difference-between-cloudwatch-cloudtrail-and-aws-config.md)
+- (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
+- (`#474`): [What are VPC endpoints, and when do you use a gateway versus an interface endpoint?](../aws-engineering/what-are-vpc-endpoints-and-when-do-you-use-a-gateway-versus-an-interface-endpoint.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -88,9 +88,9 @@ export default function () {
 
 ## Related Concepts
 
-- [[How do you do capacity planning?]] (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
-- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
-- [[What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?]] (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
+- (`#230`): [How do you do capacity planning?](../site-reliability-engineering/how-do-you-do-capacity-planning.md)
+- (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

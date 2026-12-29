@@ -106,9 +106,9 @@ az monitor alert-processing-rule create -g rg-monitoring -n apr-sql-maintenance 
 
 ## Related Concepts
 
-- [[How does Prometheus collect metrics, and what components sit around it?]] (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
-- [[How do you write effective PromQL queries and Alertmanager rules?]] (`#253`): [How do you write effective PromQL queries and Alertmanager rules?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)
-- [[How do you design alerts that page a human?]] (`#233`): [How do you design alerts that page a human?](../site-reliability-engineering/how-do-you-design-alerts-that-page-a-human.md)
+- (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
+- (`#253`): [How do you write effective PromQL queries and Alertmanager rules?](../monitoring-and-logging/how-do-you-write-effective-promql-queries-and-alertmanager-rules.md)
+- (`#233`): [How do you design alerts that page a human?](../site-reliability-engineering/how-do-you-design-alerts-that-page-a-human.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

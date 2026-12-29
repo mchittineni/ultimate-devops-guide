@@ -108,9 +108,9 @@ done
 
 ## Related Concepts
 
-- [[What is Blue/Green Deployment?]] (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
-- [[What is the difference between a layer 4 and a layer 7 load balancer?]] (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
-- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
+- (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
+- (`#269`): [What is the difference between a layer 4 and a layer 7 load balancer?](../scalability-and-high-availability/what-is-the-difference-between-a-layer-4-and-a-layer-7-load-balancer.md)
+- (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -74,9 +74,9 @@ return allowed                                             -- 1 = allow, 0 = rej
 
 ## Related Concepts
 
-- [[What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?]] (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
-- [[How do you design a system to degrade gracefully under overload?]] (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
-- [[What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?]] (`#590`): [What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?](../scalability-and-high-availability/what-is-the-thundering-herd-problem-and-how-do-jitter-and-exponential-backoff-prevent-it.md)
+- (`#595`): [What is Rate Limiting and how do Token Bucket and Leaky Bucket algorithms differ?](../scalability-and-high-availability/what-is-rate-limiting-and-how-do-token-bucket-and-leaky-bucket-algorithms-differ.md)
+- (`#300`): [How do you design a system to degrade gracefully under overload?](../scalability-and-high-availability/how-do-you-design-a-system-to-degrade-gracefully-under-overload.md)
+- (`#590`): [What is the Thundering Herd problem and how do jitter and exponential backoff prevent it?](../scalability-and-high-availability/what-is-the-thundering-herd-problem-and-how-do-jitter-and-exponential-backoff-prevent-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -85,9 +85,9 @@ proxies:
 
 ## Related Concepts
 
-- [[What is Platform Engineering?]] (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
-- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
-- [[What is an Internal Developer Platform (IDP)?]] (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
+- (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
+- (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- (`#222`): [What is an Internal Developer Platform (IDP)?](../platform-engineering/what-is-an-internal-developer-platform-idp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

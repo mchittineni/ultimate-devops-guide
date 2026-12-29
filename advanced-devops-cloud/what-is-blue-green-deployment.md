@@ -77,9 +77,9 @@ kubectl patch service shop -p '{"spec":{"selector":{"app":"shop","slot":"blue"}}
 
 ## Related Concepts
 
-- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
-- [[How do you respond when a deployment breaks production?]] (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
-- [[How Do You Implement Blue-Green and Canary Deployments on Amazon ECS with CodeDeploy?]] (`#737`): [How Do You Implement Blue-Green and Canary Deployments on Amazon ECS with CodeDeploy?](../aws-engineering/how-do-you-implement-blue-green-and-canary-deployments-on-amazon-ecs-with-codedeploy.md)
+- (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
+- (`#425`): [How do you respond when a deployment breaks production?](../incident-management/how-do-you-respond-when-a-deployment-breaks-production.md)
+- (`#737`): [How Do You Implement Blue-Green and Canary Deployments on Amazon ECS with CodeDeploy?](../aws-engineering/how-do-you-implement-blue-green-and-canary-deployments-on-amazon-ecs-with-codedeploy.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

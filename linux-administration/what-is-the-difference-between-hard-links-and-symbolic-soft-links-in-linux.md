@@ -68,9 +68,9 @@ lsof +L1
 
 ## Related Concepts
 
-- [[What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?]] (`#697`): [What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?](../cloud-migration/what-are-application-dependency-mapping-tools-and-how-do-they-prevent-broken-cross-service-links-during-migration.md)
-- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
-- [[How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?]] (`#578`): [How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)
+- (`#697`): [What are Application Dependency Mapping tools and how do they prevent broken cross-service links during migration?](../cloud-migration/what-are-application-dependency-mapping-tools-and-how-do-they-prevent-broken-cross-service-links-during-migration.md)
+- (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- (`#578`): [How does Git internally store data using Blobs, Trees, Commits, and Annotated Tags?](../version-control/how-does-git-internally-store-data-using-blobs-trees-commits-and-annotated-tags.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

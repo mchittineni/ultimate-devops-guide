@@ -100,9 +100,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?]] (`#738`): [How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?](../aws-engineering/how-do-you-implement-automated-drift-detection-and-remediation-in-aws-cloudformation.md)
-- [[What is GitOps and how does it fundamentally change release management?]] (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#738`): [How Do You Implement Automated Drift Detection and Remediation in AWS CloudFormation?](../aws-engineering/how-do-you-implement-automated-drift-detection-and-remediation-in-aws-cloudformation.md)
+- (`#508`): [What is GitOps and how does it fundamentally change release management?](../core-devops-concepts/what-is-gitops-and-how-does-it-fundamentally-change-release-management.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

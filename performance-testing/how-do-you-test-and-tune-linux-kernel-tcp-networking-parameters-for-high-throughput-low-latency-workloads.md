@@ -96,9 +96,9 @@ nstat -az TcpExtListenOverflows TcpExtListenDrops
 
 ## Related Concepts
 
-- [[What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?]] (`#576`): [What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?](../linux-administration/what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump.md)
-- [[How do you debug a Linux performance problem from first principles?]] (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
-- [[What is the OSI model, and what is the difference between TCP and UDP?]] (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
+- (`#576`): [What is the difference between TCP and UDP and how do you diagnose packet loss and latency with ss, ip, and tcpdump?](../linux-administration/what-is-the-difference-between-tcp-and-udp-and-how-do-you-diagnose-packet-loss-and-latency-with-ss-ip-and-tcpdump.md)
+- (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
+- (`#489`): [What is the OSI model, and what is the difference between TCP and UDP?](../network-security/what-is-the-osi-model-and-what-is-the-difference-between-tcp-and-udp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

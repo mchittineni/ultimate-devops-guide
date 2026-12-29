@@ -56,9 +56,9 @@ HTTP servers and clients, JDBC, Kafka, and Redis calls become spans and metrics 
 
 ## Related Concepts
 
-- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
-- [[What is the difference between head-based and tail-based trace sampling?]] (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
-- [[What are the Three Pillars of Observability and where do their operational boundaries blur?]] (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
+- (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
+- (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
+- (`#556`): [What are the Three Pillars of Observability and where do their operational boundaries blur?](../monitoring-and-logging/what-are-the-three-pillars-of-observability-and-where-do-their-operational-boundaries-blur.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -78,9 +78,9 @@ HAVING COUNT(*) > 3;
 
 ## Related Concepts
 
-- [[What Python exercises come up in DevOps interviews?]] (`#503`): [What Python exercises come up in DevOps interviews?](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)
-- [[What Bash scripting exercises come up in DevOps interviews?]] (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
-- [[What are the main components of Kubernetes architecture?]] (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
+- (`#503`): [What Python exercises come up in DevOps interviews?](../scripting-and-automation/what-python-exercises-come-up-in-devops-interviews.md)
+- (`#502`): [What Bash scripting exercises come up in DevOps interviews?](../scripting-and-automation/what-bash-scripting-exercises-come-up-in-devops-interviews.md)
+- (`#12`): [What are the main components of Kubernetes architecture?](../kubernetes/what-are-the-main-components-of-kubernetes-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

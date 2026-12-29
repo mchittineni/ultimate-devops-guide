@@ -55,9 +55,9 @@ risks: month-end batch not seen in first 2 weeks of data; MQ dependency undocume
 
 ## Related Concepts
 
-- [[How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?]] (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
-- [[What is Business Continuity Planning?]] (`#64`): [What is Business Continuity Planning?](../backup-and-disaster-recovery/what-is-business-continuity-planning.md)
-- [[How do you choose a cloud provider for a new workload?]] (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
+- (`#434`): [How do you automate compliance checks for PCI DSS, SOC 2, HIPAA, and GDPR?](../security-and-compliance/how-do-you-automate-compliance-checks-for-pci-dss-soc-2-hipaa-and-gdpr.md)
+- (`#64`): [What is Business Continuity Planning?](../backup-and-disaster-recovery/what-is-business-continuity-planning.md)
+- (`#281`): [How do you choose a cloud provider for a new workload?](../cloud-platforms/how-do-you-choose-a-cloud-provider-for-a-new-workload.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -52,9 +52,9 @@ Human hours per release               ~40 (war room, manual QA)   ~0 (automated)
 
 ## Related Concepts
 
-- [[How do you measure the success of a platform?]] (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
-- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
-- [[What is Toil in SRE and how do engineering teams identify, measure, and cap it?]] (`#643`): [What is Toil in SRE and how do engineering teams identify, measure, and cap it?](../site-reliability-engineering/what-is-toil-in-sre-and-how-do-engineering-teams-identify-measure-and-cap-it.md)
+- (`#228`): [How do you measure the success of a platform?](../platform-engineering/how-do-you-measure-the-success-of-a-platform.md)
+- (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- (`#643`): [What is Toil in SRE and how do engineering teams identify, measure, and cap it?](../site-reliability-engineering/what-is-toil-in-sre-and-how-do-engineering-teams-identify-measure-and-cap-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

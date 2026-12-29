@@ -115,9 +115,9 @@ istioctl install --set revision=canary    # new control-plane revision beside th
 
 ## Related Concepts
 
-- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[What is a Sidecar Pattern?]] (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
+- (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#155`): [What is a Sidecar Pattern?](../advanced-devops-cloud/what-is-a-sidecar-pattern.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

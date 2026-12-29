@@ -52,9 +52,9 @@ trace_id=b7e1  ├─ gateway            240ms
 
 ## Related Concepts
 
-- [[How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?]] (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
-- [[What is the difference between head-based and tail-based trace sampling?]] (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
+- (`#562`): [How does distributed tracing propagate context across asynchronous message queues and HTTP boundaries?](../monitoring-and-logging/how-does-distributed-tracing-propagate-context-across-asynchronous-message-queues-and-http-boundaries.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#770`): [What is the difference between head-based and tail-based trace sampling?](../monitoring-and-logging/what-is-the-difference-between-head-based-and-tail-based-trace-sampling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

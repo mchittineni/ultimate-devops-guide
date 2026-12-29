@@ -67,9 +67,9 @@ docker run --rm -v "$PWD/db/migration:/flyway/sql" \
 
 ## Related Concepts
 
-- [[How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?]] (`#694`): [How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?](../cloud-migration/how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication.md)
-- [[What is Pulumi and how does it compare to Terraform?]] (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
-- [[What is the difference between declarative and imperative Infrastructure as Code?]] (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
+- (`#694`): [How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?](../cloud-migration/how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication.md)
+- (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
+- (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

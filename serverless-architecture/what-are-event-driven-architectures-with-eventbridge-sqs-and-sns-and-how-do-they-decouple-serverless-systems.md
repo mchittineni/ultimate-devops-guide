@@ -108,9 +108,9 @@ Resources:
 
 ## Related Concepts
 
-- [[What is Event-Driven Architecture?]] (`#69`): [What is Event-Driven Architecture?](../cloud-native-architecture/what-is-event-driven-architecture.md)
-- [[How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?]] (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
-- [[What is the difference between Orchestration and Choreography in microservice event-driven architectures?]] (`#603`): [What is the difference between Orchestration and Choreography in microservice event-driven architectures?](../cloud-native-architecture/what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures.md)
+- (`#69`): [What is Event-Driven Architecture?](../cloud-native-architecture/what-is-event-driven-architecture.md)
+- (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
+- (`#603`): [What is the difference between Orchestration and Choreography in microservice event-driven architectures?](../cloud-native-architecture/what-is-the-difference-between-orchestration-and-choreography-in-microservice-event-driven-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

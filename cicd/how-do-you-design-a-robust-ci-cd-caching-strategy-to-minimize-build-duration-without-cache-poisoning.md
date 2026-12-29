@@ -95,9 +95,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How does Docker layer caching work?]] (`#439`): [How does Docker layer caching work?](../docker/how-does-docker-layer-caching-work.md)
-- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
-- [[How do you reduce Docker image size and build time?]] (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
+- (`#439`): [How does Docker layer caching work?](../docker/how-does-docker-layer-caching-work.md)
+- (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- (`#260`): [How do you reduce Docker image size and build time?](../docker/how-do-you-reduce-docker-image-size-and-build-time.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

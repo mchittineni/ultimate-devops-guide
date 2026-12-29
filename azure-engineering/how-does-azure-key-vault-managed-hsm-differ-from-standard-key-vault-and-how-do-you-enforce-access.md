@@ -89,9 +89,9 @@ az keyvault role assignment create --hsm-name hsm-telemetry-prod \
 
 ## Related Concepts
 
-- [[How do you plan a migration to post-quantum cryptography?]] (`#764`): [How do you plan a migration to post-quantum cryptography?](../network-security/how-do-you-plan-a-migration-to-post-quantum-cryptography.md)
-- [[What are envelope encryption and Key Management Service (KMS) best practices?]] (`#566`): [What are envelope encryption and Key Management Service (KMS) best practices?](../security-and-compliance/what-are-envelope-encryption-and-key-management-service-kms-best-practices.md)
-- [[How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?]] (`#585`): [How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?](../configuration-management/how-does-ansible-handle-secret-encryption-with-ansible-vault-and-what-are-its-production-trade-offs.md)
+- (`#764`): [How do you plan a migration to post-quantum cryptography?](../network-security/how-do-you-plan-a-migration-to-post-quantum-cryptography.md)
+- (`#566`): [What are envelope encryption and Key Management Service (KMS) best practices?](../security-and-compliance/what-are-envelope-encryption-and-key-management-service-kms-best-practices.md)
+- (`#585`): [How does Ansible handle secret encryption with Ansible Vault and what are its production trade-offs?](../configuration-management/how-does-ansible-handle-secret-encryption-with-ansible-vault-and-what-are-its-production-trade-offs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

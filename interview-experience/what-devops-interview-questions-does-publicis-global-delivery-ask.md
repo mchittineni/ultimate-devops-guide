@@ -71,9 +71,9 @@ A SMALL ROUND WITH ONE UNUSUAL QUESTION
 
 ## Related Concepts
 
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[What is a PodDisruptionBudget and when do you need one?]] (`#446`): [What is a PodDisruptionBudget and when do you need one?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)
-- [[How do Pod Disruption Budgets (PDB) protect application availability during cluster maintenance?]] (`#530`): [How do Pod Disruption Budgets (PDB) protect application availability during cluster maintenance?](../kubernetes/how-do-pod-disruption-budgets-pdb-protect-application-availability-during-cluster-maintenance.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#446`): [What is a PodDisruptionBudget and when do you need one?](../kubernetes/what-is-a-poddisruptionbudget-and-when-do-you-need-one.md)
+- (`#530`): [How do Pod Disruption Budgets (PDB) protect application availability during cluster maintenance?](../kubernetes/how-do-pod-disruption-budgets-pdb-protect-application-availability-during-cluster-maintenance.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

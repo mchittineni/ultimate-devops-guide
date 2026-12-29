@@ -73,9 +73,9 @@ pipeline {
 
 ## Related Concepts
 
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
-- [[What is GitHub Actions?]] (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
-- [[How do you recover from a bad Git history rewrite?]] (`#305`): [How do you recover from a bad Git history rewrite?](../version-control/how-do-you-recover-from-a-bad-git-history-rewrite.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- (`#305`): [How do you recover from a bad Git history rewrite?](../version-control/how-do-you-recover-from-a-bad-git-history-rewrite.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

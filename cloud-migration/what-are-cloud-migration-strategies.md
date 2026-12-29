@@ -58,9 +58,9 @@ file-shares      medium       n/a          low        none                 rehos
 
 ## Related Concepts
 
-- [[How do you consolidate a sprawling DevOps toolchain?]] (`#289`): [How do you consolidate a sprawling DevOps toolchain?](../devops-tools-and-automation/how-do-you-consolidate-a-sprawling-devops-toolchain.md)
-- [[How do you choose between EBS, EFS, and S3?]] (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
-- [[When do you choose App Service, Container Apps, or Azure Functions?]] (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
+- (`#289`): [How do you consolidate a sprawling DevOps toolchain?](../devops-tools-and-automation/how-do-you-consolidate-a-sprawling-devops-toolchain.md)
+- (`#479`): [How do you choose between EBS, EFS, and S3?](../aws-engineering/how-do-you-choose-between-ebs-efs-and-s3.md)
+- (`#206`): [When do you choose App Service, Container Apps, or Azure Functions?](../azure-engineering/when-do-you-choose-app-service-container-apps-or-azure-functions.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

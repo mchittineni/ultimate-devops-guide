@@ -97,9 +97,9 @@ THE STANDOUT QUESTION
 
 ## Related Concepts
 
-- [[How do you recover from a bad Git history rewrite?]] (`#305`): [How do you recover from a bad Git history rewrite?](../version-control/how-do-you-recover-from-a-bad-git-history-rewrite.md)
-- [[How do you run Terraform through a CI/CD pipeline?]] (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
-- [[How do you build a CI/CD pipeline in Azure DevOps?]] (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
+- (`#305`): [How do you recover from a bad Git history rewrite?](../version-control/how-do-you-recover-from-a-bad-git-history-rewrite.md)
+- (`#466`): [How do you run Terraform through a CI/CD pipeline?](../infrastructure-as-code/how-do-you-run-terraform-through-a-ci-cd-pipeline.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

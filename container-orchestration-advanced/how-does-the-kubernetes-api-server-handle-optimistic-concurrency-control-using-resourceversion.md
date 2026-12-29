@@ -86,9 +86,9 @@ err := retry.RetryOnConflict(retry.DefaultRetry, func() error {
 
 ## Related Concepts
 
-- [[How does Kubernetes Leader Election work for HA control planes and custom controllers?]] (`#525`): [How does Kubernetes Leader Election work for HA control planes and custom controllers?](../kubernetes/how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers.md)
-- [[How to handle merge conflicts in Git?]] (`#50`): [How to handle merge conflicts in Git?](../version-control/how-to-handle-merge-conflicts-in-git.md)
-- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
+- (`#525`): [How does Kubernetes Leader Election work for HA control planes and custom controllers?](../kubernetes/how-does-kubernetes-leader-election-work-for-ha-control-planes-and-custom-controllers.md)
+- (`#50`): [How to handle merge conflicts in Git?](../version-control/how-to-handle-merge-conflicts-in-git.md)
+- (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

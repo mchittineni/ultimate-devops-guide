@@ -117,9 +117,9 @@ jobs:
 
 ## Related Concepts
 
-- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
-- [[How do you test and lint shell and Python automation scripts?]] (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
-- [[What is the difference between Ansible and Terraform?]] (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
+- (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- (`#781`): [How do you test and lint shell and Python automation scripts?](../scripting-and-automation/how-do-you-test-and-lint-shell-and-python-automation-scripts.md)
+- (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

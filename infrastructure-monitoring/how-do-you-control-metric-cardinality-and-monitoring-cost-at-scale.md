@@ -117,9 +117,9 @@ REQ.labels(route="/orders/:id", status_class="5xx").inc(exemplar={"trace_id": tr
 
 ## Related Concepts
 
-- [[What is high cardinality in metrics systems and why does it crash time-series databases?]] (`#559`): [What is high cardinality in metrics systems and why does it crash time-series databases?](../monitoring-and-logging/what-is-high-cardinality-in-metrics-systems-and-why-does-it-crash-time-series-databases.md)
-- [[How does Prometheus collect metrics, and what components sit around it?]] (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
-- [[How do you design a logging pipeline that stays affordable at scale?]] (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
+- (`#559`): [What is high cardinality in metrics systems and why does it crash time-series databases?](../monitoring-and-logging/what-is-high-cardinality-in-metrics-systems-and-why-does-it-crash-time-series-databases.md)
+- (`#500`): [How does Prometheus collect metrics, and what components sit around it?](../monitoring-and-logging/how-does-prometheus-collect-metrics-and-what-components-sit-around-it.md)
+- (`#296`): [How do you design a logging pipeline that stays affordable at scale?](../monitoring-and-logging/how-do-you-design-a-logging-pipeline-that-stays-affordable-at-scale.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

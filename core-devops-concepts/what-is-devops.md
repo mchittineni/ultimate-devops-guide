@@ -46,9 +46,9 @@ A concrete before/after for a single change:
 
 ## Related Concepts
 
-- [[What is DevOps Culture?]] (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
-- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
-- [[What are DevOps Metrics?]] (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
+- (`#126`): [What is DevOps Culture?](../devops-culture-and-practices/what-is-devops-culture.md)
+- (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
+- (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -61,9 +61,9 @@ max(kafka_consumergroup_group_max_lag_seconds{group="fulfilment"})
 
 ## Related Concepts
 
-- [[What are Service Level Indicators (SLIs)?]] (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
-- [[What is a Service Level Indicator (SLI)?]] (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
-- [[What is the transactional outbox pattern and how do idempotent consumers complete it?]] (`#775`): [What is the transactional outbox pattern and how do idempotent consumers complete it?](../cloud-native-architecture/what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it.md)
+- (`#98`): [What are Service Level Indicators (SLIs)?](../site-reliability-engineering/what-are-service-level-indicators-slis.md)
+- (`#150`): [What is a Service Level Indicator (SLI)?](../advanced-devops-cloud/what-is-a-service-level-indicator-sli.md)
+- (`#775`): [What is the transactional outbox pattern and how do idempotent consumers complete it?](../cloud-native-architecture/what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

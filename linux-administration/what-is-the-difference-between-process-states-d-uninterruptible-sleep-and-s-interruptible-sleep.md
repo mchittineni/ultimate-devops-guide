@@ -73,9 +73,9 @@ dmesg -T | grep -A5 'blocked for more than'          # hung_task warnings, with 
 
 ## Related Concepts
 
-- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
-- [[What is Infrastructure Monitoring?]] (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
-- [[How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?]] (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
+- (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
+- (`#131`): [What is Infrastructure Monitoring?](../infrastructure-monitoring/what-is-infrastructure-monitoring.md)
+- (`#690`): [How do you detect Disk I/O bottlenecks using iostat, iotop, and vmstat?](../infrastructure-monitoring/how-do-you-detect-disk-i-o-bottlenecks-using-iostat-iotop-and-vmstat.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
