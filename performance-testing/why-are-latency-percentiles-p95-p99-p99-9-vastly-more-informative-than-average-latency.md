@@ -80,9 +80,9 @@ sum(rate(http_request_duration_seconds_sum{job="checkout"}[5m]))
 
 ## Related Concepts
 
-- [[How do you measure a latency SLI correctly?]] (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
-- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
-- [[What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?]] (`#560`): [What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?](../monitoring-and-logging/what-is-the-difference-between-prometheus-counters-gauges-histograms-and-summaries.md)
+- (`#179`): [How do you measure a latency SLI correctly?](../slo-engineering/how-do-you-measure-a-latency-sli-correctly.md)
+- (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
+- (`#560`): [What is the difference between Prometheus Counters, Gauges, Histograms, and Summaries?](../monitoring-and-logging/what-is-the-difference-between-prometheus-counters-gauges-histograms-and-summaries.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -84,9 +84,9 @@ module "vpc" {
 
 ## Related Concepts
 
-- [[What is Crossplane and how does it compare to Terraform?]] (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
-- [[How do you manage Terraform state safely in a team?]] (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
-- [[What is a cloud landing zone?]] (`#215`): [What is a cloud landing zone?](../cloud-engineering/what-is-a-cloud-landing-zone.md)
+- (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
+- (`#261`): [How do you manage Terraform state safely in a team?](../infrastructure-as-code/how-do-you-manage-terraform-state-safely-in-a-team.md)
+- (`#215`): [What is a cloud landing zone?](../cloud-engineering/what-is-a-cloud-landing-zone.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

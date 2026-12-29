@@ -96,9 +96,9 @@ Run this from a system outside your production infrastructure (for example an Al
 
 ## Related Concepts
 
-- [[How do you manage Incident Communications and public status pages during high-visibility outages?]] (`#677`): [How do you manage Incident Communications and public status pages during high-visibility outages?](../incident-management/how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages.md)
-- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
-- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
+- (`#677`): [How do you manage Incident Communications and public status pages during high-visibility outages?](../incident-management/how-do-you-manage-incident-communications-and-public-status-pages-during-high-visibility-outages.md)
+- (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

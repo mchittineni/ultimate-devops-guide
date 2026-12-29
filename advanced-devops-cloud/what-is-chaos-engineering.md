@@ -65,9 +65,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Chaos Engineering and how do GameDays uncover latent systemic flaws in production?]] (`#646`): [What is Chaos Engineering and how do GameDays uncover latent systemic flaws in production?](../site-reliability-engineering/what-is-chaos-engineering-and-how-do-gamedays-uncover-latent-systemic-flaws-in-production.md)
-- [[What is Fault Injection testing and how is it executed via a Service Mesh?]] (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
-- [[What is Error Budget?]] (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
+- (`#646`): [What is Chaos Engineering and how do GameDays uncover latent systemic flaws in production?](../site-reliability-engineering/what-is-chaos-engineering-and-how-do-gamedays-uncover-latent-systemic-flaws-in-production.md)
+- (`#621`): [What is Fault Injection testing and how is it executed via a Service Mesh?](../api-gateway-and-service-mesh/what-is-fault-injection-testing-and-how-is-it-executed-via-a-service-mesh.md)
+- (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

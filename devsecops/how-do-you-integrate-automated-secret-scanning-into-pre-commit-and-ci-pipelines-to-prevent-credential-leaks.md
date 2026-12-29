@@ -94,9 +94,9 @@ trufflehog git file://. --results=verified --fail
 
 ## Related Concepts
 
-- [[How do you prevent and handle secret leaks in CI/CD pipelines?]] (`#237`): [How do you prevent and handle secret leaks in CI/CD pipelines?](../cicd/how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines.md)
-- [[How Do You Implement Automated Credential and API Key Exposure Detection?]] (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
-- [[How do you use Git hooks for automated linting, testing, and commit validation?]] (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
+- (`#237`): [How do you prevent and handle secret leaks in CI/CD pipelines?](../cicd/how-do-you-prevent-and-handle-secret-leaks-in-ci-cd-pipelines.md)
+- (`#714`): [How Do You Implement Automated Credential and API Key Exposure Detection?](../secops/how-do-you-implement-automated-credential-and-api-key-exposure-detection.md)
+- (`#254`): [How do you use Git hooks for automated linting, testing, and commit validation?](../version-control/how-do-you-use-git-hooks-for-automated-linting-testing-and-commit-validation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

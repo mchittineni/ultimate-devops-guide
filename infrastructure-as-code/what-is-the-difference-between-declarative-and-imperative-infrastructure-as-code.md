@@ -71,9 +71,9 @@ resource "aws_instance" "web" {
 
 ## Related Concepts
 
-- [[What is Idempotency in configuration management and why is it essential for infrastructure stability?]] (`#583`): [What is Idempotency in configuration management and why is it essential for infrastructure stability?](../configuration-management/what-is-idempotency-in-configuration-management-and-why-is-it-essential-for-infrastructure-stability.md)
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
-- [[What is Infrastructure Automation?]] (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
+- (`#583`): [What is Idempotency in configuration management and why is it essential for infrastructure stability?](../configuration-management/what-is-idempotency-in-configuration-management-and-why-is-it-essential-for-infrastructure-stability.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

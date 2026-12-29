@@ -42,11 +42,17 @@ tags:
     {
       "Sid": "ReadOnlyOwnTeamData",
       "Effect": "Allow",
-      "Action": ["s3:GetObject", "s3:ListBucket"],
-      "Resource": ["arn:aws:s3:::acme-data", "arn:aws:s3:::acme-data/*"],
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::acme-data/*",
       "Condition": {
         "StringEquals": { "s3:ExistingObjectTag/team": "${aws:PrincipalTag/team}" }
       }
+    },
+    {
+      "Sid": "ListBucket",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::acme-data"
     },
     {
       "Sid": "DenyOutsideOrg",
@@ -66,6 +72,8 @@ tags:
 }
 ```
 
+`s3:ListBucket` has its own statement because it acts on the bucket: listing shows object names, and object tags cannot limit it. An `s3:prefix` condition can.
+
 ## Interview tips
 
 - "Explicit deny wins, SCPs filter but never grant, cross-account needs both sides" covers most of what is being probed.
@@ -77,9 +85,9 @@ tags:
 
 ## Related Concepts
 
-- [[What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?]] (`#563`): [What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?](../security-and-compliance/what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam.md)
-- [[How does IAM work in Google Cloud?]] (`#208`): [How does IAM work in Google Cloud?](../gcp-engineering/how-does-iam-work-in-google-cloud.md)
-- [[How do you design least-privilege identity in the cloud?]] (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
+- (`#563`): [What is the Principle of Least Privilege and how is it practically enforced in cloud IAM?](../security-and-compliance/what-is-the-principle-of-least-privilege-and-how-is-it-practically-enforced-in-cloud-iam.md)
+- (`#208`): [How does IAM work in Google Cloud?](../gcp-engineering/how-does-iam-work-in-google-cloud.md)
+- (`#217`): [How do you design least-privilege identity in the cloud?](../cloud-engineering/how-do-you-design-least-privilege-identity-in-the-cloud.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

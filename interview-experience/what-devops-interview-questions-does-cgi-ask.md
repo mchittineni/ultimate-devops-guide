@@ -95,9 +95,9 @@ ENTRYPOINT ["/app"]
 
 ## Related Concepts
 
-- [[How do you harden a container image and a Dockerfile?]] (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
-- [[How does Docker multi-stage building optimize container security and image size?]] (`#513`): [How does Docker multi-stage building optimize container security and image size?](../docker/how-does-docker-multi-stage-building-optimize-container-security-and-image-size.md)
-- [[How do you integrate SonarQube and quality gates into a pipeline?]] (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
+- (`#441`): [How do you harden a container image and a Dockerfile?](../docker/how-do-you-harden-a-container-image-and-a-dockerfile.md)
+- (`#513`): [How does Docker multi-stage building optimize container security and image size?](../docker/how-does-docker-multi-stage-building-optimize-container-security-and-image-size.md)
+- (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

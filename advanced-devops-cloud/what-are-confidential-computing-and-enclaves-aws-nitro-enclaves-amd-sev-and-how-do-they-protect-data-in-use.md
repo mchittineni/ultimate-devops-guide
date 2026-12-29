@@ -86,9 +86,9 @@ nitro-cli describe-enclaves
 
 ## Related Concepts
 
-- [[What is Cloud Computing?]] (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
-- [[What is Serverless Computing?]] (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
-- [[What are Graviton and ARM-based cloud processors and what price-performance advantages do they offer?]] (`#640`): [What are Graviton and ARM-based cloud processors and what price-performance advantages do they offer?](../cloud-cost-optimization/what-are-graviton-and-arm-based-cloud-processors-and-what-price-performance-advantages-do-they-offer.md)
+- (`#21`): [What is Cloud Computing?](../cloud-platforms/what-is-cloud-computing.md)
+- (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
+- (`#640`): [What are Graviton and ARM-based cloud processors and what price-performance advantages do they offer?](../cloud-cost-optimization/what-are-graviton-and-arm-based-cloud-processors-and-what-price-performance-advantages-do-they-offer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

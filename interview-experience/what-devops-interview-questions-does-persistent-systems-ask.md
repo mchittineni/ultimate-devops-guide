@@ -139,9 +139,9 @@ PERSISTENT ASKS "WHICH EDITION?"
 
 ## Related Concepts
 
-- [[How do you integrate SonarQube and quality gates into a pipeline?]] (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
-- [[What are the core AWS services a DevOps engineer uses daily?]] (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
+- (`#277`): [What are the core AWS services a DevOps engineer uses daily?](../aws-engineering/what-are-the-core-aws-services-a-devops-engineer-uses-daily.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

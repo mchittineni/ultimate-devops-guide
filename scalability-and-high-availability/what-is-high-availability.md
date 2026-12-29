@@ -81,9 +81,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you calculate composite availability across dependencies?]] (`#186`): [How do you calculate composite availability across dependencies?](../sla-management/how-do-you-calculate-composite-availability-across-dependencies.md)
-- [[How do you calculate allowed downtime for an availability target?]] (`#185`): [How do you calculate allowed downtime for an availability target?](../sla-management/how-do-you-calculate-allowed-downtime-for-an-availability-target.md)
-- [[How do you design for multi-region resilience?]] (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
+- (`#185`): [How do you calculate allowed downtime for an availability target?](../sla-management/how-do-you-calculate-allowed-downtime-for-an-availability-target.md)
+- (`#186`): [How do you calculate composite availability across dependencies?](../sla-management/how-do-you-calculate-composite-availability-across-dependencies.md)
+- (`#218`): [How do you design for multi-region resilience?](../cloud-engineering/how-do-you-design-for-multi-region-resilience.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

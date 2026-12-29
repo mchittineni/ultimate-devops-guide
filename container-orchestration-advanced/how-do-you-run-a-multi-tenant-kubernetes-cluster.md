@@ -165,9 +165,9 @@ kubectl get pods -A -o json | jq -r '.items[] | [.metadata.labels.tenant,
 
 ## Related Concepts
 
-- [[What are namespaces in Kubernetes, and what do they isolate?]] (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
-- [[What Kubernetes production best practices do you follow for reliability, security, and cost?]] (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
-- [[What are Pod Security Standards and how does Pod Security Admission enforce them?]] (`#753`): [What are Pod Security Standards and how does Pod Security Admission enforce them?](../kubernetes/what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them.md)
+- (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
+- (`#790`): [What Kubernetes production best practices do you follow for reliability, security, and cost?](../kubernetes/what-kubernetes-production-best-practices-do-you-follow-for-reliability-security-and-cost.md)
+- (`#753`): [What are Pod Security Standards and how does Pod Security Admission enforce them?](../kubernetes/what-are-pod-security-standards-and-how-does-pod-security-admission-enforce-them.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

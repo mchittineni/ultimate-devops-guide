@@ -169,9 +169,9 @@ ls -l target/site/jacoco/jacoco.xml
 
 ## Related Concepts
 
-- [[What does a DevSecOps pipeline look like end to end?]] (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
-- [[What do you need to know about Maven as a DevOps engineer?]] (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
-- [[What is the difference between SAST, DAST, IAST, and SCA security testing tools?]] (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
+- (`#161`): [What does a DevSecOps pipeline look like end to end?](../devsecops/what-does-a-devsecops-pipeline-look-like-end-to-end.md)
+- (`#461`): [What do you need to know about Maven as a DevOps engineer?](../devops-tools-and-automation/what-do-you-need-to-know-about-maven-as-a-devops-engineer.md)
+- (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

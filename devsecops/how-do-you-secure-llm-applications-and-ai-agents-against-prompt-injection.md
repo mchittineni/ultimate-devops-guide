@@ -112,9 +112,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you use AI assistants and agents safely in day-to-day DevOps work?]] (`#804`): [How do you use AI assistants and agents safely in day-to-day DevOps work?](../devops-tools-and-automation/how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work.md)
-- [[How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?]] (`#538`): [How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?](../cicd/how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests.md)
-- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- (`#804`): [How do you use AI assistants and agents safely in day-to-day DevOps work?](../devops-tools-and-automation/how-do-you-use-ai-assistants-and-agents-safely-in-day-to-day-devops-work.md)
+- (`#538`): [How do you secure CI/CD runners against supply-chain attacks and untrusted pull requests?](../cicd/how-do-you-secure-ci-cd-runners-against-supply-chain-attacks-and-untrusted-pull-requests.md)
+- (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

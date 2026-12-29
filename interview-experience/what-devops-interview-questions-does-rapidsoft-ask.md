@@ -88,9 +88,9 @@ A DIAGNOSTIC-LEANING ROUND
 
 ## Related Concepts
 
-- [[What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?]] (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
-- [[How do you perform and roll back a rolling update in Kubernetes?]] (`#410`): [How do you perform and roll back a rolling update in Kubernetes?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)
-- [[What is Disaster Recovery?]] (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
+- (`#596`): [What are RTO and RPO and how do they drive Disaster Recovery architecture tiers?](../backup-and-disaster-recovery/what-are-rto-and-rpo-and-how-do-they-drive-disaster-recovery-architecture-tiers.md)
+- (`#410`): [How do you perform and roll back a rolling update in Kubernetes?](../kubernetes/how-do-you-perform-and-roll-back-a-rolling-update-in-kubernetes.md)
+- (`#60`): [What is Disaster Recovery?](../scalability-and-high-availability/what-is-disaster-recovery.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

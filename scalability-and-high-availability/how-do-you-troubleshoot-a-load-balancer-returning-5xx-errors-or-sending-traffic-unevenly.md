@@ -137,9 +137,9 @@ resource "aws_lb_target_group" "api" {
 
 ## Related Concepts
 
-- [[What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?]] (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
-- [[How do Auto Scaling groups and load balancers work together on AWS?]] (`#194`): [How do Auto Scaling groups and load balancers work together on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)
-- [[How do you configure Auto Scaling group policies, health checks, and instance refresh?]] (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
+- (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
+- (`#194`): [How do Auto Scaling groups and load balancers work together on AWS?](../aws-engineering/how-do-auto-scaling-groups-and-load-balancers-work-together-on-aws.md)
+- (`#482`): [How do you configure Auto Scaling group policies, health checks, and instance refresh?](../aws-engineering/how-do-you-configure-auto-scaling-group-policies-health-checks-and-instance-refresh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

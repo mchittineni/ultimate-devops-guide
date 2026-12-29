@@ -109,9 +109,9 @@ upstream cache_tier {
 
 ## Related Concepts
 
-- [[What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?]] (`#665`): [What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?](../database-management-in-devops/what-is-database-sharding-and-what-are-the-trade-offs-of-range-hash-and-directory-based-sharding.md)
-- [[How do you troubleshoot a database that is slow or timing out under load?]] (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
-- [[How do you choose between Google Cloud load balancers?]] (`#757`): [How do you choose between Google Cloud load balancers?](../gcp-engineering/how-do-you-choose-between-google-cloud-load-balancers.md)
+- (`#665`): [What is Database Sharding and what are the trade-offs of Range, Hash, and Directory-based sharding?](../database-management-in-devops/what-is-database-sharding-and-what-are-the-trade-offs-of-range-hash-and-directory-based-sharding.md)
+- (`#417`): [How do you troubleshoot a database that is slow or timing out under load?](../database-management-in-devops/how-do-you-troubleshoot-a-database-that-is-slow-or-timing-out-under-load.md)
+- (`#757`): [How do you choose between Google Cloud load balancers?](../gcp-engineering/how-do-you-choose-between-google-cloud-load-balancers.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

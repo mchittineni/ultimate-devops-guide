@@ -92,9 +92,9 @@ ORACLE ASKS "EXPLAIN ALL THE COMPONENTS"
 
 ## Related Concepts
 
-- [[What are init containers and sidecar containers in Kubernetes?]] (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[What is Service Mesh?]] (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
+- (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#68`): [What is Service Mesh?](../cloud-native-architecture/what-is-service-mesh.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

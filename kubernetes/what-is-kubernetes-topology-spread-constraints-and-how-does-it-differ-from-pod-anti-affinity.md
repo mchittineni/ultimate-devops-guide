@@ -102,9 +102,9 @@ kubectl get pods -l app=payment-api -o custom-columns=NODE:.spec.nodeName --no-h
 
 ## Related Concepts
 
-- [[How do you run and scale a stateful application on Kubernetes?]] (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
-- [[What are DaemonSets in Kubernetes?]] (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
-- [[How do you upgrade a production Kubernetes cluster with zero downtime?]] (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
+- (`#413`): [How do you run and scale a stateful application on Kubernetes?](../container-orchestration-advanced/how-do-you-run-and-scale-a-stateful-application-on-kubernetes.md)
+- (`#82`): [What are DaemonSets in Kubernetes?](../container-orchestration-advanced/what-are-daemonsets-in-kubernetes.md)
+- (`#411`): [How do you upgrade a production Kubernetes cluster with zero downtime?](../container-orchestration-advanced/how-do-you-upgrade-a-production-kubernetes-cluster-with-zero-downtime.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

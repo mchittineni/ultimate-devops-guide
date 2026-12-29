@@ -211,9 +211,9 @@ aws ecs execute-command --cluster prod --task "$TASK_ARN" \
 
 ## Related Concepts
 
-- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
-- [[Why does a container image that works locally fail on Kubernetes or ECS?]] (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
+- (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#793`): [Why does a container image that works locally fail on Kubernetes or ECS?](../docker/why-does-a-container-image-that-works-locally-fail-on-kubernetes-or-ecs.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

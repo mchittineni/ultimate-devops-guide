@@ -152,7 +152,7 @@ jobs:
 ```hcl
 # Backend and provider: state per environment per component, locked and encrypted
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
   backend "s3" {
     bucket       = "acme-tfstate-prod"
     key          = "prod/network/terraform.tfstate" # one state per component
@@ -222,9 +222,9 @@ esac
 
 ## Related Concepts
 
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[How do you scan Infrastructure as Code before it is applied?]] (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
-- [[How do you write an efficient and secure GitHub Actions workflow?]] (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#167`): [How do you scan Infrastructure as Code before it is applied?](../devsecops/how-do-you-scan-infrastructure-as-code-before-it-is-applied.md)
+- (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

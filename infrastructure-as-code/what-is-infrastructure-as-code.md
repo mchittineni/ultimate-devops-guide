@@ -79,9 +79,9 @@ terraform plan -refresh-only                       # later: has anyone changed i
 
 ## Related Concepts
 
-- [[What is Infrastructure Drift?]] (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
-- [[What is Configuration Management?]] (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#160`): [What is Infrastructure Drift?](../advanced-devops-cloud/what-is-infrastructure-drift.md)
+- (`#51`): [What is Configuration Management?](../configuration-management/what-is-configuration-management.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

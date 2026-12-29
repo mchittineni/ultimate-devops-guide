@@ -59,9 +59,9 @@ Org policies at the organization node:
 
 ## Related Concepts
 
-- [[How is the Azure resource hierarchy organised?]] (`#199`): [How is the Azure resource hierarchy organised?](../azure-engineering/how-is-the-azure-resource-hierarchy-organised.md)
-- [[What is Google Cloud Platform (GCP)?]] (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
-- [[How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?]] (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
+- (`#199`): [How is the Azure resource hierarchy organised?](../azure-engineering/how-is-the-azure-resource-hierarchy-organised.md)
+- (`#24`): [What is Google Cloud Platform (GCP)?](../cloud-platforms/what-is-google-cloud-platform-gcp.md)
+- (`#730`): [How Do You Implement AWS IAM Permission Boundaries and Service Control Policies (SCPs)?](../aws-engineering/how-do-you-implement-aws-iam-permission-boundaries-and-service-control-policies-scps.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -91,9 +91,9 @@ az deployment group what-if --resource-group rg-checkout-prod-weu \
 
 ## Related Concepts
 
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
-- [[What is Pulumi and how does it compare to Terraform?]] (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
+- (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

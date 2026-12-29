@@ -56,9 +56,9 @@ Platform (product)     a golden-path template that gives any new service CI/CD,
 
 ## Related Concepts
 
-- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
-- [[What is Platform Engineering?]] (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
-- [[What does a platform engineer actually do day to day?]] (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
+- (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
+- (`#141`): [What is Platform Engineering?](../advanced-devops-cloud/what-is-platform-engineering.md)
+- (`#299`): [What does a platform engineer actually do day to day?](../platform-engineering/what-does-a-platform-engineer-actually-do-day-to-day.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

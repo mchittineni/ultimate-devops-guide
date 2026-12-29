@@ -121,9 +121,9 @@ ANSIBLE_STRATEGY=free ansible-playbook patch.yml   # independent hosts, no batch
 
 ## Related Concepts
 
-- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
-- [[What is immutable infrastructure and how do you adopt it?]] (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
-- [[What is the difference between Ansible and Terraform?]] (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
+- (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
+- (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -84,9 +84,9 @@ module "vpc_endpoints" {
 
 ## Related Concepts
 
-- [[How do you plan CIDR ranges and subnets?]] (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#490`): [How do you plan CIDR ranges and subnets?](../network-security/how-do-you-plan-cidr-ranges-and-subnets.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

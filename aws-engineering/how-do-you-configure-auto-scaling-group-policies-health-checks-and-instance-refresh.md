@@ -224,9 +224,9 @@ aws cloudwatch list-metrics --namespace CWAgent --metric-name mem_used_percent
 
 ## Related Concepts
 
-- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
-- [[Why did your autoscaling not kick in during a traffic spike?]] (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
-- [[How do you design a secure, highly available three-tier architecture?]] (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
+- (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
+- (`#505`): [How do you design a secure, highly available three-tier architecture?](../cloud-native-architecture/how-do-you-design-a-secure-highly-available-three-tier-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

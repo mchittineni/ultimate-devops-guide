@@ -52,9 +52,9 @@ sum(rate(http_requests_total{status=~"5.."}[5m])) / sum(rate(http_requests_total
 
 ## Related Concepts
 
-- [[How do you control metric cardinality and monitoring cost at scale?]] (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
-- [[What tooling do you use to implement SLOs?]] (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
-- [[How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?]] (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
+- (`#293`): [How do you control metric cardinality and monitoring cost at scale?](../infrastructure-monitoring/how-do-you-control-metric-cardinality-and-monitoring-cost-at-scale.md)
+- (`#183`): [What tooling do you use to implement SLOs?](../slo-engineering/what-tooling-do-you-use-to-implement-slos.md)
+- (`#687`): [How does Node Exporter collect Linux host hardware and OS metrics for Prometheus?](../infrastructure-monitoring/how-does-node-exporter-collect-linux-host-hardware-and-os-metrics-for-prometheus.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

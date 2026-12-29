@@ -92,9 +92,9 @@ jobs:
 
 ## Related Concepts
 
-- [[How do you scale DevOps culture across many teams?]] (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
-- [[How do you rotate secrets without downtime?]] (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
-- [[How do you scale CI/CD across many services and teams?]] (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
+- (`#287`): [How do you scale DevOps culture across many teams?](../devops-culture-and-practices/how-do-you-scale-devops-culture-across-many-teams.md)
+- (`#429`): [How do you rotate secrets without downtime?](../devsecops/how-do-you-rotate-secrets-without-downtime.md)
+- (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

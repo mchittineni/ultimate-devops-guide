@@ -20,10 +20,10 @@ SCRIPTS = REPO_ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
 from build_knowledge_graph import embed_json, render_html
-from generate_indexes import render_badges, render_headline
-from lib_content import Question, Topic, parse_frontmatter
+from generate_indexes import grouped_topics, render_badges, render_headline
+from lib_content import Question, Topic, load_topics, parse_frontmatter
 from shuffle_quiz_options import shuffle_options
-from validate_content import check_quiz_balance, manifest_problems, quiz_balance, slugify
+from validate_content import check_quiz_balance, manifest_problems, missing_site_links, quiz_balance, slugify
 
 
 def make_topics() -> list[Topic]:
@@ -63,6 +63,21 @@ class ManifestTests(unittest.TestCase):
     def test_marked_excerpt_is_skipped(self):
         excerpt = self.INCOMPLETE.replace("kind:", "# excerpt: selector omitted\nkind:")
         self.assertEqual(manifest_problems(excerpt), [])
+
+
+class SiteLinkTests(unittest.TestCase):
+    SITE = "https://mchittineni.github.io/ultimate-devops-guide/"
+    ENGLISH = f"[Graph]({SITE}) and [Quiz]({SITE}practice/), again: [quiz]({SITE}practice/). [Docs](./docs/x.md)"
+
+    def test_same_links_in_other_words_pass(self):
+        page = f"[Cuestionario]({self.SITE}practice/) · [Grafo]({self.SITE}) · [Extra]({self.SITE}more/)"
+        self.assertEqual(missing_site_links(self.ENGLISH, page), [])
+
+    def test_missing_link_is_reported_once(self):
+        self.assertEqual(missing_site_links(self.ENGLISH, f"[Grafo]({self.SITE})"), [f"{self.SITE}practice/"])
+
+    def test_a_longer_address_does_not_count(self):
+        self.assertEqual(missing_site_links(self.ENGLISH, f"[Quiz]({self.SITE}practice/)"), [self.SITE])
 
 
 def make_quiz_topics(answers: list[int], options: list[str], explanation: str = "") -> list[Topic]:
@@ -157,7 +172,10 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         html = render_html(self.GRAPH)
         self.assertIn('<html lang="en">', html)
         self.assertIn('aria-label="Filter questions or topics"', html)
-        self.assertIn('id="graph-fallback"', html)
+        self.assertIn('id="info-card" tabindex="-1" role="region" aria-labelledby="card-title"', html)
+        self.assertIn('id="search-status" role="status" aria-live="polite"', html)
+        self.assertIn('id="graph-fallback" role="status" hidden', html)
+        self.assertIn("The 3D view is unavailable. Search questions and topics below", re.sub(r"\s+", " ", html))
         self.assertIn("<noscript>", html)
         self.assertIn('integrity="sha384-', html)
 
@@ -178,6 +196,15 @@ class CommittedOutputIsFreshTests(unittest.TestCase):
     def assert_check_passes(self, script: str, *args: str) -> None:
         result = run_script(script, *args)
         self.assertEqual(result.returncode, 0, msg=result.stdout + result.stderr)
+
+    def test_new_topic_form_matches_table_of_contents(self):
+        form = REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "4-new-topic.yml"
+        # Read the plain list in the group dropdown without adding a YAML dependency.
+        field = form.read_text(encoding="utf-8").split("id: group", 1)[1].split("  - type:", 1)[0]
+        options = field.split("options:", 1)[1].split("validations:", 1)[0]
+        names = re.findall(r"^\s*- (.+)$", options, re.MULTILINE)
+        groups = [name for name, _, _ in grouped_topics(load_topics())]
+        self.assertEqual(names, [*groups, "Not sure"])
 
     def test_indexes(self):
         self.assert_check_passes("generate_indexes.py", "--check")

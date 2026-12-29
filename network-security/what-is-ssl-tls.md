@@ -60,9 +60,9 @@ curl -sI --tlsv1.3 https://example.com | head -1
 
 ## Related Concepts
 
-- [[What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?]] (`#617`): [What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)
-- [[How do you choose between Azure Load Balancer, Application Gateway, and Front Door?]] (`#487`): [How do you choose between Azure Load Balancer, Application Gateway, and Front Door?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)
-- [[How do you debug a Kubernetes Ingress that is not routing traffic?]] (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
+- (`#617`): [What is Mutual TLS (mTLS) and how does a Service Mesh automate certificate issuance and rotation?](../api-gateway-and-service-mesh/what-is-mutual-tls-mtls-and-how-does-a-service-mesh-automate-certificate-issuance-and-rotation.md)
+- (`#487`): [How do you choose between Azure Load Balancer, Application Gateway, and Front Door?](../azure-engineering/how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door.md)
+- (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

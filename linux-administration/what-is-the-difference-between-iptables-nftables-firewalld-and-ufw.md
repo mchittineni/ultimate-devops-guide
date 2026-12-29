@@ -139,9 +139,9 @@ iptables-translate -A INPUT -p tcp --dport 443 -j ACCEPT
 
 ## Related Concepts
 
-- [[How do you troubleshoot Docker networking between containers?]] (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[What are Docker network types (Bridge, Host, Overlay, Macvlan)?]] (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
+- (`#415`): [How do you troubleshoot Docker networking between containers?](../docker/how-do-you-troubleshoot-docker-networking-between-containers.md)
+- (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
+- (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

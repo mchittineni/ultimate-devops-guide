@@ -69,9 +69,9 @@ server.serve_forever()
 
 ## Related Concepts
 
-- [[How do you containerise a legacy application and move it to Kubernetes?]] (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
-- [[What is immutable infrastructure and how do you adopt it?]] (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
-- [[What are DevOps Best Practices?]] (`#127`): [What are DevOps Best Practices?](../devops-culture-and-practices/what-are-devops-best-practices.md)
+- (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
+- (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
+- (`#127`): [What are DevOps Best Practices?](../devops-culture-and-practices/what-are-devops-best-practices.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

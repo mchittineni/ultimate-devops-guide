@@ -149,9 +149,9 @@ resource "aws_codedeploy_deployment_group" "payments" {
 
 ## Related Concepts
 
-- [[What is Blue/Green Deployment?]] (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
-- [[What are Deployment Strategies?]] (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
-- [[How do you roll back a failed deployment in a CI/CD pipeline?]] (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
+- (`#145`): [What is Blue/Green Deployment?](../advanced-devops-cloud/what-is-blue-green-deployment.md)
+- (`#90`): [What are Deployment Strategies?](../devops-tools-and-automation/what-are-deployment-strategies.md)
+- (`#762`): [How do you roll back a failed deployment in a CI/CD pipeline?](../cicd/how-do-you-roll-back-a-failed-deployment-in-a-ci-cd-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

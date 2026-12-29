@@ -84,9 +84,9 @@ Lag still rising after 15 minutes: page the database on-call (`@db-oncall`).
 
 ## Related Concepts
 
-- [[What is a Runbook?]] (`#151`): [What is a Runbook?](../advanced-devops-cloud/what-is-a-runbook.md)
-- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
-- [[What is SOAR and what should you automate first?]] (`#176`): [What is SOAR and what should you automate first?](../secops/what-is-soar-and-what-should-you-automate-first.md)
+- (`#151`): [What is a Runbook?](../advanced-devops-cloud/what-is-a-runbook.md)
+- (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- (`#176`): [What is SOAR and what should you automate first?](../secops/what-is-soar-and-what-should-you-automate-first.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

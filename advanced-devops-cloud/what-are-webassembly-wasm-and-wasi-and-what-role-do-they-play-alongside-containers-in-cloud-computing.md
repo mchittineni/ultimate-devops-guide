@@ -89,9 +89,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Docker?]] (`#6`): [What is Docker?](../docker/what-is-docker.md)
-- [[What is Container Runtime Interface (CRI)?]] (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
-- [[What is Serverless Computing?]] (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
+- (`#6`): [What is Docker?](../docker/what-is-docker.md)
+- (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
+- (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

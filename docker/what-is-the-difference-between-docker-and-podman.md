@@ -99,9 +99,9 @@ WantedBy=default.target
 
 ## Related Concepts
 
-- [[What are Linux namespaces and how do they form the architectural foundation of containers?]] (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
-- [[What is systemd?]] (`#43`): [What is systemd?](../linux-administration/what-is-systemd.md)
-- [[What is Container Runtime Interface (CRI)?]] (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
+- (`#569`): [What are Linux namespaces and how do they form the architectural foundation of containers?](../linux-administration/what-are-linux-namespaces-and-how-do-they-form-the-architectural-foundation-of-containers.md)
+- (`#43`): [What is systemd?](../linux-administration/what-is-systemd.md)
+- (`#85`): [What is Container Runtime Interface (CRI)?](../container-orchestration-advanced/what-is-container-runtime-interface-cri.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

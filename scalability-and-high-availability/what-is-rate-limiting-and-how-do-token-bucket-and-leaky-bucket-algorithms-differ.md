@@ -104,9 +104,9 @@ server {
 
 ## Related Concepts
 
-- [[What is Rate Limiting?]] (`#79`): [What is Rate Limiting?](../api-gateway-and-service-mesh/what-is-rate-limiting.md)
-- [[What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?]] (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
-- [[How do you manage relational database connections in serverless functions without port exhaustion?]] (`#657`): [How do you manage relational database connections in serverless functions without port exhaustion?](../serverless-architecture/how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion.md)
+- (`#79`): [What is Rate Limiting?](../api-gateway-and-service-mesh/what-is-rate-limiting.md)
+- (`#507`): [What do the common HTTP status codes mean, and how do you debug a 502, 503, or 504?](../api-gateway-and-service-mesh/what-do-the-common-http-status-codes-mean-and-how-do-you-debug-a-502-503-or-504.md)
+- (`#657`): [How do you manage relational database connections in serverless functions without port exhaustion?](../serverless-architecture/how-do-you-manage-relational-database-connections-in-serverless-functions-without-port-exhaustion.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

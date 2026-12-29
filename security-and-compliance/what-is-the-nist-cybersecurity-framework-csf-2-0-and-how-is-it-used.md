@@ -101,9 +101,9 @@ RC.RP-03     Backup integrity verified before restore           Never verified  
 
 ## Related Concepts
 
-- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
-- [[What is a Software Bill of Materials (SBOM)?]] (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
-- [[What does a Security Operations Center (SOC) do?]] (`#169`): [What does a Security Operations Center (SOC) do?](../secops/what-does-a-security-operations-center-soc-do.md)
+- (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- (`#163`): [What is a Software Bill of Materials (SBOM)?](../devsecops/what-is-a-software-bill-of-materials-sbom.md)
+- (`#169`): [What does a Security Operations Center (SOC) do?](../secops/what-does-a-security-operations-center-soc-do.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

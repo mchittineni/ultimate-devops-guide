@@ -22,6 +22,13 @@ def question(qid: int, topic: str, title: str, body: str = "") -> Question:
 
 
 class CrossLinkTests(unittest.TestCase):
+    def test_related_concept_uses_one_markdown_link_and_keeps_question_id(self):
+        block = links.render_block([question(9, "aws", "Compliance as Code")])
+        self.assertEqual(
+            next(line for line in block.splitlines() if line.startswith("- ")),
+            "- (`#9`): [Compliance as Code](../aws/q9.md)",
+        )
+
     QUESTIONS = (
         question(1, "brand-new-topic", "Spot instance pricing", "interruption discount"),
         question(2, "brand-new-topic", "Spot instance pricing basics"),

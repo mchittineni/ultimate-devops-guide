@@ -84,9 +84,9 @@ Punishing engineers for human error ('human error' is a symptom, not a cause) en
 
 ## Related Concepts
 
-- [[What is Post-Mortem Analysis?]] (`#123`): [What is Post-Mortem Analysis?](../incident-management/what-is-post-mortem-analysis.md)
-- [[What is Blameless Culture?]] (`#128`): [What is Blameless Culture?](../devops-culture-and-practices/what-is-blameless-culture.md)
-- [[How do you conduct post-incident action item tracking to prevent repeat outages?]] (`#680`): [How do you conduct post-incident action item tracking to prevent repeat outages?](../incident-management/how-do-you-conduct-post-incident-action-item-tracking-to-prevent-repeat-outages.md)
+- (`#123`): [What is Post-Mortem Analysis?](../incident-management/what-is-post-mortem-analysis.md)
+- (`#128`): [What is Blameless Culture?](../devops-culture-and-practices/what-is-blameless-culture.md)
+- (`#680`): [How do you conduct post-incident action item tracking to prevent repeat outages?](../incident-management/how-do-you-conduct-post-incident-action-item-tracking-to-prevent-repeat-outages.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

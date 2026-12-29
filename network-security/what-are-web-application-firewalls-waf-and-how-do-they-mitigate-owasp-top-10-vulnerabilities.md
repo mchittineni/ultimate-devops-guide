@@ -75,9 +75,9 @@ SecAction "id:900000,phase:1,pass,nolog,setvar:tx.blocking_paranoia_level=1"
 
 ## Related Concepts
 
-- [[How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?]] (`#747`): [How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?](../gcp-engineering/how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities.md)
-- [[What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?]] (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
-- [[How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?]] (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
+- (`#747`): [How Does Google Cloud Armor Defend Against DDoS and OWASP Top 10 Web Vulnerabilities?](../gcp-engineering/how-does-google-cloud-armor-defend-against-ddos-and-owasp-top-10-web-vulnerabilities.md)
+- (`#709`): [What is DAST (Dynamic Application Security Testing) and how is OWASP ZAP integrated into CI/CD pipelines?](../devsecops/what-is-dast-dynamic-application-security-testing-and-how-is-owasp-zap-integrated-into-ci-cd-pipelines.md)
+- (`#733`): [How Do You Secure and Inspect Egress Traffic on AWS Using AWS Network Firewall?](../aws-engineering/how-do-you-secure-and-inspect-egress-traffic-on-aws-using-aws-network-firewall.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

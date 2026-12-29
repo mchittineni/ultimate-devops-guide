@@ -165,9 +165,9 @@ kubectl patch pgc orders-db -n payments -p '{"metadata":{"finalizers":null}}' --
 
 ## Related Concepts
 
-- [[What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?]] (`#529`): [What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?](../kubernetes/what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state.md)
-- [[How do you troubleshoot a GitOps pipeline that will not sync?]] (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
-- [[What are namespaces in Kubernetes, and what do they isolate?]] (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
+- (`#529`): [What are Kubernetes Finalizers and how do you resolve a namespace stuck in the Terminating state?](../kubernetes/what-are-kubernetes-finalizers-and-how-do-you-resolve-a-namespace-stuck-in-the-terminating-state.md)
+- (`#428`): [How do you troubleshoot a GitOps pipeline that will not sync?](../devops-tools-and-automation/how-do-you-troubleshoot-a-gitops-pipeline-that-will-not-sync.md)
+- (`#789`): [What are namespaces in Kubernetes, and what do they isolate?](../kubernetes/what-are-namespaces-in-kubernetes-and-what-do-they-isolate.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

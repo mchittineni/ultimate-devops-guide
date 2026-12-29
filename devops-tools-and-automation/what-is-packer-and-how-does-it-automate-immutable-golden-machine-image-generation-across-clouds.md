@@ -114,9 +114,9 @@ packer build golden-node.pkr.hcl
 
 ## Related Concepts
 
-- [[What is immutable infrastructure and how do you adopt it?]] (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
-- [[What are Terraform provisioners and when should you avoid them?]] (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
-- [[What is the difference between Ansible and Terraform?]] (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
+- (`#421`): [What is immutable infrastructure and how do you adopt it?](../infrastructure-as-code/what-is-immutable-infrastructure-and-how-do-you-adopt-it.md)
+- (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
+- (`#29`): [What is the difference between Ansible and Terraform?](../infrastructure-as-code/what-is-the-difference-between-ansible-and-terraform.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

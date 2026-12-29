@@ -54,9 +54,9 @@ sum(rate(http_requests_total{job="api",status!~"5.."}[28d]))
 
 ## Related Concepts
 
-- [[What is a Service Level Objective (SLO)?]] (`#149`): [What is a Service Level Objective (SLO)?](../advanced-devops-cloud/what-is-a-service-level-objective-slo.md)
-- [[What is multi-window multi-burn-rate alerting?]] (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
-- [[What do you need before you can set your first SLO?]] (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
+- (`#149`): [What is a Service Level Objective (SLO)?](../advanced-devops-cloud/what-is-a-service-level-objective-slo.md)
+- (`#178`): [What is multi-window multi-burn-rate alerting?](../slo-engineering/what-is-multi-window-multi-burn-rate-alerting.md)
+- (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -98,9 +98,9 @@ def second_largest(nums):
 
 ## Related Concepts
 
-- [[What are Terraform provisioners and when should you avoid them?]] (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
-- [[What are the DNS record types, and how do you delegate a domain?]] (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
-- [[How does Terraform state management work and how do you protect state files in team environments?]] (`#548`): [How does Terraform state management work and how do you protect state files in team environments?](../infrastructure-as-code/how-does-terraform-state-management-work-and-how-do-you-protect-state-files-in-team-environments.md)
+- (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
+- (`#481`): [What are the DNS record types, and how do you delegate a domain?](../aws-engineering/what-are-the-dns-record-types-and-how-do-you-delegate-a-domain.md)
+- (`#548`): [How does Terraform state management work and how do you protect state files in team environments?](../infrastructure-as-code/how-does-terraform-state-management-work-and-how-do-you-protect-state-files-in-team-environments.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

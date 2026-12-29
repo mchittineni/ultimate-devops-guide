@@ -75,9 +75,9 @@ module "cloud_glue" {
 
 ## Related Concepts
 
-- [[What are the real trade-offs of multi-cloud?]] (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
-- [[How do the core services of AWS, Azure, and GCP map to each other?]] (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
-- [[When do you use BigQuery, Cloud SQL, or Spanner?]] (`#214`): [When do you use BigQuery, Cloud SQL, or Spanner?](../gcp-engineering/when-do-you-use-bigquery-cloud-sql-or-spanner.md)
+- (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
+- (`#221`): [How do the core services of AWS, Azure, and GCP map to each other?](../cloud-engineering/how-do-the-core-services-of-aws-azure-and-gcp-map-to-each-other.md)
+- (`#214`): [When do you use BigQuery, Cloud SQL, or Spanner?](../gcp-engineering/when-do-you-use-bigquery-cloud-sql-or-spanner.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

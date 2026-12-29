@@ -69,9 +69,9 @@ sudo nsenter --target "$(pgrep -o nginx)" --net ss -ltn   # run a host tool insi
 
 ## Related Concepts
 
-- [[How do namespaces, cgroups, and capabilities isolate a container?]] (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
-- [[Why should you avoid running containers as the root user and how do you enforce non-root execution?]] (`#518`): [Why should you avoid running containers as the root user and how do you enforce non-root execution?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)
-- [[What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?]] (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
+- (`#291`): [How do namespaces, cgroups, and capabilities isolate a container?](../docker/how-do-namespaces-cgroups-and-capabilities-isolate-a-container.md)
+- (`#518`): [Why should you avoid running containers as the root user and how do you enforce non-root execution?](../docker/why-should-you-avoid-running-containers-as-the-root-user-and-how-do-you-enforce-non-root-execution.md)
+- (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

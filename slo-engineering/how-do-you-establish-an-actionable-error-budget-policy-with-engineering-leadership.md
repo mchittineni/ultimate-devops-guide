@@ -95,9 +95,9 @@ override:
 
 ## Related Concepts
 
-- [[What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?]] (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
-- [[What is Error Budget?]] (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
-- [[What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?]] (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
+- (`#703`): [What are Service Level Objective (SLO) Error Budget Policies and how do they enforce engineering consequences?](../advanced-devops-cloud/what-are-service-level-objective-slo-error-budget-policies-and-how-do-they-enforce-engineering-consequences.md)
+- (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
+- (`#641`): [What is the difference between SLI, SLO, SLA, and Error Budgets in SRE practice?](../site-reliability-engineering/what-is-the-difference-between-sli-slo-sla-and-error-budgets-in-sre-practice.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

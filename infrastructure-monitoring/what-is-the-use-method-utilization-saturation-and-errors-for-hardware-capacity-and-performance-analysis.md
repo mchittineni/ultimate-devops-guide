@@ -74,9 +74,9 @@ dmesg -T | grep -iE 'error|fail|oom' | tail   # errors
 
 ## Related Concepts
 
-- [[How do you debug a Linux performance problem from first principles?]] (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
-- [[What is monitoring in DevOps?]] (`#31`): [What is monitoring in DevOps?](../monitoring-and-logging/what-is-monitoring-in-devops.md)
-- [[What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?]] (`#644`): [What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)
+- (`#295`): [How do you debug a Linux performance problem from first principles?](../linux-administration/how-do-you-debug-a-linux-performance-problem-from-first-principles.md)
+- (`#31`): [What is monitoring in DevOps?](../monitoring-and-logging/what-is-monitoring-in-devops.md)
+- (`#644`): [What are the Four Golden Signals of Monitoring and how do you monitor them in distributed systems?](../site-reliability-engineering/what-are-the-four-golden-signals-of-monitoring-and-how-do-you-monitor-them-in-distributed-systems.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

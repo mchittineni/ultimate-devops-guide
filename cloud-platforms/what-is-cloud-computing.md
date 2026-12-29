@@ -53,9 +53,9 @@ aws ec2 terminate-instances --instance-ids i-0123456789abcdef0
 
 ## Related Concepts
 
-- [[What is Serverless Computing?]] (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
-- [[What are Confidential Computing and Enclaves (AWS Nitro Enclaves, AMD SEV) and how do they protect data in use?]] (`#699`): [What are Confidential Computing and Enclaves (AWS Nitro Enclaves, AMD SEV) and how do they protect data in use?](../advanced-devops-cloud/what-are-confidential-computing-and-enclaves-aws-nitro-enclaves-amd-sev-and-how-do-they-protect-data-in-use.md)
-- [[What are the real trade-offs of multi-cloud?]] (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
+- (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
+- (`#699`): [What are Confidential Computing and Enclaves (AWS Nitro Enclaves, AMD SEV) and how do they protect data in use?](../advanced-devops-cloud/what-are-confidential-computing-and-enclaves-aws-nitro-enclaves-amd-sev-and-how-do-they-protect-data-in-use.md)
+- (`#219`): [What are the real trade-offs of multi-cloud?](../cloud-engineering/what-are-the-real-trade-offs-of-multi-cloud.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

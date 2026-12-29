@@ -48,9 +48,9 @@ grype sbom:sbom.json --fail-on high
 
 ## Related Concepts
 
-- [[What is a Software Bill of Materials (SBOM) and how does it prevent supply-chain vulnerabilities?]] (`#564`): [What is a Software Bill of Materials (SBOM) and how does it prevent supply-chain vulnerabilities?](../security-and-compliance/what-is-a-software-bill-of-materials-sbom-and-how-does-it-prevent-supply-chain-vulnerabilities.md)
-- [[What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?]] (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
-- [[How do you manage build artefacts with Nexus or Artifactory?]] (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
+- (`#564`): [What is a Software Bill of Materials (SBOM) and how does it prevent supply-chain vulnerabilities?](../security-and-compliance/what-is-a-software-bill-of-materials-sbom-and-how-does-it-prevent-supply-chain-vulnerabilities.md)
+- (`#767`): [What is the NIST Cybersecurity Framework (CSF) 2.0 and how is it used?](../security-and-compliance/what-is-the-nist-cybersecurity-framework-csf-2-0-and-how-is-it-used.md)
+- (`#460`): [How do you manage build artefacts with Nexus or Artifactory?](../devops-tools-and-automation/how-do-you-manage-build-artefacts-with-nexus-or-artifactory.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

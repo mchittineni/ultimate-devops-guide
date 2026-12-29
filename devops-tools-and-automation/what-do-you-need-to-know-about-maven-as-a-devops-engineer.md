@@ -135,7 +135,9 @@ COPY pom.xml .
 COPY services/api/pom.xml services/api/
 RUN --mount=type=cache,target=/root/.m2 mvn -B dependency:go-offline
 COPY . .
-RUN --mount=type=cache,target=/root/.m2 mvn -B -o verify -DskipTests=false
+# no -o: cache mounts are not exported with --cache-to, so a fresh CI runner can have
+# the layer above cached and an empty ~/.m2
+RUN --mount=type=cache,target=/root/.m2 mvn -B verify
 
 FROM eclipse-temurin:21-jre-alpine
 COPY --from=build /src/services/api/target/api.jar /app/api.jar
@@ -157,9 +159,9 @@ ENTRYPOINT ["java","-jar","/app/api.jar"]
 
 ## Related Concepts
 
-- [[Why does a build pass locally but fail in CI?]] (`#397`): [Why does a build pass locally but fail in CI?](../cicd/why-does-a-build-pass-locally-but-fail-in-ci.md)
-- [[How do you speed up a slow CI/CD pipeline?]] (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
-- [[How do you integrate SonarQube and quality gates into a pipeline?]] (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
+- (`#397`): [Why does a build pass locally but fail in CI?](../cicd/why-does-a-build-pass-locally-but-fail-in-ci.md)
+- (`#396`): [How do you speed up a slow CI/CD pipeline?](../cicd/how-do-you-speed-up-a-slow-ci-cd-pipeline.md)
+- (`#458`): [How do you integrate SonarQube and quality gates into a pipeline?](../cicd/how-do-you-integrate-sonarqube-and-quality-gates-into-a-pipeline.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

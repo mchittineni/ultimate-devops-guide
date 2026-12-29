@@ -98,9 +98,9 @@ gcloud compute backend-services update checkout-backend --global --security-poli
 
 ## Related Concepts
 
-- [[What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?]] (`#669`): [What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)
-- [[What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?]] (`#671`): [What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?](../network-security/what-are-ddos-attack-vectors-and-how-do-anycast-routing-scrubbing-centers-and-rate-limiting-mitigate-them.md)
-- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- (`#669`): [What are Web Application Firewalls (WAF) and how do they mitigate OWASP Top 10 vulnerabilities?](../network-security/what-are-web-application-firewalls-waf-and-how-do-they-mitigate-owasp-top-10-vulnerabilities.md)
+- (`#671`): [What are DDoS attack vectors and how do Anycast routing, scrubbing centers, and rate limiting mitigate them?](../network-security/what-are-ddos-attack-vectors-and-how-do-anycast-routing-scrubbing-centers-and-rate-limiting-mitigate-them.md)
+- (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

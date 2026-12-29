@@ -119,9 +119,9 @@ kubectl describe resourceclaim train-gpu-xxxxx
 
 ## Related Concepts
 
-- [[How do you orchestrate and autoscale GPU workloads in Kubernetes?]] (`#240`): [How do you orchestrate and autoscale GPU workloads in Kubernetes?](../platform-engineering/how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes.md)
-- [[How does persistent storage work in Kubernetes?]] (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
-- [[How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?]] (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
+- (`#240`): [How do you orchestrate and autoscale GPU workloads in Kubernetes?](../platform-engineering/how-do-you-orchestrate-and-autoscale-gpu-workloads-in-kubernetes.md)
+- (`#443`): [How does persistent storage work in Kubernetes?](../kubernetes/how-does-persistent-storage-work-in-kubernetes.md)
+- (`#234`): [How do you troubleshoot a Pod stuck in Pending or CrashLoopBackOff?](../kubernetes/how-do-you-troubleshoot-a-pod-stuck-in-pending-or-crashloopbackoff.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

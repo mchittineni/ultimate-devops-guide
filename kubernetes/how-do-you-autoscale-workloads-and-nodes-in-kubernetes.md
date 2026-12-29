@@ -103,9 +103,9 @@ kubectl top pods -l app=api          # is the metrics-server even reporting?
 
 ## Related Concepts
 
-- [[Why did your autoscaling not kick in during a traffic spike?]] (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
-- [[How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?]] (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
-- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
+- (`#639`): [How does Kubernetes Rightsizing optimize CPU and memory requests to eliminate over-provisioning?](../cloud-cost-optimization/how-does-kubernetes-rightsizing-optimize-cpu-and-memory-requests-to-eliminate-over-provisioning.md)
+- (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -85,9 +85,9 @@ gcloud config get-value project      # project
 
 ## Related Concepts
 
-- [[What is Azure?]] (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
-- [[How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?]] (`#776`): [How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?](../serverless-architecture/how-do-aws-lambda-google-cloud-run-and-azure-functions-compare-for-serverless-workloads.md)
-- [[How does networking differ across AWS, Azure, and GCP?]] (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
+- (`#23`): [What is Azure?](../cloud-platforms/what-is-azure.md)
+- (`#776`): [How do AWS Lambda, Google Cloud Run, and Azure Functions compare for serverless workloads?](../serverless-architecture/how-do-aws-lambda-google-cloud-run-and-azure-functions-compare-for-serverless-workloads.md)
+- (`#282`): [How does networking differ across AWS, Azure, and GCP?](../cloud-platforms/how-does-networking-differ-across-aws-azure-and-gcp.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

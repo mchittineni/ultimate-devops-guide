@@ -66,9 +66,9 @@ salt -G 'os:Ubuntu' state.apply nginx    # target by grain
 
 ## Related Concepts
 
-- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
-- [[What are Terraform provisioners and when should you avoid them?]] (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
-- [[What is Serverless Computing?]] (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
+- (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- (`#467`): [What are Terraform provisioners and when should you avoid them?](../infrastructure-as-code/what-are-terraform-provisioners-and-when-should-you-avoid-them.md)
+- (`#106`): [What is Serverless Computing?](../serverless-architecture/what-is-serverless-computing.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

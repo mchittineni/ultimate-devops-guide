@@ -109,9 +109,9 @@ psql -c "SELECT slot_name, active,
 
 ## Related Concepts
 
-- [[What is the transactional outbox pattern and how do idempotent consumers complete it?]] (`#775`): [What is the transactional outbox pattern and how do idempotent consumers complete it?](../cloud-native-architecture/what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it.md)
-- [[How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?]] (`#694`): [How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?](../cloud-migration/how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication.md)
-- [[What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?]] (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
+- (`#775`): [What is the transactional outbox pattern and how do idempotent consumers complete it?](../cloud-native-architecture/what-is-the-transactional-outbox-pattern-and-how-do-idempotent-consumers-complete-it.md)
+- (`#694`): [How does AWS Database Migration Service (DMS) perform zero-downtime database migrations with ongoing replication?](../cloud-migration/how-does-aws-database-migration-service-dms-perform-zero-downtime-database-migrations-with-ongoing-replication.md)
+- (`#701`): [What is Zero-Downtime Database Migration using Dual-Writing and Shadow Reads?](../advanced-devops-cloud/what-is-zero-downtime-database-migration-using-dual-writing-and-shadow-reads.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

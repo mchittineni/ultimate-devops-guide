@@ -62,9 +62,9 @@ tags:
 
 ## Related Concepts
 
-- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
-- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
-- [[What is Business Continuity Planning?]] (`#64`): [What is Business Continuity Planning?](../backup-and-disaster-recovery/what-is-business-continuity-planning.md)
+- (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- (`#64`): [What is Business Continuity Planning?](../backup-and-disaster-recovery/what-is-business-continuity-planning.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

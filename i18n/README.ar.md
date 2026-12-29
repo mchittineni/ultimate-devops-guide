@@ -28,7 +28,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 الرسم المعرفي ثلاثي الأبعاد](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 الدروس المترجمة](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ar) · [📋 الفهرس الكامل للأسئلة (بالإنجليزية)](../README.md#-all-questions) · [🤝 المساهمة](../CONTRIBUTING.md)
+[🌐 الرسم المعرفي ثلاثي الأبعاد](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 اختبار تدريبي](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 الدروس المترجمة](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ar) · [📋 الفهرس الكامل للأسئلة (بالإنجليزية)](../README.md#-all-questions) · [🤝 المساهمة](../CONTRIBUTING.md)
 
 ⭐ امنح المشروع نجمة إن ساعدك في الحصول على الوظيفة.
 
@@ -44,6 +44,14 @@
 استكشف جميع الأسئلة والمواضيع بصريًا: العلاقات بينها، والمفاهيم المشتركة بين المواضيع، وعوامل تصفية فورية حسب الصعوبة أو المجال أو الكلمة المفتاحية.
 
 👉 **[افتح الرسم المعرفي التفاعلي ثلاثي الأبعاد](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 اختبار تدريبي
+
+اختبر نفسك قبل المقابلة. الاختبار باللغة الإنجليزية.
+
+👉 **[افتح الاختبار التدريبي](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

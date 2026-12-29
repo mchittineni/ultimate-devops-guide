@@ -148,9 +148,9 @@ CloudWatch Logs Insights - the query you actually run during an incident
 
 ## Related Concepts
 
-- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
-- [[How do you troubleshoot high latency in a microservices architecture?]] (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
+- (`#426`): [How do you troubleshoot high latency in a microservices architecture?](../cloud-native-architecture/how-do-you-troubleshoot-high-latency-in-a-microservices-architecture.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -66,9 +66,9 @@ A SHORT DEFINITIONS ROUND
 
 ## Related Concepts
 
-- [[What are Docker network types (Bridge, Host, Overlay, Macvlan)?]] (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
-- [[How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?]] (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
-- [[What is the difference between a bind mount and a volume in Docker?]] (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
+- (`#252`): [What are Docker network types (Bridge, Host, Overlay, Macvlan)?](../docker/what-are-docker-network-types-bridge-host-overlay-macvlan.md)
+- (`#517`): [How do Docker bridge, host, and macvlan network drivers differ in packet routing and isolation?](../docker/how-do-docker-bridge-host-and-macvlan-network-drivers-differ-in-packet-routing-and-isolation.md)
+- (`#440`): [What is the difference between a bind mount and a volume in Docker?](../docker/what-is-the-difference-between-a-bind-mount-and-a-volume-in-docker.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -59,9 +59,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?]] (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
-- [[What is Compliance as Code?]] (`#39`): [What is Compliance as Code?](../security-and-compliance/what-is-compliance-as-code.md)
-- [[How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?]] (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
+- (`#707`): [What is Policy as Code and how do OPA Gatekeeper and Kyverno enforce cluster governance?](../devsecops/what-is-policy-as-code-and-how-do-opa-gatekeeper-and-kyverno-enforce-cluster-governance.md)
+- (`#39`): [What is Compliance as Code?](../security-and-compliance/what-is-compliance-as-code.md)
+- (`#244`): [How do you enforce Kubernetes admission control with Kyverno or OPA Gatekeeper?](../devsecops/how-do-you-enforce-kubernetes-admission-control-with-kyverno-or-opa-gatekeeper.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

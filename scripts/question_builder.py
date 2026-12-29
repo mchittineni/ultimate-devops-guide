@@ -18,6 +18,12 @@ def slugify(title: str) -> str:
     return slug.strip("-")
 
 
+def _quoted(value: str) -> str:
+    """Double-quote a frontmatter value; ``lib_content.parse_frontmatter`` undoes the escapes."""
+    escaped = value.replace("\\", "\\\\").replace('"', '\\"')
+    return f'"{escaped}"'
+
+
 def write_question(
     *,
     id: int,
@@ -42,22 +48,21 @@ def write_question(
 
     # Format YAML frontmatter
     tags_formatted = "\n".join(f"  - {t}" for t in all_tags)
-    quiz_options = "\n".join(f'    - "{opt}"' for opt in quiz["options"])
-    quiz_stem = f'  stem: "{quiz["stem"]}"\n' if quiz.get("stem") else ""
-    quiz_explanation = quiz["explanation"].replace('"', '\\"')
+    quiz_options = "\n".join(f"    - {_quoted(opt)}" for opt in quiz["options"])
+    quiz_stem = f"  stem: {_quoted(quiz['stem'])}\n" if quiz.get("stem") else ""
 
     frontmatter = f"""---
-title: "{title}"
+title: {_quoted(title)}
 id: {id}
-category: "{category}"
-difficulty: "{difficulty}"
+category: {_quoted(category)}
+difficulty: {_quoted(difficulty)}
 tags:
 {tags_formatted}
 quiz:
 {quiz_stem}  options:
 {quiz_options}
   answer: {quiz["answer"]}
-  explanation: "{quiz_explanation}"
+  explanation: {_quoted(quiz["explanation"])}
 ---
 """
 

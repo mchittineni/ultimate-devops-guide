@@ -94,9 +94,9 @@ kubectl get lease my-operator-leader -n operators -o jsonpath='{.spec.holderIden
 
 ## Related Concepts
 
-- [[How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?]] (`#624`): [How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?](../container-orchestration-advanced/how-does-the-kubernetes-api-server-handle-optimistic-concurrency-control-using-resourceversion.md)
-- [[What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?]] (`#601`): [What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?](../backup-and-disaster-recovery/what-are-split-brain-scenarios-in-clustered-storage-and-how-do-quorum-systems-prevent-data-corruption.md)
-- [[How do you monitor a Kubernetes cluster end to end?]] (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
+- (`#624`): [How does the Kubernetes API server handle optimistic concurrency control using resourceVersion?](../container-orchestration-advanced/how-does-the-kubernetes-api-server-handle-optimistic-concurrency-control-using-resourceversion.md)
+- (`#601`): [What are Split-Brain scenarios in clustered storage and how do Quorum systems prevent data corruption?](../backup-and-disaster-recovery/what-are-split-brain-scenarios-in-clustered-storage-and-how-do-quorum-systems-prevent-data-corruption.md)
+- (`#772`): [How do you monitor a Kubernetes cluster end to end?](../infrastructure-monitoring/how-do-you-monitor-a-kubernetes-cluster-end-to-end.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

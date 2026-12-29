@@ -70,9 +70,9 @@ SLA           99.9% contractual  -> not yet breached (credit only below 99.9%)
 
 ## Related Concepts
 
-- [[What is the difference between an SLA, an SLO, an SLI, and an OLA?]] (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
-- [[What is the Difference Between an SLA, an SLO, and an OLA?]] (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
-- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- (`#184`): [What is the difference between an SLA, an SLO, an SLI, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-an-sli-and-an-ola.md)
+- (`#724`): [What is the Difference Between an SLA, an SLO, and an OLA?](../sla-management/what-is-the-difference-between-an-sla-an-slo-and-an-ola.md)
+- (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -74,9 +74,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Scalability in DevOps?]] (`#56`): [What is Scalability in DevOps?](../scalability-and-high-availability/what-is-scalability-in-devops.md)
-- [[How do you containerise a legacy application and move it to Kubernetes?]] (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
-- [[What is Observability?]] (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
+- (`#56`): [What is Scalability in DevOps?](../scalability-and-high-availability/what-is-scalability-in-devops.md)
+- (`#431`): [How do you containerise a legacy application and move it to Kubernetes?](../cloud-migration/how-do-you-containerise-a-legacy-application-and-move-it-to-kubernetes.md)
+- (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

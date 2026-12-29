@@ -83,9 +83,9 @@ cat /sys/fs/cgroup/memory.current /sys/fs/cgroup/memory.max /sys/fs/cgroup/memor
 
 ## Related Concepts
 
-- [[What happens under the hood when a container experiences an Out Of Memory (OOM) kill?]] (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
-- [[What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?]] (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
-- [[How do requests, limits, and QoS classes work in Kubernetes?]] (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
+- (`#516`): [What happens under the hood when a container experiences an Out Of Memory (OOM) kill?](../docker/what-happens-under-the-hood-when-a-container-experiences-an-out-of-memory-oom-kill.md)
+- (`#514`): [What are Linux cgroups v2 and how do they improve container resource isolation over cgroups v1?](../docker/what-are-linux-cgroups-v2-and-how-do-they-improve-container-resource-isolation-over-cgroups-v1.md)
+- (`#444`): [How do requests, limits, and QoS classes work in Kubernetes?](../kubernetes/how-do-requests-limits-and-qos-classes-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

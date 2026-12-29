@@ -61,9 +61,9 @@ The envelope above mirrors the CNCF **CloudEvents** specification (`id`, `source
 
 ## Related Concepts
 
-- [[What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?]] (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
-- [[What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?]] (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
-- [[How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?]] (`#723`): [How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?](../slo-engineering/how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures.md)
+- (`#659`): [What are Event-Driven architectures with EventBridge, SQS, and SNS and how do they decouple serverless systems?](../serverless-architecture/what-are-event-driven-architectures-with-eventbridge-sqs-and-sns-and-how-do-they-decouple-serverless-systems.md)
+- (`#666`): [What is Change Data Capture (CDC) and how does Debezium stream database changes into event architectures?](../database-management-in-devops/what-is-change-data-capture-cdc-and-how-does-debezium-stream-database-changes-into-event-architectures.md)
+- (`#723`): [How Do You Set SLIs and SLOs for Event-Driven and Streaming Architectures?](../slo-engineering/how-do-you-set-slis-and-slos-for-event-driven-and-streaming-architectures.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

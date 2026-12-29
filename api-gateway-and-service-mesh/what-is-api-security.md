@@ -59,9 +59,9 @@ plugins:
 
 ## Related Concepts
 
-- [[How do you protect a public web application against the OWASP Top 10 and DDoS?]] (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
-- [[What is a Web Application Firewall (WAF)?]] (`#119`): [What is a Web Application Firewall (WAF)?](../network-security/what-is-a-web-application-firewall-waf.md)
-- [[When do you use Amazon API Gateway versus an Application Load Balancer?]] (`#798`): [When do you use Amazon API Gateway versus an Application Load Balancer?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)
+- (`#492`): [How do you protect a public web application against the OWASP Top 10 and DDoS?](../network-security/how-do-you-protect-a-public-web-application-against-the-owasp-top-10-and-ddos.md)
+- (`#119`): [What is a Web Application Firewall (WAF)?](../network-security/what-is-a-web-application-firewall-waf.md)
+- (`#798`): [When do you use Amazon API Gateway versus an Application Load Balancer?](../aws-engineering/when-do-you-use-amazon-api-gateway-versus-an-application-load-balancer.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

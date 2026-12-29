@@ -31,7 +31,7 @@ Key commands: `init`, `fmt`, `validate`, `plan`, `apply`, `destroy`, `test`, `st
 
 ```hcl
 terraform {
-  required_version = "~> 1.9"
+  required_version = ">= 1.10"
   required_providers { aws = { source = "hashicorp/aws", version = "~> 6.0" } }
   backend "s3" {
     bucket       = "acme-tfstate"
@@ -66,9 +66,9 @@ module "vpc" {
 
 ## Related Concepts
 
-- [[When do you choose CloudFormation, CDK, or Terraform on AWS?]] (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
-- [[What is Crossplane and how does it compare to Terraform?]] (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
-- [[How do you manage Google Cloud infrastructure as code?]] (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
+- (`#198`): [When do you choose CloudFormation, CDK, or Terraform on AWS?](../aws-engineering/when-do-you-choose-cloudformation-cdk-or-terraform-on-aws.md)
+- (`#226`): [What is Crossplane and how does it compare to Terraform?](../platform-engineering/what-is-crossplane-and-how-does-it-compare-to-terraform.md)
+- (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

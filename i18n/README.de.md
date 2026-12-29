@@ -26,7 +26,7 @@ Jede Antwort liefert eine Kurzantwort, die du laut sagen kannst, die Details und
 
 <!-- BADGES:END -->
 
-[🌐 3D-Wissensgraph](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 Übersetzte Lektionen](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/de) · [📋 Vollständiger Fragenindex (Englisch)](../README.md#-all-questions) · [🤝 Mitwirken](../CONTRIBUTING.md)
+[🌐 3D-Wissensgraph](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Übungsquiz](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Übersetzte Lektionen](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/de) · [📋 Vollständiger Fragenindex (Englisch)](../README.md#-all-questions) · [🤝 Mitwirken](../CONTRIBUTING.md)
 
 ⭐ Gib dem Projekt einen Stern, wenn es dir zur Stelle verhilft.
 
@@ -42,6 +42,14 @@ Jede Antwort liefert eine Kurzantwort, die du laut sagen kannst, die Details und
 Erkunde alle Fragen und Themen visuell: die Beziehungen zwischen ihnen, themenübergreifende Konzepte und Live-Filter nach Schwierigkeit, Bereich oder Stichwort.
 
 👉 **[Interaktiven 3D-Wissensgraphen öffnen](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 Übungsquiz
+
+Teste dich vor dem Vorstellungsgespräch. Das Quiz ist auf Englisch.
+
+👉 **[Übungsquiz öffnen](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

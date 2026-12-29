@@ -106,9 +106,9 @@ CVE-2026-12345 exp:2027-01-31
 
 ## Related Concepts
 
-- [[What is DevSecOps?]] (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
-- [[What is the difference between SAST, DAST, IAST, and SCA security testing tools?]] (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
-- [[What is Shift-Left and how is it practically implemented across the SDLC?]] (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
+- (`#36`): [What is DevSecOps?](../security-and-compliance/what-is-devsecops.md)
+- (`#565`): [What is the difference between SAST, DAST, IAST, and SCA security testing tools?](../security-and-compliance/what-is-the-difference-between-sast-dast-iast-and-sca-security-testing-tools.md)
+- (`#510`): [What is Shift-Left and how is it practically implemented across the SDLC?](../core-devops-concepts/what-is-shift-left-and-how-is-it-practically-implemented-across-the-sdlc.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

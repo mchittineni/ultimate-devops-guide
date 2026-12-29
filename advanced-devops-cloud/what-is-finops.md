@@ -55,9 +55,9 @@ ORDER BY 1, 3 DESC;
 
 ## Related Concepts
 
-- [[What are FinOps frameworks and how do the Inform, Optimize, and Operate phases function?]] (`#635`): [What are FinOps frameworks and how do the Inform, Optimize, and Operate phases function?](../cloud-cost-optimization/what-are-finops-frameworks-and-how-do-the-inform-optimize-and-operate-phases-function.md)
-- [[What are cost allocation reports?]] (`#95`): [What are cost allocation reports?](../cloud-cost-optimization/what-are-cost-allocation-reports.md)
-- [[How do you cut a cloud bill without hurting reliability?]] (`#278`): [How do you cut a cloud bill without hurting reliability?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)
+- (`#635`): [What are FinOps frameworks and how do the Inform, Optimize, and Operate phases function?](../cloud-cost-optimization/what-are-finops-frameworks-and-how-do-the-inform-optimize-and-operate-phases-function.md)
+- (`#95`): [What are cost allocation reports?](../cloud-cost-optimization/what-are-cost-allocation-reports.md)
+- (`#278`): [How do you cut a cloud bill without hurting reliability?](../cloud-cost-optimization/how-do-you-cut-a-cloud-bill-without-hurting-reliability.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

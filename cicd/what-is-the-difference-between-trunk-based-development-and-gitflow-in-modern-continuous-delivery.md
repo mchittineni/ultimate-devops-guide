@@ -72,9 +72,9 @@ git switch develop && git merge --no-ff release/2.4.0            # merge back, r
 
 ## Related Concepts
 
-- [[What is Trunk Based Development?]] (`#49`): [What is Trunk Based Development?](../version-control/what-is-trunk-based-development.md)
-- [[What is Git Branching Strategy?]] (`#47`): [What is Git Branching Strategy?](../version-control/what-is-git-branching-strategy.md)
-- [[What is Continuous Integration?]] (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
+- (`#49`): [What is Trunk Based Development?](../version-control/what-is-trunk-based-development.md)
+- (`#47`): [What is Git Branching Strategy?](../version-control/what-is-git-branching-strategy.md)
+- (`#3`): [What is Continuous Integration?](../core-devops-concepts/what-is-continuous-integration.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

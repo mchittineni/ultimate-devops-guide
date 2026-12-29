@@ -57,9 +57,9 @@ aws ce get-reservation-coverage --time-period Start=2026-08-01,End=2026-09-01 \
 
 ## Related Concepts
 
-- [[What is the difference between AWS Lambda, Fargate, and EC2 compute models?]] (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
-- [[How do you manage cloud service quotas and capacity limits?]] (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
-- [[What is AWS (Amazon Web Services)?]] (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
+- (`#656`): [What is the difference between AWS Lambda, Fargate, and EC2 compute models?](../serverless-architecture/what-is-the-difference-between-aws-lambda-fargate-and-ec2-compute-models.md)
+- (`#777`): [How do you manage cloud service quotas and capacity limits?](../cloud-engineering/how-do-you-manage-cloud-service-quotas-and-capacity-limits.md)
+- (`#22`): [What is AWS (Amazon Web Services)?](../cloud-platforms/what-is-aws-amazon-web-services.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

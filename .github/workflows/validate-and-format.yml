@@ -19,6 +19,7 @@ env:
   MARKDOWNLINT_CLI2_VERSION: "0.24.0"
   RUFF_VERSION: "0.17.3"
   ZIZMOR_VERSION: "1.31.1"
+  TERRAFORM_VERSION: "1.17.3"
   ACTIONLINT_IMAGE: "rhysd/actionlint:1.7.12"
 
 jobs:
@@ -51,6 +52,15 @@ jobs:
 
       - name: Fail if the quiz data feed is stale
         run: python3 scripts/build_quiz_data.py --check
+
+      - name: Set up Terraform
+        uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: ${{ env.TERRAFORM_VERSION }}
+          terraform_wrapper: false
+
+      - name: Fail if a Terraform example does not parse
+        run: python3 scripts/check_terraform_examples.py
 
   python:
     name: Lint and test Python tooling
@@ -125,7 +135,10 @@ jobs:
           zizmor --offline --format=github .github/workflows
 
   pr-success-comment:
-    if: github.event_name == 'pull_request'
+    # Fork PRs get a read-only GITHUB_TOKEN, so the comment would fail with 403.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
     needs: [validate, python, lint, workflows]
     runs-on: ubuntu-latest
     timeout-minutes: 5

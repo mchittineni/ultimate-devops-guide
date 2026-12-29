@@ -146,9 +146,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[How do you debug a Kubernetes Ingress that is not routing traffic?]] (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
-- [[What is a Service Mesh Control Plane?]] (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#406`): [How do you debug a Kubernetes Ingress that is not routing traffic?](../kubernetes/how-do-you-debug-a-kubernetes-ingress-that-is-not-routing-traffic.md)
+- (`#156`): [What is a Service Mesh Control Plane?](../advanced-devops-cloud/what-is-a-service-mesh-control-plane.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

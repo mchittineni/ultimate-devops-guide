@@ -97,9 +97,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?]] (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
-- [[How do you manage Google Cloud infrastructure as code?]] (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
-- [[What is the difference between Terraform and OpenTofu?]] (`#758`): [What is the difference between Terraform and OpenTofu?](../infrastructure-as-code/what-is-the-difference-between-terraform-and-opentofu.md)
+- (`#633`): [What is Crossplane and how does it turn Kubernetes into a universal cloud infrastructure control plane?](../devops-tools-and-automation/what-is-crossplane-and-how-does-it-turn-kubernetes-into-a-universal-cloud-infrastructure-control-plane.md)
+- (`#213`): [How do you manage Google Cloud infrastructure as code?](../gcp-engineering/how-do-you-manage-google-cloud-infrastructure-as-code.md)
+- (`#758`): [What is the difference between Terraform and OpenTofu?](../infrastructure-as-code/what-is-the-difference-between-terraform-and-opentofu.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

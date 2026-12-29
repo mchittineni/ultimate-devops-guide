@@ -89,9 +89,9 @@ The OpenTelemetry logging instrumentation (`opentelemetry-instrumentation-loggin
 
 ## Related Concepts
 
-- [[What is Observability?]] (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
-- [[What is Application Performance Monitoring?]] (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
-- [[What is Tracing in Observability?]] (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
+- (`#153`): [What is Observability?](../advanced-devops-cloud/what-is-observability.md)
+- (`#134`): [What is Application Performance Monitoring?](../infrastructure-monitoring/what-is-application-performance-monitoring.md)
+- (`#154`): [What is Tracing in Observability?](../advanced-devops-cloud/what-is-tracing-in-observability.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

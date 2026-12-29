@@ -53,9 +53,9 @@ Agile+DevOps: story merged behind a flag -> pipeline deploys within an hour -> c
 
 ## Related Concepts
 
-- [[What is the difference between SRE, DevOps, and Platform Engineering?]] (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
-- [[What is Site Reliability Engineering?]] (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
-- [[What is Team Collaboration in DevOps?]] (`#130`): [What is Team Collaboration in DevOps?](../devops-culture-and-practices/what-is-team-collaboration-in-devops.md)
+- (`#232`): [What is the difference between SRE, DevOps, and Platform Engineering?](../site-reliability-engineering/what-is-the-difference-between-sre-devops-and-platform-engineering.md)
+- (`#96`): [What is Site Reliability Engineering?](../site-reliability-engineering/what-is-site-reliability-engineering.md)
+- (`#130`): [What is Team Collaboration in DevOps?](../devops-culture-and-practices/what-is-team-collaboration-in-devops.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

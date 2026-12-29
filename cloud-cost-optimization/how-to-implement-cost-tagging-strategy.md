@@ -79,9 +79,9 @@ aws resourcegroupstaggingapi get-resources --query \
 
 ## Related Concepts
 
-- [[What is FinOps?]] (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
-- [[How do you structure a multi-account AWS organisation?]] (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
-- [[How do you control image sprawl and storage cost in Amazon ECR?]] (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
+- (`#142`): [What is FinOps?](../advanced-devops-cloud/what-is-finops.md)
+- (`#197`): [How do you structure a multi-account AWS organisation?](../aws-engineering/how-do-you-structure-a-multi-account-aws-organisation.md)
+- (`#795`): [How do you control image sprawl and storage cost in Amazon ECR?](../aws-engineering/how-do-you-control-image-sprawl-and-storage-cost-in-amazon-ecr.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

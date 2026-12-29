@@ -82,9 +82,9 @@ SELECT service,
 
 ## Related Concepts
 
-- [[What are DevOps Metrics?]] (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
-- [[How do you measure the impact of AI coding assistants on software delivery?]] (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
-- [[What is Deployment Frequency?]] (`#104`): [What is Deployment Frequency?](../devops-metrics-and-kpis/what-is-deployment-frequency.md)
+- (`#101`): [What are DevOps Metrics?](../devops-metrics-and-kpis/what-are-devops-metrics.md)
+- (`#787`): [How do you measure the impact of AI coding assistants on software delivery?](../devops-metrics-and-kpis/how-do-you-measure-the-impact-of-ai-coding-assistants-on-software-delivery.md)
+- (`#104`): [What is Deployment Frequency?](../devops-metrics-and-kpis/what-is-deployment-frequency.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -78,9 +78,9 @@ time docker stop <container>                # ~instant with exec form; ~10 s mea
 
 ## Related Concepts
 
-- [[How do you inspect and manage Linux processes, signals, and resource limits?]] (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
-- [[What are Zombie and Orphan processes in Linux and how do you cleanly handle them?]] (`#573`): [What are Zombie and Orphan processes in Linux and how do you cleanly handle them?](../linux-administration/what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them.md)
-- [[What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?]] (`#523`): [What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)
+- (`#498`): [How do you inspect and manage Linux processes, signals, and resource limits?](../linux-administration/how-do-you-inspect-and-manage-linux-processes-signals-and-resource-limits.md)
+- (`#573`): [What are Zombie and Orphan processes in Linux and how do you cleanly handle them?](../linux-administration/what-are-zombie-and-orphan-processes-in-linux-and-how-do-you-cleanly-handle-them.md)
+- (`#523`): [What are Kubernetes Ephemeral Containers and how are they used for zero-downtime debugging?](../kubernetes/what-are-kubernetes-ephemeral-containers-and-how-are-they-used-for-zero-downtime-debugging.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

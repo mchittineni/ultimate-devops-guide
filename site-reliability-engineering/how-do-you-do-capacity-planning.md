@@ -63,9 +63,9 @@ Verify: replay 33,800 rps against staging with production-shaped data before the
 
 ## Related Concepts
 
-- [[What is Little's Law and how do you use it in load testing and capacity planning?]] (`#771`): [What is Little's Law and how do you use it in load testing and capacity planning?](../performance-testing/what-is-little-s-law-and-how-do-you-use-it-in-load-testing-and-capacity-planning.md)
-- [[Why did your autoscaling not kick in during a traffic spike?]] (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
-- [[What is Auto Scaling?]] (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
+- (`#771`): [What is Little's Law and how do you use it in load testing and capacity planning?](../performance-testing/what-is-little-s-law-and-how-do-you-use-it-in-load-testing-and-capacity-planning.md)
+- (`#420`): [Why did your autoscaling not kick in during a traffic spike?](../scalability-and-high-availability/why-did-your-autoscaling-not-kick-in-during-a-traffic-spike.md)
+- (`#59`): [What is Auto Scaling?](../scalability-and-high-availability/what-is-auto-scaling.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

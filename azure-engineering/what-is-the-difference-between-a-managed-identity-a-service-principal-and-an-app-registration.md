@@ -149,9 +149,9 @@ az monitor activity-log list --caller "$APP_ID" --start-time "$(date -u -d '-7 d
 
 ## Related Concepts
 
-- [[How does Cloud IAM Role Federation differ from static Service Account keys?]] (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
-- [[How do you authenticate to AWS without long-lived access keys?]] (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
-- [[How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?]] (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
+- (`#546`): [How does Cloud IAM Role Federation differ from static Service Account keys?](../cloud-platforms/how-does-cloud-iam-role-federation-differ-from-static-service-account-keys.md)
+- (`#477`): [How do you authenticate to AWS without long-lived access keys?](../aws-engineering/how-do-you-authenticate-to-aws-without-long-lived-access-keys.md)
+- (`#533`): [How does OpenID Connect (OIDC) eliminate long-lived cloud credentials in CI/CD pipelines?](../cicd/how-does-openid-connect-oidc-eliminate-long-lived-cloud-credentials-in-ci-cd-pipelines.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

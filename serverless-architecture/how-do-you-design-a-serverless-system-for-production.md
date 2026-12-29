@@ -15,7 +15,9 @@ tags:
 
 ## Detail
 
-**Idempotency is not optional.** Event sources deliver at-least-once: SQS can deliver a message twice, an API client retries, an EventBridge rule can fire twice, and a failed batch is reprocessed. So every handler needs an idempotency key derived from the event (message ID, order ID, or a hash of the payload) and a store to record what has already been processed - conditional writes to DynamoDB with a TTL are the standard pattern. Charging a card twice because a retry was invisible is the canonical serverless production incident.
+**Idempotency is not optional.** Event sources deliver at-least-once: SQS can deliver a message twice, an API client retries, an EventBridge rule can fire twice, and a failed batch is reprocessed. So every handler needs an idempotency key derived from the event (message ID, order ID, or a hash of the payload) and a store to record what has already been processed - conditional writes to DynamoDB with a TTL are the standard pattern. Charging a card twice because a retry was invisible is the canonical serverless production incident. DynamoDB TTL is asynchronous cleanup, so an expired item can still exist; use its timestamps in the write condition instead of waiting for TTL deletion ([TTL behavior](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/TTL.html), [condition expressions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ConditionExpressions.html)).
+
+For SQS, claim an order with a conditional write. While an `IN_PROGRESS` lease is live, return the record in `batchItemFailures`; skip a `COMPLETED` record until its retention time passes. Set the lease beyond the Lambda timeout and use the order key with external side effects too: a function can stop after a charge but before its completion write.
 
 **Concurrency is the real capacity limit, and it points downstream.** Functions scale horizontally and fast, which means they transmit the traffic spike to whatever is behind them. A function opening one database connection per invocation, scaled to 1,000 concurrent executions, needs 1,000 connections - and RDS will refuse long before that. The controls:
 
@@ -48,25 +50,48 @@ def handler(event, context):
         try:
             body = json.loads(record["body"])
             key = body["order_id"]                      # business key, not the message id
+            now = int(time.time())
+            lease_until = now + context.get_remaining_time_in_millis() // 1000 + 60
             try:
-                # Claim the key: succeeds if unseen, or if a previous attempt died
-                # before completing. Only COMPLETED blocks the write.
+                # Claim a new key, or reclaim an expired lease/retention window.
                 seen.put_item(
-                    Item={"pk": key, "state": "IN_PROGRESS", "ttl": int(time.time()) + 86400},
-                    ConditionExpression="attribute_not_exists(pk) OR #s <> :done",
-                    ExpressionAttributeNames={"#s": "state"},
-                    ExpressionAttributeValues={":done": "COMPLETED"},
+                    Item={
+                        "pk": key,
+                        "state": "IN_PROGRESS",
+                        "lease_until": lease_until,
+                        "ttl": lease_until + 86400,
+                    },
+                    ConditionExpression=(
+                        "attribute_not_exists(pk) OR "
+                        "(#s = :in_progress AND lease_until <= :now) OR "
+                        "(#s = :done AND #ttl <= :now)"
+                    ),
+                    ExpressionAttributeNames={"#s": "state", "#ttl": "ttl"},
+                    ExpressionAttributeValues={
+                        ":in_progress": "IN_PROGRESS",
+                        ":done": "COMPLETED",
+                        ":now": now,
+                    },
                 )
             except ClientError as exc:
-                if exc.response["Error"]["Code"] == "ConditionalCheckFailedException":
+                if exc.response["Error"]["Code"] != "ConditionalCheckFailedException":
+                    raise
+                item = seen.get_item(Key={"pk": key}, ConsistentRead=True).get("Item")
+                if item and item.get("state") == "COMPLETED":
                     continue                            # already completed - skip, do not fail
-                raise
+                failures.append({"itemIdentifier": record["messageId"]})
+                continue                                # an active claim must be retried
+            # The payment API must also receive an idempotency key: the function
+            # can stop after charging but before it records COMPLETED.
             process(body)                               # may raise: record stays IN_PROGRESS, retry allowed
             seen.update_item(                           # only now is the key permanently suppressed
                 Key={"pk": key},
-                UpdateExpression="SET #s = :done",
-                ExpressionAttributeNames={"#s": "state"},
-                ExpressionAttributeValues={":done": "COMPLETED"},
+                UpdateExpression="SET #s = :done, #ttl = :ttl REMOVE lease_until",
+                ExpressionAttributeNames={"#s": "state", "#ttl": "ttl"},
+                ExpressionAttributeValues={
+                    ":done": "COMPLETED",
+                    ":ttl": int(time.time()) + 86400,
+                },
             )
         except Exception:
             failures.append({"itemIdentifier": record["messageId"]})   # only this one retries
@@ -135,9 +160,9 @@ Resources:
 
 ## Related Concepts
 
-- [[How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?]] (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
-- [[What is Cloud Run and when do you choose it?]] (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
-- [[How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?]] (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
+- (`#735`): [How Do You Optimize AWS Lambda Cold Starts Using SnapStart and Provisioned Concurrency?](../aws-engineering/how-do-you-optimize-aws-lambda-cold-starts-using-snapstart-and-provisioned-concurrency.md)
+- (`#211`): [What is Cloud Run and when do you choose it?](../gcp-engineering/what-is-cloud-run-and-when-do-you-choose-it.md)
+- (`#719`): [How Do You Define and Track SLOs for Asynchronous Background Jobs and Queues?](../slo-engineering/how-do-you-define-and-track-slos-for-asynchronous-background-jobs-and-queues.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

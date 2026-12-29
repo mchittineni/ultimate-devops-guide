@@ -26,7 +26,7 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D ナレッジグラフ](https://mchittineni.github.io/ultimate-devops-guide/) · [📖 翻訳済みレッスン](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ja) · [📋 全質問インデックス（英語）](../README.md#-all-questions) · [🤝 コントリビュート](../CONTRIBUTING.md)
+[🌐 3D ナレッジグラフ](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 練習クイズ](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 翻訳済みレッスン](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ja) · [📋 全質問インデックス（英語）](../README.md#-all-questions) · [🤝 コントリビュート](../CONTRIBUTING.md)
 
 ⭐ 希望の職に就く助けになったら、ぜひスターをお願いします。
 
@@ -42,6 +42,14 @@
 すべての質問とトピックを視覚的に探索できます。相互の関係、トピックをまたぐ概念、難易度・分野・キーワードによるリアルタイムの絞り込みに対応しています。
 
 👉 **[インタラクティブな 3D ナレッジグラフを開く](https://mchittineni.github.io/ultimate-devops-guide/)**
+
+---
+
+## 📝 練習クイズ
+
+面接の前に力試しをしましょう。クイズは英語です。
+
+👉 **[練習クイズを開く](https://mchittineni.github.io/ultimate-devops-guide/practice/)**
 
 ---
 

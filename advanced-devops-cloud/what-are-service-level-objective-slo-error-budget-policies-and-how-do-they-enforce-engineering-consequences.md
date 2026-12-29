@@ -85,9 +85,9 @@ postmortem_required_if_single_incident_burns: 20%
 
 ## Related Concepts
 
-- [[How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?]] (`#722`): [How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?](../slo-engineering/how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership.md)
-- [[What is an error budget policy?]] (`#180`): [What is an error budget policy?](../slo-engineering/what-is-an-error-budget-policy.md)
-- [[What is Error Budget?]] (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
+- (`#722`): [How Do You Establish an Actionable Error Budget Policy with Engineering Leadership?](../slo-engineering/how-do-you-establish-an-actionable-error-budget-policy-with-engineering-leadership.md)
+- (`#180`): [What is an error budget policy?](../slo-engineering/what-is-an-error-budget-policy.md)
+- (`#99`): [What is Error Budget?](../site-reliability-engineering/what-is-error-budget.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

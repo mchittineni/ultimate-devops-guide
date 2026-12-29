@@ -81,9 +81,9 @@ export class SecureBucket extends Construct {
 
 ## Related Concepts
 
-- [[What is Pulumi and how does it compare to Terraform?]] (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
-- [[What is Terraform?]] (`#27`): [What is Terraform?](../infrastructure-as-code/what-is-terraform.md)
-- [[What is the difference between declarative and imperative Infrastructure as Code?]] (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
+- (`#761`): [What is Pulumi and how does it compare to Terraform?](../infrastructure-as-code/what-is-pulumi-and-how-does-it-compare-to-terraform.md)
+- (`#27`): [What is Terraform?](../infrastructure-as-code/what-is-terraform.md)
+- (`#553`): [What is the difference between declarative and imperative Infrastructure as Code?](../infrastructure-as-code/what-is-the-difference-between-declarative-and-imperative-infrastructure-as-code.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

@@ -78,9 +78,9 @@ test("checkout journey", async ({ page }) => {
 
 ## Related Concepts
 
-- [[What do you need before you can set your first SLO?]] (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
-- [[How do you load test safely against production?]] (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
-- [[What are Cloud Availability Zones and how are they engineered for fault independence?]] (`#544`): [What are Cloud Availability Zones and how are they engineered for fault independence?](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)
+- (`#304`): [What do you need before you can set your first SLO?](../slo-engineering/what-do-you-need-before-you-can-set-your-first-slo.md)
+- (`#544`): [What are Cloud Availability Zones and how are they engineered for fault independence?](../cloud-platforms/what-are-cloud-availability-zones-and-how-are-they-engineered-for-fault-independence.md)
+- (`#298`): [How do you load test safely against production?](../performance-testing/how-do-you-load-test-safely-against-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

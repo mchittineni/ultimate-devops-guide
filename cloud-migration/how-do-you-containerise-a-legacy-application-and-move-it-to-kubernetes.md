@@ -161,9 +161,9 @@ Traffic shift, not a cutover
 
 ## Related Concepts
 
-- [[What are the 12-Factor App methodology principles and how do they map to Kubernetes deployment patterns?]] (`#602`): [What are the 12-Factor App methodology principles and how do they map to Kubernetes deployment patterns?](../cloud-native-architecture/what-are-the-12-factor-app-methodology-principles-and-how-do-they-map-to-kubernetes-deployment-patterns.md)
-- [[What are init containers and sidecar containers in Kubernetes?]] (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
-- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- (`#602`): [What are the 12-Factor App methodology principles and how do they map to Kubernetes deployment patterns?](../cloud-native-architecture/what-are-the-12-factor-app-methodology-principles-and-how-do-they-map-to-kubernetes-deployment-patterns.md)
+- (`#445`): [What are init containers and sidecar containers in Kubernetes?](../kubernetes/what-are-init-containers-and-sidecar-containers-in-kubernetes.md)
+- (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

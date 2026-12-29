@@ -75,9 +75,9 @@ Functional teams (Conway: layers)          Domain teams (Reverse Conway: service
 
 ## Related Concepts
 
-- [[What is the difference between a monolith and microservices?]] (`#280`): [What is the difference between a monolith and microservices?](../cloud-native-architecture/what-is-the-difference-between-a-monolith-and-microservices.md)
-- [[What are Microservices?]] (`#67`): [What are Microservices?](../cloud-native-architecture/what-are-microservices.md)
-- [[What is Cloud Native Architecture?]] (`#66`): [What is Cloud Native Architecture?](../cloud-native-architecture/what-is-cloud-native-architecture.md)
+- (`#280`): [What is the difference between a monolith and microservices?](../cloud-native-architecture/what-is-the-difference-between-a-monolith-and-microservices.md)
+- (`#67`): [What are Microservices?](../cloud-native-architecture/what-are-microservices.md)
+- (`#66`): [What is Cloud Native Architecture?](../cloud-native-architecture/what-is-cloud-native-architecture.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

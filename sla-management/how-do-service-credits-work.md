@@ -58,9 +58,9 @@ Unaffected regions: no credit. Being able to prove this saved ~78% of the exposu
 
 ## Related Concepts
 
-- [[What is a Service Level Agreement (SLA)?]] (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
-- [[How Do You Handle Planned Maintenance Windows in Error Budget Calculations?]] (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
-- [[What is cell-based architecture and how does it limit blast radius?]] (`#774`): [What is cell-based architecture and how does it limit blast radius?](../scalability-and-high-availability/what-is-cell-based-architecture-and-how-does-it-limit-blast-radius.md)
+- (`#148`): [What is a Service Level Agreement (SLA)?](../advanced-devops-cloud/what-is-a-service-level-agreement-sla.md)
+- (`#720`): [How Do You Handle Planned Maintenance Windows in Error Budget Calculations?](../slo-engineering/how-do-you-handle-planned-maintenance-windows-in-error-budget-calculations.md)
+- (`#774`): [What is cell-based architecture and how does it limit blast radius?](../scalability-and-high-availability/what-is-cell-based-architecture-and-how-does-it-limit-blast-radius.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

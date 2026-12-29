@@ -78,9 +78,9 @@ sev4:
 
 ## Related Concepts
 
-- [[What is a Playbook in Incident Response?]] (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
-- [[How do you report SLA compliance to customers?]] (`#189`): [How do you report SLA compliance to customers?](../sla-management/how-do-you-report-sla-compliance-to-customers.md)
-- [[How do you run a security incident response?]] (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
+- (`#152`): [What is a Playbook in Incident Response?](../advanced-devops-cloud/what-is-a-playbook-in-incident-response.md)
+- (`#189`): [How do you report SLA compliance to customers?](../sla-management/how-do-you-report-sla-compliance-to-customers.md)
+- (`#174`): [How do you run a security incident response?](../secops/how-do-you-run-a-security-incident-response.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

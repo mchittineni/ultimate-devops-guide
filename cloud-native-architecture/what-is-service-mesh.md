@@ -69,9 +69,9 @@ spec:
 
 ## Related Concepts
 
-- [[What is Istio?]] (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
-- [[How do you run a service mesh in production without the sidecar tax?]] (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
-- [[What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?]] (`#618`): [What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?](../api-gateway-and-service-mesh/what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed.md)
+- (`#84`): [What is Istio?](../container-orchestration-advanced/what-is-istio.md)
+- (`#276`): [How do you run a service mesh in production without the sidecar tax?](../api-gateway-and-service-mesh/how-do-you-run-a-service-mesh-in-production-without-the-sidecar-tax.md)
+- (`#618`): [What are Ambient Mesh and Sidecarless service mesh architectures and why were they developed?](../api-gateway-and-service-mesh/what-are-ambient-mesh-and-sidecarless-service-mesh-architectures-and-why-were-they-developed.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

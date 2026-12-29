@@ -68,9 +68,9 @@ class profile::nginx (
 
 ## Related Concepts
 
-- [[What is Terraform?]] (`#27`): [What is Terraform?](../infrastructure-as-code/what-is-terraform.md)
-- [[What is Infrastructure Automation?]] (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
-- [[What is Ansible?]] (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
+- (`#27`): [What is Terraform?](../infrastructure-as-code/what-is-terraform.md)
+- (`#86`): [What is Infrastructure Automation?](../devops-tools-and-automation/what-is-infrastructure-automation.md)
+- (`#28`): [What is Ansible?](../infrastructure-as-code/what-is-ansible.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 

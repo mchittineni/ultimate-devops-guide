@@ -86,9 +86,9 @@ spec:
 
 ## Related Concepts
 
-- [[How do you upgrade an Amazon EKS cluster safely?]] (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
-- [[What is the difference between GKE Standard and GKE Autopilot?]] (`#210`): [What is the difference between GKE Standard and GKE Autopilot?](../gcp-engineering/what-is-the-difference-between-gke-standard-and-gke-autopilot.md)
-- [[How does Pod networking and service discovery work in Kubernetes?]] (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
+- (`#755`): [How do you upgrade an Amazon EKS cluster safely?](../aws-engineering/how-do-you-upgrade-an-amazon-eks-cluster-safely.md)
+- (`#210`): [What is the difference between GKE Standard and GKE Autopilot?](../gcp-engineering/what-is-the-difference-between-gke-standard-and-gke-autopilot.md)
+- (`#447`): [How does Pod networking and service discovery work in Kubernetes?](../kubernetes/how-does-pod-networking-and-service-discovery-work-in-kubernetes.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
