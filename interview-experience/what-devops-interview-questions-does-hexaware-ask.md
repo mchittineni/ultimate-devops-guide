@@ -125,8 +125,8 @@ stages:
 
 ## Related Concepts
 
-- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 - (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
+- (`#485`): [How do you build a CI/CD pipeline in Azure DevOps?](../azure-engineering/how-do-you-build-a-ci-cd-pipeline-in-azure-devops.md)
 - (`#450`): [What is inside a Helm chart, and how do you customise one?](../container-orchestration-advanced/what-is-inside-a-helm-chart-and-how-do-you-customise-one.md)
 
 <!-- END GENERATED RELATED TOPICS -->

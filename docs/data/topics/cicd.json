@@ -479,16 +479,16 @@
           "topic": "incident-management"
         },
         {
-          "id": 466,
-          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
-          "title": "How do you run Terraform through a CI/CD pipeline?",
-          "topic": "infrastructure-as-code"
-        },
-        {
           "id": 508,
           "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
           "title": "What is GitOps and how does it fundamentally change release management?",
           "topic": "core-devops-concepts"
+        },
+        {
+          "id": 466,
+          "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
+          "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
         }
       ],
       "quiz": null
@@ -621,10 +621,10 @@
           "topic": "database-management-in-devops"
         },
         {
-          "id": 408,
-          "slug": "how-do-you-troubleshoot-a-kubernetes-job-or-cronjob-that-never-completes",
-          "title": "How do you troubleshoot a Kubernetes Job or CronJob that never completes?",
-          "topic": "kubernetes"
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null

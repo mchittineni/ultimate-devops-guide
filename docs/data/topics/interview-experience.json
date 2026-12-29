@@ -1877,16 +1877,16 @@
       ],
       "related": [
         {
-          "id": 485,
-          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
-          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
-          "topic": "azure-engineering"
-        },
-        {
           "id": 399,
           "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
           "title": "How do you promote a release across dev, staging, and production?",
           "topic": "cicd"
+        },
+        {
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         },
         {
           "id": 450,
@@ -2890,15 +2890,15 @@
           "topic": "aws-engineering"
         },
         {
-          "id": 261,
-          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
-          "title": "How do you manage Terraform state safely in a team?",
-          "topic": "infrastructure-as-code"
-        },
-        {
           "id": 466,
           "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
           "title": "How do you run Terraform through a CI/CD pipeline?",
+          "topic": "infrastructure-as-code"
+        },
+        {
+          "id": 261,
+          "slug": "how-do-you-manage-terraform-state-safely-in-a-team",
+          "title": "How do you manage Terraform state safely in a team?",
           "topic": "infrastructure-as-code"
         }
       ],
@@ -3394,16 +3394,16 @@
           "topic": "cicd"
         },
         {
-          "id": 485,
-          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
-          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
-          "topic": "azure-engineering"
-        },
-        {
           "id": 496,
           "slug": "how-do-you-manage-disks-filesystems-and-lvm-on-linux",
           "title": "How do you manage disks, filesystems, and LVM on Linux?",
           "topic": "linux-administration"
+        },
+        {
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
         }
       ],
       "quiz": null
@@ -3804,10 +3804,10 @@
           "topic": "infrastructure-as-code"
         },
         {
-          "id": 485,
-          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
-          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
-          "topic": "azure-engineering"
+          "id": 491,
+          "slug": "how-do-you-manage-tls-certificates-in-production",
+          "title": "How do you manage TLS certificates in production?",
+          "topic": "network-security"
         }
       ],
       "quiz": null
@@ -4564,10 +4564,10 @@
           "topic": "cicd"
         },
         {
-          "id": 485,
-          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
-          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
-          "topic": "azure-engineering"
+          "id": 534,
+          "slug": "what-is-the-difference-between-artifact-promotion-and-rebuilding-binaries-across-environments",
+          "title": "What is the difference between Artifact Promotion and rebuilding binaries across environments?",
+          "topic": "cicd"
         }
       ],
       "quiz": null
@@ -4664,9 +4664,9 @@
           "topic": "infrastructure-as-code"
         },
         {
-          "id": 487,
-          "slug": "how-do-you-choose-between-azure-load-balancer-application-gateway-and-front-door",
-          "title": "How do you choose between Azure Load Balancer, Application Gateway, and Front Door?",
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
           "topic": "azure-engineering"
         }
       ],

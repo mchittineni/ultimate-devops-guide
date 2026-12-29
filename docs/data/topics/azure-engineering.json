@@ -434,10 +434,10 @@
           "topic": "cicd"
         },
         {
-          "id": 157,
-          "slug": "what-is-github-actions",
-          "title": "What is GitHub Actions?",
-          "topic": "advanced-devops-cloud"
+          "id": 399,
+          "slug": "how-do-you-promote-a-release-across-dev-staging-and-production",
+          "title": "How do you promote a release across dev, staging, and production?",
+          "topic": "cicd"
         }
       ],
       "quiz": null

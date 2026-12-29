@@ -245,7 +245,7 @@ Call [Approvals Get](https://learn.microsoft.com/en-us/rest/api/azure/devops/app
 
 - (`#457`): [How do you write an efficient and secure GitHub Actions workflow?](../cicd/how-do-you-write-an-efficient-and-secure-github-actions-workflow.md)
 - (`#459`): [How do you scale CI/CD across many services and teams?](../cicd/how-do-you-scale-ci-cd-across-many-services-and-teams.md)
-- (`#157`): [What is GitHub Actions?](../advanced-devops-cloud/what-is-github-actions.md)
+- (`#399`): [How do you promote a release across dev, staging, and production?](../cicd/how-do-you-promote-a-release-across-dev-staging-and-production.md)
 
 <!-- END GENERATED RELATED TOPICS -->
 
