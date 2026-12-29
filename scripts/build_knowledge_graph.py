@@ -120,7 +120,7 @@ def build_graph_data(repo_root: Path = REPO_ROOT) -> dict:
                 "section": t_group,
                 "val": 6 if q.difficulty == "Advanced" else (4 if q.difficulty == "Intermediate" else 3),
                 "color": DIFFICULTY_COLORS.get(q.difficulty, "#3b82f6"),
-                "url": f"./{q.path.relative_to(repo_root)}",
+                "url": f"./{q.path.relative_to(repo_root).as_posix()}",
                 "category": q.category,
                 "difficulty": q.difficulty,
                 "tags": q.tags,

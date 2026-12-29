@@ -747,15 +747,15 @@
           "topic": "devops-tools-and-automation"
         },
         {
-          "id": 29,
-          "slug": "what-is-the-difference-between-ansible-and-terraform",
-          "title": "What is the difference between Ansible and Terraform?",
-          "topic": "infrastructure-as-code"
-        },
-        {
           "id": 28,
           "slug": "what-is-ansible",
           "title": "What is Ansible?",
+          "topic": "infrastructure-as-code"
+        },
+        {
+          "id": 29,
+          "slug": "what-is-the-difference-between-ansible-and-terraform",
+          "title": "What is the difference between Ansible and Terraform?",
           "topic": "infrastructure-as-code"
         }
       ],

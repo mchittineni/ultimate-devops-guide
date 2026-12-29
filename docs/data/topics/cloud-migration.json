@@ -675,16 +675,16 @@
           "topic": "linux-administration"
         },
         {
+          "id": 485,
+          "slug": "how-do-you-build-a-ci-cd-pipeline-in-azure-devops",
+          "title": "How do you build a CI/CD pipeline in Azure DevOps?",
+          "topic": "azure-engineering"
+        },
+        {
           "id": 282,
           "slug": "how-does-networking-differ-across-aws-azure-and-gcp",
           "title": "How does networking differ across AWS, Azure, and GCP?",
           "topic": "cloud-platforms"
-        },
-        {
-          "id": 209,
-          "slug": "what-makes-a-google-cloud-vpc-different",
-          "title": "What makes a Google Cloud VPC different?",
-          "topic": "gcp-engineering"
         }
       ],
       "quiz": {
