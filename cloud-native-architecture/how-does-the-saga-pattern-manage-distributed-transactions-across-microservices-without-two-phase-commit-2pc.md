@@ -5,6 +5,7 @@ category: "Cloud Native Architecture"
 difficulty: "Intermediate"
 tags:
   - devops
+  - cloud-native-architecture
   - interview-questions
   - microservices
   - saga-pattern
@@ -53,9 +54,10 @@ T4 Book car         ✘  no cars
 
 ## Example
 
+Here all three bookings can be cancelled. A hotel may reserve a room even if its reply never arrives. Registering `release_hotel` before `reserve_hotel` lets the workflow release the room when retries run out. Use the same booking ID for retries and cancellation. If the booking never happened or was already cancelled, the cancellation must succeed without changing anything.
+
 ```python
-# Orchestrated saga with Temporal (Python SDK): each step is an activity with retries;
-# compensations are registered as steps succeed and run in reverse on failure.
+# Temporal retries each booking. Register its compensation before the first attempt.
 from datetime import timedelta
 from temporalio import workflow
 from temporalio.common import RetryPolicy
@@ -68,10 +70,11 @@ class BookTrip:
                     retry_policy=RetryPolicy(maximum_attempts=5))
         compensations = []
         try:
-            await workflow.execute_activity("book_flight", trip, **opts)
             compensations.append("cancel_flight")
-            await workflow.execute_activity("reserve_hotel", trip, **opts)
+            await workflow.execute_activity("book_flight", trip, **opts)
             compensations.append("release_hotel")
+            await workflow.execute_activity("reserve_hotel", trip, **opts)
+            compensations.append("cancel_car")
             await workflow.execute_activity("book_car", trip, **opts)
             return "confirmed"
         except Exception:

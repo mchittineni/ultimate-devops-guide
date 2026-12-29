@@ -479,16 +479,16 @@
           "topic": "incident-management"
         },
         {
-          "id": 508,
-          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
-          "title": "What is GitOps and how does it fundamentally change release management?",
-          "topic": "core-devops-concepts"
-        },
-        {
           "id": 466,
           "slug": "how-do-you-run-terraform-through-a-ci-cd-pipeline",
           "title": "How do you run Terraform through a CI/CD pipeline?",
           "topic": "infrastructure-as-code"
+        },
+        {
+          "id": 508,
+          "slug": "what-is-gitops-and-how-does-it-fundamentally-change-release-management",
+          "title": "What is GitOps and how does it fundamentally change release management?",
+          "topic": "core-devops-concepts"
         }
       ],
       "quiz": null
