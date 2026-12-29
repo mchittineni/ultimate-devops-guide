@@ -73,6 +73,8 @@ ALTER TABLE users ADD COLUMN first_name text;      -- nullable, no volatile defa
 ALTER TABLE users ADD COLUMN last_name  text;
 
 -- Index without blocking writes (cannot run inside a transaction)
+-- It waits for older transactions, but blocks nobody meanwhile: a lock_timeout would only abort the build
+SET lock_timeout = '0';
 CREATE INDEX CONCURRENTLY idx_users_last_name ON users (last_name);
 -- if it fails it leaves an INVALID index:
 --   SELECT indexrelid::regclass FROM pg_index WHERE NOT indisvalid;  then DROP and retry
