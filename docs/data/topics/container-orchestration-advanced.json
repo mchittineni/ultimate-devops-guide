@@ -641,6 +641,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "controllers",
@@ -697,6 +698,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "crd",
@@ -753,6 +755,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "etcd",
@@ -809,6 +812,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "client-go",
@@ -865,6 +869,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "gpu",
@@ -922,6 +927,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "storage",
@@ -979,6 +985,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "admission-controller",

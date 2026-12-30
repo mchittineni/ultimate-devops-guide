@@ -5,6 +5,7 @@ category: "Configuration Management"
 difficulty: "Beginner"
 tags:
   - devops
+  - configuration-management
   - interview-questions
   - architecture
   - immutable

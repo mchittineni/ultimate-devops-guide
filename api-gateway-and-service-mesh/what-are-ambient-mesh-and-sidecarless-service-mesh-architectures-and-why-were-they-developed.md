@@ -5,6 +5,7 @@ category: "API Gateway and Service Mesh"
 difficulty: "Advanced"
 tags:
   - devops
+  - api-gateway-and-service-mesh
   - interview-questions
   - service-mesh
   - ambient-mesh

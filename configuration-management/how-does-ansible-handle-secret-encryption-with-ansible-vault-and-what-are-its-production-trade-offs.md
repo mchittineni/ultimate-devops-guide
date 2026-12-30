@@ -5,6 +5,7 @@ category: "Configuration Management"
 difficulty: "Intermediate"
 tags:
   - devops
+  - configuration-management
   - interview-questions
   - ansible
   - vault

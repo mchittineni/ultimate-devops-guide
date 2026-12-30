@@ -5,6 +5,7 @@ category: "Advanced DevOps & Cloud"
 difficulty: "Intermediate"
 tags:
   - devops
+  - advanced-devops-cloud
   - interview-questions
   - sre
   - slo

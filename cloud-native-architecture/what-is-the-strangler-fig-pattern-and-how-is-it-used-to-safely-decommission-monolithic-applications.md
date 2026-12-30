@@ -5,6 +5,7 @@ category: "Cloud Native Architecture"
 difficulty: "Beginner"
 tags:
   - devops
+  - cloud-native-architecture
   - interview-questions
   - architecture
   - refactoring

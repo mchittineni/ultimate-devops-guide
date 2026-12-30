@@ -5,6 +5,7 @@ category: "Version Control"
 difficulty: "Intermediate"
 tags:
   - devops
+  - version-control
   - interview-questions
   - git
   - internals

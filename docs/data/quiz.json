@@ -1388,6 +1388,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "architecture",
@@ -1418,6 +1419,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "security",
@@ -1448,6 +1450,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "architecture",
@@ -1478,6 +1481,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "storage",
@@ -1509,6 +1513,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "iam",
@@ -1539,6 +1544,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-platforms",
         "interview-questions",
         "cloud",
         "networking",
@@ -1569,6 +1575,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1600,6 +1607,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1630,6 +1638,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1660,6 +1669,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1690,6 +1700,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1721,6 +1732,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "declarative",
@@ -1752,6 +1764,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -1782,6 +1795,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "infrastructure-as-code",
         "interview-questions",
         "iac",
         "terraform",
@@ -2212,6 +2226,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "iam",
@@ -2242,6 +2257,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "sbom",
@@ -2273,6 +2289,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "sast",
@@ -2304,6 +2321,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "kms",
@@ -2334,6 +2352,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "zero-trust",
@@ -2364,6 +2383,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "compliance",
@@ -2454,6 +2474,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "kernel",
@@ -2485,6 +2506,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "filesystem",
@@ -2515,6 +2537,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "filesystem",
@@ -2545,6 +2568,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "memory",
@@ -2576,6 +2600,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "processes",
@@ -2607,6 +2632,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "processes",
@@ -2637,6 +2663,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "systemd",
@@ -2667,6 +2694,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "networking",
@@ -2753,6 +2781,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "merge",
@@ -2783,6 +2812,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "internals",
@@ -2814,6 +2844,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "reflog",
@@ -2844,6 +2875,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "bisect",
@@ -2874,6 +2906,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "submodules",
@@ -2904,6 +2937,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "git-hooks",
@@ -3024,6 +3058,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "architecture",
@@ -3054,6 +3089,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "vault",
@@ -3084,6 +3120,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "architecture",
         "immutable",
@@ -3115,6 +3152,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "inventory",
@@ -3145,6 +3183,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "testing",
@@ -3585,6 +3624,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "cloud-native",
         "12-factor",
@@ -3615,6 +3655,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "microservices",
         "event-driven",
@@ -3677,6 +3718,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "kubernetes",
         "design-patterns",
@@ -3708,6 +3750,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "architecture",
         "refactoring",
@@ -3738,6 +3781,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "event-sourcing",
         "cqrs",
@@ -3769,6 +3813,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "microservices",
         "database-per-service",
@@ -4017,6 +4062,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "api-gateway",
         "service-mesh",
@@ -4048,6 +4094,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "envoy",
         "proxy",
@@ -4078,6 +4125,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "mtls",
@@ -4109,6 +4157,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "ambient-mesh",
@@ -4140,6 +4189,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "traffic-shadowing",
         "mirroring",
@@ -4171,6 +4221,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "canary",
         "traffic-shifting",
@@ -4201,6 +4252,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "chaos-engineering",
@@ -4261,6 +4313,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "controllers",
@@ -4291,6 +4344,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "crd",
@@ -4321,6 +4375,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "etcd",
@@ -4351,6 +4406,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "client-go",
@@ -4381,6 +4437,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "gpu",
@@ -4412,6 +4469,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "storage",
@@ -4443,6 +4501,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "container-orchestration-advanced",
         "interview-questions",
         "kubernetes",
         "admission-controller",
@@ -5348,6 +5407,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "aws-lambda",
@@ -5378,6 +5438,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "aws",
         "lambda",
@@ -5409,6 +5470,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "databases",
@@ -5440,6 +5502,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "step-functions",
@@ -5471,6 +5534,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "eventbridge",
@@ -5502,6 +5566,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "testing",
@@ -6738,6 +6803,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "wasm",
         "wasi",
@@ -6769,6 +6835,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "security",
         "confidential-computing",
@@ -6799,6 +6866,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "kubernetes",
         "multi-cluster",
@@ -6830,6 +6898,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "databases",
         "migrations",
@@ -6861,6 +6930,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "observability",
         "opentelemetry",
@@ -6892,6 +6962,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "sre",
         "slo",
@@ -6923,6 +6994,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "service-discovery",
         "consul",

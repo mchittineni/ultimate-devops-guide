@@ -5,6 +5,7 @@ category: "Configuration Management"
 difficulty: "Advanced"
 tags:
   - devops
+  - configuration-management
   - interview-questions
   - ansible
   - testing

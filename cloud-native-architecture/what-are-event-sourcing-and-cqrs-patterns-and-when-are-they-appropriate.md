@@ -5,6 +5,7 @@ category: "Cloud Native Architecture"
 difficulty: "Advanced"
 tags:
   - devops
+  - cloud-native-architecture
   - interview-questions
   - event-sourcing
   - cqrs

@@ -5,6 +5,7 @@ category: "Linux Administration"
 difficulty: "Beginner"
 tags:
   - devops
+  - linux-administration
   - interview-questions
   - linux
   - filesystem

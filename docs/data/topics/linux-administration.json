@@ -582,6 +582,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "kernel",
@@ -639,6 +640,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "filesystem",
@@ -695,6 +697,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "filesystem",
@@ -751,6 +754,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "memory",
@@ -808,6 +812,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "processes",
@@ -865,6 +870,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "processes",
@@ -921,6 +927,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "systemd",
@@ -977,6 +984,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "linux-administration",
         "interview-questions",
         "linux",
         "networking",

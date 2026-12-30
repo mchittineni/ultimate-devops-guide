@@ -5,6 +5,7 @@ category: "Serverless Architecture"
 difficulty: "Intermediate"
 tags:
   - devops
+  - serverless-architecture
   - interview-questions
   - serverless
   - aws-lambda
