@@ -88,7 +88,9 @@ gcloud container clusters update prod --location=europe-west1 \
   --binauthz-evaluation-mode=PROJECT_SINGLETON_POLICY_ENFORCE
 
 # In CI, after the scan passes: attest the image digest (never a tag)
-gcloud container binauthz attestations sign-and-create \
+# Ensure the gcloud beta component is installed in the CI environment.
+# Install it with: gcloud components install beta
+gcloud beta container binauthz attestations sign-and-create \
   --artifact-url="europe-docker.pkg.dev/PROJECT_ID/apps/checkout@sha256:${DIGEST}" \
   --attestor=built-by-cloud-build --attestor-project=PROJECT_ID \
   --keyversion=projects/PROJECT_ID/locations/global/keyRings/binauthz/cryptoKeys/attestor/cryptoKeyVersions/1

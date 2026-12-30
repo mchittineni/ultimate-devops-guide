@@ -67,10 +67,10 @@ pipeline {
 
 ```bash
 # Is anything actually connected and free? (Jenkins CLI or script console)
-curl -s -u "$USER:$TOKEN" "$JENKINS/computer/api/json?tree=computer[displayName,offline,offlineCauseReason,numExecutors,idle]" | jq
+curl -g -s -u "$USER:$TOKEN" "$JENKINS/computer/api/json?tree=computer[displayName,offline,offlineCauseReason,numExecutors,idle]" | jq
 
 # What is the queue waiting for - Jenkins tells you in plain text
-curl -s -u "$USER:$TOKEN" "$JENKINS/queue/api/json?tree=items[why,task[name],inQueueSince]" | jq -r \
+curl -g -s -u "$USER:$TOKEN" "$JENKINS/queue/api/json?tree=items[why,task[name],inQueueSince]" | jq -r \
   '.items[] | "\(.task.name): \(.why)"'
 # checkout-api: Jenkins doesn't have label 'linux-docker'
 # orders-api:   Waiting for next available executor on 'agent-03'

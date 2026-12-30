@@ -42,9 +42,18 @@ pipeline {
   stages {
     stage('Verify') {
       parallel {
-        stage('Unit')  { agent { label 'linux' } steps { sh 'make unit' } }
-        stage('Lint')  { agent { label 'linux' } steps { sh 'make lint' } }
-        stage('SAST')  { agent { label 'linux' } steps { sh 'make sast' } }
+        stage('Unit') {
+          agent { label 'linux' }
+          steps { sh 'make unit' }
+        }
+        stage('Lint') {
+          agent { label 'linux' }
+          steps { sh 'make lint' }
+        }
+        stage('SAST') {
+          agent { label 'linux' }
+          steps { sh 'make sast' }
+        }
       }
     }
     stage('Approve') {

@@ -56,7 +56,7 @@ Capability map - the target state, one primary per row
 ```bash
 # Inventory the dependencies before you promise a date.
 gh api /orgs/acme/actions/permissions/repositories --paginate | jq '.repositories | length'
-curl -s "$JENKINS/api/json?tree=jobs[name,lastBuild[timestamp]]" \
+curl -g -s "$JENKINS/api/json?tree=jobs[name,lastBuild[timestamp]]" \
   | jq -r '.jobs[] | select(.lastBuild.timestamp > (now-7776000)*1000) | .name'  # active in 90d
 vault list -format=json auth | jq                     # who authenticates where
 terraform state list | wc -l                          # what one workspace really owns
