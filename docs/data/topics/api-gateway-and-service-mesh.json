@@ -368,6 +368,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "api-gateway",
         "service-mesh",
@@ -425,6 +426,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "envoy",
         "proxy",
@@ -481,6 +483,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "mtls",
@@ -538,6 +541,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "ambient-mesh",
@@ -595,6 +599,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "traffic-shadowing",
         "mirroring",
@@ -652,6 +657,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "canary",
         "traffic-shifting",
@@ -708,6 +714,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "api-gateway-and-service-mesh",
         "interview-questions",
         "service-mesh",
         "chaos-engineering",

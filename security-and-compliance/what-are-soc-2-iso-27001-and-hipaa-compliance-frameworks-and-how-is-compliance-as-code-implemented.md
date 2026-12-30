@@ -5,6 +5,7 @@ category: "Security and Compliance"
 difficulty: "Intermediate"
 tags:
   - devops
+  - security-and-compliance
   - interview-questions
   - security
   - compliance

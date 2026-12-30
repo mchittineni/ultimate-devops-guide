@@ -5,6 +5,7 @@ category: "Container Orchestration Advanced"
 difficulty: "Intermediate"
 tags:
   - devops
+  - container-orchestration-advanced
   - interview-questions
   - kubernetes
   - controllers

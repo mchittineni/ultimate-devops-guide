@@ -280,6 +280,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "iam",
@@ -336,6 +337,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "sbom",
@@ -393,6 +395,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "sast",
@@ -450,6 +453,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "kms",
@@ -506,6 +510,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "zero-trust",
@@ -562,6 +567,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "security-and-compliance",
         "interview-questions",
         "security",
         "compliance",

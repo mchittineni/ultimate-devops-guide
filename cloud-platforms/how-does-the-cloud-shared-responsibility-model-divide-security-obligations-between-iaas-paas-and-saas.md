@@ -5,6 +5,7 @@ category: "Cloud Platforms"
 difficulty: "Beginner"
 tags:
   - devops
+  - cloud-platforms
   - interview-questions
   - cloud
   - security

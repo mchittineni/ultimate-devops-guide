@@ -5,6 +5,7 @@ category: "Cloud Native Architecture"
 difficulty: "Intermediate"
 tags:
   - devops
+  - cloud-native-architecture
   - interview-questions
   - microservices
   - event-driven

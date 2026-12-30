@@ -369,6 +369,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "aws-lambda",
@@ -425,6 +426,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "aws",
         "lambda",
@@ -482,6 +484,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "databases",
@@ -539,6 +542,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "step-functions",
@@ -596,6 +600,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "eventbridge",
@@ -653,6 +658,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "serverless-architecture",
         "interview-questions",
         "serverless",
         "testing",

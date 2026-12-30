@@ -5,6 +5,7 @@ category: "Linux Administration"
 difficulty: "Advanced"
 tags:
   - devops
+  - linux-administration
   - interview-questions
   - linux
   - processes

@@ -5,6 +5,7 @@ category: "Container Orchestration Advanced"
 difficulty: "Advanced"
 tags:
   - devops
+  - container-orchestration-advanced
   - interview-questions
   - kubernetes
   - client-go

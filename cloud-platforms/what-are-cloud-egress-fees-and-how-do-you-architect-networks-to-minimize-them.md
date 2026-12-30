@@ -5,6 +5,7 @@ category: "Cloud Platforms"
 difficulty: "Intermediate"
 tags:
   - devops
+  - cloud-platforms
   - interview-questions
   - cloud
   - networking

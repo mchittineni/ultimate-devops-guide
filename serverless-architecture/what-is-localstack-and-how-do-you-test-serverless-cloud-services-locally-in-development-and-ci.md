@@ -5,6 +5,7 @@ category: "Serverless Architecture"
 difficulty: "Beginner"
 tags:
   - devops
+  - serverless-architecture
   - interview-questions
   - serverless
   - testing

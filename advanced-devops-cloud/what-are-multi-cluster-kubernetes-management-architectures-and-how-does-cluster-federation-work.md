@@ -5,6 +5,7 @@ category: "Advanced DevOps & Cloud"
 difficulty: "Advanced"
 tags:
   - devops
+  - advanced-devops-cloud
   - interview-questions
   - kubernetes
   - multi-cluster

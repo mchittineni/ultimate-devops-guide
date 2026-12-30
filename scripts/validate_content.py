@@ -13,7 +13,9 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import unicodedata
 from pathlib import Path
+from urllib.parse import unquote
 
 from lib_content import (
     DIFFICULTIES,
@@ -28,7 +30,10 @@ from lib_content import (
 )
 
 REQUIRED_TAGS = {"devops", "interview-questions"}
-LINK_RE = re.compile(r"\[[^\]]*\]\((\.[^)\s]+)\)")
+# The target of any inline link or image, with an optional <> around it and an optional title after it.
+LINK_RE = re.compile(r"""\]\([ \t]*<?([^\s()<>]+)>?(?:[ \t]+(?:"[^"]*"|'[^']*'))?[ \t]*\)""")
+SCHEME_RE = re.compile(r"[a-z][a-z0-9+.-]*:|//", re.I)
+CODE_SPAN_RE = re.compile(r"(?<!`)(`+)(?!`).+?(?<!`)\1(?!`)")
 HEADING_RE = re.compile(r"^# (.+)$", re.M)
 
 
@@ -57,6 +62,66 @@ def slugify(title: str) -> str:
     return slug.strip("-")
 
 
+def anchor(heading: str) -> str:
+    """The id GitHub gives a heading: lower case, spaces as hyphens, other punctuation and emoji dropped."""
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", heading).strip().lower()
+    kept = (
+        c for c in text if c in " -" or unicodedata.category(c)[0] in "LM" or unicodedata.category(c) in ("Nd", "Pc")
+    )
+    return "".join(kept).replace(" ", "-")
+
+
+def anchors(text: str) -> set[str]:
+    """Every anchor a link can point to in a Markdown file. Repeated headings get -1, -2 and so on."""
+    found: set[str] = set()
+    seen: dict[str, int] = {}
+    prose = strip_code_blocks(text)
+    for heading in re.findall(r"^#{1,6}[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$", prose, re.M):
+        name = anchor(heading)
+        count = seen.get(name, 0)
+        seen[name] = count + 1
+        found.add(f"{name}-{count}" if count else name)
+    return found | set(re.findall(r"""<[a-z][^>]*\s(?:id|name)=["']([^"']+)["']""", prose, re.I))
+
+
+def link_problem(md: Path, target: str) -> str | None:
+    """Why a link in the file ``md`` leads nowhere, or None. Links to other sites are not checked."""
+    if SCHEME_RE.match(target):
+        return None
+    path_part, _, fragment = target.partition("#")
+    path_part = unquote(path_part.partition("?")[0])
+    linked = (md.parent / path_part).resolve() if path_part else md
+    if not linked.exists():
+        return f"broken link -> {target}"
+    if linked.is_dir():
+        linked = linked / "README.md"
+    # `#L12` points at a line of the file, not at a heading.
+    if not fragment or linked.suffix != ".md" or not linked.exists() or re.match(r"L\d+", fragment):
+        return None
+    if unquote(fragment).lower() not in anchors(linked.read_text(encoding="utf-8")):
+        return f"broken link -> {target} (no such heading)"
+    return None
+
+
+REQUIRED_SECTIONS = ("Detail", "Example", "Interview tips")
+
+
+def section_problems(topic_directory: str, body: str) -> list[str]:
+    """The parts of a question page that CONTRIBUTING.md asks for and ``body`` does not have."""
+    prose = strip_code_blocks(body)
+    headings = set(re.findall(r"^## (.+?)[ \t]*$", prose, re.M))
+    # An interview experience lists the questions asked instead of answering one.
+    is_experience = topic_directory == "interview-experience" and "Questions" in headings
+    problems = []
+    if not is_experience:
+        if not re.search(r"^\*\*Short answer:\*\*[ \t]*\S", prose, re.M):
+            problems.append("missing the `**Short answer:**` line")
+        problems.extend(f"missing the `## {name}` section" for name in REQUIRED_SECTIONS if name not in headings)
+    if not re.search(r"^\[⬅ Back to [^\]]+\]\(\./README\.md\) · \[All topics\]\(\.\./README\.md\)[ \t]*$", prose, re.M):
+        problems.append("missing the `[⬅ Back to <topic>](./README.md) · [All topics](../README.md)` footer")
+    return problems
+
+
 def check_questions(topics, errors: list[str]) -> None:
     seen_ids: dict[int, Path] = {}
     for topic in topics:
@@ -76,7 +141,7 @@ def check_questions(topics, errors: list[str]) -> None:
                 errors.append(f"{rel}: category '{q.category}' does not match topic '{topic.title}'")
             if q.difficulty not in DIFFICULTIES:
                 errors.append(f"{rel}: difficulty '{q.difficulty}' not one of {', '.join(DIFFICULTIES)}")
-            missing_tags = REQUIRED_TAGS - set(q.tags)
+            missing_tags = (REQUIRED_TAGS | {topic.directory}) - set(q.tags)
             if missing_tags:
                 errors.append(f"{rel}: missing required tag(s): {', '.join(sorted(missing_tags))}")
 
@@ -89,6 +154,8 @@ def check_questions(topics, errors: list[str]) -> None:
                 errors.append(f"{rel}: body must start with a `# <title>` heading")
             elif heading.group(1).strip() != q.title:
                 errors.append(f"{rel}: heading text does not match frontmatter title")
+
+            errors.extend(f"{rel}: {problem}" for problem in section_problems(topic.directory, q.body))
 
             # Indented prose outside a fence silently renders as a code block.
             in_fence = False
@@ -213,13 +280,11 @@ def check_links(errors: list[str]) -> None:
     for md in sorted(REPO_ROOT.rglob("*.md")):
         if ".git" in md.parts or "node_modules" in md.parts:
             continue
-        text = strip_code_blocks(md.read_text(encoding="utf-8"))
+        text = CODE_SPAN_RE.sub("", strip_code_blocks(md.read_text(encoding="utf-8")))
         for target in LINK_RE.findall(text):
-            path_part = target.split("#", 1)[0]
-            if not path_part:
-                continue
-            if not (md.parent / path_part).resolve().exists():
-                errors.append(f"{md.relative_to(REPO_ROOT)}: broken link -> {target}")
+            problem = link_problem(md, target)
+            if problem:
+                errors.append(f"{md.relative_to(REPO_ROOT)}: {problem}")
 
 
 YAML_FENCE_RE = re.compile(r"^```ya?ml\n(.*?)^```", re.M | re.S)

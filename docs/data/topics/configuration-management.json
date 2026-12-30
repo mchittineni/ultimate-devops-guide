@@ -555,6 +555,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "architecture",
@@ -611,6 +612,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "vault",
@@ -667,6 +669,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "architecture",
         "immutable",
@@ -724,6 +727,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "inventory",
@@ -780,6 +784,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "configuration-management",
         "interview-questions",
         "ansible",
         "testing",

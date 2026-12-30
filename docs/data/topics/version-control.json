@@ -449,6 +449,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "merge",
@@ -505,6 +506,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "internals",
@@ -562,6 +564,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "reflog",
@@ -618,6 +621,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "bisect",
@@ -674,6 +678,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "submodules",
@@ -730,6 +735,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "version-control",
         "interview-questions",
         "git",
         "git-hooks",

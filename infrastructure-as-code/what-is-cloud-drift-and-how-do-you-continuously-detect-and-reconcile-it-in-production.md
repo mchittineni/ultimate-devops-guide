@@ -5,6 +5,7 @@ category: "Infrastructure as Code"
 difficulty: "Intermediate"
 tags:
   - devops
+  - infrastructure-as-code
   - interview-questions
   - iac
   - terraform

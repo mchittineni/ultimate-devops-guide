@@ -886,6 +886,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "wasm",
         "wasi",
@@ -943,6 +944,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "security",
         "confidential-computing",
@@ -999,6 +1001,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "kubernetes",
         "multi-cluster",
@@ -1056,6 +1059,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "databases",
         "migrations",
@@ -1113,6 +1117,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "observability",
         "opentelemetry",
@@ -1170,6 +1175,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "sre",
         "slo",
@@ -1227,6 +1233,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "advanced-devops-cloud",
         "interview-questions",
         "service-discovery",
         "consul",

@@ -5,6 +5,7 @@ category: "Version Control"
 difficulty: "Beginner"
 tags:
   - devops
+  - version-control
   - interview-questions
   - git
   - reflog

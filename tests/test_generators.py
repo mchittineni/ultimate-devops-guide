@@ -23,7 +23,19 @@ from build_knowledge_graph import embed_json, render_html
 from generate_indexes import grouped_topics, render_badges, render_headline
 from lib_content import Question, Topic, load_topics, parse_frontmatter
 from shuffle_quiz_options import shuffle_options
-from validate_content import check_quiz_balance, manifest_problems, missing_site_links, quiz_balance, slugify
+from validate_content import (
+    CODE_SPAN_RE,
+    LINK_RE,
+    anchors,
+    check_questions,
+    check_quiz_balance,
+    link_problem,
+    manifest_problems,
+    missing_site_links,
+    quiz_balance,
+    section_problems,
+    slugify,
+)
 
 
 def make_topics() -> list[Topic]:
@@ -188,6 +200,88 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         self.assertIn("return reducedMotion.matches ? 0 : ms;", html)
         self.assertIn("cameraTime(2000)", html)
         self.assertIn("cameraTime(220)", html)
+
+
+class LinkCheckTests(unittest.TestCase):
+    PAGE = '# Title\n\n## 🗺️ All *Questions*\n\n## Same\n\n## Same\n\n<a id="custom"></a>\n\n```bash\n# not a heading\n```\n'
+
+    def problems(self, text: str) -> list[str]:
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "page.md"
+            page.write_text(text, encoding="utf-8")
+            (Path(tmp) / "README.md").write_text(self.PAGE, encoding="utf-8")
+            (Path(tmp) / "topic").mkdir()
+            return [p for target in LINK_RE.findall(CODE_SPAN_RE.sub("", text)) if (p := link_problem(page, target))]
+
+    def test_broken_links_are_reported(self):
+        for link in (
+            "[a](does-not-exist.md)",
+            "![a](does-not-exist.png)",
+            '[a](./nope.md "title")',
+            "[a](./nope.md 'title')",
+            "[a](<./nope.md>)",
+            "[a](./nope.md)",
+            "[a](./README.md#nope)",
+            "[a](#nope)",
+            "[![a](README.md)](nope.md)",
+            "[a](./README.md#not-a-heading)",
+        ):
+            with self.subTest(link=link):
+                self.assertEqual(len(self.problems(f"# Page\n\n{link}\n")), 1)
+
+    def test_working_and_external_links_pass(self):
+        for link in (
+            "[a](README.md)",
+            '[a](./README.md "title")',
+            "[a](./README.md#title)",
+            "[a](./README.md#️-all-questions)",
+            "[a](README.md#same-1)",
+            "[a](README.md#custom)",
+            "[a](README.md?plain=1#L3)",
+            "[a](#page)",
+            "[a](topic)",
+            "[a](https://example.com/nope.md#x)",
+            "[a](mailto:someone@example.com)",
+            "`[a](nope.md)`",
+        ):
+            with self.subTest(link=link):
+                self.assertEqual(self.problems(f"# Page\n\n{link}\n"), [])
+
+    def test_anchors_match_the_ones_github_makes(self):
+        self.assertEqual(anchors("## CI/CD & `GitOps`: what's new?\n"), {"cicd--gitops-whats-new"})
+
+
+class QuestionSectionTests(unittest.TestCase):
+    FOOTER = "[⬅ Back to Docker](./README.md) · [All topics](../README.md)"
+    PARTS = ("**Short answer:** Yes.", "## Detail", "## Example", "## Interview tips", FOOTER)
+
+    def test_complete_page_passes(self):
+        self.assertEqual(section_problems("docker", "\n\n".join(self.PARTS)), [])
+
+    def test_each_missing_part_is_reported(self):
+        for missing in self.PARTS:
+            with self.subTest(missing=missing):
+                body = "\n\n".join(part for part in self.PARTS if part != missing)
+                self.assertEqual(len(section_problems("docker", body)), 1)
+
+    def test_headings_inside_code_do_not_count(self):
+        body = "\n\n".join(self.PARTS).replace("## Example", "```text\n## Example\n```")
+        self.assertEqual(section_problems("docker", body), ["missing the `## Example` section"])
+
+    def test_interview_experience_lists_questions_instead(self):
+        body = f"## Questions\n\n1. What is DNS?\n\n{self.FOOTER}"
+        self.assertEqual(section_problems("interview-experience", body), [])
+        self.assertEqual(len(section_problems("docker", body)), 4)
+
+    def test_missing_topic_tag_is_reported(self):
+        topics = load_topics()
+        question = topics[0].questions[0]
+        self.addCleanup(setattr, question, "tags", question.tags)
+        question.tags = ["devops", "interview-questions"]
+        errors: list[str] = []
+        check_questions(topics, errors)
+        self.assertEqual(len(errors), 1)
+        self.assertIn(f"missing required tag(s): {topics[0].directory}", errors[0])
 
 
 def run_script(script: str, *args: str) -> subprocess.CompletedProcess:

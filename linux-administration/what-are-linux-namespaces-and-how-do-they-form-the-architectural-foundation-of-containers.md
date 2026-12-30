@@ -5,6 +5,7 @@ category: "Linux Administration"
 difficulty: "Intermediate"
 tags:
   - devops
+  - linux-administration
   - interview-questions
   - linux
   - kernel

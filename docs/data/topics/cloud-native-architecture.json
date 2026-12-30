@@ -369,6 +369,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "cloud-native",
         "12-factor",
@@ -425,6 +426,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "microservices",
         "event-driven",
@@ -539,6 +541,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "kubernetes",
         "design-patterns",
@@ -596,6 +599,7 @@
       "difficulty": "Beginner",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "architecture",
         "refactoring",
@@ -652,6 +656,7 @@
       "difficulty": "Advanced",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "event-sourcing",
         "cqrs",
@@ -709,6 +714,7 @@
       "difficulty": "Intermediate",
       "tags": [
         "devops",
+        "cloud-native-architecture",
         "interview-questions",
         "microservices",
         "database-per-service",
