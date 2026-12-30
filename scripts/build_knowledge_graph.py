@@ -959,8 +959,39 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     let cardTrigger = null;
 
+    // Particles are drawn one by one, so putting them on every cross-link halves
+    // the frame rate. Only the links of the selected and hovered nodes get them.
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let selectedNode = null;
+    let hoveredNode = null;
+
+    // Link ends are ids until the graph has loaded, then node objects.
+    function linkTouches(link, node) {{
+      return Boolean(node) && [link.source, link.target].some(end => (end.id ?? end) === node.id);
+    }}
+
+    function linkParticles(link) {{
+      if (reducedMotion.matches || link.type !== 'cross-link') return 0;
+      return linkTouches(link, selectedNode) || linkTouches(link, hoveredNode) ? 3 : 0;
+    }}
+
+    // The graph reads the accessor again only when it is set again.
+    function refreshParticles() {{
+      if (Graph) Graph.linkDirectionalParticles(link => linkParticles(link));
+    }}
+
+    // Camera moves are immediate for people who ask for less motion.
+    function cameraTime(ms) {{
+      return reducedMotion.matches ? 0 : ms;
+    }}
+
+    reducedMotion.addEventListener('change', refreshParticles);
+
     function handleNodeActivation(node, trigger = null) {{
       if (!node) return;
+
+      selectedNode = node;
+      refreshParticles();
 
       if (Graph) {{
         const distance = 120;
@@ -968,7 +999,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         Graph.cameraPosition(
           {{ x: node.x * distRatio, y: node.y * distRatio, z: node.z * distRatio }},
           node,
-          2000
+          cameraTime(2000)
         );
       }}
 
@@ -1145,6 +1176,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     document.getElementById('card-dismiss').addEventListener('click', () => {{
       card.style.display = 'none';
+      selectedNode = null;
+      refreshParticles();
       if (cardTrigger) {{
         const target = cardTrigger.isConnected ? cardTrigger : document.getElementById('search-input');
         target.focus();
@@ -1221,7 +1254,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       Graph.cameraPosition(
         {{ x: pos.x * ratio, y: pos.y * ratio, z: pos.z * ratio }},
         undefined,
-        220
+        cameraTime(220)
       );
     }}
 
@@ -1317,11 +1350,13 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           .linkOpacity(graphTheme.linkOpacity)
           .linkWidth(link => link.type === 'topic-link' ? 1.8 : 0.8)
           .linkColor(link => link.color || graphTheme.link)
-          .linkDirectionalParticles(link => link.type === 'cross-link' ? 3 : 0)
+          .linkDirectionalParticles(link => linkParticles(link))
           .linkDirectionalParticleWidth(2.0)
           .linkDirectionalParticleSpeed(0.006)
           .onNodeHover(node => {{
             document.body.style.cursor = node ? 'pointer' : 'default';
+            hoveredNode = node;
+            refreshParticles();
           }})
           .onNodeClick(node => handleNodeActivation(node));
 
