@@ -139,7 +139,7 @@ du -sh /var/lib/jenkins/jobs/*/builds | sort -h | tail   # who is eating the dis
 # Jenkins.instance.getAuthorizationStrategy().getGrantedRoles(...)  -> review, then reduce
 
 # Plugin CVE queue
-curl -s -u "$U:$T" https://jenkins.example.com/updateCenter/api/json?tree=jobs\[*\] | jq .
+curl -g -s -u "$U:$T" "https://jenkins.example.com/updateCenter/api/json?tree=jobs[*]" | jq .
 ```
 
 ## Interview tips
