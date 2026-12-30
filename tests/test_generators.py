@@ -179,6 +179,16 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         self.assertIn("<noscript>", html)
         self.assertIn('integrity="sha384-', html)
 
+    def test_particles_only_on_active_links_and_no_motion_when_reduced(self):
+        html = render_html(self.GRAPH)
+        self.assertIn(".linkDirectionalParticles(link => linkParticles(link))", html)
+        self.assertNotIn("link.type === 'cross-link' ? 3 : 0", html)
+        self.assertIn("if (reducedMotion.matches || link.type !== 'cross-link') return 0;", html)
+        # Every animated camera move goes through the helper that honours the setting.
+        self.assertIn("return reducedMotion.matches ? 0 : ms;", html)
+        self.assertIn("cameraTime(2000)", html)
+        self.assertIn("cameraTime(220)", html)
+
 
 def run_script(script: str, *args: str) -> subprocess.CompletedProcess:
     return subprocess.run(
