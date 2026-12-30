@@ -151,6 +151,8 @@ inhibit_rules:
     target_matchers: [severity="page"]
     equal: [cluster]
 receivers:
+  - name: slack-default
+    slack_configs: [{ api_url: "<webhook>", channel: "#alerts" }]
   - name: pagerduty
     pagerduty_configs: [{ routing_key: "<events-v2-integration-key>" }]
   - name: slack-team
