@@ -349,7 +349,7 @@ def check_indexes(topics, errors: list[str]) -> None:
             continue
         current = readme.read_text(encoding="utf-8")
         if normalize_markdown(render_topic_readme(topic, current, topics)) != normalize_markdown(current):
-            errors.append(f"{topic.directory}/README.md: stale - run `python3 scripts/generate_indexes.py`")
+            errors.append(f"{topic.directory}/README.md: stale - run `python3 scripts/regenerate_all.py`")
 
     root = normalize_markdown((REPO_ROOT / "README.md").read_text(encoding="utf-8"))
     for marker, payload in (
@@ -360,7 +360,7 @@ def check_indexes(topics, errors: list[str]) -> None:
         ("LANGS", render_language_bar(i18n_config()["canonical"]["code"])),
     ):
         if normalize_markdown(payload) not in root:
-            errors.append(f"README.md: {marker} block is stale - run `python3 scripts/generate_indexes.py`")
+            errors.append(f"README.md: {marker} block is stale - run `python3 scripts/regenerate_all.py`")
 
     for lang in i18n_config()["languages"]:
         page_path = landing_page(lang["code"])
@@ -374,7 +374,7 @@ def check_indexes(topics, errors: list[str]) -> None:
             ("BADGES", render_badges(topics)),
         ):
             if normalize_markdown(payload) not in page:
-                errors.append(f"{rel}: {marker} block is stale - run `python3 scripts/generate_indexes.py`")
+                errors.append(f"{rel}: {marker} block is stale - run `python3 scripts/regenerate_all.py`")
         for link in missing_site_links(root, page):
             errors.append(f"{rel}: missing site link {link} - it is in the English README.md")
 
