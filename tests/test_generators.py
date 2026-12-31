@@ -201,6 +201,19 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         self.assertIn("cameraTime(2000)", html)
         self.assertIn("cameraTime(220)", html)
 
+    def test_graph_follows_the_window_size(self):
+        html = render_html(self.GRAPH)
+        self.assertIn("window.addEventListener('resize'", html)
+        self.assertIn("if (Graph) Graph.width(window.innerWidth).height(window.innerHeight);", html)
+
+    def test_zoom_measures_from_the_point_the_camera_looks_at(self):
+        html = render_html(self.GRAPH)
+        zoom = html[html.index("function zoomByFactor") : html.index("getElementById('zoom-in')")]
+        self.assertIn("const { x, y, z } = Graph.controls().target;", zoom)
+        self.assertIn("Math.hypot(pos.x - x, pos.y - y, pos.z - z)", zoom)
+        # The camera keeps looking at that point.
+        self.assertIn("{ x, y, z },", zoom)
+
 
 class LinkCheckTests(unittest.TestCase):
     PAGE = '# Title\n\n## 🗺️ All *Questions*\n\n## Same\n\n## Same\n\n<a id="custom"></a>\n\n```bash\n# not a heading\n```\n'
