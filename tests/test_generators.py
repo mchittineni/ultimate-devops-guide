@@ -10,6 +10,7 @@ import contextlib
 import io
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -171,6 +172,33 @@ class KnowledgeGraphRenderingTests(unittest.TestCase):
         ],
         "links": [],
     }
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js runs the generated graph search")
+    def test_graph_search_matches_aliases_and_terms_across_fields(self):
+        nodes = [
+            {"id": "a", "label": "Kubernetes", "tags": ["argo-cd", "infrastructure-as-code"]},
+            {"id": "b", "label": "CI/CD", "category": "K8s", "tags": "otel"},
+        ]
+        html = render_html({"nodes": nodes, "links": []})
+        start = html.index("function normalizeSearch(")
+        end = html.index("let activeTerms", start)
+        script = "const gData = " + json.dumps({"nodes": nodes}) + ";\n" + html[start:end]
+        script += """
+            const assert = require('node:assert/strict');
+            function matches(query) {
+              const terms = normalizeSearch(query).split(' ');
+              return gData.nodes.filter(node => nodeMatchesQuery(node, terms)).map(node => node.id);
+            }
+            assert.deepEqual(matches('K8s'), ['a', 'b']);
+            assert.deepEqual(matches('kubernetes'), ['a', 'b']);
+            assert.deepEqual(matches('argo   CD'), matches('argocd'));
+            assert.deepEqual(matches('argocd k8s'), ['a']);
+            assert.deepEqual(matches('infrastructure as code'), ['a']);
+            assert.deepEqual(matches('infrastructure-as-code'), ['a']);
+            assert.deepEqual(matches('opentelemetry cicd'), ['b']);
+            assert.deepEqual(matches('k8s unknown'), []);
+        """
+        subprocess.run(["node", "-e", script], check=True)
 
     def test_embedded_json_cannot_break_out_of_script(self):
         text = embed_json(self.GRAPH)
