@@ -41,4 +41,4 @@ Load, stress, soak, and spike testing - how to design them, which tools to use, 
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=performance-testing)

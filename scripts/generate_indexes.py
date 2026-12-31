@@ -15,6 +15,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 
 from lib_content import (
     REPO_ROOT,
@@ -39,6 +40,14 @@ DIFFICULTY_BADGE = {
 
 UNANSWERED_PATH = REPO_ROOT / "docs" / "unanswered-questions.md"
 MOST_ASKED = 25
+PRACTICE_URL = "https://mchittineni.github.io/ultimate-devops-guide/practice/"
+SHORT_ANSWER_RE = re.compile(r"^\*\*Short answer:\*\*\s*(.+?)\s*$", re.M)
+
+
+def has_practice_items(topic: Topic) -> bool:
+    """True when at least one question in the topic has a quiz block or short-answer flashcard."""
+    return any(q.quiz or SHORT_ANSWER_RE.search(q.body) for q in topic.questions)
+
 
 # Themed sections for the root README, in display order. Each topic declares its
 # group in topic_meta.json; a topic whose group is unlisted falls into "Other".
@@ -164,7 +173,10 @@ def render_topic_readme(topic: Topic, _current: str | None = None, topics: list[
         lines += ["", "## What interviewers probe here", ""]
         lines += [f"- {note}" for note in meta["study_notes"]]
 
-    lines += ["", "---", "", "[⬅ Back to all topics](../README.md)", ""]
+    footer = "[⬅ Back to all topics](../README.md)"
+    if has_practice_items(topic):
+        footer += f" · [📝 Practise this topic]({PRACTICE_URL}?topic={topic.directory})"
+    lines += ["", "---", "", footer, ""]
     return "\n".join(lines)
 
 

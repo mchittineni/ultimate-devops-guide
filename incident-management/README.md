@@ -41,4 +41,4 @@ Detection through post-mortem: response plans, severity levels, on-call practice
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=incident-management)

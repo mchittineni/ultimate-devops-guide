@@ -44,4 +44,4 @@ Microservices, service mesh, event-driven design, and the Twelve-Factor principl
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=cloud-native-architecture)
