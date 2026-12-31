@@ -340,7 +340,7 @@ def main() -> int:
 
     if args.check:
         if drifted:
-            print("Stale indexes (run `python3 scripts/generate_indexes.py`):")
+            print("Stale indexes (run `python3 scripts/regenerate_all.py`):")
             for item in drifted:
                 print(f"  - {item}")
             return 1

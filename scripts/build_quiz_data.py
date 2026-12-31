@@ -227,7 +227,7 @@ def main() -> int:
     if args.check:
         if stale:
             print(
-                f"{len(stale)} quiz data file(s) stale - run `python3 scripts/build_quiz_data.py`:",
+                f"{len(stale)} quiz data file(s) stale - run `python3 scripts/regenerate_all.py`:",
                 file=sys.stderr,
             )
             for rel in stale:

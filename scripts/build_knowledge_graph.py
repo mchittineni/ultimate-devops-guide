@@ -1238,8 +1238,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     }});
 
     /* ----------------------------- Zoom ----------------------------- */
-    // Scale the camera's distance from the origin. Clamped so a long press
-    // cannot bury the camera inside the cluster or lose the graph entirely.
+    // Scale the camera's distance from the point it looks at: the middle of the
+    // globe, or the selected question. Clamped so a long press cannot run into
+    // that point or lose the graph entirely.
     const ZOOM_STEP = 1.35;
     const MIN_DIST = 40;
     const MAX_DIST = 4000;
@@ -1247,13 +1248,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     function zoomByFactor(factor) {{
       if (!Graph) return;
       const pos = Graph.cameraPosition();
-      const dist = Math.hypot(pos.x, pos.y, pos.z);
+      const {{ x, y, z }} = Graph.controls().target;
+      const dist = Math.hypot(pos.x - x, pos.y - y, pos.z - z);
       if (!dist) return;
       const target = Math.min(MAX_DIST, Math.max(MIN_DIST, dist * factor));
       const ratio = target / dist;
       Graph.cameraPosition(
-        {{ x: pos.x * ratio, y: pos.y * ratio, z: pos.z * ratio }},
-        undefined,
+        {{ x: x + (pos.x - x) * ratio, y: y + (pos.y - y) * ratio, z: z + (pos.z - z) * ratio }},
+        {{ x, y, z }},
         cameraTime(220)
       );
     }}
@@ -1382,6 +1384,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       document.getElementById('zoom-controls').hidden = true;
     }}
 
+    // The graph takes the window's size once, when it is created.
+    window.addEventListener('resize', () => {{
+      if (Graph) Graph.width(window.innerWidth).height(window.innerHeight);
+    }});
+
     // Sync the switcher's checked state and the scene palette with the mode
     // the pre-paint script already resolved. Not persisted: nothing changed yet.
     applyTheme(themeMode, false);
@@ -1434,7 +1441,7 @@ def main() -> int:
     if args.check:
         current = output_path.read_text(encoding="utf-8") if output_path.exists() else ""
         if current != html_content:
-            print(f"{args.output} is stale - run `python3 scripts/build_knowledge_graph.py`", file=sys.stderr)
+            print(f"{args.output} is stale - run `python3 scripts/regenerate_all.py`", file=sys.stderr)
             return 1
         print("Knowledge graph is up to date.")
         return 0

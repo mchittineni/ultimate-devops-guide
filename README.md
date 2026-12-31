@@ -1510,7 +1510,7 @@ tags:
 **The indexes are generated, not hand-written.** The question files are the single source of truth; topic READMEs and the tables above are rendered from their frontmatter. After adding or editing a question:
 
 ```bash
-python3 scripts/generate_indexes.py     # rewrite all indexes
+python3 scripts/regenerate_all.py       # rewrite indexes, related links, graph and quiz data
 python3 scripts/validate_content.py     # verify frontmatter, naming, links, index freshness
 ```
 
