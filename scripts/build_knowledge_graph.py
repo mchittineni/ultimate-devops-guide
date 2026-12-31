@@ -1434,7 +1434,7 @@ def main() -> int:
     if args.check:
         current = output_path.read_text(encoding="utf-8") if output_path.exists() else ""
         if current != html_content:
-            print(f"{args.output} is stale - run `python3 scripts/build_knowledge_graph.py`", file=sys.stderr)
+            print(f"{args.output} is stale - run `python3 scripts/regenerate_all.py`", file=sys.stderr)
             return 1
         print("Knowledge graph is up to date.")
         return 0

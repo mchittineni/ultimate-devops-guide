@@ -110,13 +110,12 @@ The validator fails if one position holds more than 35% of all answers, or if th
 Topic READMEs and the root README's table of contents are **generated**. Never edit them by hand - your change will be overwritten and CI will fail.
 
 ```bash
-python3 scripts/generate_indexes.py        # rewrite all indexes from the question files
-python3 scripts/inject_wikilinks.py        # add Markdown links to related questions
-python3 scripts/build_knowledge_graph.py   # regenerate 3D knowledge graph (docs/index.html)
 python3 scripts/shuffle_quiz_options.py    # reorder quiz options (only if you added a quiz block)
-python3 scripts/build_quiz_data.py         # regenerate the quiz data feed (docs/data/)
+python3 scripts/regenerate_all.py          # indexes, related links, knowledge graph and quiz data
 python3 scripts/validate_content.py        # frontmatter, naming, links, index freshness
 ```
+
+`regenerate_all.py` usually changes files you did not edit: related links are ranked across all questions, so a few words in one answer can reorder the links of others. Commit those changes too. If CI says that generated files are stale, this command updates all of them.
 
 All are stdlib-only Python 3.11+ - nothing to install.
 

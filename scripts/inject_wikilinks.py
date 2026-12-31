@@ -160,7 +160,7 @@ def main() -> int:
     if args.check and stale:
         for path in stale:
             print(f"stale: {path}")
-        print(f"{len(stale)} Related Concepts blocks are stale. Run: python3 scripts/inject_wikilinks.py")
+        print(f"{len(stale)} Related Concepts blocks are stale. Run: python3 scripts/regenerate_all.py")
         return 1
     verb = "checked" if args.check else f"updated {len(stale)} of"
     print(f"Related Concepts: {verb} {len(questions)} question files.")

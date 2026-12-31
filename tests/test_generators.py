@@ -6,6 +6,8 @@ The rendering tests use small in-memory fixtures; the last class runs each gener
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import re
 import subprocess
@@ -14,10 +16,13 @@ import tempfile
 import unittest
 from pathlib import Path
 from typing import ClassVar
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = REPO_ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
+
+import regenerate_all
 
 from build_knowledge_graph import embed_json, render_html
 from generate_indexes import grouped_topics, render_badges, render_headline
@@ -350,6 +355,55 @@ class CheckModeDetectsStaleOutputTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assert_check_fails("build_quiz_data.py", "--quiet", "--output-dir", tmp)
             self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_every_generator_names_the_one_command(self):
+        """One edit can make several of them stale, so each names the command that fixes them all."""
+        with tempfile.TemporaryDirectory() as tmp:
+            for script, args in (
+                ("build_knowledge_graph.py", ["--output", str(Path(tmp) / "index.html")]),
+                ("build_quiz_data.py", ["--quiet", "--output-dir", tmp]),
+            ):
+                with self.subTest(script=script):
+                    self.assertIn("python3 scripts/regenerate_all.py", run_script(script, "--check", *args).stderr)
+
+
+class RegenerateAllTests(unittest.TestCase):
+    """Order and exit codes, with small stand-ins for the four generators."""
+
+    def run_all(self, *args: str, fails: str) -> tuple[int, list[str], str]:
+        with tempfile.TemporaryDirectory() as tmp:
+            log = Path(tmp) / "log"
+            for name in regenerate_all.GENERATORS:
+                stub = f"import sys\nopen({str(log)!r}, 'a').write(' '.join([{name!r}, *sys.argv[1:]]) + '\\n')\n"
+                (Path(tmp) / name).write_text(f"{stub}sys.exit({int(name == fails)})\n", encoding="utf-8")
+            err = io.StringIO()
+            with (
+                mock.patch.object(regenerate_all, "SCRIPTS_DIR", Path(tmp)),
+                mock.patch.object(sys, "argv", ["regenerate_all.py", *args]),
+                contextlib.redirect_stdout(io.StringIO()),
+                contextlib.redirect_stderr(err),
+            ):
+                code = regenerate_all.main()
+            return code, log.read_text(encoding="utf-8").splitlines(), err.getvalue()
+
+    def test_check_reports_every_generator_and_names_the_command(self):
+        code, ran, err = self.run_all("--check", fails=regenerate_all.GENERATORS[0])
+        self.assertEqual(code, 1)
+        self.assertEqual(ran, [f"{name} --check" for name in regenerate_all.GENERATORS])
+        self.assertIn("run: python3 scripts/regenerate_all.py", err)
+
+    def test_related_links_are_written_before_what_is_built_from_them(self):
+        code, ran, _ = self.run_all(fails="")
+        self.assertEqual(code, 0)
+        self.assertEqual(ran, list(regenerate_all.GENERATORS))
+        self.assertLess(ran.index("inject_wikilinks.py"), ran.index("build_knowledge_graph.py"))
+        self.assertLess(ran.index("inject_wikilinks.py"), ran.index("build_quiz_data.py"))
+
+    def test_writing_stops_at_a_generator_that_fails(self):
+        code, ran, err = self.run_all(fails="inject_wikilinks.py")
+        self.assertEqual(code, 1)
+        self.assertEqual(ran, ["generate_indexes.py", "inject_wikilinks.py"])
+        self.assertIn("inject_wikilinks.py failed", err)
 
 
 if __name__ == "__main__":

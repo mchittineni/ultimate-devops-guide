@@ -41,17 +41,9 @@ jobs:
       - name: Validate questions, links, and indexes
         run: python3 scripts/validate_content.py
 
-      - name: Fail if indexes are stale
-        run: python3 scripts/generate_indexes.py --check
-
-      - name: Fail if Related Concepts blocks are stale
-        run: python3 scripts/inject_wikilinks.py --check
-
-      - name: Fail if the knowledge graph is stale
-        run: python3 scripts/build_knowledge_graph.py --check
-
-      - name: Fail if the quiz data feed is stale
-        run: python3 scripts/build_quiz_data.py --check
+      # One step, so a stale file in one generator does not hide the others.
+      - name: Fail if generated files are stale
+        run: python3 scripts/regenerate_all.py --check
 
       - name: Set up Terraform
         uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
