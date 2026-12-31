@@ -41,6 +41,12 @@ jobs:
       - name: Validate questions, links, and indexes
         run: python3 scripts/validate_content.py
 
+      - name: Check the translations branch if Markdown links to it
+        run: |
+          if git grep -qE 'github\.com/mchittineni/ultimate-devops-guide/(tree|blob)/translations(/|[)#?]|$)' -- '*.md'; then
+            git ls-remote --exit-code https://github.com/mchittineni/ultimate-devops-guide.git refs/heads/translations
+          fi
+
       - name: Fail if indexes are stale
         run: python3 scripts/generate_indexes.py --check
 

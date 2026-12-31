@@ -43,7 +43,7 @@ jobs:
     steps:
       - name: Skip without an API key
         if: env.ANTHROPIC_API_KEY == ''
-        run: echo "::notice::ANTHROPIC_API_KEY secret is not set - skipping lesson translation."
+        run: echo "::warning::ANTHROPIC_API_KEY secret is not set - skipping lesson translation."
 
       # Credentials stay configured: the last step pushes the translations branch, and this job
       # uploads no artifacts that could leak them.

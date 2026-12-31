@@ -16,7 +16,7 @@ Every answer gives you a short answer you can say out loud, the detail and trade
 
 🌐 **Read in your language:** [Español](./i18n/README.es.md) · [Français](./i18n/README.fr.md) · [Português](./i18n/README.pt.md) · [Deutsch](./i18n/README.de.md) · [Italiano](./i18n/README.it.md) · [简体中文](./i18n/README.zh-CN.md) · [日本語](./i18n/README.ja.md) · [한국어](./i18n/README.ko.md) · [हिन्दी](./i18n/README.hi.md) · [العربية](./i18n/README.ar.md) · [Русский](./i18n/README.ru.md) · [Türkçe](./i18n/README.tr.md)
 
-_Translated landing pages, committed to the repo. English is canonical; lesson pages are machine-translated on the [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) branch._
+_The links above open translated READMEs. Lessons are currently available only in English._
 
 <!-- LANGS:END -->
 

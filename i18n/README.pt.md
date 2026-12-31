@@ -26,14 +26,14 @@ Cada resposta traz uma resposta curta para você dizer em voz alta, o detalhe e 
 
 <!-- BADGES:END -->
 
-[🌐 Grafo de conhecimento 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz de prática](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Lições traduzidas](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/pt) · [📋 Índice completo de perguntas (inglês)](../README.md#-all-questions) · [🤝 Como contribuir](../CONTRIBUTING.md)
+[🌐 Grafo de conhecimento 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz de prática](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Índice completo de perguntas (inglês)](../README.md#-all-questions) · [🤝 Como contribuir](../CONTRIBUTING.md)
 
 ⭐ Dê uma estrela ao projeto se ele ajudar você a conquistar a vaga.
 
 </div>
 
 > [!NOTE]
-> **O inglês é a versão de referência.** Esta página inicial é traduzida à mão e versionada no repositório. As lições são traduzidas automaticamente no branch [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n): [leia-as em português](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/pt). Se uma tradução divergir do original em inglês, vale o original em inglês.
+> **O inglês é a versão de referência.** Por enquanto, as lições estão disponíveis apenas em inglês.
 
 ---
 
@@ -79,7 +79,7 @@ Treze trilhas, cada uma uma ordem de leitura, não uma pilha de links. Comece pe
 
 ## 📚 Navegar por temas e perguntas
 
-O índice completo (cada tema com a contagem de perguntas e cada pergunta agrupada por tema) está no [README em inglês](../README.md#-all-questions). As versões traduzidas automaticamente de cada índice de tema e de cada lição estão no [branch `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/pt).
+O índice completo (cada tema com a contagem de perguntas e cada pergunta agrupada por tema) está no [README em inglês](../README.md#-all-questions).
 
 ---
 
