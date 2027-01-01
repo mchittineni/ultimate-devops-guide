@@ -26,14 +26,14 @@ Her yanıt size sesli söyleyebileceğiniz kısa bir cevap, arkasındaki ayrınt
 
 <!-- BADGES:END -->
 
-[🌐 3B Bilgi Grafiği](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Alıştırma testi](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Çevrilmiş dersler](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/tr) · [📋 Tüm soruların dizini (İngilizce)](../README.md#-all-questions) · [🤝 Katkıda bulunma](../CONTRIBUTING.md)
+[🌐 3B Bilgi Grafiği](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Alıştırma testi](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Tüm soruların dizini (İngilizce)](../README.md#-all-questions) · [🤝 Katkıda bulunma](../CONTRIBUTING.md)
 
 ⭐ İşi almanıza yardımcı olursa projeye yıldız verin.
 
 </div>
 
 > [!NOTE]
-> **Esas alınan dil İngilizcedir.** Bu ana sayfa elle çevrilmiş ve depoya işlenmiştir. Dersler [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) dalında makine çevirisiyle çevrilir: [Türkçe okuyun](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/tr). Bir çeviri İngilizce orijinalle çelişirse doğru olan İngilizce orijinaldir.
+> **Esas alınan dil İngilizcedir.** Dersler şimdilik yalnızca İngilizce olarak sunuluyor.
 
 ---
 
@@ -79,7 +79,7 @@ On üç yol; her biri bir link yığını değil, bir okuma sırası. Soldan ba�
 
 ## 📚 Konulara ve sorulara göz atın
 
-Tam dizin (her konu ve soru sayısı, konuya göre gruplanmış tüm sorular) [İngilizce README](../README.md#-all-questions) dosyasındadır. Her konu dizininin ve her dersin makine çevirisi [`translations` dalında](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/tr) bulunur.
+Tam dizin (her konu ve soru sayısı, konuya göre gruplanmış tüm sorular) [İngilizce README](../README.md#-all-questions) dosyasındadır.
 
 ---
 

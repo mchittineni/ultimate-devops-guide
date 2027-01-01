@@ -26,14 +26,14 @@ Chaque réponse vous donne une réponse courte à dire à voix haute, le détail
 
 <!-- BADGES:END -->
 
-[🌐 Graphe de connaissances 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz d'entraînement](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Leçons traduites](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/fr) · [📋 Index complet des questions (anglais)](../README.md#-all-questions) · [🤝 Contribuer](../CONTRIBUTING.md)
+[🌐 Graphe de connaissances 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz d'entraînement](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Index complet des questions (anglais)](../README.md#-all-questions) · [🤝 Contribuer](../CONTRIBUTING.md)
 
 ⭐ Ajoutez une étoile au projet s'il vous aide à décrocher le poste.
 
 </div>
 
 > [!NOTE]
-> **L'anglais fait foi.** Cette page d'accueil est traduite à la main et versionnée dans le dépôt. Les leçons sont traduites automatiquement sur la branche [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) : [lisez-les en français](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/fr). En cas de divergence avec l'original anglais, c'est l'original anglais qui a raison.
+> **L'anglais fait foi.** Pour le moment, les leçons sont disponibles uniquement en anglais.
 
 ---
 
@@ -79,7 +79,7 @@ Treize parcours, chacun étant un ordre de lecture plutôt qu'une pile de liens.
 
 ## 📚 Parcourir les thèmes et les questions
 
-L'index complet (chaque thème avec son nombre de questions, et chaque question regroupée par thème) se trouve dans le [README anglais](../README.md#-all-questions). Les versions traduites automatiquement de chaque index de thème et de chaque leçon sont sur la [branche `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/fr).
+L'index complet (chaque thème avec son nombre de questions, et chaque question regroupée par thème) se trouve dans le [README anglais](../README.md#-all-questions).
 
 ---
 

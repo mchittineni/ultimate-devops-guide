@@ -26,14 +26,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D 知识图谱](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 练习测验](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 已翻译的课程](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/zh-CN) · [📋 完整题目索引（英文）](../README.md#-all-questions) · [🤝 参与贡献](../CONTRIBUTING.md)
+[🌐 3D 知识图谱](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 练习测验](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 完整题目索引（英文）](../README.md#-all-questions) · [🤝 参与贡献](../CONTRIBUTING.md)
 
 ⭐ 如果这个项目帮你拿到了心仪的岗位，请给它点个 Star。
 
 </div>
 
 > [!NOTE]
-> **以英文版为准。** 本首页为人工翻译并提交在仓库中。课程页面在 [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) 分支上由机器自动翻译：[阅读简体中文版](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/zh-CN)。如果译文与英文原文不一致，请以英文原文为准。
+> **以英文版为准。** 目前课程仅提供英文版。
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 📚 浏览主题与题目
 
-完整索引（每个主题的题目数量，以及按主题分组的全部题目）位于 [英文 README](../README.md#-all-questions)。每个主题索引和每节课程的机器翻译版本位于 [`translations` 分支](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/zh-CN)。
+完整索引（每个主题的题目数量，以及按主题分组的全部题目）位于 [英文 README](../README.md#-all-questions)。
 
 ---
 

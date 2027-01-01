@@ -26,14 +26,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D 지식 그래프](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 연습 퀴즈](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 번역된 레슨](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ko) · [📋 전체 질문 색인(영어)](../README.md#-all-questions) · [🤝 기여하기](../CONTRIBUTING.md)
+[🌐 3D 지식 그래프](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 연습 퀴즈](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 전체 질문 색인(영어)](../README.md#-all-questions) · [🤝 기여하기](../CONTRIBUTING.md)
 
 ⭐ 원하는 직무를 얻는 데 도움이 되었다면 프로젝트에 스타를 눌러 주세요.
 
 </div>
 
 > [!NOTE]
-> **영어판이 기준입니다.** 이 첫 페이지는 사람이 직접 번역해 저장소에 커밋했습니다. 레슨 페이지는 [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) 브랜치에서 기계 번역됩니다: [한국어로 읽기](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ko). 번역이 영어 원문과 다를 경우 영어 원문이 맞습니다.
+> **영어판이 기준입니다.** 현재 레슨은 영어로만 제공됩니다.
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 📚 주제와 질문 둘러보기
 
-전체 색인(주제별 질문 수와 주제별로 묶은 모든 질문)은 [영어 README](../README.md#-all-questions)에 있습니다. 각 주제 색인과 레슨의 기계 번역본은 [`translations` 브랜치](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ko)에 있습니다.
+전체 색인(주제별 질문 수와 주제별로 묶은 모든 질문)은 [영어 README](../README.md#-all-questions)에 있습니다.
 
 ---
 
