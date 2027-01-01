@@ -174,17 +174,18 @@ package main
 
 deny contains msg if {
   rc := input.resource_changes[_]
-  rc.change.actions[_] == "delete"
-  not rc.change.after
-  startswith(rc.address, "aws_db_instance")
+  rc.type in {"aws_db_instance", "aws_rds_cluster"}
+  "delete" in rc.change.actions # also true for a replacement
   msg := sprintf("refusing to delete a database: %s", [rc.address])
 }
 
 deny contains msg if {
   rc := input.resource_changes[_]
   rc.type == "aws_security_group_rule"
+  rc.change.after.type == "ingress"
   rc.change.after.cidr_blocks[_] == "0.0.0.0/0"
-  rc.change.after.to_port == 22
+  rc.change.after.from_port <= 22
+  rc.change.after.to_port >= 22
   msg := sprintf("SSH open to the world: %s", [rc.address])
 }
 ```

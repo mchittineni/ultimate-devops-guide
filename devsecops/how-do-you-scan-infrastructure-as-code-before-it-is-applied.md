@@ -47,6 +47,7 @@ deny contains msg if {
   rc := input.resource_changes[_]
   rc.change.actions[_] in {"create", "update"}
   startswith(rc.type, "aws_")
+  "tags" in object.keys(rc.change.after) # skip types that cannot have tags
   tags := object.get(rc.change.after, "tags", {})
   missing := required - {k | some k, _ in tags}
   count(missing) > 0
