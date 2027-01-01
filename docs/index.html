@@ -1086,41 +1086,42 @@
     document.getElementById('zoom-in').addEventListener('click', () => zoomByFactor(1 / ZOOM_STEP));
     document.getElementById('zoom-out').addEventListener('click', () => zoomByFactor(ZOOM_STEP));
 
-    // Helper function to check if node matches query
-    function nodeMatchesQuery(node, query) {
-      const label = (node.label || '').toLowerCase();
-      const cat = (node.category || '').toLowerCase();
-      const sec = (node.section || '').toLowerCase();
-      const diff = (node.difficulty || '').toLowerCase();
+    function normalizeSearch(text) {
+      return text.toLowerCase().replace(/[-\s]+/g, ' ').trim()
+        .replace(/\bk8s\b/g, 'kubernetes')
+        .replace(/\botel\b/g, 'opentelemetry')
+        .replace(/\bargo cd\b/g, 'argocd')
+        .replace(/\bci(?: *\/ *| )cd\b/g, 'cicd');
+    }
 
-      // Check tags array
-      let tagsMatch = false;
-      if (Array.isArray(node.tags)) {
-        tagsMatch = node.tags.some(tag => (tag || '').toLowerCase().includes(query));
-      } else if (typeof node.tags === 'string') {
-        tagsMatch = node.tags.toLowerCase().includes(query);
-      }
+    // Normalize once per node. A query can match a topic and a tag on the same question.
+    const searchText = new Map(gData.nodes.map(node => {
+      const fields = [node.label, node.category, node.section, node.difficulty].concat(node.tags || []);
+      return [node.id, fields.filter(Boolean).map(normalizeSearch).join(' ')];
+    }));
 
-      return label.includes(query) || cat.includes(query) || sec.includes(query) || diff.includes(query) || tagsMatch;
+    function nodeMatchesQuery(node, terms) {
+      const text = searchText.get(node.id);
+      return terms.every(term => text.includes(term));
     }
 
     // Single owner of node colouring, so a theme switch mid-search repaints
     // the highlight/dim colours instead of stranding the old palette.
-    let activeQuery = '';
+    let activeTerms = [];
 
     function paintNodes() {
       if (!Graph) return;
-      if (!activeQuery) {
+      if (!activeTerms.length) {
         Graph.nodeColor(node => node.color);
         return;
       }
-      Graph.nodeColor(node => nodeMatchesQuery(node, activeQuery) ? graphTheme.hit : graphTheme.dim);
+      Graph.nodeColor(node => nodeMatchesQuery(node, activeTerms) ? graphTheme.hit : graphTheme.dim);
     }
 
     // Live search filter
     document.getElementById('search-input').addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
-      activeQuery = query;
+      const query = normalizeSearch(e.target.value);
+      activeTerms = query ? query.split(' ') : [];
       searchStatus.textContent = '';
       if (!query) {
         paintNodes();
@@ -1130,7 +1131,7 @@
       }
 
       // Filter matching nodes
-      const matchingNodes = gData.nodes.filter(node => nodeMatchesQuery(node, query));
+      const matchingNodes = gData.nodes.filter(node => nodeMatchesQuery(node, activeTerms));
 
       paintNodes();
 
