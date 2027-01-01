@@ -26,14 +26,14 @@ Ogni risposta ti dà una risposta breve da dire ad alta voce, i dettagli e i com
 
 <!-- BADGES:END -->
 
-[🌐 Grafo della conoscenza 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz di pratica](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Lezioni tradotte](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/it) · [📋 Indice completo delle domande (inglese)](../README.md#-all-questions) · [🤝 Contribuire](../CONTRIBUTING.md)
+[🌐 Grafo della conoscenza 3D](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Quiz di pratica](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Indice completo delle domande (inglese)](../README.md#-all-questions) · [🤝 Contribuire](../CONTRIBUTING.md)
 
 ⭐ Metti una stella al progetto se ti aiuta a ottenere il ruolo.
 
 </div>
 
 > [!NOTE]
-> **Fa fede l'inglese.** Questa pagina iniziale è tradotta a mano e salvata nel repository. Le lezioni sono tradotte automaticamente sul branch [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n): [leggile in italiano](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/it). Se una traduzione non corrisponde all'originale inglese, ha ragione l'originale inglese.
+> **Fa fede l'inglese.** Al momento le lezioni sono disponibili solo in inglese.
 
 ---
 
@@ -79,7 +79,7 @@ Tredici percorsi, ognuno un ordine di lettura e non un mucchio di link. Parti da
 
 ## 📚 Sfoglia argomenti e domande
 
-L'indice completo (ogni argomento con il numero di domande e ogni domanda raggruppata per argomento) si trova nel [README in inglese](../README.md#-all-questions). Le versioni tradotte automaticamente di ogni indice e di ogni lezione sono sul [branch `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/it).
+L'indice completo (ogni argomento con il numero di domande e ogni domanda raggruppata per argomento) si trova nel [README in inglese](../README.md#-all-questions).
 
 ---
 

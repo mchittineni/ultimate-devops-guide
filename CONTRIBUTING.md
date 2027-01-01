@@ -180,18 +180,12 @@ Pages in `interview-experience/` that record what an employer asked have a `## Q
 
 ## Translations
 
-English is canonical. Everything else is derived from it in one of two ways:
+Only the README is available in other languages. The topic indexes and lessons are in English.
 
-| What                                         | Where                             | How it is made                                                                                                               |
-| -------------------------------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **Landing pages** - one per language         | `i18n/README.<code>.md` on `main` | Translated by hand, reviewed like any other change.                                                                          |
-| **Lessons** - every topic index and question | `i18n/<code>/` on `translations`  | Machine-translated by the [Translate Lessons](./.github/workflows/translate-lessons.yml) workflow after each push to `main`. |
-
-- **To fix a lesson translation, fix the English original.** The workflow retranslates any page whose English source changed; the `translations` branch is rebuilt and force-pushed on every run, so edits made there are lost.
 - **To fix a landing page,** edit `i18n/README.<code>.md` directly. Leave the `LANGS` and `BADGES` marker blocks alone - `generate_indexes.py` writes them, and CI fails if they drift. CI also fails when a link to the published site is in the English README but missing from a landing page.
-- **To add a language:** add an entry to `scripts/i18n.json` (code, native `name`, the `english_name` the translator is prompted with, the localised `label` for the language bar, and the `mt_notice` shown on machine-translated pages, with `{source}` where the link to the English original goes). Copy an existing `i18n/README.<code>.md` for the new code and translate it, then run `generate_indexes.py`. The language bar on every page picks it up, and the next workflow run translates the lessons.
+- **To add a language:** add an entry to `scripts/i18n.json` (code, native `name`, the `english_name` the translator is prompted with, the localised `label` for the language bar, and the `mt_notice` shown on machine-translated pages, with `{source}` where the link to the English original goes). Copy an existing `i18n/README.<code>.md` for the new code and translate it, then run `generate_indexes.py`. The language bar on every page picks it up.
 
-The workflow needs an `ANTHROPIC_API_KEY` repository secret and skips without one; the `TRANSLATE_MODEL` repository variable overrides the model. To preview what a run would translate, without calling the API:
+The [Translate Lessons](./.github/workflows/translate-lessons.yml) workflow skips with a warning if the `ANTHROPIC_API_KEY` repository secret is missing. With a key, it publishes machine translations to `i18n/<code>/` on the `translations` branch. Fix lesson errors in the English source because each run replaces that branch. Check that the translated pages exist before linking to them. The `TRANSLATE_MODEL` repository variable overrides the model. To preview what a run would translate, without calling the API:
 
 ```bash
 python3 scripts/translate_lessons.py --lang es --dry-run

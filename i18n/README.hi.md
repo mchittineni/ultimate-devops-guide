@@ -26,14 +26,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D नॉलेज ग्राफ़](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 अभ्यास क्विज़](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 अनुवादित पाठ](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/hi) · [📋 सभी सवालों की पूरी सूची (अंग्रेज़ी)](../README.md#-all-questions) · [🤝 योगदान करें](../CONTRIBUTING.md)
+[🌐 3D नॉलेज ग्राफ़](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 अभ्यास क्विज़](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 सभी सवालों की पूरी सूची (अंग्रेज़ी)](../README.md#-all-questions) · [🤝 योगदान करें](../CONTRIBUTING.md)
 
 ⭐ अगर यह प्रोजेक्ट आपको नौकरी पाने में मदद करे, तो इसे स्टार दें।
 
 </div>
 
 > [!NOTE]
-> **अंग्रेज़ी संस्करण ही मानक है।** यह मुख्य पृष्ठ हाथ से अनुवादित है और रिपॉज़िटरी में कमिट किया गया है। पाठों का मशीन अनुवाद [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) ब्रांच पर होता है: [उन्हें हिन्दी में पढ़ें](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/hi)। अगर किसी अनुवाद और अंग्रेज़ी मूल में अंतर हो, तो अंग्रेज़ी मूल ही सही है।
+> **अंग्रेज़ी संस्करण ही मानक है।** फ़िलहाल पाठ केवल अंग्रेज़ी में उपलब्ध हैं।
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 📚 विषय और सवाल देखें
 
-पूरी सूची (हर विषय और उसके सवालों की संख्या, और विषय के अनुसार समूहित हर सवाल) [अंग्रेज़ी README](../README.md#-all-questions) में है। हर विषय-सूची और हर पाठ के मशीन-अनुवादित संस्करण [`translations` ब्रांच](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/hi) पर हैं।
+पूरी सूची (हर विषय और उसके सवालों की संख्या, और विषय के अनुसार समूहित हर सवाल) [अंग्रेज़ी README](../README.md#-all-questions) में है।
 
 ---
 

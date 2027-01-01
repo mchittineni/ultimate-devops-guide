@@ -28,14 +28,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 الرسم المعرفي ثلاثي الأبعاد](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 اختبار تدريبي](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 الدروس المترجمة](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ar) · [📋 الفهرس الكامل للأسئلة (بالإنجليزية)](../README.md#-all-questions) · [🤝 المساهمة](../CONTRIBUTING.md)
+[🌐 الرسم المعرفي ثلاثي الأبعاد](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 اختبار تدريبي](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 الفهرس الكامل للأسئلة (بالإنجليزية)](../README.md#-all-questions) · [🤝 المساهمة](../CONTRIBUTING.md)
 
 ⭐ امنح المشروع نجمة إن ساعدك في الحصول على الوظيفة.
 
 </div>
 
 > [!NOTE]
-> **النسخة الإنجليزية هي المرجع.** هذه الصفحة الرئيسية مترجمة يدويًا ومحفوظة في المستودع. أما الدروس فتُترجم آليًا على الفرع [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n): [اقرأها بالعربية](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ar). إذا اختلفت ترجمة عن الأصل الإنجليزي، فالأصل الإنجليزي هو الصحيح.
+> **النسخة الإنجليزية هي المرجع.** الدروس متاحة حاليًا باللغة الإنجليزية فقط.
 
 ---
 
@@ -81,7 +81,7 @@
 
 ## 📚 تصفّح المواضيع والأسئلة
 
-الفهرس الكامل (كل موضوع مع عدد أسئلته، وكل سؤال مصنّف حسب موضوعه) موجود في [ملف README الإنجليزي](../README.md#-all-questions). والنسخ المترجمة آليًا لكل فهرس موضوع ولكل درس موجودة على [الفرع `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ar).
+الفهرس الكامل (كل موضوع مع عدد أسئلته، وكل سؤال مصنّف حسب موضوعه) موجود في [ملف README الإنجليزي](../README.md#-all-questions).
 
 ---
 

@@ -26,14 +26,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D ナレッジグラフ](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 練習クイズ](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 翻訳済みレッスン](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ja) · [📋 全質問インデックス（英語）](../README.md#-all-questions) · [🤝 コントリビュート](../CONTRIBUTING.md)
+[🌐 3D ナレッジグラフ](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 練習クイズ](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 全質問インデックス（英語）](../README.md#-all-questions) · [🤝 コントリビュート](../CONTRIBUTING.md)
 
 ⭐ 希望の職に就く助けになったら、ぜひスターをお願いします。
 
 </div>
 
 > [!NOTE]
-> **正式版は英語です。** このトップページは人手で翻訳し、リポジトリにコミットしています。レッスンページは [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) ブランチで機械翻訳されています：[日本語で読む](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ja)。翻訳と英語の原文が食い違う場合は、英語の原文が正しい内容です。
+> **正式版は英語です。** 現在、レッスンは英語版のみです。
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 📚 トピックと質問を探す
 
-完全なインデックス（各トピックの質問数と、トピックごとにまとめた全質問）は [英語の README](../README.md#-all-questions) にあります。各トピックのインデックスとレッスンの機械翻訳版は [`translations` ブランチ](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ja) にあります。
+完全なインデックス（各トピックの質問数と、トピックごとにまとめた全質問）は [英語の README](../README.md#-all-questions) にあります。
 
 ---
 

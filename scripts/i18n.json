@@ -3,7 +3,7 @@
     "code": "en",
     "name": "English",
     "label": "Read in your language",
-    "caption": "Translated landing pages, committed to the repo. English is canonical; lesson pages are machine-translated on the [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) branch."
+    "caption": "The links above open translated READMEs. Lessons are currently available only in English."
   },
   "translations_branch": "translations",
   "languages": [

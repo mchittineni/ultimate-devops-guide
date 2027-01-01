@@ -26,14 +26,14 @@ Jede Antwort liefert eine Kurzantwort, die du laut sagen kannst, die Details und
 
 <!-- BADGES:END -->
 
-[🌐 3D-Wissensgraph](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Übungsquiz](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Übersetzte Lektionen](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/de) · [📋 Vollständiger Fragenindex (Englisch)](../README.md#-all-questions) · [🤝 Mitwirken](../CONTRIBUTING.md)
+[🌐 3D-Wissensgraph](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Übungsquiz](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Vollständiger Fragenindex (Englisch)](../README.md#-all-questions) · [🤝 Mitwirken](../CONTRIBUTING.md)
 
 ⭐ Gib dem Projekt einen Stern, wenn es dir zur Stelle verhilft.
 
 </div>
 
 > [!NOTE]
-> **Maßgeblich ist das Englische.** Diese Startseite ist von Hand übersetzt und im Repository eingecheckt. Die Lektionen werden auf dem Branch [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n) maschinell übersetzt: [auf Deutsch lesen](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/de). Weicht eine Übersetzung vom englischen Original ab, gilt das englische Original.
+> **Maßgeblich ist das Englische.** Die Lektionen sind derzeit nur auf Englisch verfügbar.
 
 ---
 
@@ -79,7 +79,7 @@ Dreizehn Pfade, jeder eine Lesereihenfolge statt eines Haufens Links. Beginne li
 
 ## 📚 Themen und Fragen durchsuchen
 
-Der vollständige Index (jedes Thema mit seiner Fragenzahl und jede Frage nach Thema gruppiert) steht im [englischen README](../README.md#-all-questions). Maschinell übersetzte Fassungen jedes Themenindex und jeder Lektion liegen auf dem [Branch `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/de).
+Der vollständige Index (jedes Thema mit seiner Fragenzahl und jede Frage nach Thema gruppiert) steht im [englischen README](../README.md#-all-questions).
 
 ---
 

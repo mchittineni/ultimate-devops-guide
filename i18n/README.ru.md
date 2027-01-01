@@ -26,14 +26,14 @@
 
 <!-- BADGES:END -->
 
-[🌐 3D-граф знаний](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Тренировочный тест](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📖 Переведённые уроки](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ru) · [📋 Полный список вопросов (на английском)](../README.md#-all-questions) · [🤝 Как помочь проекту](../CONTRIBUTING.md)
+[🌐 3D-граф знаний](https://mchittineni.github.io/ultimate-devops-guide/) · [📝 Тренировочный тест](https://mchittineni.github.io/ultimate-devops-guide/practice/) · [📋 Полный список вопросов (на английском)](../README.md#-all-questions) · [🤝 Как помочь проекту](../CONTRIBUTING.md)
 
 ⭐ Поставьте звезду проекту, если он помог вам получить работу.
 
 </div>
 
 > [!NOTE]
-> **Эталоном служит английская версия.** Эта главная страница переведена вручную и хранится в репозитории. Уроки переводятся автоматически в ветке [`translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n): [читать на русском](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ru). Если перевод расходится с английским оригиналом, прав английский оригинал.
+> **Эталоном служит английская версия.** Пока уроки доступны только на английском языке.
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 📚 Темы и вопросы
 
-Полный указатель (каждая тема с числом вопросов и все вопросы, сгруппированные по темам) находится в [английском README](../README.md#-all-questions). Машинные переводы указателей тем и уроков лежат в [ветке `translations`](https://github.com/mchittineni/ultimate-devops-guide/tree/translations/i18n/ru).
+Полный указатель (каждая тема с числом вопросов и все вопросы, сгруппированные по темам) находится в [английском README](../README.md#-all-questions).
 
 ---
 
