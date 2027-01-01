@@ -47,6 +47,7 @@ Traditional compliance involved taking screenshots once a year for external audi
    deny contains msg if {
      resource := input.resource_changes[_]
      resource.type == "aws_db_instance"
+     resource.change.actions[_] in {"create", "update"}
      not resource.change.after.storage_encrypted
      msg := sprintf("RDS instance %v must set storage_encrypted = true", [resource.address])
    }
