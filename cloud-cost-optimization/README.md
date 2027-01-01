@@ -42,4 +42,4 @@ Reserved and spot capacity, tagging discipline, and the reports that turn a clou
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=cloud-cost-optimization)

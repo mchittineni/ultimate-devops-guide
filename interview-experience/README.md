@@ -162,4 +162,4 @@ The answers that the most interview pages link to. Use it as a study order.
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=interview-experience)

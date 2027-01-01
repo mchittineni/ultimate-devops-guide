@@ -69,4 +69,4 @@ Depth on AWS: VPC design, IAM policy evaluation, ECS/EKS/Fargate, Auto Scaling w
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=aws-engineering)

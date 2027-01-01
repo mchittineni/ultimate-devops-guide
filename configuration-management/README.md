@@ -45,4 +45,4 @@ Keeping fleets consistent with Puppet, Chef, Ansible, and Salt - push versus pul
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=configuration-management)

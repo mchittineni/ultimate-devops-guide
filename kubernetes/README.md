@@ -74,4 +74,4 @@ The control plane, the workload objects you touch daily, and the networking abst
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=kubernetes)
