@@ -44,4 +44,4 @@ Depth on Google Cloud: resource hierarchy and org policies, IAM without service-
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=gcp-engineering)

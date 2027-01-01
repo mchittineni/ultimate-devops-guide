@@ -37,4 +37,4 @@ Provider-neutral cloud engineering: landing zones, hybrid connectivity, least-pr
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=cloud-engineering)

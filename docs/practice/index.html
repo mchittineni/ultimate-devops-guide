@@ -495,9 +495,34 @@
       show('summary', 'score');
     }
 
+    /* ---------- URL state ---------- */
+    const URL_PARAMS = ['track', 'topic', 'difficulty', 'kind'];
+    function setOption(select, value) {
+      if (value !== null && [...select.options].some((o) => o.value === value)) select.value = value;
+    }
+    function applyParams() {
+      const params = new URLSearchParams(location.search);
+      setOption($('track'), params.get('track'));
+      fillTopics();
+      setOption($('topic'), params.get('topic'));
+      setOption($('difficulty'), params.get('difficulty'));
+      setOption($('kind'), params.get('kind'));
+    }
+    function syncUrl() {
+      const params = new URLSearchParams();
+      for (const id of URL_PARAMS) {
+        const value = $(id).value;
+        const isDefault = id === 'kind' ? value === 'quiz' : value === '';
+        if (!isDefault) params.set(id, value);
+      }
+      const query = params.toString();
+      history.replaceState(null, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+    }
+
     /* ---------- Events ---------- */
-    $('track').onchange = () => { fillTopics(); updateCount(); };
-    for (const id of ['topic', 'difficulty', 'kind', 'history']) $(id).onchange = updateCount;
+    $('track').onchange = () => { fillTopics(); syncUrl(); updateCount(); };
+    for (const id of ['topic', 'difficulty', 'kind']) $(id).onchange = () => { syncUrl(); updateCount(); };
+    $('history').onchange = updateCount;
     $('setup').onsubmit = async (event) => {
       event.preventDefault();
       try {
@@ -536,7 +561,7 @@
       try {
         manifest = await getJson('manifest.json');
         addOptions($('track'), [['', 'Any role'], ...Object.keys(tracks).map((name) => [name, name])]);
-        fillTopics();
+        applyParams();
         if (!(await resume())) showSetup(false);
       } catch (error) { fail(error); }
     })();

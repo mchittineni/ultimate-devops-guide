@@ -51,4 +51,4 @@ The operating system under everything - commands, shell scripting, systemd, serv
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=linux-administration)

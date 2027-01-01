@@ -4,10 +4,16 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+from generate_indexes import PRACTICE_URL, has_practice_items, render_topic_readme
+from lib_content import Question, Topic
+
 PAGE = (REPO_ROOT / "docs" / "practice" / "index.html").read_text(encoding="utf-8")
 MANIFEST = json.loads((REPO_ROOT / "docs" / "data" / "manifest.json").read_text(encoding="utf-8"))
 
@@ -40,6 +46,79 @@ class PracticePageTests(unittest.TestCase):
         for topic in MANIFEST["topics"]:
             if topic["slug"] != "interview-experience":  # mostly question lists
                 self.assertGreaterEqual(topic["counts"]["quiz"], 5, topic["slug"])
+
+    def test_practice_page_reads_and_updates_query_parameters(self):
+        self.assertIn("new URLSearchParams(location.search)", PAGE)
+        self.assertIn("history.replaceState", PAGE)
+        for param in ("track", "topic", "difficulty", "kind"):
+            self.assertIn(f"'{param}'", PAGE)
+
+    def test_topic_readme_links_to_practice_only_when_practice_items_exist(self):
+        empty = Topic(directory="empty-topic", title="Empty Topic", order=1, questions=[])
+        list_only = Topic(
+            directory="list-only",
+            title="List Only",
+            order=2,
+            questions=[
+                Question(
+                    path=REPO_ROOT / "list-only" / "q1.md",
+                    slug="q1",
+                    title="Q1",
+                    id=1,
+                    category="List Only",
+                    difficulty="Beginner",
+                    body="## Questions\n\n- A list item\n",
+                )
+            ],
+        )
+        with_card = Topic(
+            directory="card-topic",
+            title="Card Topic",
+            order=3,
+            questions=[
+                Question(
+                    path=REPO_ROOT / "card-topic" / "q1.md",
+                    slug="q1",
+                    title="Q1",
+                    id=1,
+                    category="Card Topic",
+                    difficulty="Beginner",
+                    body="**Short answer:** One sentence.\n",
+                )
+            ],
+        )
+        with_quiz = Topic(
+            directory="quiz-topic",
+            title="Quiz Topic",
+            order=4,
+            questions=[
+                Question(
+                    path=REPO_ROOT / "quiz-topic" / "q1.md",
+                    slug="q1",
+                    title="Q1",
+                    id=1,
+                    category="Quiz Topic",
+                    difficulty="Beginner",
+                    quiz={"options": ["a", "b"], "answer": "1", "explanation": "ok"},
+                )
+            ],
+        )
+
+        self.assertFalse(has_practice_items(empty))
+        self.assertFalse(has_practice_items(list_only))
+        self.assertTrue(has_practice_items(with_card))
+        self.assertTrue(has_practice_items(with_quiz))
+
+        self.assertNotIn("Practise this topic", render_topic_readme(empty))
+        self.assertNotIn("Practise this topic", render_topic_readme(list_only))
+        self.assertIn(f"[📝 Practise this topic]({PRACTICE_URL}?topic=card-topic)", render_topic_readme(with_card))
+        self.assertIn(f"[📝 Practise this topic]({PRACTICE_URL}?topic=quiz-topic)", render_topic_readme(with_quiz))
+
+    def test_committed_topic_readmes_link_to_their_practice_set(self):
+        for topic in MANIFEST["topics"]:
+            slug = topic["slug"]
+            readme = (REPO_ROOT / slug / "README.md").read_text(encoding="utf-8")
+            self.assertIn(f"{PRACTICE_URL}?topic={slug}", readme, slug)
 
 
 if __name__ == "__main__":

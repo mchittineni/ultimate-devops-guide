@@ -8,6 +8,9 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
     commit-message:
       prefix: ci
 
@@ -15,9 +18,12 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: semiannually
+      interval: monthly
     groups:
       npm-tools:
+        patterns: ["*"]
+      security:
+        applies-to: security-updates
         patterns: ["*"]
     commit-message:
       prefix: ci

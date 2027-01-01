@@ -44,4 +44,4 @@ Treating schemas as code: version control, migration tooling, backup strategy, a
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=database-management-in-devops)

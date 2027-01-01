@@ -46,4 +46,4 @@ Designing systems that grow and stay up: scaling dimensions, load balancing, aut
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=scalability-and-high-availability)

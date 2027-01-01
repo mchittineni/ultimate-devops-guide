@@ -35,8 +35,12 @@ package kubernetes.admission
 # OPA 1.x (Rego v1) syntax: `contains` and `if` are required
 deny contains msg if {
   input.request.kind.kind == "Pod"
-  c := input.request.object.spec.containers[_]
-  not c.securityContext.runAsNonRoot
+  spec := input.request.object.spec
+  some field in ["containers", "initContainers"]
+  c := spec[field][_]
+  # a container without its own value uses the Pod's
+  pod_value := object.get(spec, ["securityContext", "runAsNonRoot"], false)
+  object.get(c, ["securityContext", "runAsNonRoot"], pod_value) != true
   msg := sprintf("SOC2 CC6.1: container '%s' must set runAsNonRoot", [c.name])
 }
 ```
