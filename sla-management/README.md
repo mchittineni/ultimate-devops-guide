@@ -40,4 +40,4 @@ The commercial side of reliability: SLA versus SLO versus OLA, downtime and comp
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=sla-management)

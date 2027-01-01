@@ -55,4 +55,4 @@ Senior-level ground: platform engineering, FinOps, policy as code, chaos enginee
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=advanced-devops-cloud)

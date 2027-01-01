@@ -40,4 +40,4 @@ The human half of DevOps - shared ownership, blamelessness, knowledge sharing, a
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=devops-culture-and-practices)

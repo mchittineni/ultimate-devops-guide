@@ -42,4 +42,4 @@ The engineering practice behind SLOs: choosing targets, burn-rate alerting, corr
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=slo-engineering)

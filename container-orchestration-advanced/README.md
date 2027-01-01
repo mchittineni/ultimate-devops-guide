@@ -49,4 +49,4 @@ Beyond Deployments - StatefulSets, DaemonSets, Helm packaging, Istio, and the co
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=container-orchestration-advanced)

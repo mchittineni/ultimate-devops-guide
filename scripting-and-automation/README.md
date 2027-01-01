@@ -36,4 +36,4 @@ The scripting layer under every pipeline - defensive Bash for orchestration, and
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=scripting-and-automation)

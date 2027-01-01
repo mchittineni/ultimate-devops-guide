@@ -48,4 +48,4 @@ Depth on Azure: the resource hierarchy, Entra ID and RBAC, VNet and private endp
 
 ---
 
-[⬅ Back to all topics](../README.md)
+[⬅ Back to all topics](../README.md) · [📝 Practise this topic](https://mchittineni.github.io/ultimate-devops-guide/practice/?topic=azure-engineering)
