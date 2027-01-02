@@ -18,6 +18,7 @@ env:
   PRETTIER_VERSION: "3.9.10"
   MARKDOWNLINT_CLI2_VERSION: "0.24.0"
   RUFF_VERSION: "0.17.3"
+  PYYAML_VERSION: "6.0.3"
   ZIZMOR_VERSION: "1.31.1"
   TERRAFORM_VERSION: "1.17.3"
   OPA_VERSION: "1.23.3"
@@ -76,15 +77,23 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
-      # Dev-only: the scripts themselves stay stdlib-only.
-      - name: Install ruff
-        run: python3 -m pip install --quiet "ruff==${RUFF_VERSION}"
+      - name: Install the linter and the YAML parser for code examples
+        run: python3 -m pip install --quiet "ruff==${RUFF_VERSION}" "PyYAML==${PYYAML_VERSION}"
 
       - name: Lint with ruff
         run: ruff check --output-format=github scripts tests
 
       - name: Check formatting with ruff
         run: ruff format --check scripts tests
+
+      - name: Parse code examples and extract workflows
+        run: python3 scripts/check_code_examples.py --workflows "$RUNNER_TEMP/examples"
+
+      - name: Lint GitHub Actions examples
+        run: |
+          cd "$RUNNER_TEMP/examples"
+          docker run --rm --network none -v "$PWD:/examples:ro" --workdir /examples \
+            "$ACTIONLINT_IMAGE" -shellcheck= -pyflakes= ./*/*.yaml
 
       # The tests of the Rego examples are skipped without it.
       - name: Set up OPA

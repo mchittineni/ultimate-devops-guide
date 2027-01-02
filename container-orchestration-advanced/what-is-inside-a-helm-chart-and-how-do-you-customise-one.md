@@ -114,6 +114,7 @@ global:
 ```
 
 ```yaml
+# excerpt - Helm template
 # templates/deployment.yaml - helpers, sane fallbacks, config-driven rollouts
 apiVersion: apps/v1
 kind: Deployment

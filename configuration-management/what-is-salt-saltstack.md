@@ -33,6 +33,7 @@ Salt's differentiators are raw execution speed and the event-driven reactor syst
 ## Example
 
 ```yaml
+# excerpt - Salt renders the Jinja expressions before parsing YAML.
 # /srv/salt/nginx/init.sls
 nginx:
   pkg.installed: []

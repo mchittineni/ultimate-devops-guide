@@ -156,9 +156,12 @@ data:
         tls             On
 ```
 
-```json
-// ILM: the policy that stops the cluster filling up and going red
+```text
 PUT _ilm/policy/logs-app
+# Roll over old indices and delete logs after 90 days.
+```
+
+```json
 {
   "policy": {
     "phases": {
@@ -172,24 +175,28 @@ PUT _ilm/policy/logs-app
 }
 ```
 
-```json
-// Explicit mapping: prevents mapping conflicts and field explosions
+```text
 PUT _index_template/logs-app
+# Reject unknown fields and correlate services by trace_id.
+# Only the message needs full-text search.
+```
+
+```json
 {
   "index_patterns": ["logs-app-*"],
   "data_stream": {},
   "template": {
     "settings": { "index.lifecycle.name": "logs-app", "number_of_shards": 3, "number_of_replicas": 1 },
     "mappings": {
-      "dynamic": "strict",                        // reject unknown fields loudly
+      "dynamic": "strict",
       "properties": {
         "@timestamp":  { "type": "date" },
         "level":       { "type": "keyword" },
         "service":     { "type": "keyword" },
-        "trace_id":    { "type": "keyword" },     // the field that ties services together
+        "trace_id":    { "type": "keyword" },
         "kubernetes":  { "properties": { "namespace_name": { "type": "keyword" },
                                          "pod_name": { "type": "keyword" } } },
-        "message":     { "type": "text" }         // full-text only where you need it
+        "message":     { "type": "text" }
       }
     }
   }

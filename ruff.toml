@@ -20,4 +20,4 @@ ignore = [
 "tests/*" = ["E402"]
 
 [lint.isort]
-known-first-party = ["lib_content", "shuffle_quiz_options", "generate_indexes", "validate_content", "build_knowledge_graph", "build_quiz_data", "check_terraform_examples", "inject_wikilinks", "translate_lessons", "question_builder"]
+known-first-party = ["lib_content", "shuffle_quiz_options", "generate_indexes", "validate_content", "build_knowledge_graph", "build_quiz_data", "check_terraform_examples", "check_code_examples", "inject_wikilinks", "translate_lessons", "question_builder"]
