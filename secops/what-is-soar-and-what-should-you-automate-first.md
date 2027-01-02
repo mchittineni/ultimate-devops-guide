@@ -53,8 +53,8 @@ steps:
       - iam: revoke_active_sessions
   - id: notify
     actions:
-      - slack: post_to_channel { channel: "{{ enrich.cmdb.owner_channel }}" }
-      - case: open { severity: high, assign: "{{ enrich.cmdb.owner_team }}" }
+      - slack: 'post_to_channel { channel: "{{ enrich.cmdb.owner_channel }}" }'
+      - case: 'open { severity: high, assign: "{{ enrich.cmdb.owner_team }}" }'
 ```
 
 ## Interview tips

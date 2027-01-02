@@ -84,6 +84,7 @@ kubectl describe pod -n prod <pod> | grep -A10 Events
 ```
 
 ```yaml
+# excerpt - Helm values and the template that reads them
 # Chart hygiene that turns silent misrenders into clear errors
 # values.yaml documents the contract; required/default make failures legible
 image:

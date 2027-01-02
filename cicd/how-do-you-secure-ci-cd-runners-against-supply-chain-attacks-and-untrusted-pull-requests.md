@@ -86,7 +86,8 @@ jobs:
       - name: Use PR metadata safely
         env:
           TITLE: ${{ github.event.pull_request.title }} # via env, never inline in run:
-        run: echo "Building: $TITLE"
+        run: |
+          echo "Building: $TITLE"
       - run: npm ci --ignore-scripts && npm test
 ```
 

@@ -81,6 +81,10 @@ The `# <title>` heading must match the frontmatter exactly.
 
 **Kubernetes examples must be complete enough to apply.** The validator rejects a Deployment, StatefulSet, or DaemonSet without `selector` and `template`, and an Argo CD `Application` without `project` and `destination`. If you only want to show part of a manifest, add a comment starting with `# excerpt` inside it.
 
+CI parses YAML, JSON and Python examples and runs actionlint on workflows with both `on` and `jobs`. Bash syntax errors are warnings because commands can contain placeholders like `<sha>`. For a template or fragment, put `# excerpt` on its own line in the block and say what is missing. Keep JSON blocks valid by putting request lines and comments outside the JSON.
+
+To check syntax locally, install `PyYAML==6.0.3` in your development environment and run `python3 scripts/check_code_examples.py` with Bash on your path. CI runs actionlint on the extracted workflows in a separate step.
+
 **Do not indent prose by four spaces.** Markdown renders it as a code block; the validator rejects it.
 
 #### Optional quiz block
@@ -144,7 +148,7 @@ Fill in the [pull request template](./.github/pull_request_template.md). On ever
 - `ruff check`, `ruff format --check`, and the unit tests under `tests/`. The tests of the Rego examples need `opa` on your `PATH`, and are skipped without it.
 - `actionlint` and the `zizmor` security audit over the workflows.
 
-If you change anything under `scripts/`, run the same Python checks locally. Ruff is dev-only; the scripts themselves stay stdlib-only:
+If you change anything under `scripts/`, run the same Python checks locally. Ruff and PyYAML are development dependencies. The generators use only the standard library.
 
 ```bash
 python3 -m unittest discover -s tests       # unit tests and generator freshness checks

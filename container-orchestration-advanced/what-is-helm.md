@@ -40,6 +40,7 @@ mychart/
 ## Example
 
 ```yaml
+# excerpt - Helm template
 # templates/deployment.yaml
 spec:
   replicas: {{ .Values.replicaCount }}
