@@ -20,6 +20,7 @@ env:
   RUFF_VERSION: "0.17.3"
   ZIZMOR_VERSION: "1.31.1"
   TERRAFORM_VERSION: "1.17.3"
+  OPA_VERSION: "1.23.3"
   ACTIONLINT_IMAGE: "rhysd/actionlint:1.7.12"
 
 jobs:
@@ -84,6 +85,12 @@ jobs:
 
       - name: Check formatting with ruff
         run: ruff format --check scripts tests
+
+      # The tests of the Rego examples are skipped without it.
+      - name: Set up OPA
+        uses: open-policy-agent/setup-opa@b2b258e089860efaadaaf71bf6e3aecb4a3eeff1 # v2.4.0
+        with:
+          version: ${{ env.OPA_VERSION }}
 
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v

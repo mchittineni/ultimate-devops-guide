@@ -58,15 +58,24 @@ class RegoExamplesTest(unittest.TestCase):
         self.assertEqual(deny(PIPELINE, plan("aws_instance.web", ["delete"], None)), [])
 
     def test_ssh_open_to_the_world_is_denied(self) -> None:
-        for first, last, kind, cidr, denied in (
-            (22, 22, "ingress", "0.0.0.0/0", True),
-            (0, 65535, "ingress", "0.0.0.0/0", True),
-            (443, 443, "ingress", "0.0.0.0/0", False),
-            (22, 22, "ingress", "10.0.0.0/8", False),
-            (0, 65535, "egress", "0.0.0.0/0", False),
+        for protocol, first, last, kind, cidr, denied in (
+            ("tcp", 22, 22, "ingress", "0.0.0.0/0", True),
+            ("tcp", 0, 65535, "ingress", "0.0.0.0/0", True),
+            ("tcp", 443, 443, "ingress", "0.0.0.0/0", False),
+            ("tcp", 22, 22, "ingress", "10.0.0.0/8", False),
+            ("tcp", 0, 65535, "egress", "0.0.0.0/0", False),
+            ("-1", 0, 0, "ingress", "0.0.0.0/0", True),
+            ("-1", 0, 0, "ingress", "10.0.0.0/8", False),
+            ("-1", 0, 0, "egress", "0.0.0.0/0", False),
         ):
-            with self.subTest(first=first, last=last, kind=kind, cidr=cidr):
-                after = {"type": kind, "from_port": first, "to_port": last, "cidr_blocks": [cidr]}
+            with self.subTest(protocol=protocol, first=first, last=last, kind=kind, cidr=cidr):
+                after = {
+                    "type": kind,
+                    "protocol": protocol,
+                    "from_port": first,
+                    "to_port": last,
+                    "cidr_blocks": [cidr],
+                }
                 result = deny(PIPELINE, plan("aws_security_group_rule.r", ["create"], after))
                 self.assertEqual(bool(result), denied)
 

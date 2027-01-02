@@ -184,9 +184,15 @@ deny contains msg if {
   rc.type == "aws_security_group_rule"
   rc.change.after.type == "ingress"
   rc.change.after.cidr_blocks[_] == "0.0.0.0/0"
-  rc.change.after.from_port <= 22
-  rc.change.after.to_port >= 22
+  includes_ssh(rc.change.after)
   msg := sprintf("SSH open to the world: %s", [rc.address])
+}
+
+includes_ssh(rule) if rule.protocol == "-1" # all traffic: the ports are 0 to 0
+
+includes_ssh(rule) if {
+  rule.from_port <= 22
+  rule.to_port >= 22
 }
 ```
 
