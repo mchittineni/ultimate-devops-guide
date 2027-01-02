@@ -48,7 +48,7 @@ docker service scale shop_web=5
 # Kubernetes: a Deployment plus a Service, scaled by hand or by an HPA
 kubectl create deployment web --image=nginx:1.29 --replicas=3
 kubectl expose deployment web --port=80 --type=ClusterIP
-kubectl autoscale deployment web --min=3 --max=10 --cpu-percent=70
+kubectl autoscale deployment web --min=3 --max=10 --cpu=70
 ```
 
 ## Interview tips
