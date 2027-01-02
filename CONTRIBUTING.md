@@ -115,7 +115,7 @@ python3 scripts/regenerate_all.py          # indexes, related links, knowledge g
 python3 scripts/validate_content.py        # frontmatter, naming, links, index freshness
 ```
 
-`regenerate_all.py` usually changes files you did not edit: related links are ranked across all questions, so a few words in one answer can reorder the links of others. Commit those changes too. If CI says that generated files are stale, this command updates all of them.
+Related links are ranked across all questions. To avoid shuffling links after a small edit, the generator keeps each existing link if its score is within 2% of the best remaining match. A stronger match can still change links on pages you didn't edit. Commit those changes too. If CI reports stale files, run `python3 scripts/regenerate_all.py`.
 
 All are stdlib-only Python 3.11+ - nothing to install.
 

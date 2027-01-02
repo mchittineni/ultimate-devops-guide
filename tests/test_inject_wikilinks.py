@@ -51,6 +51,28 @@ class CrossLinkTests(unittest.TestCase):
             links.terms(question(1, "a", "T", "text")), links.terms(question(1, "a", "T", f"text {block}"))
         )
 
+    def test_close_scores_keep_the_order_and_the_last_link(self):
+        scores = {1: 0.4, 2: 0.401, 3: 0.2, 4: 0.201}
+        self.assertEqual(links.select_links(scores, [1, 2, 3]), [1, 2, 3])
+        self.assertEqual(links.select_links(scores, []), [2, 1, 4])
+
+    def test_clear_improvement_wins_and_stays_put_on_the_next_run(self):
+        scores = {1: 0.4, 2: 0.401, 3: 0.2, 4: 0.3}
+        updated = links.select_links(scores, [1, 2, 3])
+        self.assertEqual(updated, [1, 2, 4])
+        self.assertEqual(links.select_links(scores, updated), updated)
+
+    def test_only_eligible_ids_from_the_generated_block_get_preference(self):
+        current = question(1, "a", "Same words")
+        other = question(3, "b", "Same words")
+        excluded = question(5, "interview-experience", "Same words")
+        current.body = "See (`#2`)\n" + links.render_block([current, excluded, other])
+        questions = [current, question(2, "b", "Same words"), other, excluded]
+        self.assertEqual(links.build_cross_link_map(questions)[1], [3, 2])
+
+    def test_missing_or_duplicate_ids_cannot_fill_a_slot(self):
+        self.assertEqual(links.select_links({4: 0.2, 2: 0.2}, [99, 4, 4]), [4, 2])
+
     def test_duplicate_ids_fail(self):
         with self.assertRaises(SystemExit):
             links.validate_ids([question(1, "a", "x"), question(1, "b", "y")])

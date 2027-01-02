@@ -31,11 +31,14 @@ BEGIN = "<!-- BEGIN GENERATED RELATED TOPICS -->"
 END = "<!-- END GENERATED RELATED TOPICS -->"
 LINKS_PER_QUESTION = 3
 TITLE_WEIGHT = 5
+# TF-IDF scores can move slightly when an unrelated answer changes.
+KEEP_RATIO = 0.98
 # Interview reports mention every subject, so they would match everything. They get
 # links of their own but are never offered as a related concept.
 NEVER_A_TARGET = frozenset({"interview-experience"})
 
 BLOCK_RE = re.compile(re.escape(BEGIN) + r".*?" + re.escape(END), re.DOTALL)
+RELATED_ID_RE = re.compile(r"^- \(`#(\d+)`\): ", re.M)
 UNMARKED_RE = re.compile(r"^## Related (?:Concepts|Questions)$", re.M)
 CODE_RE = re.compile(r"```.*?```", re.DOTALL)
 LINK_TARGET_RE = re.compile(r"\]\([^)]*\)")
@@ -71,6 +74,19 @@ def tfidf_vectors(questions: list[Question]) -> dict[int, dict[str, float]]:
     return vectors
 
 
+def select_links(scores: dict[int, float], previous: list[int]) -> list[int]:
+    """Prefer the old order within 2% of the best remaining match at each position."""
+    remaining = scores.copy()
+    selected = []
+    for _ in range(min(LINKS_PER_QUESTION, len(remaining))):
+        best = max(remaining, key=lambda qid: (remaining[qid], -qid))
+        cutoff = remaining[best] * KEEP_RATIO
+        choice = next((qid for qid in previous if qid in remaining and remaining[qid] >= cutoff), best)
+        selected.append(choice)
+        del remaining[choice]
+    return selected
+
+
 def build_cross_link_map(questions: list[Question]) -> dict[int, list[int]]:
     """IDs of the most similar questions in other topics, best first, for every question."""
     vectors = tfidf_vectors(questions)
@@ -78,15 +94,16 @@ def build_cross_link_map(questions: list[Question]) -> dict[int, list[int]]:
     cross_map = {}
     for q in questions:
         mine = vectors[q.id]
-        scored = []
+        scores = {}
         for other in targets:
             if other.topic_dir == q.topic_dir:
                 continue  # the topic index already links questions within a topic
             theirs = vectors[other.id]
             score = sum(weight * theirs.get(word, 0.0) for word, weight in mine.items())
-            # Rounding and the ID tie-break keep the order identical on every platform.
-            scored.append((-round(score, 9), other.id))
-        cross_map[q.id] = [qid for _, qid in sorted(scored)[:LINKS_PER_QUESTION]]
+            scores[other.id] = round(score, 9)
+        block = BLOCK_RE.search(q.body)
+        previous = [int(qid) for qid in RELATED_ID_RE.findall(block.group())] if block else []
+        cross_map[q.id] = select_links(scores, previous)
     return cross_map
 
 
